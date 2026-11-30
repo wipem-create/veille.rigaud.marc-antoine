@@ -16,7 +16,7 @@
   ],
   "score": 70,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 18,
    "corroboration": 20,
    "bruit": 0,
@@ -56,9 +56,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 64,
+  "score": 65,
   "criteres": {
-   "source": 31.9,
+   "source": 32.8,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -68,7 +68,7 @@
    ]
   },
   "retenu": true,
-  "une": false,
+  "une": true,
   "flash": false,
   "signal": false,
   "signal_termes": [],
@@ -79,47 +79,6 @@
    "securityweek",
    "theregister",
    "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.039202+00:00"
- },
- {
-  "id": "f8490673cee3",
-  "source": "darkreading",
-  "titre": "Critical PHP Flaws Allow Code Execution, but Don't Panic 'PHP2Shell'-Style",
-  "lien": "https://www.darkreading.com/application-security/critical-php-flaws-code-execution-panic-php2shell",
-  "date": "2026-11-19T19:57:31+00:00",
-  "resume": "November's monthly security release patches seven critical PHP flaws that should be addressed ASAP, though experts say exploitability varies and depends heavily on configuration.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 60,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 8,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "critical"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "bleeping",
-   "sans",
-   "securityweek",
-   "therecord",
-   "theregister"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:43.039202+00:00"
@@ -136,9 +95,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 57,
+  "score": 58,
   "criteres": {
-   "source": 32.4,
+   "source": 32.8,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -176,9 +135,9 @@
   "sous_themes": [
    "H3:Détection & threat hunting"
   ],
-  "score": 56,
+  "score": 57,
   "criteres": {
-   "source": 30.0,
+   "source": 30.8,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -192,14 +151,95 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
+   "darkreading",
    "mittr",
    "theregister",
    "theverge"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "f8490673cee3",
+  "source": "darkreading",
+  "titre": "Critical PHP Flaws Allow Code Execution, but Don't Panic 'PHP2Shell'-Style",
+  "lien": "https://www.darkreading.com/application-security/critical-php-flaws-code-execution-panic-php2shell",
+  "date": "2026-11-19T19:57:31+00:00",
+  "resume": "November's monthly security release patches seven critical PHP flaws that should be addressed ASAP, though experts say exploitability varies and depends heavily on configuration.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 8,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "critical"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "securityweek"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.039202+00:00"
+ },
+ {
+  "id": "a308b186b28d",
+  "source": "darkreading",
+  "titre": "Navigating Vulnerability Hysteria in the AI Era",
+  "lien": "https://www.darkreading.com/vulnerabilities-threats/navigating-vulnerability-hysteria-ai-era",
+  "date": "2026-11-19T19:46:44+00:00",
+  "resume": "This installment of the Reporters' Notebook video series examines the fallout from recent high-severity flaw disclosures, exploring how fears of AI-assisted exploits trigger widespread panic, operational disruptions, and growing warning fatigue.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Modèles & recherche",
+   "H2:Régulation & éthique",
+   "H2:Sécurité de l'IA"
+  ],
+  "score": 53,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "bleeping",
+   "securityweek",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.039202+00:00"
  },
  {
   "id": "8070973c470f",
@@ -227,59 +267,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 4,
   "corrobore_par": [
-   "bleeping",
-   "darkreading",
-   "sans",
    "securityweek",
    "therecord",
    "thn"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "a308b186b28d",
-  "source": "darkreading",
-  "titre": "Navigating Vulnerability Hysteria in the AI Era",
-  "lien": "https://www.darkreading.com/vulnerabilities-threats/navigating-vulnerability-hysteria-ai-era",
-  "date": "2026-11-19T19:46:44+00:00",
-  "resume": "This installment of the Reporters' Notebook video series examines the fallout from recent high-severity flaw disclosures, exploring how fears of AI-assisted exploits trigger widespread panic, operational disruptions, and growing warning fatigue.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H2:Modèles & recherche",
-   "H2:Régulation & éthique",
-   "H2:Sécurité de l'IA"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "bleeping",
-   "securityweek",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.039202+00:00"
  },
  {
   "id": "d0560a3e29be",
@@ -319,38 +314,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "8afb071e5ed2",
-  "source": "silicon",
-  "titre": "Comment Microsoft calcule la « valeur métier » de Copilot Cowork",
-  "lien": "https://www.silicon.fr/data-ia-1372/copilot-cowork-valeur-metier-230518",
-  "date": "2026-11-19T05:41:50+00:00",
-  "resume": "Dans le centre d'administration Microsoft 365 apparaît depuis peu une visualisation de la « valeur métier » produite par Copilot Cowork. Voici la méthodologie sous-jacente. ",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 46,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "algorithmwatch",
-   "itconnect"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:35.409350+00:00"
- },
- {
   "id": "1d57a898da86",
   "source": "darkreading",
   "titre": "Africa Retakes Top Spot as Most Attacked Region, Led by Nigeria Surge",
@@ -360,9 +323,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 46,
+  "score": 47,
   "criteres": {
-   "source": 31.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -433,7 +396,7 @@
   ],
   "score": 44,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -455,6 +418,42 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
+  "id": "6f14c4019903",
+  "source": "silicon",
+  "titre": "Anthropic en Bourse : ce qu’il faut savoir d’une IPO hors norme",
+  "lien": "https://www.silicon.fr/business-1367/anthropic-en-bourse-ce-quil-faut-savoir-dune-ipo-hors-norme-230539",
+  "date": "2026-11-19T09:42:51+00:00",
+  "resume": "Plus de 81 milliards $ levés, 1 500 milliards de valorisation : l'entrée au Nasdaq d'Anthropic bat tous les records, mais dans un climat tendu pour l'IA. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 31.7,
+   "criticite": 10,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "ipo",
+    "anthropic"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:35.409350+00:00"
+ },
+ {
   "id": "503ab6ab8e54",
   "source": "elastic",
   "titre": "From posture to root cause: Investigate OpenShift compliance with Elastic Agent Builder",
@@ -472,9 +471,9 @@
    "H3:Détection & threat hunting",
    "H3:Journalisation & supervision"
   ],
-  "score": 43,
+  "score": 42,
   "criteres": {
-   "source": 30.2,
+   "source": 29.4,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -496,28 +495,28 @@
   "collecte": "2026-11-27T14:45:44.077263+00:00"
  },
  {
-  "id": "6f14c4019903",
-  "source": "silicon",
-  "titre": "Anthropic en Bourse : ce qu’il faut savoir d’une IPO hors norme",
-  "lien": "https://www.silicon.fr/business-1367/anthropic-en-bourse-ce-quil-faut-savoir-dune-ipo-hors-norme-230539",
-  "date": "2026-11-19T09:42:51+00:00",
-  "resume": "Plus de 81 milliards $ levés, 1 500 milliards de valorisation : l'entrée au Nasdaq d'Anthropic bat tous les records, mais dans un climat tendu pour l'IA. ",
+  "id": "ca42b6b0ba46",
+  "source": "darkreading",
+  "titre": "Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering",
+  "lien": "https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering",
+  "date": "2026-11-19T22:40:03+00:00",
+  "resume": "Companies deploying AI agents have the illusion of control, but several incidents demonstrate that businesses need to be ready to enforce directions.",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
   "sous_themes": [
-   "H2:Marché & industrie"
+   "H2:Agents IA",
+   "H2:Modèles & recherche"
   ],
-  "score": 42,
+  "score": 41,
   "criteres": {
-   "source": 31.9,
-   "criticite": 10,
+   "source": 32.8,
+   "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "ipo",
-    "anthropic"
+    "agent"
    ]
   },
   "retenu": false,
@@ -529,7 +528,7 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:35.409350+00:00"
+  "collecte": "2026-11-27T14:45:43.039202+00:00"
  },
  {
   "id": "a2a845f875a4",
@@ -569,29 +568,22 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "ca42b6b0ba46",
-  "source": "darkreading",
-  "titre": "Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering",
-  "lien": "https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering",
-  "date": "2026-11-19T22:40:03+00:00",
-  "resume": "Companies deploying AI agents have the illusion of control, but several incidents demonstrate that businesses need to be ready to enforce directions.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Modèles & recherche"
-  ],
-  "score": 40,
+  "id": "8afb071e5ed2",
+  "source": "silicon",
+  "titre": "Comment Microsoft calcule la « valeur métier » de Copilot Cowork",
+  "lien": "https://www.silicon.fr/data-ia-1372/copilot-cowork-valeur-metier-230518",
+  "date": "2026-11-19T05:41:50+00:00",
+  "resume": "Dans le centre d'administration Microsoft 365 apparaît depuis peu une visualisation de la « valeur métier » produite par Copilot Cowork. Voici la méthodologie sous-jacente. ",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 39,
   "criteres": {
-   "source": 31.9,
-   "criticite": 8,
-   "corroboration": 0,
+   "source": 31.7,
+   "criticite": 0,
+   "corroboration": 7,
    "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -599,10 +591,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 2,
+  "corrobore_par": [
+   "algorithmwatch"
+  ],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.039202+00:00"
+  "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
   "id": "7e1259753af3",
@@ -750,9 +744,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 26,
+  "score": 29,
   "criteres": {
-   "source": 26.0,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -779,9 +773,9 @@
   "horizon": "H3",
   "themes": [],
   "sous_themes": [],
-  "score": 15,
+  "score": 16,
   "criteres": {
-   "source": 30.0,
+   "source": 30.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,
@@ -793,11 +787,8 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 8,
+  "corroboration": 5,
   "corrobore_par": [
-   "bleeping",
-   "darkreading",
-   "lebigdata",
    "lmi",
    "mittr",
    "therecord",
@@ -820,7 +811,7 @@
   ],
   "score": 0,
   "criteres": {
-   "source": 31.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

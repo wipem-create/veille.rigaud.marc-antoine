@@ -1,5 +1,46 @@
 [
  {
+  "id": "d59fdb413953",
+  "source": "bleeping",
+  "titre": "Remus malware steals Gmail messages via fake Google Sheets extension",
+  "lien": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
+  "date": "2026-11-26T15:23:28+00:00",
+  "resume": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 83,
+  "criteres": {
+   "source": 35.6,
+   "criticite": 27,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "zero-day",
+    "exploit"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": true,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "certfr",
+   "itconnect",
+   "theverge"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:41.877946+00:00"
+ },
+ {
   "id": "4ebef3d6431b",
   "source": "securityweek",
   "titre": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
@@ -17,9 +58,9 @@
    "H2:Régulation & éthique",
    "H2:Sécurité de l'IA"
   ],
-  "score": 81,
+  "score": 83,
   "criteres": {
-   "source": 34.3,
+   "source": 35.6,
    "criticite": 27,
    "corroboration": 20,
    "bruit": 0,
@@ -48,51 +89,6 @@
   "collecte": "2026-11-27T14:45:42.441940+00:00"
  },
  {
-  "id": "0a8edd590aba",
-  "source": "thn",
-  "titre": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-  "lien": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-  "date": "2026-11-26T07:02:34+00:00",
-  "resume": "Nouvelle faille critique Drupal exploitée dans la nature, liée à Fail2Install (CVE-2026-132165).",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 80,
-  "criteres": {
-   "source": 34.6,
-   "criticite": 25,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "under active",
-    "critical",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": true,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 8,
-  "corrobore_par": [
-   "bleeping",
-   "certfr",
-   "darkreading",
-   "itconnect",
-   "securityweek",
-   "silicon",
-   "therecord"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "f68feb7e3daf",
   "source": "securityweek",
   "titre": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
@@ -106,9 +102,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 79,
+  "score": 81,
   "criteres": {
-   "source": 34.3,
+   "source": 35.6,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -120,7 +116,7 @@
   },
   "retenu": true,
   "une": true,
-  "flash": false,
+  "flash": true,
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
@@ -134,12 +130,12 @@
   "collecte": "2026-11-27T14:45:42.441940+00:00"
  },
  {
-  "id": "0411f920644e",
+  "id": "0a8edd590aba",
   "source": "thn",
-  "titre": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-  "lien": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-  "date": "2026-11-26T06:44:46+00:00",
-  "resume": "La CISA ajoute dix failles à son catalogue KEV, dont cinq Mitel MiCollab, ainsi que Juniper, Vates et Danfoss.",
+  "titre": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
+  "lien": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
+  "date": "2026-11-26T07:02:34+00:00",
+  "resume": "Nouvelle faille critique Drupal exploitée dans la nature, liée à Fail2Install (CVE-2026-132165).",
   "horizon": "H1",
   "themes": [
    "H1"
@@ -147,15 +143,16 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 77,
+  "score": 79,
   "criteres": {
-   "source": 34.6,
-   "criticite": 22,
+   "source": 34.5,
+   "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "hackers exploit",
-    "kev"
+    "under active",
+    "critical",
+    "cve-"
    ]
   },
   "retenu": true,
@@ -164,14 +161,15 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 8,
   "corrobore_par": [
    "bleeping",
-   "heise",
+   "certfr",
+   "darkreading",
    "itconnect",
-   "lmi",
    "securityweek",
-   "theregister"
+   "silicon",
+   "therecord"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -195,9 +193,9 @@
    "H2:Régulation & éthique",
    "H3:Automatisation & IA au SOC"
   ],
-  "score": 76,
+  "score": 77,
   "criteres": {
-   "source": 32.4,
+   "source": 32.8,
    "criticite": 24,
    "corroboration": 20,
    "bruit": 0,
@@ -213,8 +211,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
+   "lemagit",
    "msft",
    "therecord",
    "theregister",
@@ -224,29 +223,28 @@
   "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
-  "id": "d59fdb413953",
-  "source": "bleeping",
-  "titre": "Remus malware steals Gmail messages via fake Google Sheets extension",
-  "lien": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-  "date": "2026-11-26T15:23:28+00:00",
-  "resume": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
+  "id": "0411f920644e",
+  "source": "thn",
+  "titre": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
+  "lien": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
+  "date": "2026-11-26T06:44:46+00:00",
+  "resume": "La CISA ajoute dix failles à son catalogue KEV, dont cinq Mitel MiCollab, ainsi que Juniper, Vates et Danfoss.",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
   "sous_themes": [
-   "H1:Menaces & APT",
    "H1:Vulnérabilités & correctifs"
   ],
   "score": 76,
   "criteres": {
-   "source": 35.2,
-   "criticite": 27,
-   "corroboration": 14,
+   "source": 34.5,
+   "criticite": 22,
+   "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "zero-day",
-    "exploit"
+    "hackers exploit",
+    "kev"
    ]
   },
   "retenu": true,
@@ -255,13 +253,18 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 8,
   "corrobore_par": [
-   "certfr",
-   "itconnect"
+   "bleeping",
+   "darkreading",
+   "heise",
+   "itconnect",
+   "lmi",
+   "securityweek",
+   "theregister"
   ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:41.877946+00:00"
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "4bfcf5a03b81",
@@ -277,9 +280,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 71,
+  "score": 72,
   "criteres": {
-   "source": 34.5,
+   "source": 35.0,
    "criticite": 17,
    "corroboration": 20,
    "bruit": 0,
@@ -334,8 +337,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
+   "darkreading",
    "heise",
    "lmi",
    "securityweek",
@@ -343,46 +347,6 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:32.032328+00:00"
- },
- {
-  "id": "a2a7759f5208",
-  "source": "lemagit",
-  "titre": "IA sur site : Microsoft Azure s’associe à Dell",
-  "lien": "https://www.lemagit.fr/actualites/366655357/IA-sur-site-Microsoft-Azure-sassocie-a-Dell",
-  "date": "2026-11-26T16:53:00+00:00",
-  "resume": "Les deux acteurs élargissent leur partenariat autour des solutions physiques Azure Local pour que les machines censées déporter localement les fonctions du cloud de Microsoft intègrent des GPU B300 de Nvidia.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 58,
-  "criteres": {
-   "source": 34.4,
-   "criticite": 4,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "microsoft"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "huggingface",
-   "lebigdata",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:33.035912+00:00"
  },
  {
   "id": "b5ee3d4cf261",
@@ -398,9 +362,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 58,
+  "score": 59,
   "criteres": {
-   "source": 32.4,
+   "source": 32.8,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -423,6 +387,47 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:34.108628+00:00"
+ },
+ {
+  "id": "a2a7759f5208",
+  "source": "lemagit",
+  "titre": "IA sur site : Microsoft Azure s’associe à Dell",
+  "lien": "https://www.lemagit.fr/actualites/366655357/IA-sur-site-Microsoft-Azure-sassocie-a-Dell",
+  "date": "2026-11-26T16:53:00+00:00",
+  "resume": "Les deux acteurs élargissent leur partenariat autour des solutions physiques Azure Local pour que les machines censées déporter localement les fonctions du cloud de Microsoft intègrent des GPU B300 de Nvidia.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 58,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 4,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "microsoft"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "huggingface",
+   "itconnect",
+   "lebigdata",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:33.035912+00:00"
  },
  {
   "id": "1b19f1a5b604",
@@ -457,13 +462,15 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 8,
   "corrobore_par": [
    "bleeping",
    "darkreading",
+   "lemagit",
    "lmi",
    "msft",
-   "therecord"
+   "therecord",
+   "thn"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:40.548828+00:00"
@@ -498,8 +505,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
+   "numerama",
    "securityweek",
    "silicon",
    "thn"
@@ -508,23 +516,106 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "dde8ea433cc1",
-  "source": "lmi",
-  "titre": "Les lunettes Meta dans le viseur de la justice néerlandaise",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-lunettes-meta-dans-le-viseur-de-la-justice-neerlandaise",
-  "date": "2026-11-26T16:18:59+00:00",
-  "resume": "Deux associations néerlandaises demandent à la justice de suspendre la commercialisation des lunettes connectées de Meta et Ray-Ban. Elles dénoncent un dispositif qui permet de filmer des personnes à leur insu, en contradiction avec les règles européennes sur la protection de la vie privée.",
+  "id": "dd195e7256d0",
+  "source": "securityweek",
+  "titre": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
+  "lien": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
+  "date": "2026-11-26T17:06:55+00:00",
+  "resume": "FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information. ",
   "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 57,
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 56,
   "criteres": {
-   "source": 32.4,
-   "criticite": 5,
+   "source": 35.6,
+   "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 7,
+  "corrobore_par": [
+   "heise",
+   "itconnect",
+   "lemagit",
+   "lmi",
+   "therecord",
+   "theregister"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:42.441940+00:00"
+ },
+ {
+  "id": "cb23e74ee6c7",
+  "source": "securityweek",
+  "titre": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
+  "lien": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/",
+  "date": "2026-11-26T09:12:26+00:00",
+  "resume": "Drupal warns that its previous installer patch left some websites vulnerable to takeover, with attackers already exploiting the gap. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 35.6,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "bleeping",
+   "certfr",
+   "itconnect",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:42.441940+00:00"
+ },
+ {
+  "id": "a47770a53d46",
+  "source": "thn",
+  "titre": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
+  "lien": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
+  "date": "2026-11-26T04:20:22+00:00",
+  "resume": "Incident sur les systèmes backend de 1Password : données clients et code source touchés, coffres non consultés selon l'éditeur.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
    "motifs": [
-    "européen"
+    "stolen"
    ]
   },
   "retenu": true,
@@ -533,16 +624,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 3,
   "corrobore_par": [
-   "bleeping",
-   "certfr",
-   "lebigdata",
-   "theverge",
-   "thn"
+   "numerama",
+   "securityweek"
   ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:34.108628+00:00"
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "16b86adf49a4",
@@ -558,155 +646,6 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 55,
-  "criteres": {
-   "source": 34.6,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "darkreading",
-   "lmi"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "5147aaf8a2b2",
-  "source": "bleeping",
-  "titre": "SYS010 malware abuses browser management to spy on Gmail, Outlook",
-  "lien": "https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/",
-  "date": "2026-11-26T11:50:17+00:00",
-  "resume": "A new version of the SYS01 infostealer malware delivered through Meta ads is enrolling browsers into enterprise-style management to force the installation of an extension that steals sensitive data, including Gmail and Outlook emails. [...]",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "lebigdata",
-   "lmi",
-   "silicon",
-   "theverge",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:41.877946+00:00"
- },
- {
-  "id": "c2432cbd2f95",
-  "source": "thn",
-  "titre": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-  "lien": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-  "date": "2026-11-26T19:39:57+00:00",
-  "resume": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much.…",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 55,
-  "criteres": {
-   "source": 34.6,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "certfr",
-   "silicon"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:42.317291+00:00"
- },
- {
-  "id": "6bda8080a61c",
-  "source": "thn",
-  "titre": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-  "lien": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
-  "date": "2026-11-26T10:57:55+00:00",
-  "resume": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to know about. At Push Security, we measure this as breakthrough rate: The share of attacks that get…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Phishing & fraude"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 34.6,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "darkreading",
-   "elastic",
-   "heise"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:42.317291+00:00"
- },
- {
-  "id": "f30285bb266a",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Mattermost Server (26 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1627/",
-  "date": "2026-11-26T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
   "score": 54,
   "criteres": {
    "source": 34.5,
@@ -721,14 +660,15 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "bleeping",
-   "silicon",
-   "thn"
+   "darkreading",
+   "lmi",
+   "securityweek"
   ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "1504babfceb3",
@@ -742,7 +682,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -781,7 +721,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 13,
    "corroboration": 7,
    "bruit": 0,
@@ -804,22 +744,22 @@
   "collecte": "2026-11-27T14:45:33.035912+00:00"
  },
  {
-  "id": "dd195e7256d0",
-  "source": "securityweek",
-  "titre": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
-  "lien": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
-  "date": "2026-11-26T17:06:55+00:00",
-  "resume": "FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information. ",
+  "id": "6bda8080a61c",
+  "source": "thn",
+  "titre": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
+  "lien": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
+  "date": "2026-11-26T10:57:55+00:00",
+  "resume": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to know about. At Push Security, we measure this as breakthrough rate: The share of attacks that get…",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions"
+   "H1:Phishing & fraude"
   ],
   "score": 54,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -831,56 +771,15 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 5,
   "corrobore_par": [
-   "heise",
-   "itconnect",
-   "lemagit",
-   "lmi",
-   "therecord",
-   "theregister"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:42.441940+00:00"
- },
- {
-  "id": "cb23e74ee6c7",
-  "source": "securityweek",
-  "titre": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
-  "lien": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/",
-  "date": "2026-11-26T09:12:26+00:00",
-  "resume": "Drupal warns that its previous installer patch left some websites vulnerable to takeover, with attackers already exploiting the gap. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 34.3,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "bleeping",
-   "certfr",
    "darkreading",
-   "itconnect",
-   "thn"
+   "elastic",
+   "heise",
+   "securityweek"
   ],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:42.441940+00:00"
+  "collecte": "2026-11-27T14:45:42.317291+00:00"
  },
  {
   "id": "02b9563d2517",
@@ -896,7 +795,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 34.0,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -908,16 +807,49 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 5,
   "corrobore_par": [
-   "bleeping",
    "darkreading",
-   "sans",
-   "theregister",
+   "mittr",
+   "securityweek",
    "theverge"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:43.324469+00:00"
+ },
+ {
+  "id": "1cfcf26f6e5a",
+  "source": "itconnect",
+  "titre": "Signature NTLM : les mises à jour de novembre 2026 perturbent l’authentification sur Windows",
+  "lien": "https://www.it-connect.fr/windows-novembre-2026-echec-authentification-ntlm-proxy-sso/",
+  "date": "2026-11-26T05:17:49+00:00",
+  "resume": "Depuis les mises à jour Windows de novembre 2026, l'authentification NTLM peut échouer dans certains cas, notamment avec les proxys et certains SSO. Le post Signature NTLM : les mises à jour de novembre 2026 perturbent l’authentification sur Windows a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 32.9,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "certfr",
+   "heise",
+   "numerama",
+   "theregister"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.032328+00:00"
  },
  {
   "id": "763fc9247ff6",
@@ -931,7 +863,7 @@
   "sous_themes": [],
   "score": 52,
   "criteres": {
-   "source": 32.2,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -967,7 +899,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 32.2,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1003,7 +935,7 @@
   "sous_themes": [],
   "score": 52,
   "criteres": {
-   "source": 32.2,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1063,140 +995,6 @@
   "collecte": "2026-11-27T14:45:32.032328+00:00"
  },
  {
-  "id": "a47770a53d46",
-  "source": "thn",
-  "titre": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-  "lien": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-  "date": "2026-11-26T04:20:22+00:00",
-  "resume": "Incident sur les systèmes backend de 1Password : données clients et code source touchés, coffres non consultés selon l'éditeur.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 48,
-  "criteres": {
-   "source": 34.6,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "stolen"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "securityweek"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "a8fc3dfa4b8f",
-  "source": "lemagit",
-  "titre": "Airbus branche ses données sur le temps réel",
-  "lien": "https://www.lemagit.fr/etude/Airbus-branche-ses-donnees-sur-le-temps-reel",
-  "date": "2026-11-26T07:55:00+00:00",
-  "resume": "Pendant dix ans, sa grande plateforme analytique a fait tourner les traitements par millions. Mais pour tenir ses cadences, Airbus ne peut plus toujours attendre le prochain batch. L’avionneur s’est donc construit un second socle, capable de réagir aux événements dès qu’ils surviennent.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 48,
-  "criteres": {
-   "source": 34.4,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lmi",
-   "numerama"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:33.035912+00:00"
- },
- {
-  "id": "e09bd2e60dbe",
-  "source": "itconnect",
-  "titre": "AdGuard Home passe en version 1.0 : découvrez la nouvelle interface !",
-  "lien": "https://www.it-connect.fr/adguard-home-1-0-nouvelle-interface-dns-cloudflare/",
-  "date": "2026-11-26T17:00:00+00:00",
-  "resume": "AdGuard Home passe en version 1.0 avec une interface reconstruite et Cloudflare comme DNS par défaut à la place de Quad9. Voici ce qu'il faut savoir. Le post AdGuard Home passe en version 1.0 : découvrez la nouvelle interface ! a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 47,
-  "criteres": {
-   "source": 32.9,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "numerama",
-   "theregister"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.032328+00:00"
- },
- {
-  "id": "1cfcf26f6e5a",
-  "source": "itconnect",
-  "titre": "Signature NTLM : les mises à jour de novembre 2026 perturbent l’authentification sur Windows",
-  "lien": "https://www.it-connect.fr/windows-novembre-2026-echec-authentification-ntlm-proxy-sso/",
-  "date": "2026-11-26T05:17:49+00:00",
-  "resume": "Depuis les mises à jour Windows de novembre 2026, l'authentification NTLM peut échouer dans certains cas, notamment avec les proxys et certains SSO. Le post Signature NTLM : les mises à jour de novembre 2026 perturbent l’authentification sur Windows a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 47,
-  "criteres": {
-   "source": 32.9,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "certfr",
-   "theregister"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.032328+00:00"
- },
- {
   "id": "8abd31101229",
   "source": "securityweek",
   "titre": "1Password Breach Exposes Customer Data, Internal Source Code",
@@ -1211,9 +1009,9 @@
    "H1:Fuites & intrusions",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 47,
+  "score": 49,
   "criteres": {
-   "source": 34.3,
+   "source": 35.6,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1235,6 +1033,72 @@
   "collecte": "2026-11-27T14:45:42.441940+00:00"
  },
  {
+  "id": "a8fc3dfa4b8f",
+  "source": "lemagit",
+  "titre": "Airbus branche ses données sur le temps réel",
+  "lien": "https://www.lemagit.fr/etude/Airbus-branche-ses-donnees-sur-le-temps-reel",
+  "date": "2026-11-26T07:55:00+00:00",
+  "resume": "Pendant dix ans, sa grande plateforme analytique a fait tourner les traitements par millions. Mais pour tenir ses cadences, Airbus ne peut plus toujours attendre le prochain batch. L’avionneur s’est donc construit un second socle, capable de réagir aux événements dès qu’ils surviennent.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 48,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lmi",
+   "numerama"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:33.035912+00:00"
+ },
+ {
+  "id": "c2432cbd2f95",
+  "source": "thn",
+  "titre": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
+  "lien": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
+  "date": "2026-11-26T19:39:57+00:00",
+  "resume": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much.…",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 48,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lmi",
+   "theverge"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:42.317291+00:00"
+ },
+ {
   "id": "cd5b01d2b4b4",
   "source": "lmi",
   "titre": "De faux tests de recrutement ciblent les développeurs .NET via NuGet",
@@ -1248,9 +1112,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 46,
+  "score": 47,
   "criteres": {
-   "source": 32.4,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1271,6 +1135,43 @@
   "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
+  "id": "8f1b8ece031e",
+  "source": "bleeping",
+  "titre": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
+  "lien": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
+  "date": "2026-11-26T21:06:22+00:00",
+  "resume": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 35.6,
+   "criticite": 4,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "openai"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "numerama"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:41.877946+00:00"
+ },
+ {
   "id": "d02ca1b7853a",
   "source": "silicon",
   "titre": "Datacenters dans l’espace : la FCC autorise SpaceX à déployer un million de satellites",
@@ -1282,7 +1183,7 @@
   "sous_themes": [],
   "score": 46,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1367,43 +1268,6 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "8f1b8ece031e",
-  "source": "bleeping",
-  "titre": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-  "lien": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-  "date": "2026-11-26T21:06:22+00:00",
-  "resume": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 46,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 4,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "openai"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "numerama"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:41.877946+00:00"
- },
- {
   "id": "29118c5b6887",
   "source": "theregister",
   "titre": "Wyoming uranium operation shuts down after cyberattack",
@@ -1452,9 +1316,9 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 44,
+  "score": 45,
   "criteres": {
-   "source": 31.9,
+   "source": 32.8,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -1462,7 +1326,7 @@
     "espionage"
    ]
   },
-  "retenu": false,
+  "retenu": true,
   "une": false,
   "flash": false,
   "signal": false,
@@ -1476,22 +1340,23 @@
   "collecte": "2026-11-27T14:45:43.039202+00:00"
  },
  {
-  "id": "ba1a6e951d88",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Veeam (26 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1629/",
-  "date": "2026-11-26T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Veeam. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance. L'éditeur fournit également une mesure de contournement provisoire.",
+  "id": "5147aaf8a2b2",
+  "source": "bleeping",
+  "titre": "SYS010 malware abuses browser management to spy on Gmail, Outlook",
+  "lien": "https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/",
+  "date": "2026-11-26T11:50:17+00:00",
+  "resume": "A new version of the SYS01 infostealer malware delivered through Meta ads is enrolling browsers into enterprise-style management to force the installation of an extension that steals sensitive data, including Gmail and Outlook emails. [...]",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
   "sous_themes": [
+   "H1:Menaces & APT",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 41,
+  "score": 43,
   "criteres": {
-   "source": 34.5,
+   "source": 35.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1505,10 +1370,41 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "lmi"
+   "silicon"
   ],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
+  "collecte": "2026-11-27T14:45:41.877946+00:00"
+ },
+ {
+  "id": "e09bd2e60dbe",
+  "source": "itconnect",
+  "titre": "AdGuard Home passe en version 1.0 : découvrez la nouvelle interface !",
+  "lien": "https://www.it-connect.fr/adguard-home-1-0-nouvelle-interface-dns-cloudflare/",
+  "date": "2026-11-26T17:00:00+00:00",
+  "resume": "AdGuard Home passe en version 1.0 avec une interface reconstruite et Cloudflare comme DNS par défaut à la place de Quad9. Voici ce qu'il faut savoir. Le post AdGuard Home passe en version 1.0 : découvrez la nouvelle interface ! a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 32.9,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "theregister"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.032328+00:00"
  },
  {
   "id": "5c5cb06e0356",
@@ -1596,7 +1492,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -1631,7 +1527,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 32.2,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1651,6 +1547,37 @@
   "collecte": "2026-11-27T14:45:39.067135+00:00"
  },
  {
+  "id": "dde8ea433cc1",
+  "source": "lmi",
+  "titre": "Les lunettes Meta dans le viseur de la justice néerlandaise",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-lunettes-meta-dans-le-viseur-de-la-justice-neerlandaise",
+  "date": "2026-11-26T16:18:59+00:00",
+  "resume": "Deux associations néerlandaises demandent à la justice de suspendre la commercialisation des lunettes connectées de Meta et Ray-Ban. Elles dénoncent un dispositif qui permet de filmer des personnes à leur insu, en contradiction avec les règles européennes sur la protection de la vie privée.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 38,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 5,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "européen"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:34.108628+00:00"
+ },
+ {
   "id": "7e5a78bcb115",
   "source": "silicon",
   "titre": "Cyberattaque chez Inmac Wstore : le site est fermé, les commandes et les livraisons sont perturbées",
@@ -1666,7 +1593,7 @@
   ],
   "score": 38,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1721,40 +1648,6 @@
   "collecte": "2026-11-27T14:45:44.590005+00:00"
  },
  {
-  "id": "ca212e2c7fbc",
-  "source": "thn",
-  "titre": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-  "lien": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-  "date": "2026-11-26T15:13:41+00:00",
-  "resume": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. \"These are real developers, not throwaway accounts,\"…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Menaces & APT"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.6,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:42.317291+00:00"
- },
- {
   "id": "3f80f4237ce5",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans les produits Tenable (26 novembre 2026)",
@@ -1768,9 +1661,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.5,
+   "source": 35.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1801,9 +1694,42 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.5,
+   "source": 35.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "f30285bb266a",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Mattermost Server (26 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1627/",
+  "date": "2026-11-26T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 35.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1834,9 +1760,42 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.5,
+   "source": 35.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "ba1a6e951d88",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Veeam (26 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1629/",
+  "date": "2026-11-26T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Veeam. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance. L'éditeur fournit également une mesure de contournement provisoire.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 35.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1867,9 +1826,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.5,
+   "source": 35.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1885,6 +1844,39 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "7d45c1d0940a",
+  "source": "theverge",
+  "titre": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+  "lien": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+  "date": "2026-11-26T09:54:40+00:00",
+  "resume": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 35,
+  "criteres": {
+   "source": 29.3,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "release"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.690857+00:00"
  },
  {
   "id": "6c23964717ce",
@@ -1922,26 +1914,27 @@
   "collecte": "2026-11-27T14:45:36.175315+00:00"
  },
  {
-  "id": "7d45c1d0940a",
-  "source": "theverge",
-  "titre": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-  "lien": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-  "date": "2026-11-26T09:54:40+00:00",
-  "resume": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million…",
-  "horizon": "H2",
+  "id": "ca212e2c7fbc",
+  "source": "thn",
+  "titre": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
+  "lien": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
+  "date": "2026-11-26T15:13:41+00:00",
+  "resume": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. \"These are real developers, not throwaway accounts,\"…",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1"
   ],
-  "sous_themes": [],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Menaces & APT"
+  ],
   "score": 34,
   "criteres": {
-   "source": 28.0,
-   "criticite": 6,
+   "source": 34.5,
+   "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
-   "motifs": [
-    "release"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -1952,7 +1945,7 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.690857+00:00"
+  "collecte": "2026-11-27T14:45:42.317291+00:00"
  },
  {
   "id": "0ebbcaf4f771",
@@ -1999,9 +1992,9 @@
   "sous_themes": [
    "H1:Réglementation & conformité"
   ],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.4,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2032,9 +2025,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.4,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2065,7 +2058,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2102,7 +2095,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2131,7 +2124,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 32.2,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2160,7 +2153,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 32.2,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2193,7 +2186,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 32.2,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2339,6 +2332,40 @@
   "collecte": "2026-11-27T14:45:44.590005+00:00"
  },
  {
+  "id": "7785685bc9e0",
+  "source": "bleeping",
+  "titre": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
+  "lien": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
+  "date": "2026-11-26T17:58:42+00:00",
+  "resume": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 21,
+  "criteres": {
+   "source": 35.6,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": -35,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "darkreading",
+   "numerama",
+   "sans",
+   "theverge"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:41.877946+00:00"
+ },
+ {
   "id": "ca95ffff37ee",
   "source": "bleeping",
   "titre": "Fake paid expert interviews impersonate brands to steal Google logins",
@@ -2354,9 +2381,9 @@
    "H1:Phishing & fraude",
    "H2:Marché & industrie"
   ],
-  "score": 20,
+  "score": 21,
   "criteres": {
-   "source": 35.2,
+   "source": 35.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,
@@ -2374,38 +2401,6 @@
    "silicon",
    "theverge",
    "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:41.877946+00:00"
- },
- {
-  "id": "7785685bc9e0",
-  "source": "bleeping",
-  "titre": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-  "lien": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-  "date": "2026-11-26T17:58:42+00:00",
-  "resume": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 14,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": -35,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "sans"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:41.877946+00:00"

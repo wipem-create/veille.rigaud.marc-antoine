@@ -14,9 +14,9 @@
    "H1:Menaces & APT",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 90,
+  "score": 89,
   "criteres": {
-   "source": 34.6,
+   "source": 34.5,
    "criticite": 35,
    "corroboration": 20,
    "bruit": 0,
@@ -63,9 +63,9 @@
    "H1:Vulnérabilités & correctifs",
    "H2:Agents IA"
   ],
-  "score": 70,
+  "score": 69,
   "criteres": {
-   "source": 34.6,
+   "source": 34.5,
    "criticite": 15,
    "corroboration": 20,
    "bruit": 0,
@@ -79,11 +79,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 5,
   "corrobore_par": [
    "darkreading",
    "heise",
-   "krebs",
    "securityweek",
    "therecord"
   ],
@@ -104,9 +103,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 63,
+  "score": 62,
   "criteres": {
-   "source": 34.6,
+   "source": 34.5,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -120,9 +119,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "darkreading",
+   "heise",
    "silicon",
    "theregister"
   ],
@@ -143,9 +143,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 62,
+  "score": 61,
   "criteres": {
-   "source": 34.6,
+   "source": 34.5,
    "criticite": 13,
    "corroboration": 14,
    "bruit": 0,
@@ -184,9 +184,9 @@
    "H2:Sécurité de l'IA",
    "H2:Usages & outils"
   ],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 34.6,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -198,52 +198,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 4,
   "corrobore_par": [
-   "bleeping",
    "darkreading",
    "lebigdata",
-   "lmi",
    "theverge"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "cec5cefa403c",
-  "source": "krebs",
-  "titre": "CTO of 'RansomwareHelp' Indicted for Wire Fraud",
-  "lien": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-  "date": "2026-11-21T00:36:39+00:00",
-  "resume": "La société payait les rançons puis facturait les victimes avec une forte marge, sans réel déchiffrement.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Phishing & fraude",
-   "H1:Rançongiciels & extorsion"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 30.6,
-   "criticite": 8,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "ransomware"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "securityweek"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -262,9 +221,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 52,
+  "score": 53,
   "criteres": {
-   "source": 31.9,
+   "source": 32.8,
    "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
@@ -281,6 +240,45 @@
   "signal_confirme": null,
   "corroboration": 1,
   "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "cec5cefa403c",
+  "source": "krebs",
+  "titre": "CTO of 'RansomwareHelp' Indicted for Wire Fraud",
+  "lien": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+  "date": "2026-11-21T00:36:39+00:00",
+  "resume": "La société payait les rançons puis facturait les victimes avec une forte marge, sans réel déchiffrement.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Phishing & fraude",
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 52,
+  "criteres": {
+   "source": 29.8,
+   "criticite": 8,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "ransomware"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "securityweek"
+  ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
  },
@@ -310,8 +308,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
+   "darkreading",
    "mittr",
    "sans",
    "theverge"

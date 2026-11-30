@@ -13,9 +13,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 95,
+  "score": 94,
   "criteres": {
-   "source": 34.6,
+   "source": 34.5,
    "criticite": 40,
    "corroboration": 20,
    "bruit": 0,
@@ -62,9 +62,9 @@
    "H2:Marché & industrie",
    "H2:Régulation & éthique"
   ],
-  "score": 76,
+  "score": 78,
   "criteres": {
-   "source": 34.3,
+   "source": 35.6,
    "criticite": 22,
    "corroboration": 20,
    "bruit": 0,
@@ -84,6 +84,47 @@
    "bleeping",
    "certfr",
    "itconnect",
+   "thn"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "c63221e0086b",
+  "source": "bleeping",
+  "titre": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
+  "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
+  "date": "2026-11-25T10:10:20+00:00",
+  "resume": "L'équipe sécurité de Drupal confirme l'exploitation active d'une faille critique permettant de prendre le contrôle des sites non corrigés. Correctifs à appliquer sans tarder.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 76,
+  "criteres": {
+   "source": 35.6,
+   "criticite": 20,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "now exploit",
+    "critical"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "certfr",
+   "itconnect",
+   "securityweek",
    "thn"
   ],
   "iteration": 1,
@@ -130,47 +171,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "c63221e0086b",
-  "source": "bleeping",
-  "titre": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
-  "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
-  "date": "2026-11-25T10:10:20+00:00",
-  "resume": "L'équipe sécurité de Drupal confirme l'exploitation active d'une faille critique permettant de prendre le contrôle des sites non corrigés. Correctifs à appliquer sans tarder.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 75,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 20,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "now exploit",
-    "critical"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "certfr",
-   "itconnect",
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "1d3163d5a49f",
   "source": "therecord",
   "titre": "Suspected ransomware attack disrupts cancer treatments, surgeries at Guadeloupe hospital",
@@ -186,7 +186,7 @@
   ],
   "score": 73,
   "criteres": {
-   "source": 34.0,
+   "source": 33.9,
    "criticite": 19,
    "corroboration": 20,
    "bruit": 0,
@@ -213,46 +213,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "6f10a49edc41",
-  "source": "thn",
-  "titre": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-  "lien": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-  "date": "2026-11-25T09:06:59+00:00",
-  "resume": "Exécution de commandes sur six serveurs du registre Hex.pm (Elixir/Erlang) via une faille présente depuis 2016.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 71,
-  "criteres": {
-   "source": 34.6,
-   "criticite": 22,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "hackers exploit",
-    "cvss 10"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "securityweek"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "336e649e6641",
   "source": "certfr",
   "titre": "Vulnérabilité dans Palo Alto Networks PAN-OS (25 novembre 2026)",
@@ -266,9 +226,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 71,
+  "score": 72,
   "criteres": {
-   "source": 34.5,
+   "source": 35.0,
    "criticite": 17,
    "corroboration": 20,
    "bruit": 0,
@@ -296,6 +256,46 @@
   "collecte": "2026-11-27T14:45:32.190203+00:00"
  },
  {
+  "id": "6f10a49edc41",
+  "source": "thn",
+  "titre": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
+  "lien": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
+  "date": "2026-11-25T09:06:59+00:00",
+  "resume": "Exécution de commandes sur six serveurs du registre Hex.pm (Elixir/Erlang) via une faille présente depuis 2016.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 70,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 22,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "hackers exploit",
+    "cvss 10"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "securityweek"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "e30540d8d653",
   "source": "msft",
   "titre": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
@@ -312,9 +312,9 @@
    "H2:Agents IA",
    "H2:Régulation & éthique"
   ],
-  "score": 68,
+  "score": 69,
   "criteres": {
-   "source": 27.7,
+   "source": 28.5,
    "criticite": 20,
    "corroboration": 20,
    "bruit": 0,
@@ -329,8 +329,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 6,
   "corrobore_par": [
+   "bleeping",
+   "lemagit",
    "lmi",
    "therecord",
    "theregister"
@@ -352,9 +354,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 67,
+  "score": 68,
   "criteres": {
-   "source": 35.2,
+   "source": 35.6,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -381,29 +383,28 @@
   "collecte": "2026-11-27T14:45:41.877946+00:00"
  },
  {
-  "id": "f71e40581636",
-  "source": "theverge",
-  "titre": "Amazon is reportedly in talks to end Muse AI shopping block",
-  "lien": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-  "date": "2026-11-25T14:12:33+00:00",
-  "resume": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of products the AI agent recommends and the potential impact on the ecommerce giant's advertising revenue.…",
-  "horizon": "H2",
+  "id": "7f32156e3615",
+  "source": "securityweek",
+  "titre": "Hackers Exploit Unpatched Flaw in Defunct Idunno AntiCsrf Library",
+  "lien": "https://www.securityweek.com/hackers-exploit-unpatched-flaw-in-defunct-idunno-anticsrf-library/",
+  "date": "2026-11-25T09:05:13+00:00",
+  "resume": "CVE-2026-131914 dans une bibliothèque abandonnée permet une RCE via une seule requête.",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1"
   ],
   "sous_themes": [
-   "H2:Agents IA"
+   "H1:Vulnérabilités & correctifs"
   ],
-  "score": 66,
+  "score": 67,
   "criteres": {
-   "source": 28.0,
-   "criticite": 18,
-   "corroboration": 20,
+   "source": 35.6,
+   "criticite": 17,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": [
-    "agent",
-    "report",
-    "meta"
+    "hackers exploit",
+    "cve-"
    ]
   },
   "retenu": true,
@@ -412,15 +413,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 3,
   "corrobore_par": [
    "bleeping",
-   "lebigdata",
-   "lmi",
    "thn"
   ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.690857+00:00"
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "a743c1eae359",
@@ -477,9 +476,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 63,
+  "score": 64,
   "criteres": {
-   "source": 35.2,
+   "source": 35.6,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -495,14 +494,54 @@
   "signal_confirme": null,
   "corroboration": 6,
   "corrobore_par": [
-   "darkreading",
    "itconnect",
    "lmi",
+   "numerama",
    "theregister",
    "thn"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:41.877946+00:00"
+ },
+ {
+  "id": "8f18f9818833",
+  "source": "thn",
+  "titre": "Credential Remediation Is Slow When You Don't Know What Will Break",
+  "lien": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
+  "date": "2026-11-25T11:51:48+00:00",
+  "resume": "Selon GitGuardian, la plupart des secrets valides détectés en 2022 fonctionnaient encore début 2026 ; prioriser la révocation selon l'impact.",
+  "horizon": "H3",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Durcissement & DevSecOps",
+   "H3:Réponse à incident & forensic"
+  ],
+  "score": 62,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 14,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "remediation",
+    "secrets"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lmi",
+   "securityweek"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "ca07af25704e",
@@ -526,7 +565,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -541,14 +580,98 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "bleeping",
+   "certfr",
    "theregister",
    "thn"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "f71e40581636",
+  "source": "theverge",
+  "titre": "Amazon is reportedly in talks to end Muse AI shopping block",
+  "lien": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
+  "date": "2026-11-25T14:12:33+00:00",
+  "resume": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of products the AI agent recommends and the potential impact on the ecommerce giant's advertising revenue.…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 61,
+  "criteres": {
+   "source": 29.3,
+   "criticite": 18,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "agent",
+    "report",
+    "meta"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lebigdata",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.690857+00:00"
+ },
+ {
+  "id": "357ebd5cdb86",
+  "source": "darkreading",
+  "titre": "What Chasing the Holy Grail of Hacking Was Like",
+  "lien": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+  "date": "2026-11-24T23:30:19+00:00",
+  "resume": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Modèles & recherche"
+  ],
+  "score": 61,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 8,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "critical"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "itconnect",
+   "mittr",
+   "sans",
+   "theregister",
+   "theverge"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:17.251176+00:00"
  },
  {
   "id": "afec099d4c59",
@@ -567,9 +690,9 @@
    "H2:Sécurité de l'IA",
    "H2:Usages & outils"
   ],
-  "score": 61,
+  "score": 60,
   "criteres": {
-   "source": 34.6,
+   "source": 34.5,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -583,13 +706,99 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 7,
   "corrobore_par": [
    "bleeping",
+   "itconnect",
    "lebigdata",
    "securityweek",
    "therecord",
    "theregister"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "e7e05369cd6b",
+  "source": "certfr",
+  "titre": "Recommandations de sécurisation des liaisons inter-sites (25 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/dur/CERTFR-2026-DUR-001/",
+  "date": "2026-11-25T00:00:00+00:00",
+  "resume": "Objet : Recommandations de sécurisation des liaisons inter-sites, à destination des clients de ces offres. Annexe : Liens et références Depuis plusieurs années, l’Agence nationale de la sécurité des systèmes d'information (ANSSI) a constaté de multiples compromissions de réseaux de...",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 60,
+  "criteres": {
+   "source": 35.0,
+   "criticite": 5,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "anssi"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "itconnect",
+   "lmi",
+   "numerama",
+   "therecord"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "fd5a94251fe6",
+  "source": "therecord",
+  "titre": "Microsoft: China's Salt Typhoon hackers are using Artex",
+  "lien": "https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool",
+  "date": "2026-11-25T21:18:00+00:00",
+  "resume": "Un outil d'IA offensif lié à plusieurs intrusions majeures est intégré aux arsenaux de groupes chinois et nord-coréens.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Menaces & APT",
+   "H2:Usages & outils"
+  ],
+  "score": 59,
+  "criteres": {
+   "source": 33.9,
+   "criticite": 5,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "typhoon"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 7,
+  "corrobore_par": [
+   "darkreading",
+   "lemagit",
+   "lmi",
+   "msft",
+   "theregister",
+   "thn"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -608,9 +817,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 59,
+  "score": 58,
   "criteres": {
-   "source": 34.6,
+   "source": 34.5,
    "criticite": 17,
    "corroboration": 7,
    "bruit": 0,
@@ -633,55 +842,12 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "fd5a94251fe6",
-  "source": "therecord",
-  "titre": "Microsoft: China's Salt Typhoon hackers are using Artex",
-  "lien": "https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool",
-  "date": "2026-11-25T21:18:00+00:00",
-  "resume": "Un outil d'IA offensif lié à plusieurs intrusions majeures est intégré aux arsenaux de groupes chinois et nord-coréens.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Menaces & APT",
-   "H2:Usages & outils"
-  ],
-  "score": 59,
-  "criteres": {
-   "source": 34.0,
-   "criticite": 5,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "typhoon"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "darkreading",
-   "lmi",
-   "msft",
-   "theregister"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "e7e05369cd6b",
-  "source": "certfr",
-  "titre": "Recommandations de sécurisation des liaisons inter-sites (25 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/dur/CERTFR-2026-DUR-001/",
-  "date": "2026-11-25T00:00:00+00:00",
-  "resume": "Objet : Recommandations de sécurisation des liaisons inter-sites, à destination des clients de ces offres. Annexe : Liens et références Depuis plusieurs années, l’Agence nationale de la sécurité des systèmes d'information (ANSSI) a constaté de multiples compromissions de réseaux de...",
+  "id": "fd74dea2bcdf",
+  "source": "theregister",
+  "titre": "US Treasury financial crimes unit becomes latest fed breach victim",
+  "lien": "https://www.theregister.com/security/2026/11/25/us-treasury-financial-crimes-unit-becomes-latest-fed-breach-victim/5312165",
+  "date": "2026-11-25T16:40:16+00:00",
+  "resume": "FinCEN takes systems offline and extends filing deadlines while investigating 'unauthorized access'",
   "horizon": "H1",
   "themes": [
    "H1"
@@ -689,14 +855,14 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 59,
+  "score": 58,
   "criteres": {
-   "source": 34.5,
-   "criticite": 5,
+   "source": 31.8,
+   "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "anssi"
+    "breach"
    ]
   },
   "retenu": true,
@@ -707,36 +873,38 @@
   "signal_confirme": null,
   "corroboration": 4,
   "corrobore_par": [
-   "itconnect",
-   "lmi",
-   "therecord"
+   "bleeping",
+   "securityweek",
+   "thn"
   ],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "7f32156e3615",
-  "source": "securityweek",
-  "titre": "Hackers Exploit Unpatched Flaw in Defunct Idunno AntiCsrf Library",
-  "lien": "https://www.securityweek.com/hackers-exploit-unpatched-flaw-in-defunct-idunno-anticsrf-library/",
-  "date": "2026-11-25T09:05:13+00:00",
-  "resume": "CVE-2026-131914 dans une bibliothèque abandonnée permet une RCE via une seule requête.",
+  "id": "e1a1bbe82550",
+  "source": "bleeping",
+  "titre": "Italy and Switzerland warn of autonomous AI-driven cyberattacks",
+  "lien": "https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/",
+  "date": "2026-11-25T19:39:31+00:00",
+  "resume": "Swiss and Italian cybersecurity agencies are warning about automated cyberattacks powered by AI agents targeting organizations in the critical infrastructure sector. [...]",
   "horizon": "H1",
   "themes": [
-   "H1"
+   "H1",
+   "H2"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H2:Agents IA",
+   "H2:Sécurité de l'IA"
   ],
-  "score": 58,
+  "score": 57,
   "criteres": {
-   "source": 34.3,
-   "criticite": 17,
+   "source": 35.6,
+   "criticite": 14,
    "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "hackers exploit",
-    "cve-"
+    "critical",
+    "critical infrastructure"
    ]
   },
   "retenu": true,
@@ -749,47 +917,8 @@
   "corrobore_par": [
    "thn"
   ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "8f18f9818833",
-  "source": "thn",
-  "titre": "Credential Remediation Is Slow When You Don't Know What Will Break",
-  "lien": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-  "date": "2026-11-25T11:51:48+00:00",
-  "resume": "Selon GitGuardian, la plupart des secrets valides détectés en 2022 fonctionnaient encore début 2026 ; prioriser la révocation selon l'impact.",
-  "horizon": "H3",
-  "themes": [
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:Durcissement & DevSecOps",
-   "H3:Réponse à incident & forensic"
-  ],
-  "score": 56,
-  "criteres": {
-   "source": 34.6,
-   "criticite": 14,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "remediation",
-    "secrets"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lmi"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:41.877946+00:00"
  },
  {
   "id": "90c954854d30",
@@ -807,7 +936,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -831,96 +960,20 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "e1a1bbe82550",
-  "source": "bleeping",
-  "titre": "Italy and Switzerland warn of autonomous AI-driven cyberattacks",
-  "lien": "https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/",
-  "date": "2026-11-25T19:39:31+00:00",
-  "resume": "Swiss and Italian cybersecurity agencies are warning about automated cyberattacks powered by AI agents targeting organizations in the critical infrastructure sector. [...]",
+  "id": "c417043d070b",
+  "source": "securityweek",
+  "titre": "ShinyHunters Claims Comeback, New Inception Group Rejects Alleged Ties",
+  "lien": "https://www.securityweek.com/shinyhunters-claims-comeback-new-inception-group-rejects-alleged-ties/",
+  "date": "2026-11-25T14:15:25+00:00",
+  "resume": "ShinyHunters annonce son retour ; le groupe Inception nie tout lien malgré l'analyse d'Okta.",
   "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
+  "themes": [],
   "sous_themes": [
-   "H2:Agents IA",
-   "H2:Sécurité de l'IA"
+   "H1:Rançongiciels & extorsion"
   ],
   "score": 56,
   "criteres": {
-   "source": 35.2,
-   "criticite": 14,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "critical",
-    "critical infrastructure"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:41.877946+00:00"
- },
- {
-  "id": "0408c3e588c7",
-  "source": "bleeping",
-  "titre": "Microsoft confirms authentication issues after November updates",
-  "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
-  "date": "2026-11-25T09:02:57+00:00",
-  "resume": "Les mises à jour de sécurité de novembre peuvent provoquer des problèmes d'authentification ; Microsoft travaille avec les clients touchés.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 55,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "darkreading",
-   "sans",
-   "therecord",
-   "theregister"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "e4132a54ccab",
-  "source": "thn",
-  "titre": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
-  "lien": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
-  "date": "2026-11-25T12:30:08+00:00",
-  "resume": "Le FinCEN met hors ligne une partie de ses systèmes après une intrusion.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 34.6,
+   "source": 35.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -935,66 +988,27 @@
   "corroboration": 6,
   "corrobore_par": [
    "bleeping",
-   "lebigdata",
-   "lmi",
-   "securityweek",
-   "theregister"
+   "numerama",
+   "silicon",
+   "theregister",
+   "thn"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "f664df125bab",
-  "source": "thn",
-  "titre": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-  "lien": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-  "date": "2026-11-25T10:43:07+00:00",
-  "resume": "A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on October 9, 2026, for…",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 34.6,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "darkreading",
-   "sans",
-   "theregister"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:42.317291+00:00"
- },
- {
-  "id": "c417043d070b",
+  "id": "1b14f153c9ad",
   "source": "securityweek",
-  "titre": "ShinyHunters Claims Comeback, New Inception Group Rejects Alleged Ties",
-  "lien": "https://www.securityweek.com/shinyhunters-claims-comeback-new-inception-group-rejects-alleged-ties/",
-  "date": "2026-11-25T14:15:25+00:00",
-  "resume": "ShinyHunters annonce son retour ; le groupe Inception nie tout lien malgré l'analyse d'Okta.",
+  "titre": "US Treasury's FinCEN Disconnects Systems Following Cyber Incident",
+  "lien": "https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/",
+  "date": "2026-11-25T13:39:21+00:00",
+  "resume": "FinCEN déconnecte ses systèmes et prolonge les échéances des déclarants pendant l'enquête.",
   "horizon": "H1",
   "themes": [],
-  "sous_themes": [
-   "H1:Rançongiciels & extorsion"
-  ],
-  "score": 54,
+  "sous_themes": [],
+  "score": 56,
   "criteres": {
-   "source": 34.3,
+   "source": 35.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1006,11 +1020,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
-   "silicon",
+   "numerama",
    "theregister",
+   "theverge",
    "thn"
   ],
   "iteration": 1,
@@ -1028,9 +1043,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 54,
+  "score": 56,
   "criteres": {
-   "source": 34.3,
+   "source": 35.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1066,9 +1081,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 54,
+  "score": 56,
   "criteres": {
-   "source": 34.3,
+   "source": 35.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1094,42 +1109,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "aacf9922c99c",
-  "source": "therecord",
-  "titre": "FIFA says hackers accessed 'limited set of personal and business information'",
-  "lien": "https://therecord.media/fifa-data-breach-limited",
-  "date": "2026-11-25T20:40:00+00:00",
-  "resume": "La FIFA confirme un accès à un volume restreint de données personnelles et commerciales.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 54,
-  "criteres": {
-   "source": 34.0,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "heise",
-   "itconnect",
-   "lmi",
-   "securityweek"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "309df205ea58",
   "source": "certfr",
   "titre": "Vulnérabilité dans Microsoft Office (25 novembre 2026)",
@@ -1143,9 +1122,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 54,
+  "score": 55,
   "criteres": {
-   "source": 34.5,
+   "source": 35.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1179,9 +1158,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 54,
+  "score": 55,
   "criteres": {
-   "source": 28.0,
+   "source": 29.3,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -1195,8 +1174,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 6,
   "corrobore_par": [
+   "darkreading",
+   "mittr",
    "sans",
    "therecord",
    "theregister"
@@ -1205,18 +1186,22 @@
   "collecte": "2026-11-27T14:45:44.690857+00:00"
  },
  {
-  "id": "90999d2b55da",
-  "source": "silicon",
-  "titre": "CrowdStrike casse sa tirelire pour Zscaler",
-  "lien": "https://www.silicon.fr/business-1367/pourquoi-crowdstrike-casse-sa-tirelire-pour-zscaler-230674",
-  "date": "2026-11-25T18:18:04+00:00",
-  "resume": "CrowdStrike rachète Zscaler pour près de 44 Md$ en actions afin d'entrer sur la sécurité réseau.",
+  "id": "e4132a54ccab",
+  "source": "thn",
+  "titre": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
+  "lien": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
+  "date": "2026-11-25T12:30:08+00:00",
+  "resume": "Le FinCEN met hors ligne une partie de ses systèmes après une intrusion.",
   "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 52,
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 54,
   "criteres": {
-   "source": 31.9,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1228,28 +1213,35 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 6,
   "corrobore_par": [
-   "darkreading",
-   "lemagit",
+   "bleeping",
+   "lebigdata",
+   "lmi",
+   "securityweek",
    "theregister"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "0d5efb3eaf04",
-  "source": "darkreading",
-  "titre": "Attackers Target .NET Developers With Poisoned Job Assessments",
-  "lien": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
-  "date": "2026-11-25T15:48:04+00:00",
-  "resume": "13 paquets NuGet malveillants diffusés via une fausse campagne de recrutement.",
+  "id": "a31aeedbbcb7",
+  "source": "thn",
+  "titre": "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live",
+  "lien": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
+  "date": "2026-11-25T06:21:12+00:00",
+  "resume": "Six extensions WP Connect backdoorées bloquées avant publication après compromission probable du compte développeur.",
   "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 52,
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Menaces & APT"
+  ],
+  "score": 54,
   "criteres": {
-   "source": 31.9,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1263,12 +1255,124 @@
   "signal_confirme": null,
   "corroboration": 4,
   "corrobore_par": [
-   "lmi",
-   "securityweek",
-   "thn"
+   "bleeping",
+   "itconnect",
+   "sans"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "aacf9922c99c",
+  "source": "therecord",
+  "titre": "FIFA says hackers accessed 'limited set of personal and business information'",
+  "lien": "https://therecord.media/fifa-data-breach-limited",
+  "date": "2026-11-25T20:40:00+00:00",
+  "resume": "La FIFA confirme un accès à un volume restreint de données personnelles et commerciales.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 54,
+  "criteres": {
+   "source": 33.9,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "heise",
+   "itconnect",
+   "lmi",
+   "securityweek"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "8d03c4bf429a",
+  "source": "theregister",
+  "titre": "This could mess with Thanksgiving, says VMware as it drops third critical patch bundle in a week",
+  "lien": "https://www.theregister.com/virtualization/2026/11/25/this-could-mess-with-thanksgiving-says-vmware-as-it-drops-third-critical-patch-bundle-in-a-week/5312017",
+  "date": "2026-11-25T05:15:08+00:00",
+  "resume": "Four more critical vulns, including another unauthorized access flaw in vCenter",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 31.8,
+   "criticite": 8,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "critical"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
+  "id": "f664df125bab",
+  "source": "thn",
+  "titre": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
+  "lien": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
+  "date": "2026-11-25T10:43:07+00:00",
+  "resume": "A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on October 9, 2026, for…",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "darkreading",
+   "sans",
+   "theregister",
+   "theverge"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:42.317291+00:00"
  },
  {
   "id": "16f6f0d6fc1c",
@@ -1282,9 +1386,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 52,
+  "score": 53,
   "criteres": {
-   "source": 31.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1296,70 +1400,36 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "mittr",
    "securityweek",
+   "theregister",
    "thn"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "3c186483480c",
-  "source": "heise",
-  "titre": "Broadcom stopft viele Sicherheitslücken in mehreren VMware-Produkten",
-  "lien": "https://www.heise.de/news/Broadcom-stopft-viele-Sicherheitsluecken-in-mehreren-VMware-Produkten-11537743.html",
-  "date": "2026-11-25T14:10:00+00:00",
-  "resume": "In mehreren VMware-Produkten klaffen Sicherheitslücken. Broadcom schließt 23 davon mit aktualisierter Software.",
-  "horizon": "H1",
-  "themes": [],
+  "id": "bf8a90aae327",
+  "source": "theverge",
+  "titre": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
+  "lien": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
+  "date": "2026-11-25T17:44:57+00:00",
+  "resume": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing the idea of putting AI data centers in space, including Google and Blue Origin, this is the first…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
   "sous_themes": [],
-  "score": 52,
+  "score": 53,
   "criteres": {
-   "source": 32.2,
-   "criticite": 0,
+   "source": 29.3,
+   "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "itconnect",
-   "therecord",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:39.067135+00:00"
- },
- {
-  "id": "fd74dea2bcdf",
-  "source": "theregister",
-  "titre": "US Treasury financial crimes unit becomes latest fed breach victim",
-  "lien": "https://www.theregister.com/security/2026/11/25/us-treasury-financial-crimes-unit-becomes-latest-fed-breach-victim/5312165",
-  "date": "2026-11-25T16:40:16+00:00",
-  "resume": "FinCEN takes systems offline and extends filing deadlines while investigating 'unauthorized access'",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 6,
-   "corroboration": 14,
-   "bruit": 0,
    "motifs": [
-    "breach"
+    "google"
    ]
   },
   "retenu": true,
@@ -1368,13 +1438,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 4,
   "corrobore_par": [
-   "securityweek",
+   "bleeping",
+   "silicon",
    "thn"
   ],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
+  "collecte": "2026-11-27T14:45:44.690857+00:00"
  },
  {
   "id": "fd2477216c7a",
@@ -1390,9 +1461,9 @@
   "sous_themes": [
    "H1:Réglementation & conformité"
   ],
-  "score": 51,
+  "score": 52,
   "criteres": {
-   "source": 32.4,
+   "source": 32.8,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -1415,20 +1486,20 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "1b14f153c9ad",
-  "source": "securityweek",
-  "titre": "US Treasury's FinCEN Disconnects Systems Following Cyber Incident",
-  "lien": "https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/",
-  "date": "2026-11-25T13:39:21+00:00",
-  "resume": "FinCEN déconnecte ses systèmes et prolonge les échéances des déclarants pendant l'enquête.",
+  "id": "90999d2b55da",
+  "source": "silicon",
+  "titre": "CrowdStrike casse sa tirelire pour Zscaler",
+  "lien": "https://www.silicon.fr/business-1367/pourquoi-crowdstrike-casse-sa-tirelire-pour-zscaler-230674",
+  "date": "2026-11-25T18:18:04+00:00",
+  "resume": "CrowdStrike rachète Zscaler pour près de 44 Md$ en actions afin d'entrer sur la sécurité réseau.",
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 48,
+  "score": 52,
   "criteres": {
-   "source": 34.3,
+   "source": 31.7,
    "criticite": 0,
-   "corroboration": 14,
+   "corroboration": 20,
    "bruit": 0,
    "motifs": []
   },
@@ -1438,13 +1509,47 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 4,
   "corrobore_par": [
-   "theregister",
-   "thn"
+   "darkreading",
+   "lemagit",
+   "theregister"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "3c186483480c",
+  "source": "heise",
+  "titre": "Broadcom stopft viele Sicherheitslücken in mehreren VMware-Produkten",
+  "lien": "https://www.heise.de/news/Broadcom-stopft-viele-Sicherheitsluecken-in-mehreren-VMware-Produkten-11537743.html",
+  "date": "2026-11-25T14:10:00+00:00",
+  "resume": "In mehreren VMware-Produkten klaffen Sicherheitslücken. Broadcom schließt 23 davon mit aktualisierter Software.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 52,
+  "criteres": {
+   "source": 32.3,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "itconnect",
+   "therecord",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:39.067135+00:00"
  },
  {
   "id": "8185d47c9074",
@@ -1460,7 +1565,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 34.0,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1481,28 +1586,22 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "8d03c4bf429a",
-  "source": "theregister",
-  "titre": "This could mess with Thanksgiving, says VMware as it drops third critical patch bundle in a week",
-  "lien": "https://www.theregister.com/virtualization/2026/11/25/this-could-mess-with-thanksgiving-says-vmware-as-it-drops-third-critical-patch-bundle-in-a-week/5312017",
-  "date": "2026-11-25T05:15:08+00:00",
-  "resume": "Four more critical vulns, including another unauthorized access flaw in vCenter",
+  "id": "25b96cb5563f",
+  "source": "lemagit",
+  "titre": "Gestion du risque lié aux tiers : fournisseurs et clients, impossibles à réconcilier ?",
+  "lien": "https://www.lemagit.fr/actualites/366655500/Gestion-du-risque-lie-aux-tiers-fournisseurs-et-clients-impossible-a-reconcilier",
+  "date": "2026-11-25T10:51:00+00:00",
+  "resume": "40 % des entreprises ont subi une attaque via un fournisseur (Cesin / Board of Cyber) ; questionnaires jugés inefficaces.",
   "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 47,
+  "themes": [],
+  "sous_themes": [],
+  "score": 48,
   "criteres": {
-   "source": 31.8,
-   "criticite": 8,
-   "corroboration": 7,
+   "source": 34.5,
+   "criticite": 0,
+   "corroboration": 14,
    "bruit": 0,
-   "motifs": [
-    "critical"
-   ]
+   "motifs": []
   },
   "retenu": true,
   "une": false,
@@ -1510,12 +1609,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 3,
   "corrobore_par": [
-   "thn"
+   "bleeping",
+   "silicon"
   ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "90c63cf0b5ff",
@@ -1532,9 +1632,9 @@
    "H1:Fuites & intrusions",
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 46,
+  "score": 47,
   "criteres": {
-   "source": 32.4,
+   "source": 32.8,
    "criticite": 14,
    "corroboration": 0,
    "bruit": 0,
@@ -1555,6 +1655,72 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "0d5efb3eaf04",
+  "source": "darkreading",
+  "titre": "Attackers Target .NET Developers With Poisoned Job Assessments",
+  "lien": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
+  "date": "2026-11-25T15:48:04+00:00",
+  "resume": "13 paquets NuGet malveillants diffusés via une fausse campagne de recrutement.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 47,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lmi",
+   "thn"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "a6dc5eeb9fae",
+  "source": "mittr",
+  "titre": "AI is straining America's open records systems",
+  "lien": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+  "date": "2026-11-25T10:00:00+00:00",
+  "resume": "Les demandes d'accès aux documents publics générées par IA saturent les administrations américaines.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 46,
+  "criteres": {
+   "source": 32.2,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "theregister"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "d7fbe04121e6",
   "source": "lebigdata",
   "titre": "Après le FBI, la CIA se fait pirater : même les espions ne sont plus à l'abri",
@@ -1569,9 +1735,9 @@
    "H1:Fuites & intrusions",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 46,
+  "score": 45,
   "criteres": {
-   "source": 25.8,
+   "source": 24.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1593,75 +1759,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "448612e0e704",
-  "source": "lebigdata",
-  "titre": "TikTok en panne : des milliers d’utilisateurs face à un écran vide, que s’est-il passé ?",
-  "lien": "https://www.lebigdata.fr/tiktok-en-panne-des-milliers-dutilisateurs-face-a-un-ecran-vide-que-sest-il-passe",
-  "date": "2026-11-25T04:03:37+00:00",
-  "resume": "Non, votre connexion Internet ne vous a pas joué des tours. TikTok a connu une ... [...] Cet article TikTok en panne : des milliers d’utilisateurs face à un écran vide, que s’est-il passé ? a été publié sur LEBIGDATA.FR .",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [],
-  "score": 46,
-  "criteres": {
-   "source": 25.8,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "sans",
-   "zataz"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:36.911689+00:00"
- },
- {
-  "id": "bf8a90aae327",
-  "source": "theverge",
-  "titre": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-  "lien": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-  "date": "2026-11-25T17:44:57+00:00",
-  "resume": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing the idea of putting AI data centers in space, including Google and Blue Origin, this is the first…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 46,
-  "criteres": {
-   "source": 28.0,
-   "criticite": 4,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "google"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "silicon"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.690857+00:00"
- },
- {
   "id": "e8e23ac8a26f",
   "source": "silicon",
   "titre": "Dépendances cyber : la souveraineté s'invite dans les stratégies, pas encore dans les outils",
@@ -1673,7 +1770,7 @@
   "sous_themes": [],
   "score": 44,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -1710,7 +1807,7 @@
   ],
   "score": 44,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -1765,150 +1862,6 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "a31aeedbbcb7",
-  "source": "thn",
-  "titre": "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live",
-  "lien": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
-  "date": "2026-11-25T06:21:12+00:00",
-  "resume": "Six extensions WP Connect backdoorées bloquées avant publication après compromission probable du compte développeur.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Menaces & APT"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 34.6,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "itconnect"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "4216af160cae",
-  "source": "therecord",
-  "titre": "Florida ransomware recovery CEO indicted for allegedly paying hacker ransoms",
-  "lien": "https://therecord.media/ransomware-doj-indictment-recovery",
-  "date": "2026-11-25T17:30:00+00:00",
-  "resume": "Le PDG d'une société de récupération ransomware inculpé pour avoir menti et payé des rançons.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Rançongiciels & extorsion"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 34.0,
-   "criticite": 8,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "ransomware"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "065d0388e858",
-  "source": "bleeping",
-  "titre": "Hackers reportedly breached CIA intelligence analysis system",
-  "lien": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/",
-  "date": "2026-11-25T07:45:03+00:00",
-  "resume": "Des pirates auraient infiltré un système d'analyse de renseignement en sources ouvertes de la CIA ; l'ampleur reste à établir.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 41,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "ee7f6fcb499a",
-  "source": "thn",
-  "titre": "Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion",
-  "lien": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
-  "date": "2026-11-25T06:37:06+00:00",
-  "resume": "Unit 42 suit des vagues de vishing d'acteurs liés au Com aboutissant à vol de données et extorsion.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Phishing & fraude",
-   "H1:Rançongiciels & extorsion"
-  ],
-  "score": 41,
-  "criteres": {
-   "source": 34.6,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "data theft"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "f9ed0111d38b",
   "source": "securityweek",
   "titre": "Two Newly Disclosed GeoServer Vulnerabilities Under Attack",
@@ -1922,9 +1875,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 41,
+  "score": 43,
   "criteres": {
-   "source": 34.3,
+   "source": 35.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1944,22 +1897,29 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "25b96cb5563f",
-  "source": "lemagit",
-  "titre": "Gestion du risque lié aux tiers : fournisseurs et clients, impossibles à réconcilier ?",
-  "lien": "https://www.lemagit.fr/actualites/366655500/Gestion-du-risque-lie-aux-tiers-fournisseurs-et-clients-impossible-a-reconcilier",
-  "date": "2026-11-25T10:51:00+00:00",
-  "resume": "40 % des entreprises ont subi une attaque via un fournisseur (Cesin / Board of Cyber) ; questionnaires jugés inefficaces.",
+  "id": "065d0388e858",
+  "source": "bleeping",
+  "titre": "Hackers reportedly breached CIA intelligence analysis system",
+  "lien": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/",
+  "date": "2026-11-25T07:45:03+00:00",
+  "resume": "Des pirates auraient infiltré un système d'analyse de renseignement en sources ouvertes de la CIA ; l'ampleur reste à établir.",
   "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 41,
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 42,
   "criteres": {
-   "source": 34.4,
-   "criticite": 0,
-   "corroboration": 7,
+   "source": 35.6,
+   "criticite": 6,
+   "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "breach"
+   ]
   },
   "retenu": false,
   "une": false,
@@ -1967,10 +1927,43 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "silicon"
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "4216af160cae",
+  "source": "therecord",
+  "titre": "Florida ransomware recovery CEO indicted for allegedly paying hacker ransoms",
+  "lien": "https://therecord.media/ransomware-doj-indictment-recovery",
+  "date": "2026-11-25T17:30:00+00:00",
+  "resume": "Le PDG d'une société de récupération ransomware inculpé pour avoir menti et payé des rançons.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
   ],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 33.9,
+   "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "ransomware"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
  },
@@ -1988,9 +1981,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 41,
+  "score": 42,
   "criteres": {
-   "source": 34.5,
+   "source": 35.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2023,9 +2016,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 41,
+  "score": 42,
   "criteres": {
-   "source": 35.2,
+   "source": 35.6,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2045,6 +2038,43 @@
   "collecte": "2026-11-27T14:45:41.877946+00:00"
  },
  {
+  "id": "ee7f6fcb499a",
+  "source": "thn",
+  "titre": "Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion",
+  "lien": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
+  "date": "2026-11-25T06:37:06+00:00",
+  "resume": "Unit 42 suit des vagues de vishing d'acteurs liés au Com aboutissant à vol de données et extorsion.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Phishing & fraude",
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 40,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "data theft"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "20efd459c261",
   "source": "lmi",
   "titre": "Cyberattaques dopées à l'IA : IBM appelle les entreprises à anticiper les défaillances",
@@ -2060,9 +2090,9 @@
    "H1:Vulnérabilités & correctifs",
    "H2:Régulation & éthique"
   ],
-  "score": 39,
+  "score": 40,
   "criteres": {
-   "source": 32.4,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2082,6 +2112,78 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "4d0dd1735029",
+  "source": "darkreading",
+  "titre": "It's a Bot World. We're Just Living in It",
+  "lien": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
+  "date": "2026-11-25T15:20:27+00:00",
+  "resume": "Bot detection has become a losing game. Security teams need to limit privileged access for humans and their machine counterparts equally.",
+  "horizon": "H1",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Détection & threat hunting"
+  ],
+  "score": 40,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.039202+00:00"
+ },
+ {
+  "id": "b9a49d835e76",
+  "source": "zataz",
+  "titre": "CHU de Bordeaux et SIG Sauer ciblés par ScarlettGroup",
+  "lien": "https://www.zataz.com/chu-de-bordeaux-et-sig-sauer-cibles-par-scarlettgroup/",
+  "date": "2026-11-25T07:40:26+00:00",
+  "resume": "Le CHU de Bordeaux reconnaît une intrusion ; le groupe ScarlettGroup menace de divulguer des données et revendique aussi SIG Sauer.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 39,
+  "criteres": {
+   "source": 25.6,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "chu"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lmi"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "531d1fe57e7e",
   "source": "silicon",
   "titre": "Microsoft lance un « Code Red » après la panne majeure de Microsoft 365",
@@ -2095,7 +2197,7 @@
   "sous_themes": [],
   "score": 39,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2146,74 +2248,6 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "4d0dd1735029",
-  "source": "darkreading",
-  "titre": "It's a Bot World. We're Just Living in It",
-  "lien": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
-  "date": "2026-11-25T15:20:27+00:00",
-  "resume": "Bot detection has become a losing game. Security teams need to limit privileged access for humans and their machine counterparts equally.",
-  "horizon": "H1",
-  "themes": [
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:Détection & threat hunting"
-  ],
-  "score": 39,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.039202+00:00"
- },
- {
-  "id": "a6dc5eeb9fae",
-  "source": "mittr",
-  "titre": "AI is straining America's open records systems",
-  "lien": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-  "date": "2026-11-25T10:00:00+00:00",
-  "resume": "Les demandes d'accès aux documents publics générées par IA saturent les administrations américaines.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 38,
-  "criteres": {
-   "source": 30.6,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "darkreading"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "6d1032f906d4",
   "source": "theregister",
   "titre": "Gatwick drop-off customers' personal data exposed in supplier breach",
@@ -2247,6 +2281,35 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
+  "id": "0408c3e588c7",
+  "source": "bleeping",
+  "titre": "Microsoft confirms authentication issues after November updates",
+  "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
+  "date": "2026-11-25T09:02:57+00:00",
+  "resume": "Les mises à jour de sécurité de novembre peuvent provoquer des problèmes d'authentification ; Microsoft travaille avec les clients touchés.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 36,
+  "criteres": {
+   "source": 35.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "e75e0ef6805f",
@@ -2319,27 +2382,20 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "67e23752ce41",
-  "source": "lemagit",
-  "titre": "Dette technique : l'IA offensive risque de la faire payer au prix fort",
-  "lien": "https://www.lemagit.fr/actualites/366655515/Dette-technique-lIA-offensive-risque-de-la-faire-payer-au-prix-fort",
-  "date": "2026-11-25T10:32:00+00:00",
-  "resume": "Les attaquants exploitent plus vite la dette technique grâce à l'IA ; intégrer la correction des failles aux indicateurs de performance.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H2:Régulation & éthique",
-   "H2:Sécurité de l'IA"
-  ],
-  "score": 34,
+  "id": "aee7067657ed",
+  "source": "msft",
+  "titre": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
+  "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
+  "date": "2026-11-25T17:15:00+00:00",
+  "resume": "We're honored to share that Microsoft has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security, for the second consecutive year. ",
+  "horizon": "H3",
+  "themes": [],
+  "sous_themes": [],
+  "score": 36,
   "criteres": {
-   "source": 34.4,
+   "source": 28.5,
    "criticite": 0,
-   "corroboration": 0,
+   "corroboration": 7,
    "bruit": 0,
    "motifs": []
   },
@@ -2349,10 +2405,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.836765+00:00"
  },
  {
   "id": "bc0e8fe5999e",
@@ -2368,9 +2426,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.5,
+   "source": 35.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2401,9 +2459,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.5,
+   "source": 35.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2434,9 +2492,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.5,
+   "source": 35.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2467,9 +2525,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.5,
+   "source": 35.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2500,9 +2558,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.5,
+   "source": 35.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2520,6 +2578,42 @@
   "collecte": "2026-11-27T14:45:32.190203+00:00"
  },
  {
+  "id": "67e23752ce41",
+  "source": "lemagit",
+  "titre": "Dette technique : l'IA offensive risque de la faire payer au prix fort",
+  "lien": "https://www.lemagit.fr/actualites/366655515/Dette-technique-lIA-offensive-risque-de-la-faire-payer-au-prix-fort",
+  "date": "2026-11-25T10:32:00+00:00",
+  "resume": "Les attaquants exploitent plus vite la dette technique grâce à l'IA ; intégrer la correction des failles aux indicateurs de performance.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Régulation & éthique",
+   "H2:Sécurité de l'IA"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "bf9c683b9b2f",
   "source": "lemagit",
   "titre": "Résultats financiers : le sursaut de HPE",
@@ -2535,7 +2629,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2564,7 +2658,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2660,7 +2754,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 26.4,
+   "source": 25.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2709,27 +2803,27 @@
   "collecte": "2026-11-27T14:45:32.032328+00:00"
  },
  {
-  "id": "b9a49d835e76",
-  "source": "zataz",
-  "titre": "CHU de Bordeaux et SIG Sauer ciblés par ScarlettGroup",
-  "lien": "https://www.zataz.com/chu-de-bordeaux-et-sig-sauer-cibles-par-scarlettgroup/",
-  "date": "2026-11-25T07:40:26+00:00",
-  "resume": "Le CHU de Bordeaux reconnaît une intrusion ; le groupe ScarlettGroup menace de divulguer des données et revendique aussi SIG Sauer.",
-  "horizon": "H1",
+  "id": "d7abb2d2dcb6",
+  "source": "theverge",
+  "titre": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
+  "lien": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+  "date": "2026-11-25T21:51:26+00:00",
+  "resume": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version…",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions"
+   "H2:Usages & outils"
   ],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 26.4,
-   "criticite": 6,
+   "source": 29.3,
+   "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "chu"
+    "google"
    ]
   },
   "retenu": false,
@@ -2740,8 +2834,39 @@
   "signal_confirme": null,
   "corroboration": 1,
   "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.690857+00:00"
+ },
+ {
+  "id": "50d6097f100c",
+  "source": "darkreading",
+  "titre": "AI Is Exposing Problems Security Has Lived With for Years",
+  "lien": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+  "date": "2026-11-25T14:06:06+00:00",
+  "resume": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:17.251176+00:00"
  },
  {
   "id": "166c141649fc",
@@ -2757,7 +2882,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2775,6 +2900,37 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
+  "id": "448612e0e704",
+  "source": "lebigdata",
+  "titre": "TikTok en panne : des milliers d’utilisateurs face à un écran vide, que s’est-il passé ?",
+  "lien": "https://www.lebigdata.fr/tiktok-en-panne-des-milliers-dutilisateurs-face-a-un-ecran-vide-que-sest-il-passe",
+  "date": "2026-11-25T04:03:37+00:00",
+  "resume": "Non, votre connexion Internet ne vous a pas joué des tours. TikTok a connu une ... [...] Cet article TikTok en panne : des milliers d’utilisateurs face à un écran vide, que s’est-il passé ? a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 32,
+  "criteres": {
+   "source": 24.6,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "zataz"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:36.911689+00:00"
+ },
+ {
   "id": "1329b259f6e7",
   "source": "heise",
   "titre": "EU-Kommission will Quantenindustrie pushen und Krypto-Umstieg erzwingen",
@@ -2786,7 +2942,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 32.2,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2815,7 +2971,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 32.2,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2831,41 +2987,6 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:39.067135+00:00"
- },
- {
-  "id": "d7abb2d2dcb6",
-  "source": "theverge",
-  "titre": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-  "lien": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-  "date": "2026-11-25T21:51:26+00:00",
-  "resume": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 32,
-  "criteres": {
-   "source": 28.0,
-   "criticite": 4,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "google"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.690857+00:00"
  },
  {
   "id": "d568e3d6081c",
@@ -2901,6 +3022,37 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "c9329332fadc",
+  "source": "theverge",
+  "titre": "Android’s DIY widgets are a bit of vibe-coding fun",
+  "lien": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+  "date": "2026-11-25T21:43:14+00:00",
+  "resume": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 29,
+  "criteres": {
+   "source": 29.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.690857+00:00"
+ },
+ {
   "id": "f30cab37fe70",
   "source": "huggingface",
   "titre": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
@@ -2934,66 +3086,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "aee7067657ed",
-  "source": "msft",
-  "titre": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
-  "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
-  "date": "2026-11-25T17:15:00+00:00",
-  "resume": "We're honored to share that Microsoft has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security, for the second consecutive year. ",
-  "horizon": "H3",
-  "themes": [],
-  "sous_themes": [],
-  "score": 28,
-  "criteres": {
-   "source": 27.7,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.836765+00:00"
- },
- {
-  "id": "c9329332fadc",
-  "source": "theverge",
-  "titre": "Android’s DIY widgets are a bit of vibe-coding fun",
-  "lien": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-  "date": "2026-11-25T21:43:14+00:00",
-  "resume": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 28,
-  "criteres": {
-   "source": 28.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.690857+00:00"
- },
- {
   "id": "a799ae479090",
   "source": "itconnect",
   "titre": "Bon plan IA : Mistral Vibe Pro est gratuit pendant 1 mois avec ce code promo",
@@ -3024,10 +3116,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 6,
   "corrobore_par": [
    "actuia",
    "lebigdata",
+   "lemagit",
+   "mittr",
    "silicon"
   ],
   "iteration": 1,
@@ -3049,7 +3143,7 @@
   ],
   "score": 26,
   "criteres": {
-   "source": 26.4,
+   "source": 25.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3067,40 +3161,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "41f8db2ab15d",
-  "source": "silicon",
-  "titre": "NetMedia Group lance The Makers, une nouvelle offre fondée sur ses communautés propriétaires",
-  "lien": "https://www.silicon.fr/business-1367/netmedia-group-lance-the-makers-une-nouvelle-offre-fondee-sur-ses-communautes-proprietaires-230661",
-  "date": "2026-11-25T14:12:17+00:00",
-  "resume": "Nouvelle offre marketing B2B de l'éditeur.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 17,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": -35,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "securityweek",
-   "therecord",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "00180c3ac87a",
   "source": "darkreading",
   "titre": "Cyber Insurers See New Divide: AI Defense 'Haves' & 'Have Nots'",
@@ -3112,9 +3172,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 17,
+  "score": 18,
   "criteres": {
-   "source": 31.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,
@@ -3126,11 +3186,48 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 6,
   "corrobore_par": [
    "heise",
+   "itconnect",
    "sans",
-   "theregister"
+   "theregister",
+   "thn"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "41f8db2ab15d",
+  "source": "silicon",
+  "titre": "NetMedia Group lance The Makers, une nouvelle offre fondée sur ses communautés propriétaires",
+  "lien": "https://www.silicon.fr/business-1367/netmedia-group-lance-the-makers-une-nouvelle-offre-fondee-sur-ses-communautes-proprietaires-230661",
+  "date": "2026-11-25T14:12:17+00:00",
+  "resume": "Nouvelle offre marketing B2B de l'éditeur.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 17,
+  "criteres": {
+   "source": 31.7,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": -35,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "numerama",
+   "securityweek",
+   "therecord",
+   "theregister",
+   "thn"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -3145,9 +3242,9 @@
   "horizon": "H3",
   "themes": [],
   "sous_themes": [],
-  "score": 9,
+  "score": 10,
   "criteres": {
-   "source": 30.0,
+   "source": 30.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": -35,
@@ -3179,9 +3276,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 9,
+  "score": 10,
   "criteres": {
-   "source": 32.4,
+   "source": 32.8,
    "criticite": 12,
    "corroboration": 0,
    "bruit": -35,
@@ -3241,7 +3338,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 25.8,
+   "source": 24.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

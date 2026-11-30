@@ -1,36 +1,5 @@
 [
  {
-  "id": "e2cdab4eb79e",
-  "source": "elastic",
-  "titre": "How to correlate Kubernetes audit logs with container runtime data",
-  "lien": "https://www.elastic.co/security-labs/threat-command/kubernetes-audit-logs-container-escape",
-  "date": "2026-09-03T15:19:21+00:00",
-  "resume": "Two fields join the Kubernetes API to what ran inside the pod, and one turns up a container escape your process events never recorded.",
-  "horizon": "H3",
-  "themes": [],
-  "sous_themes": [],
-  "score": 36,
-  "criteres": {
-   "source": 30.2,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "log"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.077263+00:00"
- },
- {
   "id": "73a298a58b99",
   "source": "huggingface",
   "titre": "Give Your Coding Agents a Memory You Own",
@@ -64,6 +33,37 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:44.590005+00:00"
+ },
+ {
+  "id": "e2cdab4eb79e",
+  "source": "elastic",
+  "titre": "How to correlate Kubernetes audit logs with container runtime data",
+  "lien": "https://www.elastic.co/security-labs/threat-command/kubernetes-audit-logs-container-escape",
+  "date": "2026-09-03T15:19:21+00:00",
+  "resume": "Two fields join the Kubernetes API to what ran inside the pod, and one turns up a container escape your process events never recorded.",
+  "horizon": "H3",
+  "themes": [],
+  "sous_themes": [],
+  "score": 35,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "log"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.077263+00:00"
  },
  {
   "id": "854a9cd939be",

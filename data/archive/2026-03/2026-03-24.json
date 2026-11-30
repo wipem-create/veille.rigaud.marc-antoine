@@ -56,9 +56,9 @@
    "H3:Détection & threat hunting",
    "H3:SOC & SIEM"
   ],
-  "score": 54,
+  "score": 53,
   "criteres": {
-   "source": 30.2,
+   "source": 29.4,
    "criticite": 24,
    "corroboration": 0,
    "bruit": 0,
@@ -94,9 +94,9 @@
   "sous_themes": [
    "H3:SOC & SIEM"
   ],
-  "score": 45,
+  "score": 44,
   "criteres": {
-   "source": 30.2,
+   "source": 29.4,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -104,7 +104,7 @@
     "xdr"
    ]
   },
-  "retenu": true,
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
@@ -114,79 +114,6 @@
   "corrobore_par": [
    "huggingface"
   ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.077263+00:00"
- },
- {
-  "id": "e4fcd913d550",
-  "source": "elastic",
-  "titre": "Streamlining the Security Analyst Experience",
-  "lien": "https://www.elastic.co/security-labs/blog/streamlining-the-security-analyst-experience",
-  "date": "2026-03-24T00:00:00+00:00",
-  "resume": "Alert Triage, Investigation, and Response with Elastic's Agentic Security Operations Platform.",
-  "horizon": "H3",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Usages & outils",
-   "H3:Automatisation & IA au SOC"
-  ],
-  "score": 36,
-  "criteres": {
-   "source": 30.2,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "alert"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.077263+00:00"
- },
- {
-  "id": "2e1357703ac5",
-  "source": "elastic",
-  "titre": "Security Automation with Elastic Workflows: From Alert to Response",
-  "lien": "https://www.elastic.co/security-labs/blog/security-automation-with-elastic-workflows",
-  "date": "2026-03-24T00:00:00+00:00",
-  "resume": "A practical guide to building intelligent, automated security playbooks with Elastic Workflows.",
-  "horizon": "H3",
-  "themes": [
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:Automatisation & IA au SOC"
-  ],
-  "score": 36,
-  "criteres": {
-   "source": 30.2,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "alert"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:44.077263+00:00"
  },
@@ -226,6 +153,79 @@
   "collecte": "2026-11-27T14:45:44.590005+00:00"
  },
  {
+  "id": "e4fcd913d550",
+  "source": "elastic",
+  "titre": "Streamlining the Security Analyst Experience",
+  "lien": "https://www.elastic.co/security-labs/blog/streamlining-the-security-analyst-experience",
+  "date": "2026-03-24T00:00:00+00:00",
+  "resume": "Alert Triage, Investigation, and Response with Elastic's Agentic Security Operations Platform.",
+  "horizon": "H3",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Usages & outils",
+   "H3:Automatisation & IA au SOC"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "alert"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.077263+00:00"
+ },
+ {
+  "id": "2e1357703ac5",
+  "source": "elastic",
+  "titre": "Security Automation with Elastic Workflows: From Alert to Response",
+  "lien": "https://www.elastic.co/security-labs/blog/security-automation-with-elastic-workflows",
+  "date": "2026-03-24T00:00:00+00:00",
+  "resume": "A practical guide to building intelligent, automated security playbooks with Elastic Workflows.",
+  "horizon": "H3",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Automatisation & IA au SOC"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "alert"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.077263+00:00"
+ },
+ {
   "id": "74c3573401bd",
   "source": "welivesecurity",
   "titre": "Cloud workload security: Mind the gaps",
@@ -237,9 +237,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 26,
+  "score": 29,
   "criteres": {
-   "source": 26.0,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,

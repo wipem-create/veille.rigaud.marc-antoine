@@ -13,9 +13,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 89,
+  "score": 88,
   "criteres": {
-   "source": 34.6,
+   "source": 34.5,
    "criticite": 40,
    "corroboration": 14,
    "bruit": 0,
@@ -101,9 +101,9 @@
    "H1:Phishing & fraude",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 72,
+  "score": 71,
   "criteres": {
-   "source": 34.6,
+   "source": 34.5,
    "criticite": 17,
    "corroboration": 20,
    "bruit": 0,
@@ -141,9 +141,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 67,
+  "score": 68,
   "criteres": {
-   "source": 31.9,
+   "source": 32.8,
    "criticite": 15,
    "corroboration": 20,
    "bruit": 0,
@@ -200,12 +200,50 @@
   "signal_confirme": null,
   "corroboration": 4,
   "corrobore_par": [
-   "lmi",
+   "heise",
    "silicon",
    "thn"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
+  "id": "27408ba5dd80",
+  "source": "thn",
+  "titre": "New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It",
+  "lien": "https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html",
+  "date": "2026-11-20T05:30:01+00:00",
+  "resume": "FastUnlock, zero-day Windows non corrigé, permet de lancer des programmes sur un PC verrouillé avec un accès physique.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 63,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 15,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "0-day"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "securityweek"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "dce4ac6f5b4e",
@@ -223,7 +261,7 @@
   ],
   "score": 61,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 9,
    "corroboration": 20,
    "bruit": 0,
@@ -238,11 +276,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "actuia",
    "itconnect",
-   "lebigdata"
+   "lebigdata",
+   "lemagit"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:35.409350+00:00"
@@ -279,86 +318,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "itconnect",
    "lebigdata",
+   "lemagit",
    "silicon"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "839d4b870ab2",
-  "source": "thn",
-  "titre": "SonicWall Warns Gen 6 Firewalls Won't Get Security Patches, Even for Critical Flaws",
-  "lien": "https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html",
-  "date": "2026-11-20T10:38:22+00:00",
-  "resume": "Fin des correctifs pour les pare-feu SonicWall Gen 6 : remplacement immédiat recommandé.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 57,
-  "criteres": {
-   "source": 34.6,
-   "criticite": 8,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "critical"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "heise",
-   "securityweek"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "27408ba5dd80",
-  "source": "thn",
-  "titre": "New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It",
-  "lien": "https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html",
-  "date": "2026-11-20T05:30:01+00:00",
-  "resume": "FastUnlock, zero-day Windows non corrigé, permet de lancer des programmes sur un PC verrouillé avec un accès physique.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 57,
-  "criteres": {
-   "source": 34.6,
-   "criticite": 15,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "0-day"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "securityweek"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -375,7 +340,7 @@
   "sous_themes": [],
   "score": 57,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -399,43 +364,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "a700523f4b91",
-  "source": "silicon",
-  "titre": "Project Suncatcher : Google teste ses TPU dans l'espace",
-  "lien": "https://www.silicon.fr/business-1367/project-suncatcher-google-teste-ses-tpu-dans-lespace-230552",
-  "date": "2026-11-20T10:25:23+00:00",
-  "resume": "Google prépare une constellation de satellites équipés de TPU pour du calcul IA en orbite, premier lancement prévu en 2029.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 56,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 10,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "lance",
-    "google"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "thn"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "3f66f24b0b4c",
   "source": "darkreading",
   "titre": "What We Missed: Nvidia CEO Scandal Rocks AI Industry",
@@ -449,9 +377,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 56,
+  "score": 57,
   "criteres": {
-   "source": 31.9,
+   "source": 32.8,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -491,9 +419,9 @@
    "H2:Agents IA",
    "H2:Usages & outils"
   ],
-  "score": 56,
+  "score": 57,
   "criteres": {
-   "source": 31.9,
+   "source": 32.8,
    "criticite": 24,
    "corroboration": 0,
    "bruit": 0,
@@ -515,22 +443,134 @@
   "collecte": "2026-11-27T14:45:43.039202+00:00"
  },
  {
-  "id": "def82ce625ab",
-  "source": "silicon",
-  "titre": "Windows Server 2028, entre ouverture et durcissement",
-  "lien": "https://www.silicon.fr/cloud-1370/windows-server-2028-230571",
-  "date": "2026-11-20T14:05:16+00:00",
-  "resume": "La préversion active davantage de protections par défaut et ouvre l'administration à Intune et Entra ID.",
+  "id": "839d4b870ab2",
+  "source": "thn",
+  "titre": "SonicWall Warns Gen 6 Firewalls Won't Get Security Patches, Even for Critical Flaws",
+  "lien": "https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html",
+  "date": "2026-11-20T10:38:22+00:00",
+  "resume": "Fin des correctifs pour les pare-feu SonicWall Gen 6 : remplacement immédiat recommandé.",
   "horizon": "H1",
   "themes": [
-   "H3"
+   "H1"
   ],
   "sous_themes": [
-   "H3:Durcissement & DevSecOps"
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 8,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "critical"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "heise",
+   "securityweek"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "a700523f4b91",
+  "source": "silicon",
+  "titre": "Project Suncatcher : Google teste ses TPU dans l'espace",
+  "lien": "https://www.silicon.fr/business-1367/project-suncatcher-google-teste-ses-tpu-dans-lespace-230552",
+  "date": "2026-11-20T10:25:23+00:00",
+  "resume": "Google prépare une constellation de satellites équipés de TPU pour du calcul IA en orbite, premier lancement prévu en 2029.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 56,
+  "criteres": {
+   "source": 31.7,
+   "criticite": 10,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "lance",
+    "google"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "thn"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "805cb6935677",
+  "source": "theregister",
+  "titre": "Flaws in VMware and KVM need attention, if you have time while fixing Java, PHP, and everything else",
+  "lien": "https://www.theregister.com/security/2026/11/20/flaws-in-vmware-and-kvm-need-attention-if-you-have-time-while-fixing-java-php-and-everything-else/5311193",
+  "date": "2026-11-20T00:57:45+00:00",
+  "resume": "Critical Virtzilla bugs allow authentication bypass, as a nested virtualization issue got Digital Ocean ducking",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 54,
+  "criteres": {
+   "source": 31.8,
+   "criticite": 8,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "critical"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "lemagit"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
+  "id": "954dcf2f1c0a",
+  "source": "silicon",
+  "titre": "Signal bride les assistants IA des smartphones pour protéger ses messages",
+  "lien": "https://www.silicon.fr/cybersecurite-1371/signal-bride-les-assistants-ia-des-smartphones-pour-proteger-ses-messages-230568",
+  "date": "2026-11-20T12:38:39+00:00",
+  "resume": "Face à la généralisation des assistants IA intégrés aux systèmes d'exploitation, Signal active par défaut des protections contre la capture d'écran sur iOS et Android. Et réclame des mécanismes d'exclusion clairs ainsi qu'une transparence accrue sur l'accès aux données. ",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H2:Régulation & éthique",
+   "H2:Usages & outils"
   ],
   "score": 52,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -542,15 +582,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 4,
   "corrobore_par": [
-   "bleeping",
-   "certfr",
-   "itconnect",
+   "heise",
+   "theregister",
    "thn"
   ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
   "id": "1eeffd410b46",
@@ -568,9 +607,9 @@
    "H2:Usages & outils",
    "H3:Détection & threat hunting"
   ],
-  "score": 52,
+  "score": 51,
   "criteres": {
-   "source": 30.2,
+   "source": 29.4,
    "criticite": 22,
    "corroboration": 0,
    "bruit": 0,
@@ -608,9 +647,9 @@
    "H3:Automatisation & IA au SOC",
    "H3:SOC & SIEM"
   ],
-  "score": 50,
+  "score": 49,
   "criteres": {
-   "source": 34.6,
+   "source": 34.5,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -630,78 +669,6 @@
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "805cb6935677",
-  "source": "theregister",
-  "titre": "Flaws in VMware and KVM need attention, if you have time while fixing Java, PHP, and everything else",
-  "lien": "https://www.theregister.com/security/2026/11/20/flaws-in-vmware-and-kvm-need-attention-if-you-have-time-while-fixing-java-php-and-everything-else/5311193",
-  "date": "2026-11-20T00:57:45+00:00",
-  "resume": "Critical Virtzilla bugs allow authentication bypass, as a nested virtualization issue got Digital Ocean ducking",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 47,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 8,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "critical"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "darkreading"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "954dcf2f1c0a",
-  "source": "silicon",
-  "titre": "Signal bride les assistants IA des smartphones pour protéger ses messages",
-  "lien": "https://www.silicon.fr/cybersecurite-1371/signal-bride-les-assistants-ia-des-smartphones-pour-proteger-ses-messages-230568",
-  "date": "2026-11-20T12:38:39+00:00",
-  "resume": "Face à la généralisation des assistants IA intégrés aux systèmes d'exploitation, Signal active par défaut des protections contre la capture d'écran sur iOS et Android. Et réclame des mécanismes d'exclusion clairs ainsi qu'une transparence accrue sur l'accès aux données. ",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT",
-   "H2:Régulation & éthique",
-   "H2:Usages & outils"
-  ],
-  "score": 46,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "theregister",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
   "id": "f57cd1335e07",
@@ -751,9 +718,9 @@
    "H1:Menaces & APT",
    "H2:Modèles & recherche"
   ],
-  "score": 42,
+  "score": 41,
   "criteres": {
-   "source": 34.6,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -810,76 +777,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "91e8903eca0d",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans le noyau Linux de Debian (20 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1594/",
-  "date": "2026-11-20T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 41,
-  "criteres": {
-   "source": 34.5,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lmi"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "4952f80efee6",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (20 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1595/",
-  "date": "2026-11-20T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 41,
-  "criteres": {
-   "source": 34.5,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lmi"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
   "id": "dc10fbcf018b",
   "source": "thn",
   "titre": "Linux KVM Flaw CVE-2026-99312 Lets Guest VMs Access Host Memory on AMD Hosts",
@@ -893,9 +790,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 40,
+  "score": 39,
   "criteres": {
-   "source": 34.6,
+   "source": 34.5,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -911,6 +808,41 @@
   "signal_confirme": null,
   "corroboration": 1,
   "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "def82ce625ab",
+  "source": "silicon",
+  "titre": "Windows Server 2028, entre ouverture et durcissement",
+  "lien": "https://www.silicon.fr/cloud-1370/windows-server-2028-230571",
+  "date": "2026-11-20T14:05:16+00:00",
+  "resume": "La préversion active davantage de protections par défaut et ouvre l'administration à Intune et Entra ID.",
+  "horizon": "H1",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Durcissement & DevSecOps"
+  ],
+  "score": 39,
+  "criteres": {
+   "source": 31.7,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "itconnect"
+  ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
  },
@@ -948,27 +880,28 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "d60e6a5e4e50",
-  "source": "theregister",
-  "titre": "Spy court blasts UK secrecy, forces government to admit Apple ‘backdoor’ demand",
-  "lien": "https://www.theregister.com/security/2026/11/20/spy-court-blasts-uk-secrecy-forces-government-to-admit-apple-backdoor-demand/5311292",
-  "date": "2026-11-20T12:18:19+00:00",
-  "resume": "Notice's existence can be acknowledged without harming national security, but its precise demands remain under wraps",
-  "horizon": "H1",
+  "id": "12a96840525c",
+  "source": "mittr",
+  "titre": "The most misunderstood graph in AI just got a major update",
+  "lien": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
+  "date": "2026-11-20T18:15:15+00:00",
+  "resume": "Le rapport METR confirme une progression exponentielle des capacités des IA sur les tâches vérifiables.",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Menaces & APT",
-   "H1:Vulnérabilités & correctifs"
+   "H2:Modèles & recherche"
   ],
-  "score": 39,
+  "score": 38,
   "criteres": {
-   "source": 31.8,
-   "criticite": 0,
-   "corroboration": 7,
+   "source": 32.2,
+   "criticite": 6,
+   "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "rapport"
+   ]
   },
   "retenu": false,
   "une": false,
@@ -976,12 +909,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lmi"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "aab2db8c6040",
@@ -1000,7 +931,7 @@
   ],
   "score": 38,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1020,27 +951,27 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
-  "id": "12a96840525c",
-  "source": "mittr",
-  "titre": "The most misunderstood graph in AI just got a major update",
-  "lien": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-  "date": "2026-11-20T18:15:15+00:00",
-  "resume": "Le rapport METR confirme une progression exponentielle des capacités des IA sur les tâches vérifiables.",
-  "horizon": "H2",
+  "id": "6d65577bf45a",
+  "source": "msft",
+  "titre": "Microsoft named a Leader in the 2026 Gartner Magic Quadrant for SIEM",
+  "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/",
+  "date": "2026-11-20T17:00:00+00:00",
+  "resume": "Microsoft Sentinel reconnu Leader du Magic Quadrant SIEM, intégré au SOC unifié de Defender.",
+  "horizon": "H3",
   "themes": [
-   "H2"
+   "H3"
   ],
   "sous_themes": [
-   "H2:Modèles & recherche"
+   "H3:SOC & SIEM"
   ],
   "score": 37,
   "criteres": {
-   "source": 30.6,
-   "criticite": 6,
+   "source": 28.5,
+   "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "rapport"
+    "siem"
    ]
   },
   "retenu": false,
@@ -1093,41 +1024,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "6d65577bf45a",
-  "source": "msft",
-  "titre": "Microsoft named a Leader in the 2026 Gartner Magic Quadrant for SIEM",
-  "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/",
-  "date": "2026-11-20T17:00:00+00:00",
-  "resume": "Microsoft Sentinel reconnu Leader du Magic Quadrant SIEM, intégré au SOC unifié de Defender.",
-  "horizon": "H3",
-  "themes": [
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:SOC & SIEM"
-  ],
-  "score": 36,
-  "criteres": {
-   "source": 27.7,
-   "criticite": 8,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "siem"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "838df4bf0e89",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans les produits VMware (20 novembre 2026)",
@@ -1141,9 +1037,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.5,
+   "source": 35.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1174,9 +1070,42 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.5,
+   "source": 35.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "91e8903eca0d",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans le noyau Linux de Debian (20 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1594/",
+  "date": "2026-11-20T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 35.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1207,9 +1136,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.5,
+   "source": 35.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1240,9 +1169,42 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.5,
+   "source": 35.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "4952f80efee6",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (20 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1595/",
+  "date": "2026-11-20T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 35.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1295,6 +1257,68 @@
   "collecte": "2026-11-27T14:45:44.590005+00:00"
  },
  {
+  "id": "49cdbfe7fc1f",
+  "source": "darkreading",
+  "titre": "Nok et norsk energiselskap har blitt utsatt for et datainnbrudd på to dager",
+  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached-norwegian",
+  "date": "2026-11-20T20:43:45+00:00",
+  "resume": "Det er ikke påvist noen konkret sammenheng mellom de to hendelsene, selv om de helt klart har mange likhetstrekk.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.039202+00:00"
+ },
+ {
+  "id": "0346cf4e85ff",
+  "source": "darkreading",
+  "titre": "In Security, Words Matter as Much as Tools — Maybe More",
+  "lien": "https://www.darkreading.com/cybersecurity-operations/security-words-matter",
+  "date": "2026-11-20T18:35:40+00:00",
+  "resume": "From talking cloud security to using AI, cyber leaders are finding that clear, disciplined communication is now a front-line defense capability across the enterprise.",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 33,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.039202+00:00"
+ },
+ {
   "id": "e50a556e9eb3",
   "source": "silicon",
   "titre": "Les chiffres fous de l'IPO d'Anthropic",
@@ -1310,7 +1334,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1341,7 +1365,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1392,6 +1416,40 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
+  "id": "d60e6a5e4e50",
+  "source": "theregister",
+  "titre": "Spy court blasts UK secrecy, forces government to admit Apple ‘backdoor’ demand",
+  "lien": "https://www.theregister.com/security/2026/11/20/spy-court-blasts-uk-secrecy-forces-government-to-admit-apple-backdoor-demand/5311292",
+  "date": "2026-11-20T12:18:19+00:00",
+  "resume": "Notice's existence can be acknowledged without harming national security, but its precise demands remain under wraps",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 32,
+  "criteres": {
+   "source": 31.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
   "id": "e433cb7ee417",
   "source": "theregister",
   "titre": "Windows 11 passkey bug cries failure after successful sign-in",
@@ -1421,68 +1479,6 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "49cdbfe7fc1f",
-  "source": "darkreading",
-  "titre": "Nok et norsk energiselskap har blitt utsatt for et datainnbrudd på to dager",
-  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached-norwegian",
-  "date": "2026-11-20T20:43:45+00:00",
-  "resume": "Det er ikke påvist noen konkret sammenheng mellom de to hendelsene, selv om de helt klart har mange likhetstrekk.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 32,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.039202+00:00"
- },
- {
-  "id": "0346cf4e85ff",
-  "source": "darkreading",
-  "titre": "In Security, Words Matter as Much as Tools — Maybe More",
-  "lien": "https://www.darkreading.com/cybersecurity-operations/security-words-matter",
-  "date": "2026-11-20T18:35:40+00:00",
-  "resume": "From talking cloud security to using AI, cyber leaders are finding that clear, disciplined communication is now a front-line defense capability across the enterprise.",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 32,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.039202+00:00"
- },
- {
   "id": "5a2882c300a9",
   "source": "sans",
   "titre": "ISC Stormcast For Friday, November 20th, 2026 https://isc.sans.edu/podcastdetail/10188, (Fri, Nov 20th)",
@@ -1492,11 +1488,11 @@
   "horizon": "H3",
   "themes": [],
   "sous_themes": [],
-  "score": 15,
+  "score": 3,
   "criteres": {
-   "source": 30.0,
+   "source": 30.8,
    "criticite": 0,
-   "corroboration": 20,
+   "corroboration": 7,
    "bruit": -35,
    "motifs": []
   },
@@ -1506,14 +1502,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 2,
   "corrobore_par": [
-   "bleeping",
-   "darkreading",
-   "lebigdata",
-   "lmi",
-   "therecord",
-   "theregister"
+   "lmi"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:43.595837+00:00"

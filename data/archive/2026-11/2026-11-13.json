@@ -1,43 +1,5 @@
 [
  {
-  "id": "400958c5cfb9",
-  "source": "darkreading",
-  "titre": "Attackers in Binance Breach Targeted Known Weakness, Missing Controls",
-  "lien": "https://www.darkreading.com/cybersecurity-operations/attackers-binance-breach-targeted-weakness-missing-controls",
-  "date": "2026-11-13T13:00:00+00:00",
-  "resume": "Blockchain complexities, such as attacker-deployed sweepers, hobble security controls designed to limit the damage of an exchange compromise.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 6,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "krebs",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.039202+00:00"
- },
- {
   "id": "9e26267bbc54",
   "source": "lmi",
   "titre": "Cybersécurité : OpenAI enrichit Daybreak de deux outils d’IA pour traquer les failles",
@@ -58,9 +20,9 @@
    "H2:Usages & outils",
    "H3:Automatisation & IA au SOC"
   ],
-  "score": 51,
+  "score": 52,
   "criteres": {
-   "source": 32.4,
+   "source": 32.8,
    "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
@@ -98,7 +60,7 @@
   ],
   "score": 50,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -121,45 +83,6 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
-  "id": "de495a7f87ff",
-  "source": "elastic",
-  "titre": "56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion",
-  "lien": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion",
-  "date": "2026-11-13T15:27:20+00:00",
-  "resume": "A CyberStrikeAI server spent 16 days in four AWS accounts using eight identities, and the CloudTrail record shows why six detection rules each caught only part of it.",
-  "horizon": "H3",
-  "themes": [
-   "H1",
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H3:Détection & threat hunting"
-  ],
-  "score": 48,
-  "criteres": {
-   "source": 30.2,
-   "criticite": 18,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "detection rules",
-    "detection"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.077263+00:00"
- },
- {
   "id": "74c2f0ce3f00",
   "source": "msft",
   "titre": "SCKit abuses ScreenConnect to deploy remote access and target technician sessions",
@@ -173,9 +96,9 @@
   "sous_themes": [
    "H3:SOC & SIEM"
   ],
-  "score": 46,
+  "score": 47,
   "criteres": {
-   "source": 27.7,
+   "source": 28.5,
    "criticite": 18,
    "corroboration": 0,
    "bruit": 0,
@@ -196,6 +119,45 @@
   "collecte": "2026-11-27T14:45:43.836765+00:00"
  },
  {
+  "id": "de495a7f87ff",
+  "source": "elastic",
+  "titre": "56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion",
+  "lien": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion",
+  "date": "2026-11-13T15:27:20+00:00",
+  "resume": "A CyberStrikeAI server spent 16 days in four AWS accounts using eight identities, and the CloudTrail record shows why six detection rules each caught only part of it.",
+  "horizon": "H3",
+  "themes": [
+   "H1",
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H3:Détection & threat hunting"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 18,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "detection rules",
+    "detection"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.077263+00:00"
+ },
+ {
   "id": "f3fd7552fca3",
   "source": "elastic",
   "titre": "Inside the loop: Five AI attack frameworks that never ask permission",
@@ -211,9 +173,9 @@
    "H2:Modèles & recherche",
    "H3:Automatisation & IA au SOC"
   ],
-  "score": 43,
+  "score": 42,
   "criteres": {
-   "source": 30.2,
+   "source": 29.4,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -246,9 +208,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 39,
+  "score": 40,
   "criteres": {
-   "source": 32.4,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -281,9 +243,9 @@
   "sous_themes": [
    "H2:Usages & outils"
   ],
-  "score": 39,
+  "score": 40,
   "criteres": {
-   "source": 31.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -318,14 +280,49 @@
    "H1:Menaces & APT",
    "H2:Usages & outils"
   ],
-  "score": 38,
+  "score": 39,
   "criteres": {
-   "source": 31.9,
+   "source": 32.8,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
     "stolen"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.039202+00:00"
+ },
+ {
+  "id": "400958c5cfb9",
+  "source": "darkreading",
+  "titre": "Attackers in Binance Breach Targeted Known Weakness, Missing Controls",
+  "lien": "https://www.darkreading.com/cybersecurity-operations/attackers-binance-breach-targeted-weakness-missing-controls",
+  "date": "2026-11-13T13:00:00+00:00",
+  "resume": "Blockchain complexities, such as attacker-deployed sweepers, hobble security controls designed to limit the damage of an exchange compromise.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 39,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "breach"
    ]
   },
   "retenu": false,
@@ -351,7 +348,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -382,7 +379,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -415,7 +412,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -446,7 +443,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -478,9 +475,9 @@
    "H1:Menaces & APT",
    "H1:Phishing & fraude"
   ],
-  "score": 0,
+  "score": 1,
   "criteres": {
-   "source": 26.0,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": -35,

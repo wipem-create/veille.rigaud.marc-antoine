@@ -13,9 +13,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 77,
+  "score": 76,
   "criteres": {
-   "source": 34.6,
+   "source": 34.5,
    "criticite": 35,
    "corroboration": 7,
    "bruit": 0,
@@ -53,9 +53,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 77,
+  "score": 76,
   "criteres": {
-   "source": 34.6,
+   "source": 34.5,
    "criticite": 35,
    "corroboration": 7,
    "bruit": 0,
@@ -94,9 +94,9 @@
    "H1:Fuites & intrusions",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 74,
+  "score": 73,
   "criteres": {
-   "source": 34.6,
+   "source": 34.5,
    "criticite": 19,
    "corroboration": 20,
    "bruit": 0,
@@ -112,9 +112,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "bleeping",
+   "certfr",
    "darkreading",
    "securityweek"
   ],
@@ -139,9 +140,9 @@
    "H3:Détection & threat hunting",
    "H3:Réponse à incident & forensic"
   ],
-  "score": 74,
+  "score": 73,
   "criteres": {
-   "source": 30.2,
+   "source": 29.4,
    "criticite": 30,
    "corroboration": 14,
    "bruit": 0,
@@ -185,9 +186,9 @@
    "H3:Durcissement & DevSecOps",
    "H3:SOC & SIEM"
   ],
-  "score": 72,
+  "score": 73,
   "criteres": {
-   "source": 31.9,
+   "source": 32.8,
    "criticite": 20,
    "corroboration": 20,
    "bruit": 0,
@@ -203,10 +204,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 7,
   "corrobore_par": [
    "bleeping",
    "lemagit",
+   "numerama",
    "silicon",
    "theregister",
    "thn"
@@ -243,9 +245,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 7,
   "corrobore_par": [
    "bleeping",
+   "certfr",
    "itconnect",
    "lemagit",
    "lmi",
@@ -253,46 +256,6 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "a7cc390681d2",
-  "source": "thn",
-  "titre": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
-  "lien": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html",
-  "date": "2026-11-23T09:04:08+00:00",
-  "resume": "Faille du service GoodCloud de GL.iNet exploitée pour installer des malwares sur routeurs et KVM.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 67,
-  "criteres": {
-   "source": 34.6,
-   "criticite": 12,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "hackers exploit"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "itconnect",
-   "securityweek",
-   "theregister"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "a9554f24cb82",
@@ -312,9 +275,9 @@
    "H2:Régulation & éthique",
    "H2:Usages & outils"
   ],
-  "score": 67,
+  "score": 68,
   "criteres": {
-   "source": 31.9,
+   "source": 32.8,
    "criticite": 15,
    "corroboration": 20,
    "bruit": 0,
@@ -328,11 +291,52 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
+   "lmi",
    "numerama",
    "securityweek",
    "thn"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "a7cc390681d2",
+  "source": "thn",
+  "titre": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
+  "lien": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html",
+  "date": "2026-11-23T09:04:08+00:00",
+  "resume": "Faille du service GoodCloud de GL.iNet exploitée pour installer des malwares sur routeurs et KVM.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 66,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 12,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "hackers exploit"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "itconnect",
+   "securityweek",
+   "theregister"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -370,15 +374,57 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "elastic",
+   "itconnect",
    "lebigdata",
    "lemagit",
    "thn"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
+  "id": "4b98c0d1f759",
+  "source": "bleeping",
+  "titre": "South Korea's power giant KEPCO confirms data breach impacting 1.5 million",
+  "lien": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/",
+  "date": "2026-11-23T20:54:51+00:00",
+  "resume": "Intrusion dans le réseau interne de KEPCO : données de clients, employés et sous-traitants, environ 1,5 million de personnes touchées.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 62,
+  "criteres": {
+   "source": 35.6,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "lebigdata",
+   "lemagit",
+   "lmi",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "d3eee9148f71",
@@ -394,9 +440,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 62,
+  "score": 61,
   "criteres": {
-   "source": 34.6,
+   "source": 34.5,
    "criticite": 13,
    "corroboration": 14,
    "bruit": 0,
@@ -434,9 +480,9 @@
    "H2:Modèles & recherche",
    "H2:Sécurité de l'IA"
   ],
-  "score": 62,
+  "score": 61,
   "criteres": {
-   "source": 30.2,
+   "source": 29.4,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -462,47 +508,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "4b98c0d1f759",
-  "source": "bleeping",
-  "titre": "South Korea's power giant KEPCO confirms data breach impacting 1.5 million",
-  "lien": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/",
-  "date": "2026-11-23T20:54:51+00:00",
-  "resume": "Intrusion dans le réseau interne de KEPCO : données de clients, employés et sous-traitants, environ 1,5 million de personnes touchées.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 61,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 6,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "lebigdata",
-   "lemagit",
-   "lmi",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "2ab3977e7a06",
   "source": "thn",
   "titre": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access",
@@ -517,9 +522,9 @@
    "H3:Détection & threat hunting",
    "H3:Journalisation & supervision"
   ],
-  "score": 61,
+  "score": 60,
   "criteres": {
-   "source": 34.6,
+   "source": 34.5,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -557,9 +562,9 @@
    "H1:Fuites & intrusions",
    "H1:Phishing & fraude"
   ],
-  "score": 58,
+  "score": 59,
   "criteres": {
-   "source": 32.4,
+   "source": 32.8,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -650,11 +655,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "darkreading",
    "sekoia",
-   "therecord"
+   "therecord",
+   "thn"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:40.548828+00:00"
@@ -740,24 +746,22 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "f1d63006030b",
-  "source": "thn",
-  "titre": "AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms",
-  "lien": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html",
-  "date": "2026-11-23T08:24:15+00:00",
-  "resume": "Le CERT-In alerte sur des attaques assistées par IA ayant provoqué des transactions frauduleuses dans des banques indiennes.",
+  "id": "abe8481ffaa8",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Microsoft Office (23 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1604/",
+  "date": "2026-11-23T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
   "horizon": "H1",
   "themes": [
-   "H2",
-   "H3"
+   "H1"
   ],
   "sous_themes": [
-   "H1:Phishing & fraude",
-   "H2:Sécurité de l'IA"
+   "H1:Vulnérabilités & correctifs"
   ],
   "score": 55,
   "criteres": {
-   "source": 34.6,
+   "source": 35.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -769,14 +773,55 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
-   "darkreading",
-   "securityweek",
+   "algorithmwatch",
+   "itconnect",
+   "silicon",
    "theregister"
   ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "2cdd023b46c5",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Palo Alto Networks (23 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1600/",
+  "date": "2026-11-23T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 35.0,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 7,
+  "corrobore_par": [
+   "bleeping",
+   "darkreading",
+   "heise",
+   "lmi",
+   "securityweek",
+   "silicon"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
  },
  {
   "id": "c44d222e325a",
@@ -819,96 +864,20 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "abe8481ffaa8",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Microsoft Office (23 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1604/",
-  "date": "2026-11-23T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+  "id": "f1d63006030b",
+  "source": "thn",
+  "titre": "AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms",
+  "lien": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html",
+  "date": "2026-11-23T08:24:15+00:00",
+  "resume": "Le CERT-In alerte sur des attaques assistées par IA ayant provoqué des transactions frauduleuses dans des banques indiennes.",
   "horizon": "H1",
   "themes": [
-   "H1"
+   "H2",
+   "H3"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 34.5,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "algorithmwatch",
-   "itconnect",
-   "silicon",
-   "theregister"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "2cdd023b46c5",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Palo Alto Networks (23 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1600/",
-  "date": "2026-11-23T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 34.5,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 7,
-  "corrobore_par": [
-   "bleeping",
-   "darkreading",
-   "heise",
-   "lmi",
-   "securityweek",
-   "silicon"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "54f265fb2604",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Mattermost Server (23 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1605/",
-  "date": "2026-11-23T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H1:Phishing & fraude",
+   "H2:Sécurité de l'IA"
   ],
   "score": 54,
   "criteres": {
@@ -926,12 +895,12 @@
   "signal_confirme": null,
   "corroboration": 4,
   "corrobore_par": [
-   "bleeping",
-   "silicon",
-   "thn"
+   "darkreading",
+   "securityweek",
+   "theregister"
   ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "ccfdc9ea16cd",
@@ -972,35 +941,22 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "2b38b97acd88",
-  "source": "elastic",
-  "titre": "Press play on Elastic Security 9.6, banger after banger",
-  "lien": "https://www.elastic.co/security-labs/blog/elastic-security-9-6-release-highlights",
-  "date": "2026-11-23T12:34:52+00:00",
-  "resume": "AlertZero (agents IA de triage d'alertes soumis à approbation), protection ransomware Linux et analyse mémoire YARA.",
-  "horizon": "H3",
-  "themes": [
-   "H1",
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Rançongiciels & extorsion",
-   "H2:Agents IA",
-   "H3:Automatisation & IA au SOC",
-   "H3:Détection & threat hunting"
-  ],
-  "score": 52,
+  "id": "a748873dccaf",
+  "source": "darkreading",
+  "titre": "US Cyber Director Pick Signals Shift Toward Expertise",
+  "lien": "https://www.darkreading.com/cybersecurity-operations/us-cyber-director-pick-signals-shift-toward-expertise",
+  "date": "2026-11-23T20:13:48+00:00",
+  "resume": "Trump named Kirsten Davies as Acting National Cyber Director, bringing greater industry experience to the role amid recent outages and rising geopolitical tensions.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 53,
   "criteres": {
-   "source": 30.2,
-   "criticite": 22,
-   "corroboration": 0,
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 20,
    "bruit": 0,
-   "motifs": [
-    "yara",
-    "alert",
-    "9.6"
-   ]
+   "motifs": []
   },
   "retenu": true,
   "une": false,
@@ -1008,10 +964,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
+  "corroboration": 4,
+  "corrobore_par": [
+   "securityweek",
+   "therecord",
+   "theverge"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.039202+00:00"
  },
  {
   "id": "7325cf4070ee",
@@ -1067,7 +1027,7 @@
   ],
   "score": 51,
   "criteres": {
-   "source": 26.4,
+   "source": 25.6,
    "criticite": 11,
    "corroboration": 14,
    "bruit": 0,
@@ -1087,6 +1047,48 @@
    "lmi",
    "thn"
   ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "2b38b97acd88",
+  "source": "elastic",
+  "titre": "Press play on Elastic Security 9.6, banger after banger",
+  "lien": "https://www.elastic.co/security-labs/blog/elastic-security-9-6-release-highlights",
+  "date": "2026-11-23T12:34:52+00:00",
+  "resume": "AlertZero (agents IA de triage d'alertes soumis à approbation), protection ransomware Linux et analyse mémoire YARA.",
+  "horizon": "H3",
+  "themes": [
+   "H1",
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion",
+   "H2:Agents IA",
+   "H3:Automatisation & IA au SOC",
+   "H3:Détection & threat hunting"
+  ],
+  "score": 51,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 22,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "yara",
+    "alert",
+    "9.6"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
  },
@@ -1147,9 +1149,9 @@
    "H3:Automatisation & IA au SOC",
    "H3:Détection & threat hunting"
   ],
-  "score": 50,
+  "score": 49,
   "criteres": {
-   "source": 30.2,
+   "source": 29.4,
    "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
@@ -1183,9 +1185,9 @@
   "sous_themes": [
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 47,
+  "score": 48,
   "criteres": {
-   "source": 31.9,
+   "source": 32.8,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -1207,73 +1209,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "a748873dccaf",
-  "source": "darkreading",
-  "titre": "US Cyber Director Pick Signals Shift Toward Expertise",
-  "lien": "https://www.darkreading.com/cybersecurity-operations/us-cyber-director-pick-signals-shift-toward-expertise",
-  "date": "2026-11-23T20:13:48+00:00",
-  "resume": "Trump named Kirsten Davies as Acting National Cyber Director, bringing greater industry experience to the role amid recent outages and rising geopolitical tensions.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 46,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "therecord",
-   "theverge"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.039202+00:00"
- },
- {
-  "id": "44b20c1231a7",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans SPIP (23 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1599/",
-  "date": "2026-11-23T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans SPIP. Elles permettent à un attaquant de provoquer une injection de code indirecte à distance (XSS) et une injection de requêtes illégitimes par rebond (CSRF).",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 41,
-  "criteres": {
-   "source": 34.5,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lmi"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
   "id": "06bfc2478693",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans Microsoft Edge (23 novembre 2026)",
@@ -1287,9 +1222,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 41,
+  "score": 42,
   "criteres": {
-   "source": 34.5,
+   "source": 35.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1303,7 +1238,7 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "lmi"
+   "huggingface"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:32.190203+00:00"
@@ -1379,6 +1314,37 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "e778e18d90f3",
+  "source": "darkreading",
+  "titre": "Industrial Serial Gateways Broadcast That They're Insecure",
+  "lien": "https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure",
+  "date": "2026-11-23T22:02:46+00:00",
+  "resume": "Des passerelles série industrielles annoncent publiquement l'absence d'authentification.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "2faa98dfd7df",
   "source": "zataz",
   "titre": "Cleverbridge confirme un vol de données bancaires",
@@ -1394,7 +1360,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 26.4,
+   "source": 25.6,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1411,37 +1377,6 @@
   "corroboration": 2,
   "corrobore_par": [
    "theregister"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "e778e18d90f3",
-  "source": "darkreading",
-  "titre": "Industrial Serial Gateways Broadcast That They're Insecure",
-  "lien": "https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure",
-  "date": "2026-11-23T22:02:46+00:00",
-  "resume": "Des passerelles série industrielles annoncent publiquement l'absence d'authentification.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 39,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -1484,14 +1419,17 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "75846b4822a2",
+  "id": "0a0a5bb09f3e",
   "source": "theregister",
-  "titre": "When Microsoft, Apple, and the FAA can't keep it up, it's a system of a down",
-  "lien": "https://www.theregister.com/columnists/2026/11/23/when-microsoft-apple-and-the-faa-cant-keep-it-up-its-a-system-of-a-down/5311363",
-  "date": "2026-11-23T08:42:00+00:00",
-  "resume": "Outage after outage after outage is a syndrome that needs radical treatment",
+  "titre": "Everything going down at once wasn't evidence of a conspiracy – but the truth may be scarier",
+  "lien": "https://www.theregister.com/off-prem/2026/11/23/everything-going-down-at-once-wasnt-evidence-of-a-conspiracy-but-the-truth-may-be-scarier/5311458",
+  "date": "2026-11-23T14:04:00+00:00",
+  "resume": "Rogue AI or nation-state hackers would be preferable to the amount of technical debt the past week of wobbling services laid bare",
   "horizon": "H1",
-  "themes": [],
+  "themes": [
+   "H1",
+   "H2"
+  ],
   "sous_themes": [],
   "score": 39,
   "criteres": {
@@ -1509,7 +1447,7 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "lmi"
+   "securityweek"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:40.548828+00:00"
@@ -1537,6 +1475,43 @@
    "bruit": 0,
    "motifs": [
     "milliard"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "bd0756bfa731",
+  "source": "mittr",
+  "titre": "A legendary philosopher isn't buying Anthropic's consciousness argument",
+  "lien": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
+  "date": "2026-11-23T17:36:08+00:00",
+  "resume": "Thomas Nagel rejette l'idée d'une conscience des modèles d'IA.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche",
+   "H2:Régulation & éthique"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 32.2,
+   "criticite": 4,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "anthropic"
    ]
   },
   "retenu": false,
@@ -1586,30 +1561,27 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "bd0756bfa731",
-  "source": "mittr",
-  "titre": "A legendary philosopher isn't buying Anthropic's consciousness argument",
-  "lien": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-  "date": "2026-11-23T17:36:08+00:00",
-  "resume": "Thomas Nagel rejette l'idée d'une conscience des modèles d'IA.",
-  "horizon": "H2",
+  "id": "85d3a03e26e7",
+  "source": "certfr",
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-049 (23 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-049/",
+  "date": "2026-11-23T00:00:00+00:00",
+  "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1",
+   "H3"
   ],
   "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche",
-   "H2:Régulation & éthique"
+   "H1:Vulnérabilités & correctifs"
   ],
   "score": 35,
   "criteres": {
-   "source": 30.6,
-   "criticite": 4,
+   "source": 35.0,
+   "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
-   "motifs": [
-    "anthropic"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -1619,8 +1591,206 @@
   "signal_confirme": null,
   "corroboration": 1,
   "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "44b20c1231a7",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans SPIP (23 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1599/",
+  "date": "2026-11-23T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans SPIP. Elles permettent à un attaquant de provoquer une injection de code indirecte à distance (XSS) et une injection de requêtes illégitimes par rebond (CSRF).",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 35.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "545a90fc803b",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans MongoDB (23 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1606/",
+  "date": "2026-11-23T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 35.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "07742aba1752",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Roundcube Webmail (23 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1602/",
+  "date": "2026-11-23T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Roundcube Webmail. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 35.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "67bb052faf3b",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Synology (23 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1607/",
+  "date": "2026-11-23T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Synology. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 35.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "e86b8bccee6e",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Laravel (23 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1601/",
+  "date": "2026-11-23T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 35.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "54f265fb2604",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Mattermost Server (23 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1605/",
+  "date": "2026-11-23T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 35.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
  },
  {
   "id": "b423867a4c69",
@@ -1658,172 +1828,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "85d3a03e26e7",
-  "source": "certfr",
-  "titre": "Bulletin d'actualité CERTFR-2026-ACT-049 (23 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-049/",
-  "date": "2026-11-23T00:00:00+00:00",
-  "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "545a90fc803b",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans MongoDB (23 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1606/",
-  "date": "2026-11-23T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "07742aba1752",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Roundcube Webmail (23 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1602/",
-  "date": "2026-11-23T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Roundcube Webmail. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "67bb052faf3b",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Synology (23 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1607/",
-  "date": "2026-11-23T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Synology. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "e86b8bccee6e",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Laravel (23 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1601/",
-  "date": "2026-11-23T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
   "id": "2d338b66807a",
   "source": "theregister",
   "titre": "Bulgaria evicts cyber snoops who lurked inside government networks for 5 years",
@@ -1853,17 +1857,14 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "0a0a5bb09f3e",
+  "id": "75846b4822a2",
   "source": "theregister",
-  "titre": "Everything going down at once wasn't evidence of a conspiracy – but the truth may be scarier",
-  "lien": "https://www.theregister.com/off-prem/2026/11/23/everything-going-down-at-once-wasnt-evidence-of-a-conspiracy-but-the-truth-may-be-scarier/5311458",
-  "date": "2026-11-23T14:04:00+00:00",
-  "resume": "Rogue AI or nation-state hackers would be preferable to the amount of technical debt the past week of wobbling services laid bare",
+  "titre": "When Microsoft, Apple, and the FAA can't keep it up, it's a system of a down",
+  "lien": "https://www.theregister.com/columnists/2026/11/23/when-microsoft-apple-and-the-faa-cant-keep-it-up-its-a-system-of-a-down/5311363",
+  "date": "2026-11-23T08:42:00+00:00",
+  "resume": "Outage after outage after outage is a syndrome that needs radical treatment",
   "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
+  "themes": [],
   "sous_themes": [],
   "score": 32,
   "criteres": {
@@ -1903,7 +1904,7 @@
   ],
   "score": 31,
   "criteres": {
-   "source": 26.4,
+   "source": 25.6,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -1969,9 +1970,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 29,
+  "score": 28,
   "criteres": {
-   "source": 34.6,
+   "source": 34.5,
    "criticite": 15,
    "corroboration": 14,
    "bruit": -35,
@@ -2009,7 +2010,7 @@
   ],
   "score": 26,
   "criteres": {
-   "source": 26.4,
+   "source": 25.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2042,7 +2043,7 @@
   ],
   "score": 26,
   "criteres": {
-   "source": 26.4,
+   "source": 25.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2073,7 +2074,7 @@
   "sous_themes": [],
   "score": 26,
   "criteres": {
-   "source": 26.4,
+   "source": 25.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2107,7 +2108,7 @@
   ],
   "score": 26,
   "criteres": {
-   "source": 26.4,
+   "source": 25.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2136,7 +2137,7 @@
   "sous_themes": [],
   "score": 26,
   "criteres": {
-   "source": 26.4,
+   "source": 26.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2163,9 +2164,9 @@
   "horizon": "H3",
   "themes": [],
   "sous_themes": [],
-  "score": 15,
+  "score": 16,
   "criteres": {
-   "source": 30.0,
+   "source": 30.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,
@@ -2177,14 +2178,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
-   "darkreading",
-   "lebigdata",
    "mittr",
-   "therecord",
-   "theregister"
+   "numerama",
+   "securityweek",
+   "theverge"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:43.595837+00:00"
