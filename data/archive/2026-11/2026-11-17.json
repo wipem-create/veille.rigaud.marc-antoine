@@ -16,7 +16,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 24,
    "corroboration": 0,
    "bruit": 0,
@@ -54,7 +54,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 32.8,
+   "source": 32.9,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -90,9 +90,9 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 50,
+  "score": 52,
   "criteres": {
-   "source": 29.6,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -129,7 +129,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 32.8,
+   "source": 32.9,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -161,9 +161,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 45,
+  "score": 46,
   "criteres": {
-   "source": 32.2,
+   "source": 32.6,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -196,7 +196,7 @@
   "sous_themes": [],
   "score": 44,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -229,9 +229,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 44,
+  "score": 43,
   "criteres": {
-   "source": 26.2,
+   "source": 25.0,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -270,7 +270,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -291,41 +291,6 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
-  "id": "0a52d832352d",
-  "source": "darkreading",
-  "titre": "Optimizely Malware Attacks Highlight Third-Party Vendor Risks",
-  "lien": "https://www.darkreading.com/cyber-risk/optimizely-malware-attacks-third-party-vendor-risks",
-  "date": "2026-11-17T22:34:22+00:00",
-  "resume": "At least 178 organizations, including several major brands, unwittingly exposed website visitors to hydra-like malware via a third-party platform.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT"
-  ],
-  "score": 40,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "krebs"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.039202+00:00"
- },
- {
   "id": "29480262e1ea",
   "source": "msft",
   "titre": "High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors",
@@ -342,9 +307,9 @@
    "H3:Détection & threat hunting",
    "H3:Réponse à incident & forensic"
   ],
-  "score": 39,
+  "score": 40,
   "criteres": {
-   "source": 28.5,
+   "source": 29.7,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -364,6 +329,41 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "0a52d832352d",
+  "source": "darkreading",
+  "titre": "Optimizely Malware Attacks Highlight Third-Party Vendor Risks",
+  "lien": "https://www.darkreading.com/cyber-risk/optimizely-malware-attacks-third-party-vendor-risks",
+  "date": "2026-11-17T22:34:22+00:00",
+  "resume": "At least 178 organizations, including several major brands, unwittingly exposed website visitors to hydra-like malware via a third-party platform.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT"
+  ],
+  "score": 40,
+  "criteres": {
+   "source": 32.9,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "krebs"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.039202+00:00"
+ },
+ {
   "id": "ba3cb83c335f",
   "source": "msft",
   "titre": "The risks of device code authentication for AI coding agents",
@@ -380,10 +380,46 @@
    "H3:Automatisation & IA au SOC",
    "H3:Détection & threat hunting"
   ],
-  "score": 37,
+  "score": 38,
   "criteres": {
-   "source": 28.5,
+   "source": 29.7,
    "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "2dd2aeab8f26",
+  "source": "msft",
+  "titre": "Security for the agentic era, powered by Microsoft Perception",
+  "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/",
+  "date": "2026-11-17T18:14:00+00:00",
+  "resume": "Perception orchestre des agents red, blue et green team pour simuler, détecter et corriger les menaces.",
+  "horizon": "H3",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H3:Automatisation & IA au SOC"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
@@ -415,9 +451,9 @@
   "sous_themes": [
    "H2:Usages & outils"
   ],
-  "score": 37,
+  "score": 36,
   "criteres": {
-   "source": 26.2,
+   "source": 25.0,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
@@ -439,42 +475,6 @@
   "collecte": "2026-11-27T14:45:41.692814+00:00"
  },
  {
-  "id": "2dd2aeab8f26",
-  "source": "msft",
-  "titre": "Security for the agentic era, powered by Microsoft Perception",
-  "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/",
-  "date": "2026-11-17T18:14:00+00:00",
-  "resume": "Perception orchestre des agents red, blue et green team pour simuler, détecter et corriger les menaces.",
-  "horizon": "H3",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H3:Automatisation & IA au SOC"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 28.5,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "4255bad50c0a",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans Mitel MiCollab (17 novembre 2026)",
@@ -488,9 +488,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 35.0,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -525,7 +525,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 32.8,
+   "source": 32.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -556,7 +556,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -587,7 +587,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -616,7 +616,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -645,7 +645,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -674,7 +674,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -703,9 +703,9 @@
   "sous_themes": [
    "H2:Usages & outils"
   ],
-  "score": 26,
+  "score": 25,
   "criteres": {
-   "source": 26.2,
+   "source": 25.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,

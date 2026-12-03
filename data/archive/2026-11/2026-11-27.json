@@ -15,7 +15,7 @@
   ],
   "score": 83,
   "criteres": {
-   "source": 35.6,
+   "source": 35.9,
    "criticite": 27,
    "corroboration": 20,
    "bruit": 0,
@@ -30,8 +30,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
+   "heise",
    "itconnect",
    "securityweek",
    "thn"
@@ -56,7 +57,7 @@
   ],
   "score": 82,
   "criteres": {
-   "source": 35.6,
+   "source": 35.9,
    "criticite": 26,
    "corroboration": 20,
    "bruit": 0,
@@ -96,9 +97,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 81,
+  "score": 82,
   "criteres": {
-   "source": 34.5,
+   "source": 34.8,
    "criticite": 27,
    "corroboration": 20,
    "bruit": 0,
@@ -113,61 +114,18 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 8,
   "corrobore_par": [
    "bleeping",
    "darkreading",
+   "heise",
    "itconnect",
+   "sans",
    "securityweek",
    "theregister"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:42.317291+00:00"
- },
- {
-  "id": "53d5ff86b4fa",
-  "source": "lmi",
-  "titre": "Cybersécurité : les agents IA prennent le contrôle du cloud plus vite que les entreprises ne sécurisent leurs accès",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-les-agents-ia-prennent-le-controle-du-cloud-plus-vite-que-les-entreprises-ne-securisent-leurs-acces",
-  "date": "2026-11-27T09:56:54+00:00",
-  "resume": "99 % des entreprises utilisent des agents IA dans leurs chaînes de développement. Mais leur capacité à modifier du codeet à intervenir en production progresse plus vite que les dispositifs de sécurité, selon une étude de Palo Alto Networks.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 79,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 26,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "sécurité",
-    "agent",
-    "étude"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 8,
-  "corrobore_par": [
-   "bleeping",
-   "certfr",
-   "darkreading",
-   "heise",
-   "lemagit",
-   "numerama",
-   "securityweek"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
   "id": "a8c13a4021a0",
@@ -183,9 +141,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 78,
+  "score": 79,
   "criteres": {
-   "source": 32.9,
+   "source": 33.6,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -212,6 +170,52 @@
   "collecte": "2026-11-27T14:45:32.032328+00:00"
  },
  {
+  "id": "53d5ff86b4fa",
+  "source": "lmi",
+  "titre": "Cybersécurité : les agents IA prennent le contrôle du cloud plus vite que les entreprises ne sécurisent leurs accès",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-les-agents-ia-prennent-le-controle-du-cloud-plus-vite-que-les-entreprises-ne-securisent-leurs-acces",
+  "date": "2026-11-27T09:56:54+00:00",
+  "resume": "99 % des entreprises utilisent des agents IA dans leurs chaînes de développement. Mais leur capacité à modifier du codeet à intervenir en production progresse plus vite que les dispositifs de sécurité, selon une étude de Palo Alto Networks.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 78,
+  "criteres": {
+   "source": 32.0,
+   "criticite": 26,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "sécurité",
+    "agent",
+    "étude"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 9,
+  "corrobore_par": [
+   "bleeping",
+   "certfr",
+   "darkreading",
+   "heise",
+   "lemagit",
+   "numerama",
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:34.108628+00:00"
+ },
+ {
   "id": "3706516efc55",
   "source": "itconnect",
   "titre": "Danfoss, Mitel MiCollab, Juniper, Xen Orchestra : la CISA alerte sur 10 failles exploitées",
@@ -226,9 +230,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 75,
+  "score": 76,
   "criteres": {
-   "source": 32.9,
+   "source": 33.6,
    "criticite": 22,
    "corroboration": 20,
    "bruit": 0,
@@ -243,13 +247,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
+   "certfr",
    "heise",
-   "lmi",
    "securityweek",
-   "theregister",
    "thn"
   ],
   "iteration": 2,
@@ -272,9 +275,9 @@
    "H2:Agents IA",
    "H2:Sécurité de l'IA"
   ],
-  "score": 74,
+  "score": 75,
   "criteres": {
-   "source": 34.5,
+   "source": 34.8,
    "criticite": 20,
    "corroboration": 20,
    "bruit": 0,
@@ -314,9 +317,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 73,
+  "score": 74,
   "criteres": {
-   "source": 34.5,
+   "source": 35.2,
    "criticite": 19,
    "corroboration": 20,
    "bruit": 0,
@@ -333,15 +336,17 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 8,
+  "corroboration": 10,
   "corrobore_par": [
    "actuia",
    "itconnect",
    "lebigdata",
    "lmi",
    "mittr",
+   "numerama",
    "silicon",
-   "theregister"
+   "theregister",
+   "thn"
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:09.184297+00:00"
@@ -404,7 +409,7 @@
   ],
   "score": 69,
   "criteres": {
-   "source": 35.6,
+   "source": 35.9,
    "criticite": 13,
    "corroboration": 20,
    "bruit": 0,
@@ -419,10 +424,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "elastic",
    "heise",
+   "itconnect",
    "securityweek",
    "thn"
   ],
@@ -446,7 +452,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 35.6,
+   "source": 35.9,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -500,13 +506,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 8,
   "corrobore_par": [
    "bleeping",
    "darkreading",
    "itconnect",
    "lemagit",
    "lmi",
+   "numerama",
    "thn"
   ],
   "iteration": 2,
@@ -526,7 +533,7 @@
   "sous_themes": [],
   "score": 59,
   "criteres": {
-   "source": 33.9,
+   "source": 34.2,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -540,15 +547,55 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 7,
   "corrobore_par": [
    "certfr",
    "lmi",
    "numerama",
-   "securityweek"
+   "sans",
+   "securityweek",
+   "theverge"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:43.324469+00:00"
+ },
+ {
+  "id": "d44836173f0f",
+  "source": "darkreading",
+  "titre": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+  "lien": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
+  "date": "2026-11-27T15:27:20+00:00",
+  "resume": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 59,
+  "criteres": {
+   "source": 32.9,
+   "criticite": 12,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "security"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "securityweek",
+   "theregister"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:17.251176+00:00"
  },
  {
   "id": "c6d1ac87cfd9",
@@ -564,9 +611,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 58,
+  "score": 57,
   "criteres": {
-   "source": 32.8,
+   "source": 32.0,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -682,7 +729,7 @@
   "sous_themes": [],
   "score": 56,
   "criteres": {
-   "source": 35.6,
+   "source": 35.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -694,8 +741,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
+   "heise",
    "itconnect",
    "lmi",
    "thn"
@@ -717,9 +765,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 54,
+  "score": 55,
   "criteres": {
-   "source": 34.5,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -731,16 +779,93 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 7,
   "corrobore_par": [
    "bleeping",
    "elastic",
    "heise",
+   "itconnect",
    "lmi",
    "securityweek"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:42.317291+00:00"
+ },
+ {
+  "id": "9efcdad91959",
+  "source": "thn",
+  "titre": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
+  "lien": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
+  "date": "2026-11-27T09:29:30+00:00",
+  "resume": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "heise",
+   "msft"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:42.317291+00:00"
+ },
+ {
+  "id": "f19c2c08c6a4",
+  "source": "numerama",
+  "titre": "Einstein, mécanique quantique et trous noirs : ce physicien propose une nouvelle théorie et GPT-6 Astra y est pour quelque chose",
+  "lien": "https://www.numerama.com/sciences/2385919-einstein-mecanique-quantique-et-trous-noirs-ce-physicien-propose-une-nouvelle-theorie-et-gpt-6-astra-y-est-pour-quelque-chose.html",
+  "date": "2026-11-27T10:16:30+00:00",
+  "resume": "Réconcilier la gravité d'Einstein et la mécanique quantique reste l'un des grands problèmes de la physique. Le 25 novembre, un physicien de Stanford a publié une nouvelle piste. Dans ses remerciements, il explique avoir développé une partie de ses démonstrations en discutant pendant des mois avec l'IA d'OpenAI.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 29.9,
+   "criticite": 4,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "openai"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "lebigdata",
+   "securityweek"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:37.496883+00:00"
  },
  {
   "id": "20716ef9721d",
@@ -758,7 +883,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 33.9,
+   "source": 34.2,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -797,7 +922,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 33.9,
+   "source": 34.2,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -831,7 +956,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 33.9,
+   "source": 34.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -853,83 +978,6 @@
   "collecte": "2026-11-27T14:45:43.324469+00:00"
  },
  {
-  "id": "1c0d30ff7081",
-  "source": "lemagit",
-  "titre": "Artex : le DIVD donne un aperçu précieux de ce à quoi s’attendre",
-  "lien": "https://www.lemagit.fr/actualites/366655506/Artex-le-DIVD-donne-un-apercu-precieux-de-ce-a-quoi-sattendre",
-  "date": "2026-11-27T10:06:00+00:00",
-  "resume": "L’ère des cyberattaques organisées par des frameworks offensifs agentiques dopés à l’IA s’est ouverte. L’institut danois de divulgation des vulnérabilités semble en avoir fait l’expérience. Il la partage.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H2:Agents IA"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 34.5,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "lmi",
-   "msft",
-   "therecord",
-   "theregister"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:09.184297+00:00"
- },
- {
-  "id": "b556bfc01ecf",
-  "source": "lmi",
-  "titre": "MiniMax visé par des soupçons d'exposition de données, Apple retire Talkie de l'App Store",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/minimax-vise-par-des-soupcons-d-exposition-de-donnees-apple-retire-talkie-de-l-app-store",
-  "date": "2026-11-27T08:00:00+00:00",
-  "resume": "Le groupe chinois MiniMax fait face à deux affaires distinctes. Selon une enquête de Dragos révélée par Reuters le 26 novembre 2026, des liens confidentiels transmis à ses modèles d'intelligence artificielle auraient été consultés par des parties non identifiées, malgré des demandes de non-conservation des données.…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "actuia",
-   "heise",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:34.108628+00:00"
- },
- {
   "id": "6fe99ffbc744",
   "source": "heise",
   "titre": "Diverse Schwachstellen in Apache Tomcat",
@@ -939,9 +987,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 52,
+  "score": 53,
   "criteres": {
-   "source": 32.3,
+   "source": 33.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -976,9 +1024,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 52,
+  "score": 53,
   "criteres": {
-   "source": 32.3,
+   "source": 33.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1001,6 +1049,39 @@
   "collecte": "2026-11-27T14:45:39.067135+00:00"
  },
  {
+  "id": "5300a7ff21fe",
+  "source": "heise",
+  "titre": "Signal blockiert Screenshots: Widerstand gegen KI-Überwachung im Betriebssystem",
+  "lien": "https://www.heise.de/news/KI-Agenten-im-Betriebssystem-Datenschuetzer-schlagen-Alarm-wegen-Ueberwachung-11541373.html",
+  "date": "2026-11-27T17:04:00+00:00",
+  "resume": "Autonome KI-Assistenten von Apple, Google und Microsoft können App-Schutzmechanismen umgehen. Signal blockiert deswegen bereits standardmäßig Screenshots.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 33.2,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "numerama",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:14.203526+00:00"
+ },
+ {
   "id": "f651f7975571",
   "source": "heise",
   "titre": "Hacker brechen angeblich in Cloud-Plattform der US Air Force ein",
@@ -1014,9 +1095,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 52,
+  "score": 53,
   "criteres": {
-   "source": 32.3,
+   "source": 33.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1028,38 +1109,39 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
    "lmi",
    "numerama",
-   "securityweek"
+   "securityweek",
+   "thn"
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:14.203526+00:00"
  },
  {
-  "id": "d44836173f0f",
-  "source": "darkreading",
-  "titre": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
-  "lien": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
-  "date": "2026-11-27T15:27:20+00:00",
-  "resume": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
-  "horizon": "H2",
+  "id": "48e8ce62c9f8",
+  "source": "lmi",
+  "titre": "Cyberattaque chez SAP : des soupçons d'accès au code source sur GitHub",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-chez-sap-des-soupcons-d-acces-au-code-source-sur-github",
+  "date": "2026-11-27T09:08:03+00:00",
+  "resume": "SAP a confirmé, le 27 novembre 2026, avoir détecté des activités suspectes dans son environnement informatique. Selon plusieurs médias allemands, des attaquants auraient utilisé des jetons d'authentification dérobés à des employés pour accéder à du code source sur GitHub. L'incident, désigné en interne sous le nom de…",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1"
   ],
   "sous_themes": [
-   "H2:Usages & outils"
+   "H1:Vulnérabilités & correctifs"
   ],
   "score": 52,
   "criteres": {
-   "source": 32.8,
-   "criticite": 12,
-   "corroboration": 7,
+   "source": 32.0,
+   "criticite": 6,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": [
-    "security"
+    "dérobé"
    ]
   },
   "retenu": true,
@@ -1068,12 +1150,53 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 3,
   "corrobore_par": [
-   "theregister"
+   "lebigdata",
+   "thn"
   ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:17.251176+00:00"
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:34.108628+00:00"
+ },
+ {
+  "id": "b556bfc01ecf",
+  "source": "lmi",
+  "titre": "MiniMax visé par des soupçons d'exposition de données, Apple retire Talkie de l'App Store",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/minimax-vise-par-des-soupcons-d-exposition-de-donnees-apple-retire-talkie-de-l-app-store",
+  "date": "2026-11-27T08:00:00+00:00",
+  "resume": "Le groupe chinois MiniMax fait face à deux affaires distinctes. Selon une enquête de Dragos révélée par Reuters le 26 novembre 2026, des liens confidentiels transmis à ses modèles d'intelligence artificielle auraient été consultés par des parties non identifiées, malgré des demandes de non-conservation des données.…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 52,
+  "criteres": {
+   "source": 32.0,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 7,
+  "corrobore_par": [
+   "actuia",
+   "bleeping",
+   "heise",
+   "itconnect",
+   "lebigdata",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
   "id": "3cc8433825af",
@@ -1089,9 +1212,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 49,
+  "score": 50,
   "criteres": {
-   "source": 28.8,
+   "source": 29.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1103,15 +1226,120 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 8,
   "corrobore_par": [
    "bleeping",
    "heise",
    "itconnect",
-   "securityweek"
+   "lebigdata",
+   "securityweek",
+   "silicon",
+   "thn"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:37.496883+00:00"
+ },
+ {
+  "id": "f88202b3ddb9",
+  "source": "numerama",
+  "titre": "« Tant qu’on en tire encore quelque chose » : un économiste propose de vendre Volkswagen à la Chine",
+  "lien": "https://www.numerama.com/vroom/2386261-tant-quon-en-tire-encore-quelque-chose-un-economiste-propose-de-vendre-volkswagen-a-la-chine.html",
+  "date": "2026-11-27T13:23:57+00:00",
+  "resume": "Un économiste allemand propose de vendre Volkswagen à des acheteurs chinois « tant qu'on peut encore en tirer quelque chose ». Personne n'a fait d'offre et aucune discussion de rachat n'a été rapportée, mais le propos interpelle dans le contexte actuel.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 50,
+  "criteres": {
+   "source": 29.9,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "lmi",
+   "silicon"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:37.496883+00:00"
+ },
+ {
+  "id": "9e946a39eb15",
+  "source": "numerama",
+  "titre": "Les Anneaux de pouvoir inventent une prophétie sur Gandalf pour préparer sa future résurrection",
+  "lien": "https://www.numerama.com/pop-culture/2386053-les-anneaux-de-pouvoir-inventent-une-prophetie-sur-gandalf-pour-preparer-sa-future-resurrection.html",
+  "date": "2026-11-27T12:25:00+00:00",
+  "resume": "Dans le dernier épisode de la saison 3 des Anneaux de pouvoir, mis en ligne ce mercredi 25 novembre 2026 sur Prime Video, un mage passé au service de Sauron prévient que tuer Gandalf ferait revenir son esprit « sous une forme plus puissante ». La réplique annonce, avec un âge d'avance, la résurrection de Gandalf le…",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 50,
+  "criteres": {
+   "source": 29.9,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "certfr",
+   "therecord",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:37.496883+00:00"
+ },
+ {
+  "id": "f158cf3c21d0",
+  "source": "thn",
+  "titre": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
+  "lien": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
+  "date": "2026-11-27T10:32:18+00:00",
+  "resume": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together…",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "theverge"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:42.317291+00:00"
  },
  {
   "id": "41594ca2325e",
@@ -1129,7 +1357,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 35.6,
+   "source": 35.9,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1151,22 +1379,18 @@
   "collecte": "2026-11-30T16:39:16.221733+00:00"
  },
  {
-  "id": "f158cf3c21d0",
-  "source": "thn",
-  "titre": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-  "lien": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-  "date": "2026-11-27T10:32:18+00:00",
-  "resume": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together…",
+  "id": "4f43316422cc",
+  "source": "itconnect",
+  "titre": "Le nouveau Clonezilla s’ouvre à ZFS et au clonage direct du RAID logiciel Linux",
+  "lien": "https://www.it-connect.fr/clonezilla-live-3-3-5-3-zfs-mdraid/",
+  "date": "2026-11-27T08:55:00+00:00",
+  "resume": "Clonezilla Live 3.3.5-3 ajoute la prise en charge de ZFS, clone le RAID logiciel MDRAID de disque à disque et corrige des bugs risqués pour vos données. Le post Le nouveau Clonezilla s’ouvre à ZFS et au clonage direct du RAID logiciel Linux a été publié sur IT-Connect .",
   "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
+  "themes": [],
+  "sous_themes": [],
   "score": 48,
   "criteres": {
-   "source": 34.5,
+   "source": 33.6,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1180,11 +1404,120 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "darkreading",
-   "theverge"
+   "theverge",
+   "thn"
   ],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:42.317291+00:00"
+  "collecte": "2026-11-27T14:45:32.032328+00:00"
+ },
+ {
+  "id": "e8b6a9105de0",
+  "source": "numerama",
+  "titre": "« Les mathématiques sont infinies » : face à la puissance de l’IA, le médaillé Fields Terence Tao a un plan, les maths 2.0",
+  "lien": "https://www.numerama.com/tech/2385877-les-mathematiques-sont-infinies-face-a-la-puissance-de-lia-le-medaille-fields-terence-tao-a-un-plan-les-maths-2-0.html",
+  "date": "2026-11-27T09:45:00+00:00",
+  "resume": "À Harvard, mi-novembre 2026, le médaillé Fields Terence Tao a demandé aux mathématiciens de passer aux maths 2.0 et de juger leurs pairs sur leur capacité à expliquer leurs travaux. Il parlait quelques jours avant qu'un chercheur d'Anthropic annonce une preuve de l'hypothèse de Riemann obtenue avec Claude.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 29.9,
+   "criticite": 10,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "annonce",
+    "anthropic"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "mittr"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:37.496883+00:00"
+ },
+ {
+  "id": "272d712a08c8",
+  "source": "heise",
+  "titre": "AI-Supply-Chain: Günstige Inferenzangebote greifen Secrets ab",
+  "lien": "https://www.heise.de/news/AI-Supply-Chain-Guenstige-Inferenzangebote-greifen-Secrets-ab-11540914.html",
+  "date": "2026-11-27T14:19:00+00:00",
+  "resume": "Über KI-Router-Dienste, die an kostengünstige Inferenz-Engines weiterleiten, wurden Promptinhalte abgefischt. Modellanbieter MiniMax ignorierte ZDR-Flags.",
+  "horizon": "H2",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche",
+   "H2:Sécurité de l'IA",
+   "H3:Durcissement & DevSecOps"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 33.2,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lmi",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:39.067135+00:00"
+ },
+ {
+  "id": "8742cefb9fd1",
+  "source": "heise",
+  "titre": "Einen Monat nach Milliardendiebstahl: Binance hebt letzte Restriktionen auf",
+  "lien": "https://www.heise.de/news/Einen-Monat-nach-Milliardendiebstahl-Binance-hebt-letzte-Restriktionen-auf-11539955.html",
+  "date": "2026-11-27T05:50:00+00:00",
+  "resume": "Nachdem Binance 6,3 Milliarden US-Dollar gestohlen wurden, hat das Unternehmen Ein- und Auszahlungen gestoppt. Nun wurden die letzten Beschränkungen aufgehoben.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 47,
+  "criteres": {
+   "source": 33.2,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lmi",
+   "zataz"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:39.067135+00:00"
  },
  {
   "id": "4b03dcacce38",
@@ -1199,9 +1532,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 48,
+  "score": 47,
   "criteres": {
-   "source": 32.8,
+   "source": 32.0,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -1223,62 +1556,22 @@
   "collecte": "2026-11-30T16:39:10.500140+00:00"
  },
  {
-  "id": "48e8ce62c9f8",
+  "id": "a36b99e24f87",
   "source": "lmi",
-  "titre": "Cyberattaque chez SAP : des soupçons d'accès au code source sur GitHub",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-chez-sap-des-soupcons-d-acces-au-code-source-sur-github",
-  "date": "2026-11-27T09:08:03+00:00",
-  "resume": "SAP a confirmé, le 27 novembre 2026, avoir détecté des activités suspectes dans son environnement informatique. Selon plusieurs médias allemands, des attaquants auraient utilisé des jetons d'authentification dérobés à des employés pour accéder à du code source sur GitHub. L'incident, désigné en interne sous le nom de…",
+  "titre": "Binance rétablit les retraits après le piratage de 6,3 Md$ de crypto-actifs",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-retablit-les-retraits-apres-le-piratage-de-6-3-md-de-crypto-actifs",
+  "date": "2026-11-27T14:39:12+00:00",
+  "resume": "Près d’un mois après le vol de crypto-actifs survenu le 29 octobre, Binance annonce avoir achevé la remise en service des retraits sur sa plateforme. L’exchange avait suspendu cette fonctionnalité pour contenir l’incident et sécuriser ses infrastructures, après la compromission de plusieurs portefeuilles.",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H1:Fuites & intrusions"
   ],
   "score": 46,
   "criteres": {
-   "source": 32.8,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "dérobé"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:34.108628+00:00"
- },
- {
-  "id": "272d712a08c8",
-  "source": "heise",
-  "titre": "AI-Supply-Chain: Günstige Inferenzangebote greifen Secrets ab",
-  "lien": "https://www.heise.de/news/AI-Supply-Chain-Guenstige-Inferenzangebote-greifen-Secrets-ab-11540914.html",
-  "date": "2026-11-27T14:19:00+00:00",
-  "resume": "Über KI-Router-Dienste, die an kostengünstige Inferenz-Engines weiterleiten, wurden Promptinhalte abgefischt. Modellanbieter MiniMax ignorierte ZDR-Flags.",
-  "horizon": "H2",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche",
-   "H2:Sécurité de l'IA",
-   "H3:Durcissement & DevSecOps"
-  ],
-  "score": 46,
-  "criteres": {
-   "source": 32.3,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1292,11 +1585,11 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "lmi",
-   "thn"
+   "heise",
+   "zataz"
   ],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:39.067135+00:00"
+  "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
   "id": "952d7b22e96a",
@@ -1331,102 +1624,6 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "5300a7ff21fe",
-  "source": "heise",
-  "titre": "Signal blockiert Screenshots: Widerstand gegen KI-Überwachung im Betriebssystem",
-  "lien": "https://www.heise.de/news/KI-Agenten-im-Betriebssystem-Datenschuetzer-schlagen-Alarm-wegen-Ueberwachung-11541373.html",
-  "date": "2026-11-27T17:04:00+00:00",
-  "resume": "Autonome KI-Assistenten von Apple, Google und Microsoft können App-Schutzmechanismen umgehen. Signal blockiert deswegen bereits standardmäßig Screenshots.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 46,
-  "criteres": {
-   "source": 32.3,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "theregister",
-   "thn"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:14.203526+00:00"
- },
- {
-  "id": "10e78b8e8a1e",
-  "source": "silicon",
-  "titre": "Entrepôts de données de santé : la Cour des comptes pointe un déploiement sans stratégie claire",
-  "lien": "https://www.silicon.fr/uncategorized/entrepots-de-donnees-de-sante-la-cour-des-comptes-pointe-un-deploiement-sans-strategie-claire-230710",
-  "date": "2026-11-27T09:54:08+00:00",
-  "resume": "Malgré 75 millions € d'argent public investis via France 2030, le déploiement des entrepôts de données de santé hospitaliers (EDSH) s'est fait sans stratégie nationale suffisante, estime la Cour des comptes. ",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 43,
-  "criteres": {
-   "source": 31.7,
-   "criticite": 11,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "hospital",
-    "france"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:35.409350+00:00"
- },
- {
-  "id": "f88202b3ddb9",
-  "source": "numerama",
-  "titre": "« Tant qu’on en tire encore quelque chose » : un économiste propose de vendre Volkswagen à la Chine",
-  "lien": "https://www.numerama.com/vroom/2386261-tant-quon-en-tire-encore-quelque-chose-un-economiste-propose-de-vendre-volkswagen-a-la-chine.html",
-  "date": "2026-11-27T13:23:57+00:00",
-  "resume": "Un économiste allemand propose de vendre Volkswagen à des acheteurs chinois « tant qu'on peut encore en tirer quelque chose ». Personne n'a fait d'offre et aucune discussion de rachat n'a été rapportée, mais le propos interpelle dans le contexte actuel.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 43,
-  "criteres": {
-   "source": 28.8,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "lmi"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:37.496883+00:00"
- },
- {
   "id": "9c3e29e291b8",
   "source": "numerama",
   "titre": "Au-dessus de l’Antarctique, le trou de la couche d’ozone bat des records cette année",
@@ -1436,9 +1633,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 43,
+  "score": 44,
   "criteres": {
-   "source": 28.8,
+   "source": 29.9,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1459,41 +1656,6 @@
   "collecte": "2026-11-27T14:45:37.496883+00:00"
  },
  {
-  "id": "af4583dd487b",
-  "source": "lmi",
-  "titre": "Le Royaume-Uni rejette une pétition réclamant l’interdiction de nouveaux datacenters dédiés à l'IA",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-royaume-uni-rejette-une-petition-reclamant-l-interdiction-de-nouveaux-datacenters-dedies-a-l-ia",
-  "date": "2026-11-27T14:50:50+00:00",
-  "resume": "Le gouvernement britannique a déclaré qu’il n’a “aucune intention” d'interdire la construction de nouveaux centres de données destinés à l'IA, malgré une pétition parlementaire dénonçant leur consommation de ressources et leurs conséquences environnementales. Les autorités privilégient un examen au cas par cas des…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 43,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 10,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "interdi"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:10.500140+00:00"
- },
- {
   "id": "cd0a546daf56",
   "source": "lemagit",
   "titre": "Agents d'IA : 5 étapes clefs pour automatiser un processus de bout en bout",
@@ -1507,9 +1669,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 42,
+  "score": 43,
   "criteres": {
-   "source": 34.5,
+   "source": 35.2,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -1527,6 +1689,38 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:33.035912+00:00"
+ },
+ {
+  "id": "10e78b8e8a1e",
+  "source": "silicon",
+  "titre": "Entrepôts de données de santé : la Cour des comptes pointe un déploiement sans stratégie claire",
+  "lien": "https://www.silicon.fr/uncategorized/entrepots-de-donnees-de-sante-la-cour-des-comptes-pointe-un-deploiement-sans-strategie-claire-230710",
+  "date": "2026-11-27T09:54:08+00:00",
+  "resume": "Malgré 75 millions € d'argent public investis via France 2030, le déploiement des entrepôts de données de santé hospitaliers (EDSH) s'est fait sans stratégie nationale suffisante, estime la Cour des comptes. ",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 43,
+  "criteres": {
+   "source": 31.6,
+   "criticite": 11,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "hospital",
+    "france"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
   "id": "0d424d9d203a",
@@ -1564,76 +1758,6 @@
   "collecte": "2026-11-27T14:45:42.441940+00:00"
  },
  {
-  "id": "7fef38fb362d",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans SPIP (27 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1635/",
-  "date": "2026-11-27T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans SPIP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de requêtes côté serveur (SSRF).",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
- },
- {
-  "id": "9efcdad91959",
-  "source": "thn",
-  "titre": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-  "lien": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-  "date": "2026-11-27T09:29:30+00:00",
-  "resume": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT"
-  ],
-  "score": 41,
-  "criteres": {
-   "source": 34.5,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "bleeping"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:42.317291+00:00"
- },
- {
   "id": "48f503159353",
   "source": "itconnect",
   "titre": "VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés",
@@ -1647,9 +1771,9 @@
   "sous_themes": [
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 41,
+  "score": 42,
   "criteres": {
-   "source": 32.9,
+   "source": 33.6,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -1680,9 +1804,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 41,
+  "score": 42,
   "criteres": {
-   "source": 34.5,
+   "source": 35.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1702,22 +1826,28 @@
   "collecte": "2026-11-30T16:39:09.184297+00:00"
  },
  {
-  "id": "4f43316422cc",
-  "source": "itconnect",
-  "titre": "Le nouveau Clonezilla s’ouvre à ZFS et au clonage direct du RAID logiciel Linux",
-  "lien": "https://www.it-connect.fr/clonezilla-live-3-3-5-3-zfs-mdraid/",
-  "date": "2026-11-27T08:55:00+00:00",
-  "resume": "Clonezilla Live 3.3.5-3 ajoute la prise en charge de ZFS, clone le RAID logiciel MDRAID de disque à disque et corrige des bugs risqués pour vos données. Le post Le nouveau Clonezilla s’ouvre à ZFS et au clonage direct du RAID logiciel Linux a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 40,
+  "id": "af4583dd487b",
+  "source": "lmi",
+  "titre": "Le Royaume-Uni rejette une pétition réclamant l’interdiction de nouveaux datacenters dédiés à l'IA",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-royaume-uni-rejette-une-petition-reclamant-l-interdiction-de-nouveaux-datacenters-dedies-a-l-ia",
+  "date": "2026-11-27T14:50:50+00:00",
+  "resume": "Le gouvernement britannique a déclaré qu’il n’a “aucune intention” d'interdire la construction de nouveaux centres de données destinés à l'IA, malgré une pétition parlementaire dénonçant leur consommation de ressources et leurs conséquences environnementales. Les autorités privilégient un examen au cas par cas des…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 42,
   "criteres": {
-   "source": 32.9,
-   "criticite": 0,
-   "corroboration": 7,
+   "source": 32.0,
+   "criticite": 10,
+   "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "interdi"
+   ]
   },
   "retenu": false,
   "une": false,
@@ -1725,12 +1855,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.032328+00:00"
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:10.500140+00:00"
  },
  {
   "id": "2990d1555b8d",
@@ -1744,9 +1872,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 40,
+  "score": 41,
   "criteres": {
-   "source": 32.9,
+   "source": 33.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1775,9 +1903,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 40,
+  "score": 41,
   "criteres": {
-   "source": 32.9,
+   "source": 33.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1797,78 +1925,6 @@
   "collecte": "2026-11-27T14:45:32.032328+00:00"
  },
  {
-  "id": "a36b99e24f87",
-  "source": "lmi",
-  "titre": "Binance rétablit les retraits après le piratage de 6,3 Md$ de crypto-actifs",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-retablit-les-retraits-apres-le-piratage-de-6-3-md-de-crypto-actifs",
-  "date": "2026-11-27T14:39:12+00:00",
-  "resume": "Près d’un mois après le vol de crypto-actifs survenu le 29 octobre, Binance annonce avoir achevé la remise en service des retraits sur sa plateforme. L’exchange avait suspendu cette fonctionnalité pour contenir l’incident et sécuriser ses infrastructures, après la compromission de plusieurs portefeuilles.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 40,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "heise"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:34.108628+00:00"
- },
- {
-  "id": "f19c2c08c6a4",
-  "source": "numerama",
-  "titre": "Einstein, mécanique quantique et trous noirs : ce physicien propose une nouvelle théorie et GPT-6 Astra y est pour quelque chose",
-  "lien": "https://www.numerama.com/sciences/2385919-einstein-mecanique-quantique-et-trous-noirs-ce-physicien-propose-une-nouvelle-theorie-et-gpt-6-astra-y-est-pour-quelque-chose.html",
-  "date": "2026-11-27T10:16:30+00:00",
-  "resume": "Réconcilier la gravité d'Einstein et la mécanique quantique reste l'un des grands problèmes de la physique. Le 25 novembre, un physicien de Stanford a publié une nouvelle piste. Dans ses remerciements, il explique avoir développé une partie de ses démonstrations en discutant pendant des mois avec l'IA d'OpenAI.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 40,
-  "criteres": {
-   "source": 28.8,
-   "criticite": 4,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "openai"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "bleeping"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:37.496883+00:00"
- },
- {
   "id": "07cb26b9db92",
   "source": "heise",
   "titre": "Betrug an Ransomware-Opfern: FBI stellt Doppelfalle",
@@ -1882,9 +1938,9 @@
   "sous_themes": [
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 40,
+  "score": 41,
   "criteres": {
-   "source": 32.3,
+   "source": 33.2,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -1904,6 +1960,41 @@
   "collecte": "2026-11-27T14:45:39.067135+00:00"
  },
  {
+  "id": "7fef38fb362d",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans SPIP (27 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1635/",
+  "date": "2026-11-27T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans SPIP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de requêtes côté serveur (SSRF).",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
   "id": "290265b239da",
   "source": "lemagit",
   "titre": "Jules opte pour une passerelle de sécurité souveraine pour ses magasins",
@@ -1915,9 +2006,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 39,
+  "score": 40,
   "criteres": {
-   "source": 34.5,
+   "source": 35.2,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -1937,73 +2028,6 @@
   "collecte": "2026-11-27T14:45:33.035912+00:00"
  },
  {
-  "id": "e8b6a9105de0",
-  "source": "numerama",
-  "titre": "« Les mathématiques sont infinies » : face à la puissance de l’IA, le médaillé Fields Terence Tao a un plan, les maths 2.0",
-  "lien": "https://www.numerama.com/tech/2385877-les-mathematiques-sont-infinies-face-a-la-puissance-de-lia-le-medaille-fields-terence-tao-a-un-plan-les-maths-2-0.html",
-  "date": "2026-11-27T09:45:00+00:00",
-  "resume": "À Harvard, mi-novembre 2026, le médaillé Fields Terence Tao a demandé aux mathématiciens de passer aux maths 2.0 et de juger leurs pairs sur leur capacité à expliquer leurs travaux. Il parlait quelques jours avant qu'un chercheur d'Anthropic annonce une preuve de l'hypothèse de Riemann obtenue avec Claude.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 39,
-  "criteres": {
-   "source": 28.8,
-   "criticite": 10,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "annonce",
-    "anthropic"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:37.496883+00:00"
- },
- {
-  "id": "8742cefb9fd1",
-  "source": "heise",
-  "titre": "Einen Monat nach Milliardendiebstahl: Binance hebt letzte Restriktionen auf",
-  "lien": "https://www.heise.de/news/Einen-Monat-nach-Milliardendiebstahl-Binance-hebt-letzte-Restriktionen-auf-11539955.html",
-  "date": "2026-11-27T05:50:00+00:00",
-  "resume": "Nachdem Binance 6,3 Milliarden US-Dollar gestohlen wurden, hat das Unternehmen Ein- und Auszahlungen gestoppt. Nun wurden die letzten Beschränkungen aufgehoben.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 39,
-  "criteres": {
-   "source": 32.3,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lmi"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:39.067135+00:00"
- },
- {
   "id": "68dd5fa77c7f",
   "source": "lemagit",
   "titre": "CADA Act : entre adaptation et influence, le double discours des acteurs américains",
@@ -2015,9 +2039,9 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 39,
+  "score": 40,
   "criteres": {
-   "source": 34.5,
+   "source": 35.2,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -2050,9 +2074,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 38,
+  "score": 39,
   "criteres": {
-   "source": 34.5,
+   "source": 35.2,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -2083,7 +2107,7 @@
   "sous_themes": [],
   "score": 37,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -2112,9 +2136,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 36,
+  "score": 37,
   "criteres": {
-   "source": 28.8,
+   "source": 29.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2145,7 +2169,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 35.6,
+   "source": 35.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2174,7 +2198,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 35.6,
+   "source": 35.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2205,7 +2229,7 @@
   ],
   "score": 36,
   "criteres": {
-   "source": 35.6,
+   "source": 35.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2223,336 +2247,6 @@
   "collecte": "2026-11-27T14:45:41.877946+00:00"
  },
  {
-  "id": "3194b9bfb71e",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Xen (27 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/",
-  "date": "2026-11-27T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
- },
- {
-  "id": "486b3754bfd4",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits IBM (27 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1640/",
-  "date": "2026-11-27T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
- },
- {
-  "id": "78ae6c215822",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans le noyau Linux de Debian (27 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1638/",
-  "date": "2026-11-27T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à l'intégrité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
- },
- {
-  "id": "87f078f8365b",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans FreeRADIUS (27 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1632/",
-  "date": "2026-11-27T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans FreeRADIUS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
- },
- {
-  "id": "432577515a1d",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (27 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1639/",
-  "date": "2026-11-27T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
- },
- {
-  "id": "db63d77e6d84",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans le noyau Linux de Red Hat (27 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1636/",
-  "date": "2026-11-27T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
- },
- {
-  "id": "6cd639b5586b",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Synology DSM et DSM Enterprise (27 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1630/",
-  "date": "2026-11-27T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Synology DSM et DSM Enterprise. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
- },
- {
-  "id": "7ba103ea375e",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans MongoDB (27 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1633/",
-  "date": "2026-11-27T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à la confidentialité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
- },
- {
-  "id": "697327436651",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans le noyau Linux de SUSE (27 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1637/",
-  "date": "2026-11-27T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
- },
- {
-  "id": "e5c0c3fcfe80",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans SolarWinds Serv-U (27 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1634/",
-  "date": "2026-11-27T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans SolarWinds Serv-U. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
- },
- {
   "id": "9f99beb5d29c",
   "source": "lemagit",
   "titre": "Cyberhebdo du 27 novembre 2026 : une semaine d'une intensité sans précédent",
@@ -2564,9 +2258,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.5,
+   "source": 35.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2593,9 +2287,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 28.8,
+   "source": 29.9,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -2628,9 +2322,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 28.8,
+   "source": 29.9,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -2650,6 +2344,41 @@
   "collecte": "2026-11-27T14:45:37.496883+00:00"
  },
  {
+  "id": "1c0d30ff7081",
+  "source": "lemagit",
+  "titre": "Artex : le DIVD donne un aperçu précieux de ce à quoi s’attendre",
+  "lien": "https://www.lemagit.fr/actualites/366655506/Artex-le-DIVD-donne-un-apercu-precieux-de-ce-a-quoi-sattendre",
+  "date": "2026-11-27T10:06:00+00:00",
+  "resume": "L’ère des cyberattaques organisées par des frameworks offensifs agentiques dopés à l’IA s’est ouverte. L’institut danois de divulgation des vulnérabilités semble en avoir fait l’expérience. Il la partage.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Agents IA"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 35.2,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:09.184297+00:00"
+ },
+ {
   "id": "05b3ca9507ae",
   "source": "itconnect",
   "titre": "Windows Server 2025 : Microsoft corrige en urgence un bug d’écran bleu lié à la mise à jour de novembre",
@@ -2661,9 +2390,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 33,
+  "score": 34,
   "criteres": {
-   "source": 32.9,
+   "source": 33.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2681,6 +2410,452 @@
   "collecte": "2026-11-30T16:39:08.214477+00:00"
  },
  {
+  "id": "3194b9bfb71e",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Xen (27 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/",
+  "date": "2026-11-27T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
+  "id": "486b3754bfd4",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits IBM (27 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1640/",
+  "date": "2026-11-27T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
+  "id": "78ae6c215822",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans le noyau Linux de Debian (27 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1638/",
+  "date": "2026-11-27T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à l'intégrité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
+  "id": "87f078f8365b",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans FreeRADIUS (27 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1632/",
+  "date": "2026-11-27T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans FreeRADIUS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
+  "id": "432577515a1d",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (27 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1639/",
+  "date": "2026-11-27T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
+  "id": "db63d77e6d84",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans le noyau Linux de Red Hat (27 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1636/",
+  "date": "2026-11-27T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
+  "id": "6cd639b5586b",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Synology DSM et DSM Enterprise (27 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1630/",
+  "date": "2026-11-27T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Synology DSM et DSM Enterprise. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
+  "id": "7ba103ea375e",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans MongoDB (27 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1633/",
+  "date": "2026-11-27T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à la confidentialité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
+  "id": "697327436651",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans le noyau Linux de SUSE (27 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1637/",
+  "date": "2026-11-27T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
+  "id": "e5c0c3fcfe80",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans SolarWinds Serv-U (27 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1634/",
+  "date": "2026-11-27T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans SolarWinds Serv-U. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
+  "id": "b96812608870",
+  "source": "heise",
+  "titre": "GrapheneOS: Proof of Concept für RCS-Messenger ohne Google Messages",
+  "lien": "https://www.heise.de/news/Proof-of-Concept-GrapheneOS-zeigt-RCS-Messenger-ohne-Google-Messages-11540974.html",
+  "date": "2026-11-27T13:39:00+00:00",
+  "resume": "GrapheneOS arbeitet an einer RCS-Messenger-App ohne Google-Dienste. Nun hat das Team einen Proof of Concept gezeigt.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 33.2,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:39.067135+00:00"
+ },
+ {
+  "id": "e77f973d0bc1",
+  "source": "heise",
+  "titre": "RealVNC: Kritisches Leck ermöglicht Codeschmuggel",
+  "lien": "https://www.heise.de/news/RealVNC-Sicherheitsleck-ermoeglicht-Schadcode-Schmuggel-ohne-Anmeldung-11540429.html",
+  "date": "2026-11-27T10:43:00+00:00",
+  "resume": "In der Fernwartungssoftware RealVNC klafft eine kritische Sicherheitslücke. Angreifer aus dem Netz können Schadcode einschleusen.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 33.2,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:39.067135+00:00"
+ },
+ {
+  "id": "53587a5dabb8",
+  "source": "heise",
+  "titre": "Cyberangriffe: Datenschutzbehörden melden deutlich mehr Datenpannen",
+  "lien": "https://www.heise.de/news/Datenschutzbehoerden-warnen-vor-Cyberangriffen-und-planen-Orientierungshilfe-11539641.html",
+  "date": "2026-11-27T07:03:00+00:00",
+  "resume": "Mehr Cyberangriffe, mehr gemeldete Datenpannen: Die Datenschutzkonferenz warnt nach ihrer 112. Tagung vor teils schwerwiegenden Vorfällen.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 33.2,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:39.067135+00:00"
+ },
+ {
+  "id": "b9b5cfa91765",
+  "source": "heise",
+  "titre": "SAP: IT-Vorfall in Entwicklungssystemen",
+  "lien": "https://www.heise.de/news/IT-Vorfall-bei-SAP-Entwicklungssysteme-betroffen-11539973.html",
+  "date": "2026-11-27T07:02:00+00:00",
+  "resume": "SAP hat einen IT-Vorfall eingeräumt. Betroffen sind Berichten zufolge Entwicklungssysteme auf der GitHub-Plattform.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 33.2,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:39.067135+00:00"
+ },
+ {
   "id": "570dd344c070",
   "source": "silicon",
   "titre": "L’IA générative récompense ceux qui osent se réorganiser",
@@ -2696,7 +2871,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2730,7 +2905,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2748,122 +2923,6 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
-  "id": "b96812608870",
-  "source": "heise",
-  "titre": "GrapheneOS: Proof of Concept für RCS-Messenger ohne Google Messages",
-  "lien": "https://www.heise.de/news/Proof-of-Concept-GrapheneOS-zeigt-RCS-Messenger-ohne-Google-Messages-11540974.html",
-  "date": "2026-11-27T13:39:00+00:00",
-  "resume": "GrapheneOS arbeitet an einer RCS-Messenger-App ohne Google-Dienste. Nun hat das Team einen Proof of Concept gezeigt.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 32,
-  "criteres": {
-   "source": 32.3,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:39.067135+00:00"
- },
- {
-  "id": "e77f973d0bc1",
-  "source": "heise",
-  "titre": "RealVNC: Kritisches Leck ermöglicht Codeschmuggel",
-  "lien": "https://www.heise.de/news/RealVNC-Sicherheitsleck-ermoeglicht-Schadcode-Schmuggel-ohne-Anmeldung-11540429.html",
-  "date": "2026-11-27T10:43:00+00:00",
-  "resume": "In der Fernwartungssoftware RealVNC klafft eine kritische Sicherheitslücke. Angreifer aus dem Netz können Schadcode einschleusen.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 32,
-  "criteres": {
-   "source": 32.3,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:39.067135+00:00"
- },
- {
-  "id": "53587a5dabb8",
-  "source": "heise",
-  "titre": "Cyberangriffe: Datenschutzbehörden melden deutlich mehr Datenpannen",
-  "lien": "https://www.heise.de/news/Datenschutzbehoerden-warnen-vor-Cyberangriffen-und-planen-Orientierungshilfe-11539641.html",
-  "date": "2026-11-27T07:03:00+00:00",
-  "resume": "Mehr Cyberangriffe, mehr gemeldete Datenpannen: Die Datenschutzkonferenz warnt nach ihrer 112. Tagung vor teils schwerwiegenden Vorfällen.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 32,
-  "criteres": {
-   "source": 32.3,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:39.067135+00:00"
- },
- {
-  "id": "b9b5cfa91765",
-  "source": "heise",
-  "titre": "SAP: IT-Vorfall in Entwicklungssystemen",
-  "lien": "https://www.heise.de/news/IT-Vorfall-bei-SAP-Entwicklungssysteme-betroffen-11539973.html",
-  "date": "2026-11-27T07:02:00+00:00",
-  "resume": "SAP hat einen IT-Vorfall eingeräumt. Betroffen sind Berichten zufolge Entwicklungssysteme auf der GitHub-Plattform.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 32,
-  "criteres": {
-   "source": 32.3,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:39.067135+00:00"
- },
- {
   "id": "a97d0d2a96d3",
   "source": "silicon",
   "titre": "SAP piraté : GitHub au cœur d’un incident de sécurité",
@@ -2879,7 +2938,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2906,38 +2965,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 29,
+  "score": 30,
   "criteres": {
-   "source": 28.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:37.496883+00:00"
- },
- {
-  "id": "9e946a39eb15",
-  "source": "numerama",
-  "titre": "Les Anneaux de pouvoir inventent une prophétie sur Gandalf pour préparer sa future résurrection",
-  "lien": "https://www.numerama.com/pop-culture/2386053-les-anneaux-de-pouvoir-inventent-une-prophetie-sur-gandalf-pour-preparer-sa-future-resurrection.html",
-  "date": "2026-11-27T12:25:00+00:00",
-  "resume": "Dans le dernier épisode de la saison 3 des Anneaux de pouvoir, mis en ligne ce mercredi 25 novembre 2026 sur Prime Video, un mage passé au service de Sauron prévient que tuer Gandalf ferait revenir son esprit « sous une forme plus puissante ». La réplique annonce, avec un âge d'avance, la résurrection de Gandalf le…",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 29,
-  "criteres": {
-   "source": 28.8,
+   "source": 29.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2964,9 +2994,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 29,
+  "score": 30,
   "criteres": {
-   "source": 28.8,
+   "source": 29.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2993,9 +3023,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 29,
+  "score": 30,
   "criteres": {
-   "source": 28.8,
+   "source": 29.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3022,9 +3052,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 28,
+  "score": 29,
   "criteres": {
-   "source": 27.8,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3055,9 +3085,9 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 24,
+  "score": 25,
   "criteres": {
-   "source": 34.5,
+   "source": 34.8,
    "criticite": 5,
    "corroboration": 20,
    "bruit": -35,
@@ -3084,22 +3114,18 @@
   "collecte": "2026-11-30T16:39:16.382701+00:00"
  },
  {
-  "id": "e325bd5cba4d",
-  "source": "bleeping",
-  "titre": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-  "lien": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-  "date": "2026-11-27T14:22:06+00:00",
-  "resume": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]",
+  "id": "dc35521e5949",
+  "source": "itconnect",
+  "titre": "Black Friday 2026 : Office 2024 Pro Plus à 21.27€ et Windows 11 Pro à 12.25€",
+  "lien": "https://www.it-connect.fr/bon-plan-les-licences-office-2021-et-windows-11-en-promotion/",
+  "date": "2026-11-27T08:30:31+00:00",
+  "resume": "Pour le Black Friday 2026, notre partenaire GoDeal24 propose une nouvelle salve de promotions sur les licences de produits Microsoft (Windows, Office, etc.) et d'autres logiciels. Le post Black Friday 2026 : Office 2024 Pro Plus à 21.27€ et Windows 11 Pro à 12.25€ a été publié sur IT-Connect .",
   "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT"
-  ],
-  "score": 21,
+  "themes": [],
+  "sous_themes": [],
+  "score": 19,
   "criteres": {
-   "source": 35.6,
+   "source": 33.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,
@@ -3113,12 +3139,12 @@
   "signal_confirme": null,
   "corroboration": 4,
   "corrobore_par": [
-   "numerama",
-   "sans",
-   "theverge"
+   "certfr",
+   "therecord",
+   "theregister"
   ],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:41.877946+00:00"
+  "collecte": "2026-11-27T14:45:32.032328+00:00"
  },
  {
   "id": "362d736d78a6",
@@ -3130,9 +3156,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 17,
+  "score": 18,
   "criteres": {
-   "source": 32.3,
+   "source": 33.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,
@@ -3154,20 +3180,24 @@
   "collecte": "2026-11-27T14:45:39.067135+00:00"
  },
  {
-  "id": "dc35521e5949",
-  "source": "itconnect",
-  "titre": "Black Friday 2026 : Office 2024 Pro Plus à 21.27€ et Windows 11 Pro à 12.25€",
-  "lien": "https://www.it-connect.fr/bon-plan-les-licences-office-2021-et-windows-11-en-promotion/",
-  "date": "2026-11-27T08:30:31+00:00",
-  "resume": "Pour le Black Friday 2026, notre partenaire GoDeal24 propose une nouvelle salve de promotions sur les licences de produits Microsoft (Windows, Office, etc.) et d'autres logiciels. Le post Black Friday 2026 : Office 2024 Pro Plus à 21.27€ et Windows 11 Pro à 12.25€ a été publié sur IT-Connect .",
+  "id": "e325bd5cba4d",
+  "source": "bleeping",
+  "titre": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
+  "lien": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
+  "date": "2026-11-27T14:22:06+00:00",
+  "resume": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]",
   "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 12,
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT"
+  ],
+  "score": 1,
   "criteres": {
-   "source": 32.9,
+   "source": 35.9,
    "criticite": 0,
-   "corroboration": 14,
+   "corroboration": 0,
    "bruit": -35,
    "motifs": []
   },
@@ -3177,13 +3207,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "certfr",
-   "theregister"
-  ],
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.032328+00:00"
+  "collecte": "2026-11-27T14:45:41.877946+00:00"
  },
  {
   "id": "da9cd4f47587",
@@ -3197,7 +3224,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 28.8,
+   "source": 29.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
@@ -3226,7 +3253,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 28.8,
+   "source": 29.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
@@ -3255,7 +3282,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 28.8,
+   "source": 29.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

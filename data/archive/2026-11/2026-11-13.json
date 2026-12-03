@@ -20,9 +20,9 @@
    "H2:Usages & outils",
    "H3:Automatisation & IA au SOC"
   ],
-  "score": 52,
+  "score": 51,
   "criteres": {
-   "source": 32.8,
+   "source": 32.0,
    "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
@@ -45,80 +45,6 @@
   "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
-  "id": "ea1b95397f9e",
-  "source": "silicon",
-  "titre": "Nvidia : Jensen Huang, anatomie d’une chute",
-  "lien": "https://www.silicon.fr/business-1367/nvidia-jensen-huang-anatomie-dune-chute-230320",
-  "date": "2026-11-13T15:26:57+00:00",
-  "resume": "Le cofondateur de Nvidia a démissionné jeudi 12 novembre, après la révélation de deux liaisons extraconjugales. Il laisse l'une des sociétés les plus valorisées au monde sans successeur désigné. ",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 50,
-  "criteres": {
-   "source": 31.7,
-   "criticite": 4,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "nvidia"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "mittr"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:35.409350+00:00"
- },
- {
-  "id": "74c2f0ce3f00",
-  "source": "msft",
-  "titre": "SCKit abuses ScreenConnect to deploy remote access and target technician sessions",
-  "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/",
-  "date": "2026-11-13T21:31:44+00:00",
-  "resume": "SCKit abuses ScreenConnect to deploy unauthorized remote access and target technicians. Explore the attack chain, mitigations, and Microsoft Defender XDR hunting. ",
-  "horizon": "H3",
-  "themes": [
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:SOC & SIEM"
-  ],
-  "score": 47,
-  "criteres": {
-   "source": 28.5,
-   "criticite": 18,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "hunting",
-    "xdr"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.836765+00:00"
- },
- {
   "id": "de495a7f87ff",
   "source": "elastic",
   "titre": "56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion",
@@ -135,9 +61,9 @@
    "H1:Fuites & intrusions",
    "H3:Détection & threat hunting"
   ],
-  "score": 47,
+  "score": 49,
   "criteres": {
-   "source": 29.4,
+   "source": 31.2,
    "criticite": 18,
    "corroboration": 0,
    "bruit": 0,
@@ -158,6 +84,42 @@
   "collecte": "2026-11-27T14:45:44.077263+00:00"
  },
  {
+  "id": "74c2f0ce3f00",
+  "source": "msft",
+  "titre": "SCKit abuses ScreenConnect to deploy remote access and target technician sessions",
+  "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/",
+  "date": "2026-11-13T21:31:44+00:00",
+  "resume": "SCKit abuses ScreenConnect to deploy unauthorized remote access and target technicians. Explore the attack chain, mitigations, and Microsoft Defender XDR hunting. ",
+  "horizon": "H3",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:SOC & SIEM"
+  ],
+  "score": 48,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 18,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "hunting",
+    "xdr"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.836765+00:00"
+ },
+ {
   "id": "f3fd7552fca3",
   "source": "elastic",
   "titre": "Inside the loop: Five AI attack frameworks that never ask permission",
@@ -173,9 +135,9 @@
    "H2:Modèles & recherche",
    "H3:Automatisation & IA au SOC"
   ],
-  "score": 42,
+  "score": 44,
   "criteres": {
-   "source": 29.4,
+   "source": 31.2,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -197,39 +159,6 @@
   "collecte": "2026-11-27T14:45:44.077263+00:00"
  },
  {
-  "id": "c3ac893ae97f",
-  "source": "lmi",
-  "titre": "Rennes va accueillir un centre international dédié à l’IA de défense",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/rennes-va-accueillir-un-centre-international-dedie",
-  "date": "2026-11-13T15:51:10+00:00",
-  "resume": "Prévu pour l’été 2027, l’International Center for Artificial Intelligence in Defence (ICAID) réunira plusieurs pays alliés pour travailler sur le développement, l’évaluation et l’interopérabilité des systèmes d’IA militaires.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 40,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "sans"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:34.108628+00:00"
- },
- {
   "id": "1fe70ec35856",
   "source": "darkreading",
   "titre": "As Test Takers Turn to AI, Exam Security Plays Catch-Up",
@@ -245,7 +174,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 32.8,
+   "source": 32.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -282,7 +211,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 32.8,
+   "source": 32.9,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -317,7 +246,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 32.8,
+   "source": 32.9,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -337,6 +266,72 @@
   "collecte": "2026-11-27T14:45:43.039202+00:00"
  },
  {
+  "id": "ea1b95397f9e",
+  "source": "silicon",
+  "titre": "Nvidia : Jensen Huang, anatomie d’une chute",
+  "lien": "https://www.silicon.fr/business-1367/nvidia-jensen-huang-anatomie-dune-chute-230320",
+  "date": "2026-11-13T15:26:57+00:00",
+  "resume": "Le cofondateur de Nvidia a démissionné jeudi 12 novembre, après la révélation de deux liaisons extraconjugales. Il laisse l'une des sociétés les plus valorisées au monde sans successeur désigné. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 31.6,
+   "criticite": 4,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "nvidia"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:35.409350+00:00"
+ },
+ {
+  "id": "c3ac893ae97f",
+  "source": "lmi",
+  "titre": "Rennes va accueillir un centre international dédié à l’IA de défense",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/rennes-va-accueillir-un-centre-international-dedie",
+  "date": "2026-11-13T15:51:10+00:00",
+  "resume": "Prévu pour l’été 2027, l’International Center for Artificial Intelligence in Defence (ICAID) réunira plusieurs pays alliés pour travailler sur le développement, l’évaluation et l’interopérabilité des systèmes d’IA militaires.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 32,
+  "criteres": {
+   "source": 32.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:34.108628+00:00"
+ },
+ {
   "id": "18184c921197",
   "source": "silicon",
   "titre": "Sauvegarde Windows : l’option réseau local abandonnée au profit de OneDrive",
@@ -348,7 +343,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -379,7 +374,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -412,7 +407,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -443,7 +438,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -475,9 +470,9 @@
    "H1:Menaces & APT",
    "H1:Phishing & fraude"
   ],
-  "score": 1,
+  "score": 0,
   "criteres": {
-   "source": 29.2,
+   "source": 28.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": -35,

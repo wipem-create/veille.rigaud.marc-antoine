@@ -15,9 +15,9 @@
    "H1:Vulnérabilités & correctifs",
    "H3:Durcissement & DevSecOps"
   ],
-  "score": 65,
+  "score": 66,
   "criteres": {
-   "source": 32.9,
+   "source": 33.6,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -73,12 +73,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 9,
+  "corroboration": 10,
   "corrobore_par": [
    "bleeping",
    "darkreading",
    "elastic",
    "heise",
+   "krebs",
    "numerama",
    "therecord",
    "theverge",
@@ -103,7 +104,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 35.6,
+   "source": 35.9,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -126,46 +127,6 @@
   "collecte": "2026-11-30T16:39:16.221733+00:00"
  },
  {
-  "id": "e81be04dac9b",
-  "source": "msft",
-  "titre": "Defending against ARTEX with Microsoft Perception",
-  "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
-  "date": "2026-11-29T18:15:41+00:00",
-  "resume": "ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. ",
-  "horizon": "H3",
-  "themes": [
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:Détection & threat hunting"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 28.5,
-   "criticite": 6,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "detection"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "lemagit",
-   "lmi",
-   "therecord",
-   "theregister"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:18.076401+00:00"
- },
- {
   "id": "de42a40c77ac",
   "source": "theverge",
   "titre": "Jensen Huang scheduled to testify before Congress this week",
@@ -179,9 +140,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 53,
+  "score": 55,
   "criteres": {
-   "source": 29.3,
+   "source": 31.0,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -197,10 +158,10 @@
   "signal_confirme": null,
   "corroboration": 6,
   "corrobore_par": [
-   "actuia",
+   "krebs",
    "sans",
    "securityweek",
-   "silicon",
+   "therecord",
    "thn"
   ],
   "iteration": 3,
@@ -220,11 +181,11 @@
   "sous_themes": [
    "H3:Détection & threat hunting"
   ],
-  "score": 47,
+  "score": 54,
   "criteres": {
-   "source": 30.8,
+   "source": 31.1,
    "criticite": 16,
-   "corroboration": 0,
+   "corroboration": 7,
    "bruit": 0,
    "motifs": [
     "yara",
@@ -237,8 +198,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 2,
+  "corrobore_par": [
+   "securityweek"
+  ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:17.773930+00:00"
  },
@@ -258,7 +221,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 35.6,
+   "source": 35.9,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -293,7 +256,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 30.8,
+   "source": 31.1,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
@@ -315,6 +278,41 @@
   "collecte": "2026-11-30T16:39:17.773930+00:00"
  },
  {
+  "id": "e81be04dac9b",
+  "source": "msft",
+  "titre": "Defending against ARTEX with Microsoft Perception",
+  "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+  "date": "2026-11-29T18:15:41+00:00",
+  "resume": "ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. ",
+  "horizon": "H3",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Détection & threat hunting"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "detection"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:18.076401+00:00"
+ },
+ {
   "id": "a6283a00b413",
   "source": "sans",
   "titre": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
@@ -328,7 +326,7 @@
   "sous_themes": [],
   "score": 31,
   "criteres": {
-   "source": 30.8,
+   "source": 31.1,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,

@@ -15,7 +15,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 35.6,
+   "source": 35.9,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -52,9 +52,9 @@
    "H2:Sécurité de l'IA",
    "H2:Usages & outils"
   ],
-  "score": 54,
+  "score": 55,
   "criteres": {
-   "source": 34.5,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -66,9 +66,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 8,
   "corrobore_par": [
    "bleeping",
+   "heise",
    "itconnect",
    "lemagit",
    "lmi",
@@ -93,26 +94,61 @@
    "H1:Fuites & intrusions",
    "H1:Menaces & APT"
   ],
-  "score": 43,
+  "score": 50,
   "criteres": {
-   "source": 35.6,
+   "source": 35.9,
    "criticite": 0,
-   "corroboration": 7,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": []
   },
-  "retenu": false,
+  "retenu": true,
   "une": false,
   "flash": false,
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 3,
   "corrobore_par": [
+   "msft",
    "thn"
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:16.221733+00:00"
+ },
+ {
+  "id": "a30d85b7ab7e",
+  "source": "theverge",
+  "titre": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+  "lien": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+  "date": "2026-11-28T18:54:58+00:00",
+  "resume": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 45,
+  "criteres": {
+   "source": 31.0,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:19.007621+00:00"
  },
  {
   "id": "cfc7d19d7900",
@@ -124,9 +160,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 37,
+  "score": 39,
   "criteres": {
-   "source": 30.0,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -144,38 +180,5 @@
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:11.952795+00:00"
- },
- {
-  "id": "a30d85b7ab7e",
-  "source": "theverge",
-  "titre": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-  "lien": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-  "date": "2026-11-28T18:54:58+00:00",
-  "resume": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 36,
-  "criteres": {
-   "source": 29.3,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:19.007621+00:00"
  }
 ]

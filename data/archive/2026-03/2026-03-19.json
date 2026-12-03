@@ -13,9 +13,9 @@
   "sous_themes": [
    "H3:Détection & threat hunting"
   ],
-  "score": 41,
+  "score": 43,
   "criteres": {
-   "source": 29.4,
+   "source": 31.2,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -23,6 +23,39 @@
     "alert",
     "detection"
    ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.077263+00:00"
+ },
+ {
+  "id": "7814ff2a7a75",
+  "source": "elastic",
+  "titre": "From Invitation to Infection: How SILENTCONNECT Delivers ScreenConnect",
+  "lien": "https://www.elastic.co/security-labs/threat-command/silentconnect-delivers-screenconnect",
+  "date": "2026-03-19T00:00:00+00:00",
+  "resume": "SILENTCONNECT is a multi-stage loader that leverages VBScript, in-memory PowerShell execution, and PEB masquerading to silently deploy the ScreenConnect RMM tool.",
+  "horizon": "H3",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT"
+  ],
+  "score": 31,
+  "criteres": {
+   "source": 31.2,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -51,9 +84,9 @@
    "H1:Vulnérabilités & correctifs",
    "H3:SOC & SIEM"
   ],
-  "score": 29,
+  "score": 28,
   "criteres": {
-   "source": 29.2,
+   "source": 28.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -69,38 +102,5 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:37.601812+00:00"
- },
- {
-  "id": "7814ff2a7a75",
-  "source": "elastic",
-  "titre": "From Invitation to Infection: How SILENTCONNECT Delivers ScreenConnect",
-  "lien": "https://www.elastic.co/security-labs/threat-command/silentconnect-delivers-screenconnect",
-  "date": "2026-03-19T00:00:00+00:00",
-  "resume": "SILENTCONNECT is a multi-stage loader that leverages VBScript, in-memory PowerShell execution, and PEB masquerading to silently deploy the ScreenConnect RMM tool.",
-  "horizon": "H3",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT"
-  ],
-  "score": 29,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.077263+00:00"
  }
 ]

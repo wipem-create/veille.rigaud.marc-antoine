@@ -1,5 +1,48 @@
 [
  {
+  "id": "6b3f6591a608",
+  "source": "bleeping",
+  "titre": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+  "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+  "date": "2026-11-30T16:20:14+00:00",
+  "resume": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 87,
+  "criteres": {
+   "source": 35.9,
+   "criticite": 31,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "hackers exploit",
+    "critical",
+    "breach",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": true,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "heise",
+   "itconnect",
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:16.221733+00:00"
+ },
+ {
   "id": "e67bb0cb5653",
   "source": "thn",
   "titre": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
@@ -13,9 +56,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 83,
+  "score": 84,
   "criteres": {
-   "source": 34.5,
+   "source": 34.8,
    "criticite": 35,
    "corroboration": 14,
    "bruit": 0,
@@ -41,48 +84,6 @@
   "collecte": "2026-11-30T16:39:16.382701+00:00"
  },
  {
-  "id": "6b3f6591a608",
-  "source": "bleeping",
-  "titre": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-  "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-  "date": "2026-11-30T16:20:14+00:00",
-  "resume": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 81,
-  "criteres": {
-   "source": 35.6,
-   "criticite": 31,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "hackers exploit",
-    "critical",
-    "breach",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": true,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "itconnect",
-   "thn"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:16.221733+00:00"
- },
- {
   "id": "28d62c3d3f8b",
   "source": "itconnect",
   "titre": "WP Rocket : cette faille critique (CVE-2026-125812) est exploitée pour pirater des sites WordPress",
@@ -97,11 +98,11 @@
    "H1:Fuites & intrusions",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 72,
+  "score": 79,
   "criteres": {
-   "source": 32.9,
+   "source": 33.6,
    "criticite": 25,
-   "corroboration": 14,
+   "corroboration": 20,
    "bruit": 0,
    "motifs": [
     "exploité",
@@ -115,40 +116,37 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 4,
   "corrobore_par": [
    "bleeping",
+   "heise",
    "thn"
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:08.214477+00:00"
  },
  {
-  "id": "765754e8cc7a",
-  "source": "theverge",
-  "titre": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-  "lien": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-  "date": "2026-11-30T15:10:04+00:00",
-  "resume": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen…",
-  "horizon": "H2",
+  "id": "232d4ea8f232",
+  "source": "itconnect",
+  "titre": "4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification",
+  "lien": "https://www.it-connect.fr/4http2shell-cacti-faille-zero-day/",
+  "date": "2026-11-30T07:20:04+00:00",
+  "resume": "Une faille zero-day surnommée 4HTTP2SHELL permet d'exécuter des commandes sur un serveur Cacti via le compte invité, sans authentification. Voici l'essentiel. Le post 4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification a été publié sur IT-Connect .",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1"
   ],
   "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche",
-   "H2:Régulation & éthique"
+   "H1:Vulnérabilités & correctifs"
   ],
   "score": 69,
   "criteres": {
-   "source": 29.3,
-   "criticite": 20,
+   "source": 33.6,
+   "criticite": 15,
    "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "legislation",
-    "release",
-    "anthropic"
+    "zero-day"
    ]
   },
   "retenu": true,
@@ -160,11 +158,11 @@
   "corroboration": 4,
   "corrobore_par": [
    "bleeping",
-   "numerama",
-   "sans"
+   "heise",
+   "thn"
   ],
   "iteration": 3,
-  "collecte": "2026-11-30T16:39:19.007621+00:00"
+  "collecte": "2026-11-30T16:39:08.214477+00:00"
  },
  {
   "id": "2ed73b65d381",
@@ -181,9 +179,9 @@
    "H2:Agents IA",
    "H2:Usages & outils"
   ],
-  "score": 67,
+  "score": 69,
   "criteres": {
-   "source": 29.3,
+   "source": 31.0,
    "criticite": 18,
    "corroboration": 20,
    "bruit": 0,
@@ -199,12 +197,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 5,
   "corrobore_par": [
    "bleeping",
    "lmi",
-   "numerama",
-   "sans",
+   "silicon",
    "thn"
   ],
   "iteration": 3,
@@ -220,9 +217,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 66,
+  "score": 65,
   "criteres": {
-   "source": 32.8,
+   "source": 32.0,
    "criticite": 13,
    "corroboration": 20,
    "bruit": 0,
@@ -237,37 +234,41 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "darkreading",
    "lemagit",
-   "numerama"
+   "numerama",
+   "silicon"
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:10.500140+00:00"
  },
  {
-  "id": "232d4ea8f232",
-  "source": "itconnect",
-  "titre": "4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification",
-  "lien": "https://www.it-connect.fr/4http2shell-cacti-faille-zero-day/",
-  "date": "2026-11-30T07:20:04+00:00",
-  "resume": "Une faille zero-day surnommée 4HTTP2SHELL permet d'exécuter des commandes sur un serveur Cacti via le compte invité, sans authentification. Voici l'essentiel. Le post 4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification a été publié sur IT-Connect .",
-  "horizon": "H1",
+  "id": "f285dce719b7",
+  "source": "darkreading",
+  "titre": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
+  "lien": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+  "date": "2026-11-30T19:15:23+00:00",
+  "resume": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H2:Agents IA",
+   "H2:Usages & outils"
   ],
-  "score": 62,
+  "score": 64,
   "criteres": {
    "source": 32.9,
-   "criticite": 15,
-   "corroboration": 14,
+   "criticite": 24,
+   "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "zero-day"
+    "security",
+    "agent",
+    "open source"
    ]
   },
   "retenu": true,
@@ -276,13 +277,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 2,
   "corrobore_par": [
-   "bleeping",
-   "thn"
+   "mittr"
   ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.214477+00:00"
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:35.649601+00:00"
  },
  {
   "id": "ca062add49d1",
@@ -294,9 +294,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 62,
+  "score": 63,
   "criteres": {
-   "source": 34.5,
+   "source": 34.8,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -318,6 +318,46 @@
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:16.382701+00:00"
+ },
+ {
+  "id": "6cf98889c133",
+  "source": "bleeping",
+  "titre": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+  "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+  "date": "2026-11-30T12:39:54+00:00",
+  "resume": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Durcissement & DevSecOps"
+  ],
+  "score": 62,
+  "criteres": {
+   "source": 35.9,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "stolen"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "msft",
+   "theregister"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:16.221733+00:00"
  },
  {
   "id": "ab0bebd991b6",
@@ -350,9 +390,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "bleeping",
+   "sans",
    "theverge",
    "thn"
   ],
@@ -373,9 +414,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 60,
+  "score": 61,
   "criteres": {
-   "source": 34.5,
+   "source": 34.8,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -389,38 +430,194 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
+   "sans",
    "securityweek",
+   "therecord",
    "theverge"
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:16.382701+00:00"
  },
  {
-  "id": "12fda0d92491",
-  "source": "theverge",
-  "titre": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-  "lien": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-  "date": "2026-11-30T15:06:45+00:00",
-  "resume": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice…",
+  "id": "945a2a69b369",
+  "source": "itconnect",
+  "titre": "Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement",
+  "lien": "https://www.it-connect.fr/rsa-casse-ia-rumeurs-cirg-cryptographie/",
+  "date": "2026-11-30T07:44:14+00:00",
+  "resume": "RSA cassé par l'IA ? 21 cryptographes lancent un groupe chargé de conseiller sur la divulgation d'informations en cas de cassage d'un algorithme de chiffrement. Le post Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement a été publié sur IT-Connect .",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
   "sous_themes": [
-   "H2:Marché & industrie"
+   "H2:Usages & outils"
   ],
   "score": 59,
   "criteres": {
-   "source": 29.3,
-   "criticite": 16,
+   "source": 33.6,
+   "criticite": 18,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "attaque",
+    "lance"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lmi"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.214477+00:00"
+ },
+ {
+  "id": "62df39f3efd6",
+  "source": "therecord",
+  "titre": "Czechia suspends government portals, digital ID service after cyberattack",
+  "lien": "https://therecord.media/czechia-cyberattack-europe-hackers",
+  "date": "2026-11-30T13:15:00+00:00",
+  "resume": "Czech authorities took three major digital government services offline over the weekend following an attempted cyberattack, amid reports of similar incidents targeting public institutions across Europe.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 59,
+  "criteres": {
+   "source": 34.2,
+   "criticite": 5,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "europe"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "itconnect",
+   "lemagit",
+   "silicon",
+   "theregister"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:17.535583+00:00"
+ },
+ {
+  "id": "3d6a97717877",
+  "source": "mittr",
+  "titre": "AI learns from us. How can we learn from AI?",
+  "lien": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+  "date": "2026-11-30T10:00:00+00:00",
+  "resume": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 59,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "report"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "sans",
+   "therecord",
+   "theverge"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:18.707373+00:00"
+ },
+ {
+  "id": "db9899216832",
+  "source": "lmi",
+  "titre": "Cyberattaque au CHU de Bordeaux : 30 Go de données volés",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles",
+  "date": "2026-11-30T14:09:17+00:00",
+  "resume": "Le CHU de Bordeaux a été victime d'une intrusion informatique détectée le 23 novembre. Selon les premières investigations, près de 30 Go de données ont été consultés et exfiltrés, dont une partie provient du dossier patient informatisé.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 58,
+  "criteres": {
+   "source": 32.0,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "chu"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "lebigdata",
+   "thn",
+   "zataz"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:10.500140+00:00"
+ },
+ {
+  "id": "dc1404d57c8d",
+  "source": "numerama",
+  "titre": "« La seule façon de garantir que tout le monde respecte les règles » : Dario Amodei déroule ses cinq principes pour imposer un rythme aux géants de l’IA",
+  "lien": "https://www.numerama.com/tech/2388089-la-seule-facon-de-garantir-que-tout-le-monde-respecte-les-regles-dario-amodei-deroule-ses-cinq-principes-pour-imposer-un-rythme-aux-geants-de-lia.html",
+  "date": "2026-11-30T16:35:28+00:00",
+  "resume": "Le patron d'Anthropic a publié ce lundi 30 novembre la suite de son essai « We Must Pace the Frontier ». Il y propose cinq principes pour une loi encadrant les modèles d'IA les plus avancés.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche",
+   "H2:Régulation & éthique"
+  ],
+  "score": 58,
+  "criteres": {
+   "source": 29.9,
+   "criticite": 14,
    "corroboration": 14,
    "bruit": 0,
    "motifs": [
-    "security",
-    "nvidia"
+    "loi",
+    "anthropic"
    ]
   },
   "retenu": true,
@@ -431,8 +628,49 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "actuia",
-   "silicon"
+   "huggingface",
+   "theverge"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:12.338266+00:00"
+ },
+ {
+  "id": "765754e8cc7a",
+  "source": "theverge",
+  "titre": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+  "date": "2026-11-30T15:10:04+00:00",
+  "resume": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche",
+   "H2:Régulation & éthique"
+  ],
+  "score": 58,
+  "criteres": {
+   "source": 31.0,
+   "criticite": 20,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "legislation",
+    "release",
+    "anthropic"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "numerama"
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:19.007621+00:00"
@@ -449,9 +687,9 @@
   "sous_themes": [
    "H1:Réglementation & conformité"
   ],
-  "score": 58,
+  "score": 57,
   "criteres": {
-   "source": 32.8,
+   "source": 32.0,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -465,10 +703,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 7,
   "corrobore_par": [
    "lebigdata",
    "lemagit",
+   "numerama",
    "theregister",
    "theverge",
    "thn"
@@ -477,28 +716,28 @@
   "collecte": "2026-11-30T16:39:10.500140+00:00"
  },
  {
-  "id": "5edebe382758",
-  "source": "bleeping",
-  "titre": "AI agents can cut security corners—and you wouldn’t even notice",
-  "lien": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-  "date": "2026-11-30T15:01:11+00:00",
-  "resume": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
-  "horizon": "H2",
+  "id": "fd2c7f0416ed",
+  "source": "silicon",
+  "titre": "Europe : 1 570 milliards $ de dépenses IT en 2027",
+  "lien": "https://www.silicon.fr/business-1367/europe-1-570-milliards-de-depenses-it-en-2027-230729",
+  "date": "2026-11-30T09:57:47+00:00",
+  "resume": "L’Europe devrait dépenser 1 570 milliards $ en IT en 2027, portée par l’IA. Parallèlement, la souveraineté technologique devient une exigence opérationnelle ",
+  "horizon": "H1",
   "themes": [
    "H2"
   ],
   "sous_themes": [
-   "H2:Agents IA"
+   "H2:Marché & industrie",
+   "H2:Régulation & éthique"
   ],
-  "score": 56,
+  "score": 57,
   "criteres": {
-   "source": 35.6,
-   "criticite": 20,
-   "corroboration": 0,
+   "source": 31.6,
+   "criticite": 5,
+   "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "security",
-    "agent"
+    "europe"
    ]
   },
   "retenu": true,
@@ -507,48 +746,15 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:16.221733+00:00"
- },
- {
-  "id": "42cf042a13d6",
-  "source": "bleeping",
-  "titre": "RuneScape dev discloses breach, warns players to change passwords",
-  "lien": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-  "date": "2026-11-30T10:10:14+00:00",
-  "resume": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 56,
-  "criteres": {
-   "source": 35.6,
-   "criticite": 6,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 5,
   "corrobore_par": [
+   "itconnect",
+   "lemagit",
    "therecord",
    "theregister"
   ],
   "iteration": 3,
-  "collecte": "2026-11-30T16:39:16.221733+00:00"
+  "collecte": "2026-11-30T16:39:11.224889+00:00"
  },
  {
   "id": "e4cfdc0442d0",
@@ -564,9 +770,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 56,
+  "score": 57,
   "criteres": {
-   "source": 34.5,
+   "source": 34.8,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -587,6 +793,155 @@
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:16.382701+00:00"
+ },
+ {
+  "id": "c3fe06df05bb",
+  "source": "mittr",
+  "titre": "Greater Zurich: A frontier lab for physical AI",
+  "lien": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+  "date": "2026-11-30T13:00:00+00:00",
+  "resume": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 57,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 4,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "mistral"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "itconnect",
+   "lebigdata",
+   "lemagit",
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:18.707373+00:00"
+ },
+ {
+  "id": "5edebe382758",
+  "source": "bleeping",
+  "titre": "AI agents can cut security corners—and you wouldn’t even notice",
+  "lien": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+  "date": "2026-11-30T15:01:11+00:00",
+  "resume": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 35.9,
+   "criticite": 20,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "security",
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:16.221733+00:00"
+ },
+ {
+  "id": "277c8f1c32f1",
+  "source": "bleeping",
+  "titre": "Insurance provider Pacific Blue Cross investigates cyberattack",
+  "lien": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+  "date": "2026-11-30T13:08:08+00:00",
+  "resume": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 56,
+  "criteres": {
+   "source": 35.9,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "securityweek",
+   "theverge",
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:16.221733+00:00"
+ },
+ {
+  "id": "42cf042a13d6",
+  "source": "bleeping",
+  "titre": "RuneScape dev discloses breach, warns players to change passwords",
+  "lien": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+  "date": "2026-11-30T10:10:14+00:00",
+  "resume": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 35.9,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "therecord",
+   "theregister"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:16.221733+00:00"
  },
  {
   "id": "fbecbdd7389a",
@@ -614,92 +969,16 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
-   "sans",
+   "darkreading",
    "therecord",
-   "thn"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:16.443192+00:00"
- },
- {
-  "id": "c3fe06df05bb",
-  "source": "mittr",
-  "titre": "Greater Zurich: A frontier lab for physical AI",
-  "lien": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-  "date": "2026-11-30T13:00:00+00:00",
-  "resume": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 56,
-  "criteres": {
-   "source": 32.2,
-   "criticite": 4,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "mistral"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "itconnect",
-   "lebigdata",
-   "lemagit"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:18.707373+00:00"
- },
- {
-  "id": "e591f040060b",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
-  "date": "2026-11-30T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "bleeping",
-   "lemagit",
    "theregister",
    "thn"
   ],
   "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
+  "collecte": "2026-11-30T16:39:16.443192+00:00"
  },
  {
   "id": "76c90a0290b0",
@@ -713,9 +992,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 54,
+  "score": 55,
   "criteres": {
-   "source": 34.5,
+   "source": 35.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -727,10 +1006,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "itconnect",
    "lebigdata",
+   "numerama",
    "theregister",
    "thn"
   ],
@@ -747,9 +1027,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 54,
+  "score": 55,
   "criteres": {
-   "source": 28.8,
+   "source": 29.9,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -774,6 +1054,122 @@
   "collecte": "2026-11-30T16:39:12.338266+00:00"
  },
  {
+  "id": "5fb784fa24ac",
+  "source": "thn",
+  "titre": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+  "lien": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+  "date": "2026-11-30T12:04:14+00:00",
+  "resume": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently…",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Usages & outils"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "darkreading",
+   "theverge"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:16.382701+00:00"
+ },
+ {
+  "id": "21364e6df1b3",
+  "source": "thn",
+  "titre": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+  "lien": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+  "date": "2026-11-30T16:38:52+00:00",
+  "resume": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "bleeping",
+   "darkreading",
+   "securityweek",
+   "theverge"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:35.008127+00:00"
+ },
+ {
+  "id": "d1b1e43a7a23",
+  "source": "darkreading",
+  "titre": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+  "lien": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+  "date": "2026-11-30T19:36:32+00:00",
+  "resume": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Régulation & éthique"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 32.9,
+   "criticite": 8,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "critical"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:35.649601+00:00"
+ },
+ {
   "id": "f73d5f5c28f2",
   "source": "itconnect",
   "titre": "Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque",
@@ -785,6 +1181,228 @@
    "H1",
    "H3"
   ],
+  "sous_themes": [],
+  "score": 54,
+  "criteres": {
+   "source": 33.6,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "bleeping",
+   "heise",
+   "lmi",
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.214477+00:00"
+ },
+ {
+  "id": "e591f040060b",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
+  "date": "2026-11-30T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "bleeping",
+   "lemagit",
+   "silicon",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
+  "id": "521a07d38648",
+  "source": "numerama",
+  "titre": "« Ils essaieront de saboter le travail à chaque étape » : des développeurs accusent Claude de torpiller leurs projets d’IA",
+  "lien": "https://www.numerama.com/cyberguerre/2387891-ils-essaieront-de-saboter-le-travail-a-chaque-etape-des-developpeurs-accusent-claude-de-torpiller-leurs-projets-dia.html",
+  "date": "2026-11-30T15:15:56+00:00",
+  "resume": "Depuis une semaine, la polémique enfle sur X autour de Claude Code. Anthropic dément tout sabotage, mais reconnaît avoir déjà bridé son modèle par le passé.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 29.9,
+   "criticite": 4,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "anthropic"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "certfr",
+   "itconnect",
+   "lemagit"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:12.338266+00:00"
+ },
+ {
+  "id": "12fda0d92491",
+  "source": "theverge",
+  "titre": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+  "date": "2026-11-30T15:06:45+00:00",
+  "resume": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 31.0,
+   "criticite": 16,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "security",
+    "nvidia"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "ncsc"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:19.007621+00:00"
+ },
+ {
+  "id": "e96470e81f44",
+  "source": "heise",
+  "titre": "Raspberry Pi OS: täglich frische Downloads für höhere Sicherheit",
+  "lien": "https://www.heise.de/news/Raspberry-Pi-OS-taeglich-frische-Downloads-fuer-hoehere-Sicherheit-11543407.html",
+  "date": "2026-11-30T17:00:00+00:00",
+  "resume": "Wegen der hohen Zahl neuer Sicherheitslücken stellen die Raspi-Macher jetzt täglich frische Image-Dateien bereit. Ein Browser muss nachinstalliert werden.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 33.2,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "itconnect",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:33.230900+00:00"
+ },
+ {
+  "id": "80bec393b13a",
+  "source": "thn",
+  "titre": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+  "lien": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+  "date": "2026-11-30T17:53:41+00:00",
+  "resume": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading…",
+  "horizon": "H2",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H2:Modèles & recherche"
+  ],
+  "score": 53,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 18,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "attack",
+    "research"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:35.008127+00:00"
+ },
+ {
+  "id": "8755b0d1625e",
+  "source": "darkreading",
+  "titre": "The CISO's Evolving Role: From Risk to Resilience",
+  "lien": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+  "date": "2026-11-30T20:48:18+00:00",
+  "resume": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.",
+  "horizon": "H1",
+  "themes": [],
   "sous_themes": [],
   "score": 53,
   "criteres": {
@@ -803,11 +1421,81 @@
   "corroboration": 4,
   "corrobore_par": [
    "bleeping",
-   "lmi",
+   "securityweek",
    "thn"
   ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.214477+00:00"
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:35.649601+00:00"
+ },
+ {
+  "id": "18bf23693a71",
+  "source": "mittr",
+  "titre": "AI has helped crack the No. 1 problem in math. What now?",
+  "lien": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+  "date": "2026-11-30T18:19:07+00:00",
+  "resume": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "numerama",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:36.805534+00:00"
+ },
+ {
+  "id": "cc049a8ef7a6",
+  "source": "mittr",
+  "titre": "Here’s what you need to know about AI’s potential threat to encryption",
+  "lien": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+  "date": "2026-11-30T16:40:30+00:00",
+  "resume": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "ncsc",
+   "numerama",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:36.805534+00:00"
  },
  {
   "id": "1c6d99edaf63",
@@ -825,88 +1513,9 @@
    "H1:Fuites & intrusions",
    "H3:Réponse à incident & forensic"
   ],
-  "score": 53,
+  "score": 52,
   "criteres": {
-   "source": 32.8,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "itconnect",
-   "thn"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:10.500140+00:00"
- },
- {
-  "id": "db9899216832",
-  "source": "lmi",
-  "titre": "Cyberattaque au CHU de Bordeaux : 30 Go de données volés",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles",
-  "date": "2026-11-30T14:09:17+00:00",
-  "resume": "Le CHU de Bordeaux a été victime d'une intrusion informatique détectée le 23 novembre. Selon les premières investigations, près de 30 Go de données ont été consultés et exfiltrés, dont une partie provient du dossier patient informatisé.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 6,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "chu"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "thn",
-   "zataz"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:10.500140+00:00"
- },
- {
-  "id": "394bc14931fc",
-  "source": "lmi",
-  "titre": "Artex : 8 choses à savoir sur l'IA agentique qui accélère les cyberattaques",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques",
-  "date": "2026-11-30T07:30:00+00:00",
-  "resume": "Moins de trois heures pour obtenir des privilèges élevés, jusqu'à 1 500 dollars de frais d'IA pour certaines campagnes : le framework open source Artex accélère les opérations offensives. Initialement conçu pour les tests d'intrusion, il est désormais utilisé par plusieurs groupes de cyberattaquants. Huit points pour…",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs",
-   "H2:Agents IA",
-   "H2:Usages & outils"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 32.8,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -920,218 +1529,36 @@
   "signal_confirme": null,
   "corroboration": 5,
   "corrobore_par": [
-   "lemagit",
-   "msft",
-   "therecord",
-   "theregister"
+   "bleeping",
+   "heise",
+   "itconnect",
+   "thn"
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:10.500140+00:00"
  },
  {
-  "id": "62df39f3efd6",
-  "source": "therecord",
-  "titre": "Czechia suspends government portals, digital ID service after cyberattack",
-  "lien": "https://therecord.media/czechia-cyberattack-europe-hackers",
-  "date": "2026-11-30T13:15:00+00:00",
-  "resume": "Czech authorities took three major digital government services offline over the weekend following an attempted cyberattack, amid reports of similar incidents targeting public institutions across Europe.",
+  "id": "9348fea0edbe",
+  "source": "theregister",
+  "titre": "Malware devs weaponize tool that hinders AI-assisted reverse engineering",
+  "lien": "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478",
+  "date": "2026-11-30T20:32:07+00:00",
+  "resume": "Suspected banking malware masquerades as a security product, too",
   "horizon": "H1",
   "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 53,
-  "criteres": {
-   "source": 33.9,
-   "criticite": 5,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "europe"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lemagit",
-   "silicon"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:17.535583+00:00"
- },
- {
-  "id": "3d6a97717877",
-  "source": "mittr",
-  "titre": "AI learns from us. How can we learn from AI?",
-  "lien": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-  "date": "2026-11-30T10:00:00+00:00",
-  "resume": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 32.2,
-   "criticite": 6,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "report"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "therecord",
-   "theverge"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:18.707373+00:00"
- },
- {
-  "id": "945a2a69b369",
-  "source": "itconnect",
-  "titre": "Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement",
-  "lien": "https://www.it-connect.fr/rsa-casse-ia-rumeurs-cirg-cryptographie/",
-  "date": "2026-11-30T07:44:14+00:00",
-  "resume": "RSA cassé par l'IA ? 21 cryptographes lancent un groupe chargé de conseiller sur la divulgation d'informations en cas de cassage d'un algorithme de chiffrement. Le post Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement a été publié sur IT-Connect .",
-  "horizon": "H2",
-  "themes": [
+   "H1",
    "H2"
   ],
   "sous_themes": [
+   "H1:Menaces & APT",
+   "H2:Sécurité de l'IA",
    "H2:Usages & outils"
   ],
-  "score": 51,
+  "score": 52,
   "criteres": {
-   "source": 32.9,
-   "criticite": 18,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "attaque",
-    "lance"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.214477+00:00"
- },
- {
-  "id": "fd2c7f0416ed",
-  "source": "silicon",
-  "titre": "Europe : 1 570 milliards $ de dépenses IT en 2027",
-  "lien": "https://www.silicon.fr/business-1367/europe-1-570-milliards-de-depenses-it-en-2027-230729",
-  "date": "2026-11-30T09:57:47+00:00",
-  "resume": "L’Europe devrait dépenser 1 570 milliards $ en IT en 2027, portée par l’IA. Parallèlement, la souveraineté technologique devient une exigence opérationnelle ",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Régulation & éthique"
-  ],
-  "score": 51,
-  "criteres": {
-   "source": 31.7,
-   "criticite": 5,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "europe"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lemagit",
-   "therecord"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:11.224889+00:00"
- },
- {
-  "id": "dc1404d57c8d",
-  "source": "numerama",
-  "titre": "« La seule façon de garantir que tout le monde respecte les règles » : Dario Amodei déroule ses cinq principes pour imposer un rythme aux géants de l’IA",
-  "lien": "https://www.numerama.com/tech/2388089-la-seule-facon-de-garantir-que-tout-le-monde-respecte-les-regles-dario-amodei-deroule-ses-cinq-principes-pour-imposer-un-rythme-aux-geants-de-lia.html",
-  "date": "2026-11-30T16:35:28+00:00",
-  "resume": "Le patron d'Anthropic a publié ce lundi 30 novembre la suite de son essai « We Must Pace the Frontier ». Il y propose cinq principes pour une loi encadrant les modèles d'IA les plus avancés.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche",
-   "H2:Régulation & éthique"
-  ],
-  "score": 50,
-  "criteres": {
-   "source": 28.8,
-   "criticite": 14,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "loi",
-    "anthropic"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "theverge"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:12.338266+00:00"
- },
- {
-  "id": "277c8f1c32f1",
-  "source": "bleeping",
-  "titre": "Insurance provider Pacific Blue Cross investigates cyberattack",
-  "lien": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-  "date": "2026-11-30T13:08:08+00:00",
-  "resume": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 50,
-  "criteres": {
-   "source": 35.6,
+   "source": 31.8,
    "criticite": 0,
-   "corroboration": 14,
+   "corroboration": 20,
    "bruit": 0,
    "motifs": []
   },
@@ -1141,13 +1568,82 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 4,
   "corrobore_par": [
-   "theverge",
+   "securityweek",
+   "therecord",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:33.661369+00:00"
+ },
+ {
+  "id": "9ed37879f1fa",
+  "source": "numerama",
+  "titre": "Des labos d’IA assis sur une « bombe » cryptographique prête à exploser ? 21 cryptographes créent un collectif pour gérer la crise si elle arrive",
+  "lien": "https://www.numerama.com/tech/2387585-des-labos-dia-assis-sur-une-bombe-cryptographique-prete-a-exploser-21-cryptographes-creent-un-collectif-pour-gerer-la-crise-si-elle-arrive.html",
+  "date": "2026-11-30T16:08:40+00:00",
+  "resume": "Vingt et un cryptographes, dont Dan Boneh (Stanford) et Matthew Green (Johns Hopkins), ont fondé le Cryptography Incident Review Group, un collectif chargé d'évaluer les percées dans le cassage du chiffrement, dévoilé le 29 novembre. Il apparaît quatre jours après qu'un informaticien réputé s'est dit « quasi certain »…",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 50,
+  "criteres": {
+   "source": 29.9,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "mittr",
+   "securityweek",
    "thn"
   ],
   "iteration": 3,
-  "collecte": "2026-11-30T16:39:16.221733+00:00"
+  "collecte": "2026-11-30T16:39:12.338266+00:00"
+ },
+ {
+  "id": "7c980358adba",
+  "source": "numerama",
+  "titre": "« Pas d’incidents pertinents » : le Tesla FSD fait ses preuves aux Pays-Bas après 24 millions de kilomètres",
+  "lien": "https://www.numerama.com/vroom/2387729-pas-dincidents-pertinents-le-tesla-fsd-fait-ses-preuves-aux-pays-bas-apres-24-millions-de-kilometres.html",
+  "date": "2026-11-30T11:45:00+00:00",
+  "resume": "Depuis l'autorisation du FSD de Tesla le 10 avril 2026, le régulateur néerlandais RDW n'a eu à intervenir sur aucun incident « pertinent » lié au système. Il avait déjà fait ce constat en juin, après environ 24 millions de kilomètres parcourus.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 50,
+  "criteres": {
+   "source": 29.9,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "certfr",
+   "itconnect",
+   "lemagit"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:12.338266+00:00"
  },
  {
   "id": "e5095a2db734",
@@ -1182,118 +1678,6 @@
   "collecte": "2026-11-30T16:39:16.443192+00:00"
  },
  {
-  "id": "068c527230ea",
-  "source": "numerama",
-  "titre": "Si vous visiez un TV OLED de 2026 pour les fêtes, le LG G6 55″ vient de baisser son prix pour le Cyber Monday",
-  "lien": "https://www.numerama.com/tech/2388157-si-vous-visiez-un-tv-oled-de-2026-pour-les-fetes-le-lg-g6-55-vient-de-baisser-son-prix-pour-le-cyber-monday.html",
-  "date": "2026-11-30T16:16:01+00:00",
-  "resume": "[Deal du jour] À moins d'un mois de Noël, Darty baisse le prix du TV LG OLED55G6, le modèle 55 pouces de la gamme OLED evo 2026, qui passe à 1 299 € au lieu de 1 788 € pour le Cyber Monday.",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 49,
-  "criteres": {
-   "source": 28.8,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "bleeping",
-   "darkreading",
-   "sans",
-   "theverge"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:12.338266+00:00"
- },
- {
-  "id": "9ed37879f1fa",
-  "source": "numerama",
-  "titre": "Des labos d’IA assis sur une « bombe » cryptographique prête à exploser ? 21 cryptographes créent un collectif pour gérer la crise si elle arrive",
-  "lien": "https://www.numerama.com/tech/2387585-des-labos-dia-assis-sur-une-bombe-cryptographique-prete-a-exploser-21-cryptographes-creent-un-collectif-pour-gerer-la-crise-si-elle-arrive.html",
-  "date": "2026-11-30T16:08:40+00:00",
-  "resume": "Vingt et un cryptographes, dont Dan Boneh (Stanford) et Matthew Green (Johns Hopkins), ont fondé le Cryptography Incident Review Group, un collectif chargé d'évaluer les percées dans le cassage du chiffrement, dévoilé le 29 novembre. Il apparaît quatre jours après qu'un informaticien réputé s'est dit « quasi certain »…",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 49,
-  "criteres": {
-   "source": 28.8,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "securityweek",
-   "silicon",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:12.338266+00:00"
- },
- {
-  "id": "6cf98889c133",
-  "source": "bleeping",
-  "titre": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-  "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-  "date": "2026-11-30T12:39:54+00:00",
-  "resume": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
-  "horizon": "H1",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:Durcissement & DevSecOps"
-  ],
-  "score": 49,
-  "criteres": {
-   "source": 35.6,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "stolen"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "msft"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:16.221733+00:00"
- },
- {
   "id": "0f26f4c85294",
   "source": "bleeping",
   "titre": "easyDNS data breach exposes customer personal info, AWS keys",
@@ -1309,7 +1693,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 35.6,
+   "source": 35.9,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1331,6 +1715,81 @@
   "collecte": "2026-11-30T16:39:16.221733+00:00"
  },
  {
+  "id": "e9b2053be10e",
+  "source": "theverge",
+  "titre": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+  "lien": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+  "date": "2026-11-30T15:15:41+00:00",
+  "resume": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Usages & outils"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 31.0,
+   "criticite": 4,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "meta"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "huggingface",
+   "securityweek"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:19.007621+00:00"
+ },
+ {
+  "id": "5dbf0232018c",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
+  "date": "2026-11-30T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 48,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
   "id": "443fcdb6da1d",
   "source": "therecord",
   "titre": "Japan’s JERA power company says it was hacked",
@@ -1346,7 +1805,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 33.9,
+   "source": 34.2,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1367,45 +1826,6 @@
   "collecte": "2026-11-30T16:39:17.535583+00:00"
  },
  {
-  "id": "521a07d38648",
-  "source": "numerama",
-  "titre": "« Ils essaieront de saboter le travail à chaque étape » : des développeurs accusent Claude de torpiller leurs projets d’IA",
-  "lien": "https://www.numerama.com/cyberguerre/2387891-ils-essaieront-de-saboter-le-travail-a-chaque-etape-des-developpeurs-accusent-claude-de-torpiller-leurs-projets-dia.html",
-  "date": "2026-11-30T15:15:56+00:00",
-  "resume": "Depuis une semaine, la polémique enfle sur X autour de Claude Code. Anthropic dément tout sabotage, mais reconnaît avoir déjà bridé son modèle par le passé.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
-  ],
-  "score": 47,
-  "criteres": {
-   "source": 28.8,
-   "criticite": 4,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "anthropic"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "certfr",
-   "itconnect"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:12.338266+00:00"
- },
- {
   "id": "e4cf19767306",
   "source": "heise",
   "titre": "Wohl wegen KI: Japan leidet unter Flut an erfolgreichen Cyberangriffen",
@@ -1420,9 +1840,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 46,
+  "score": 47,
   "criteres": {
-   "source": 32.3,
+   "source": 33.2,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1475,18 +1895,59 @@
   "collecte": "2026-11-30T16:39:15.039456+00:00"
  },
  {
-  "id": "7c980358adba",
-  "source": "numerama",
-  "titre": "« Pas d’incidents pertinents » : le Tesla FSD fait ses preuves aux Pays-Bas après 24 millions de kilomètres",
-  "lien": "https://www.numerama.com/vroom/2387729-pas-dincidents-pertinents-le-tesla-fsd-fait-ses-preuves-aux-pays-bas-apres-24-millions-de-kilometres.html",
-  "date": "2026-11-30T11:45:00+00:00",
-  "resume": "Depuis l'autorisation du FSD de Tesla le 10 avril 2026, le régulateur néerlandais RDW n'a eu à intervenir sur aucun incident « pertinent » lié au système. Il avait déjà fait ce constat en juin, après environ 24 millions de kilomètres parcourus.",
+  "id": "21a1efaa3420",
+  "source": "theregister",
+  "titre": "ARTEX may be dangerous, but it's also dumb enough to hack itself",
+  "lien": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498",
+  "date": "2026-11-30T21:28:18+00:00",
+  "resume": "AI-powered pentesting tool can't tell its 127.0.0.1 from a hole in the ground",
   "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 43,
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 46,
   "criteres": {
-   "source": 28.8,
+   "source": 31.8,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "msft"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:33.661369+00:00"
+ },
+ {
+  "id": "068c527230ea",
+  "source": "numerama",
+  "titre": "Si vous visiez un TV OLED de 2026 pour les fêtes, le LG G6 55″ vient de baisser son prix pour le Cyber Monday",
+  "lien": "https://www.numerama.com/tech/2388157-si-vous-visiez-un-tv-oled-de-2026-pour-les-fetes-le-lg-g6-55-vient-de-baisser-son-prix-pour-le-cyber-monday.html",
+  "date": "2026-11-30T16:16:01+00:00",
+  "resume": "[Deal du jour] À moins d'un mois de Noël, Darty baisse le prix du TV LG OLED55G6, le modèle 55 pouces de la gamme OLED evo 2026, qui passe à 1 299 € au lieu de 1 788 € pour le Cyber Monday.",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 44,
+  "criteres": {
+   "source": 29.9,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1500,116 +1961,11 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "certfr",
-   "itconnect"
+   "bleeping",
+   "darkreading"
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:12.338266+00:00"
- },
- {
-  "id": "3818b1da3bc7",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Apache Struts (30 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
-  "date": "2026-11-30T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Apache Struts. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "heise"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
- },
- {
-  "id": "2858dc39f895",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans GLPI (30 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
-  "date": "2026-11-30T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges et une injection de code indirecte à distance (XSS).",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "itconnect"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
- },
- {
-  "id": "7647006fe493",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
-  "date": "2026-11-30T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
  },
  {
   "id": "b449f394a99c",
@@ -1626,9 +1982,9 @@
    "H2:Agents IA",
    "H2:Régulation & éthique"
   ],
-  "score": 42,
+  "score": 43,
   "criteres": {
-   "source": 34.5,
+   "source": 35.2,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -1648,6 +2004,77 @@
   "collecte": "2026-11-30T16:39:09.184297+00:00"
  },
  {
+  "id": "eb242d642b94",
+  "source": "lemagit",
+  "titre": "Ransomware : un affidé Rhysida s’est également mis à l’IA",
+  "lien": "https://www.lemagit.fr/actualites/366655545/Ransomware-un-affide-Rhysida-sest-egalement-mis-a-lIA",
+  "date": "2026-11-30T16:53:00+00:00",
+  "resume": "Le nombre d’enseignes de rançongiciels, dont des affidés utilisent l’IA pour conduire leurs attaques, continue de progresser. La liste vient de s’allonger avec Rhysida.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 35.2,
+   "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "ransomware"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.629764+00:00"
+ },
+ {
+  "id": "4feb2b9e01c8",
+  "source": "lemagit",
+  "titre": "Quand la cyberattaque commence dans les systèmes industriels",
+  "lien": "https://www.lemagit.fr/actualites/366655567/Quand-la-cyberattaque-commence-dans-les-systemes-industriels",
+  "date": "2026-11-30T12:40:00+00:00",
+  "resume": "Un cybercriminel associé à l’enseigne de ransomware Booba Project a commencé par s’infiltrer dans le réseau de contrôle de l’eau d’une ville, avant de remonter à ses systèmes d’information.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 35.2,
+   "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "ransomware"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.629764+00:00"
+ },
+ {
   "id": "ba022eb3badf",
   "source": "itconnect",
   "titre": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
@@ -1662,9 +2089,9 @@
    "H2:Marché & industrie",
    "H2:Usages & outils"
   ],
-  "score": 41,
+  "score": 42,
   "criteres": {
-   "source": 32.9,
+   "source": 33.6,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -1696,9 +2123,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 41,
+  "score": 42,
   "criteres": {
-   "source": 34.5,
+   "source": 35.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1734,9 +2161,9 @@
    "H2:Modèles & recherche",
    "H2:Usages & outils"
   ],
-  "score": 41,
+  "score": 42,
   "criteres": {
-   "source": 34.5,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1756,6 +2183,111 @@
   "collecte": "2026-11-30T16:39:16.382701+00:00"
  },
  {
+  "id": "3818b1da3bc7",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Apache Struts (30 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
+  "date": "2026-11-30T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Apache Struts. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "heise"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
+  "id": "2858dc39f895",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans GLPI (30 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
+  "date": "2026-11-30T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges et une injection de code indirecte à distance (XSS).",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "itconnect"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
+  "id": "7647006fe493",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
+  "date": "2026-11-30T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
   "id": "ae232e30c509",
   "source": "therecord",
   "titre": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
@@ -1769,7 +2301,7 @@
   "sous_themes": [],
   "score": 41,
   "criteres": {
-   "source": 33.9,
+   "source": 34.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1787,6 +2319,68 @@
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:17.535583+00:00"
+ },
+ {
+  "id": "d312885ea9b1",
+  "source": "heise",
+  "titre": "GrapheneOS für Motorola Signature 27 kommt erst 2027",
+  "lien": "https://www.heise.de/news/GrapheneOS-fuer-Motorola-Signature-27-kommt-erst-2027-11543125.html",
+  "date": "2026-11-30T14:39:00+00:00",
+  "resume": "Wer sich das Motorola Signature 27 nur wegen GrapheneOS kaufen will, kann sich das Geld noch sparen: Das Custom-ROM dafür soll erst 2027 erscheinen.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 33.2,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "itconnect"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:14.203526+00:00"
+ },
+ {
+  "id": "ad89dcc31a9a",
+  "source": "heise",
+  "titre": "Dutzende Sicherheitsprobleme in Wireshark 4.6.10 gelöst",
+  "lien": "https://www.heise.de/news/Dutzende-Sicherheitsprobleme-in-Wireshark-4-6-10-geloest-11542058.html",
+  "date": "2026-11-30T08:35:00+00:00",
+  "resume": "Angreifer können an mehreren Schwachstellen im Netzwerkanalysetool Wireshark ansetzen. Die Brotli-Lücke wird andernorts bereits ausgenutzt.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 33.2,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "sans"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:14.203526+00:00"
  },
  {
   "id": "adf908c9de19",
@@ -1807,7 +2401,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 32.8,
+   "source": 32.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1845,7 +2439,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 33.9,
+   "source": 34.2,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1865,28 +2459,65 @@
   "collecte": "2026-11-30T16:39:17.535583+00:00"
  },
  {
-  "id": "e9b2053be10e",
-  "source": "theverge",
-  "titre": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-  "lien": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-  "date": "2026-11-30T15:15:41+00:00",
-  "resume": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and…",
+  "id": "ea89c21df306",
+  "source": "darkreading",
+  "titre": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+  "lien": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+  "date": "2026-11-30T22:09:52+00:00",
+  "resume": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H1:Phishing & fraude",
+   "H2:Usages & outils"
+  ],
+  "score": 40,
+  "criteres": {
+   "source": 32.9,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:35.649601+00:00"
+ },
+ {
+  "id": "ddeb044c2cee",
+  "source": "huggingface",
+  "titre": "State of Open Source on Hugging Face: Fall 2026",
+  "lien": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "date": "2026-11-30T22:15:02+00:00",
+  "resume": "",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
   "sous_themes": [
-   "H2:Marché & industrie",
    "H2:Usages & outils"
   ],
   "score": 40,
   "criteres": {
-   "source": 29.3,
+   "source": 29.0,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "meta"
+    "open source"
    ]
   },
   "retenu": false,
@@ -1897,24 +2528,32 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "securityweek"
+   "heise"
   ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:19.007621+00:00"
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:36.894721+00:00"
  },
  {
-  "id": "d312885ea9b1",
-  "source": "heise",
-  "titre": "GrapheneOS für Motorola Signature 27 kommt erst 2027",
-  "lien": "https://www.heise.de/news/GrapheneOS-fuer-Motorola-Signature-27-kommt-erst-2027-11543125.html",
-  "date": "2026-11-30T14:39:00+00:00",
-  "resume": "Wer sich das Motorola Signature 27 nur wegen GrapheneOS kaufen will, kann sich das Geld noch sparen: Das Custom-ROM dafür soll erst 2027 erscheinen.",
+  "id": "394bc14931fc",
+  "source": "lmi",
+  "titre": "Artex : 8 choses à savoir sur l'IA agentique qui accélère les cyberattaques",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques",
+  "date": "2026-11-30T07:30:00+00:00",
+  "resume": "Moins de trois heures pour obtenir des privilèges élevés, jusqu'à 1 500 dollars de frais d'IA pour certaines campagnes : le framework open source Artex accélère les opérations offensives. Initialement conçu pour les tests d'intrusion, il est désormais utilisé par plusieurs groupes de cyberattaquants. Huit points pour…",
   "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs",
+   "H2:Agents IA",
+   "H2:Usages & outils"
+  ],
   "score": 39,
   "criteres": {
-   "source": 32.3,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1928,28 +2567,35 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "itconnect"
+   "actuia"
   ],
   "iteration": 3,
-  "collecte": "2026-11-30T16:39:14.203526+00:00"
+  "collecte": "2026-11-30T16:39:10.500140+00:00"
  },
  {
-  "id": "ad89dcc31a9a",
-  "source": "heise",
-  "titre": "Dutzende Sicherheitsprobleme in Wireshark 4.6.10 gelöst",
-  "lien": "https://www.heise.de/news/Dutzende-Sicherheitsprobleme-in-Wireshark-4-6-10-geloest-11542058.html",
-  "date": "2026-11-30T08:35:00+00:00",
-  "resume": "Angreifer können an mehreren Schwachstellen im Netzwerkanalysetool Wireshark ansetzen. Die Brotli-Lücke wird andernorts bereits ausgenutzt.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
+  "id": "ae76ba5eb202",
+  "source": "numerama",
+  "titre": "« Je n’en dirai pas plus » : un cryptographe français affirme avoir vu la percée de Claude qu’Anthropic s’apprêterait à dévoiler, et ce n’est pas ce que l’on croyait",
+  "lien": "https://www.numerama.com/tech/2387957-je-nen-dirai-pas-plus-un-cryptographe-francais-affirme-avoir-vu-la-percee-de-claude-quanthropic-sappreterait-a-devoiler-et-ce-nest-pas-ce-que-lon.html",
+  "date": "2026-11-30T15:55:58+00:00",
+  "resume": "Après l’hypothèse de Riemann, Claude aurait frappé en cryptographie. Le cryptographe Nadim Kobeissi a affirmé, le 30 novembre, avoir lu la percée qu’Anthropic s’apprêterait à dévoiler cette semaine. Il la juge « très significative », mais elle ne ressemble pas à ce que les réseaux sociaux imaginaient. Après plusieurs…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
   "score": 39,
   "criteres": {
-   "source": 32.3,
-   "criticite": 0,
-   "corroboration": 7,
+   "source": 29.9,
+   "criticite": 9,
+   "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "anthropic",
+    "français"
+   ]
   },
   "retenu": false,
   "une": false,
@@ -1957,12 +2603,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "sans"
-  ],
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 3,
-  "collecte": "2026-11-30T16:39:14.203526+00:00"
+  "collecte": "2026-11-30T16:39:12.338266+00:00"
  },
  {
   "id": "f1fd51fc4d0e",
@@ -1998,73 +2642,6 @@
   "collecte": "2026-11-30T16:39:15.039456+00:00"
  },
  {
-  "id": "56f18befbaa9",
-  "source": "lmi",
-  "titre": "Identité numérique : Docaposte lance Wallet Ready",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/identite-numerique-docaposte-lance-wallet-ready",
-  "date": "2026-11-30T12:52:19+00:00",
-  "resume": "Disponible dès maintenant, cette plateforme permet de vérifier et d'émettre des attestations certifiées, en prévision de l'entrée en vigueur des nouvelles obligations européennes à partir de décembre 2026.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 38,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 5,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "européen"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:10.500140+00:00"
- },
- {
-  "id": "ae76ba5eb202",
-  "source": "numerama",
-  "titre": "« Je n’en dirai pas plus » : un cryptographe français affirme avoir vu la percée de Claude qu’Anthropic s’apprêterait à dévoiler, et ce n’est pas ce que l’on croyait",
-  "lien": "https://www.numerama.com/tech/2387957-je-nen-dirai-pas-plus-un-cryptographe-francais-affirme-avoir-vu-la-percee-de-claude-quanthropic-sappreterait-a-devoiler-et-ce-nest-pas-ce-que-lon.html",
-  "date": "2026-11-30T15:55:58+00:00",
-  "resume": "Après l’hypothèse de Riemann, Claude aurait frappé en cryptographie. Le cryptographe Nadim Kobeissi a affirmé, le 30 novembre, avoir lu la percée qu’Anthropic s’apprêterait à dévoiler cette semaine. Il la juge « très significative », mais elle ne ressemble pas à ce que les réseaux sociaux imaginaient. Après plusieurs…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 38,
-  "criteres": {
-   "source": 28.8,
-   "criticite": 9,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "anthropic",
-    "français"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:12.338266+00:00"
- },
- {
   "id": "9d4dddf4b236",
   "source": "sans",
   "titre": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
@@ -2080,7 +2657,7 @@
   ],
   "score": 38,
   "criteres": {
-   "source": 30.8,
+   "source": 31.1,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2100,29 +2677,23 @@
   "collecte": "2026-11-30T16:39:17.773930+00:00"
  },
  {
-  "id": "44668e10c9dd",
-  "source": "silicon",
-  "titre": "Apple vs OpenAI : les raisons d’un conflit qui prend de l’ampleur",
-  "lien": "https://www.silicon.fr/business-1367/apple-vs-openai-les-raisons-dun-conflit-qui-prend-de-lampleur-230736",
-  "date": "2026-11-30T13:50:32+00:00",
-  "resume": "Apple et OpenAI s’affrontent désormais devant la justice américaine dans une bataille croissante autour des secrets industriels, du recrutement de talents et de l’accès aux fournisseurs. ",
-  "horizon": "H2",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H3:Durcissement & DevSecOps"
-  ],
-  "score": 36,
+  "id": "56f18befbaa9",
+  "source": "lmi",
+  "titre": "Identité numérique : Docaposte lance Wallet Ready",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/identite-numerique-docaposte-lance-wallet-ready",
+  "date": "2026-11-30T12:52:19+00:00",
+  "resume": "Disponible dès maintenant, cette plateforme permet de vérifier et d'émettre des attestations certifiées, en prévision de l'entrée en vigueur des nouvelles obligations européennes à partir de décembre 2026.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 37,
   "criteres": {
-   "source": 31.7,
-   "criticite": 4,
+   "source": 32.0,
+   "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "openai"
+    "européen"
    ]
   },
   "retenu": false,
@@ -2134,7 +2705,7 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 3,
-  "collecte": "2026-11-30T16:39:11.224889+00:00"
+  "collecte": "2026-11-30T16:39:10.500140+00:00"
  },
  {
   "id": "6466965e7d31",
@@ -2146,9 +2717,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 36,
+  "score": 37,
   "criteres": {
-   "source": 28.8,
+   "source": 29.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2168,6 +2739,43 @@
   "collecte": "2026-11-30T16:39:12.338266+00:00"
  },
  {
+  "id": "44668e10c9dd",
+  "source": "silicon",
+  "titre": "Apple vs OpenAI : les raisons d’un conflit qui prend de l’ampleur",
+  "lien": "https://www.silicon.fr/business-1367/apple-vs-openai-les-raisons-dun-conflit-qui-prend-de-lampleur-230736",
+  "date": "2026-11-30T13:50:32+00:00",
+  "resume": "Apple et OpenAI s’affrontent désormais devant la justice américaine dans une bataille croissante autour des secrets industriels, du recrutement de talents et de l’accès aux fournisseurs. ",
+  "horizon": "H2",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H3:Durcissement & DevSecOps"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 31.6,
+   "criticite": 4,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "openai"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:11.224889+00:00"
+ },
+ {
   "id": "dad4eb399122",
   "source": "bleeping",
   "titre": "Com group leader gets 14.5 years for blackmailing young girls",
@@ -2179,7 +2787,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 35.6,
+   "source": 35.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2197,23 +2805,86 @@
   "collecte": "2026-11-30T16:39:16.221733+00:00"
  },
  {
-  "id": "b6af529e6c8d",
-  "source": "certfr",
-  "titre": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
-  "date": "2026-11-30T00:00:00+00:00",
-  "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
-  "horizon": "H1",
+  "id": "71331debdae3",
+  "source": "huggingface",
+  "titre": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "lien": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "date": "2026-11-30T15:10:01+00:00",
+  "resume": "",
+  "horizon": "H2",
   "themes": [
-   "H1",
-   "H3"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H2:Modèles & recherche"
   ],
+  "score": 36,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "actuia"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:18.907268+00:00"
+ },
+ {
+  "id": "735dcabb1412",
+  "source": "huggingface",
+  "titre": "AutoFA: Towards Targeted AI Improvement",
+  "lien": "https://huggingface.co/blog/nvidia/autofa",
+  "date": "2026-11-30T13:56:10+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 36,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "securityweek"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:18.907268+00:00"
+ },
+ {
+  "id": "66c9e13f27f9",
+  "source": "lemagit",
+  "titre": "Comment Arquus prépare le déploiement de son ERP sur un cloud souverain",
+  "lien": "https://www.lemagit.fr/actualites/366655582/Comment-Arquus-prepare-le-deploiement-de-son-ERP-sur-un-cloud-souverain",
+  "date": "2026-11-30T10:14:00+00:00",
+  "resume": "L’industriel de la défense ne pouvait pas attendre S3NS et Bleu pour lancer son projet d’ERP hébergé dans un environnement SecNumCloud. Il a retenu S/4HANA et OVHcloud, avec le soutien de Sopra Steria, entre autres. Le déploiement en production est prévu au mois de janvier 2027.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 35.0,
+   "source": 35.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2228,25 +2899,152 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
+  "collecte": "2026-11-30T16:39:09.184297+00:00"
  },
  {
-  "id": "5dbf0232018c",
+  "id": "e2116cfd4757",
+  "source": "numerama",
+  "titre": "Le passe Navigo mensuel va passer à 93,40 € dès le 1er janvier 2027",
+  "lien": "https://www.numerama.com/vroom/2388033-le-passe-navigo-mensuel-va-passer-a-9340-e-des-le-1er-janvier-2027.html",
+  "date": "2026-11-30T15:21:39+00:00",
+  "resume": "Île-de-France Mobilités a confirmé ce lundi 30 novembre 2026 une hausse de 2,8 % de ses tarifs pour 2027, qui porte le passe Navigo mensuel à 93,40 €. C'est 2,60 € de plus qu'en 2026.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 35,
+  "criteres": {
+   "source": 29.9,
+   "criticite": 5,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "france"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:12.338266+00:00"
+ },
+ {
+  "id": "f8dc20d413bc",
+  "source": "numerama",
+  "titre": "Ariane 6 n’a qu’à bien se tenir : voilà la fusée européenne Spectrum Super Heavy, deux fois plus puissante",
+  "lien": "https://www.numerama.com/sciences/2387867-ariane-6-na-qua-bien-se-tenir-voila-la-fusee-europeenne-spectrum-super-heavy-deux-fois-plus-puissante.html",
+  "date": "2026-11-30T14:12:32+00:00",
+  "resume": "Isar Aerospace a présenté ce lundi 30 novembre 2026 la Spectrum Super Heavy, une fusée de 101 mètres en partie réutilisable, censée placer 50 tonnes en orbite basse à partir de 2031. La start-up allemande n'a atteint l'orbite pour la première fois qu'en septembre, avec une fusée qui emporte une tonne.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 35,
+  "criteres": {
+   "source": 29.9,
+   "criticite": 5,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "européen"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:12.338266+00:00"
+ },
+ {
+  "id": "120555713e88",
+  "source": "huggingface",
+  "titre": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "lien": "https://huggingface.co/blog/allenai/olmicro",
+  "date": "2026-11-30T16:17:39+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "introducing"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:18.907268+00:00"
+ },
+ {
+  "id": "1353e04a92a2",
+  "source": "itconnect",
+  "titre": "Roc 0.1.0 : après huit ans de développement, ce langage fonctionnel sort sa première version",
+  "lien": "https://www.it-connect.fr/roc-0-1-0-langage-fonctionnel-premiere-version/",
+  "date": "2026-11-30T16:27:00+00:00",
+  "resume": "Après huit ans de développement, le langage fonctionnel Roc sort sa version 0.1.0, avec un compilateur réécrit en Zig. Voici ce qu'il faut savoir. Le post Roc 0.1.0 : après huit ans de développement, ce langage fonctionnel sort sa première version a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 34,
+  "criteres": {
+   "source": 33.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.214477+00:00"
+ },
+ {
+  "id": "b6af529e6c8d",
   "source": "certfr",
-  "titre": "Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
   "date": "2026-11-30T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+  "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
   "horizon": "H1",
   "themes": [
-   "H1"
+   "H1",
+   "H3"
   ],
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 35.0,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2277,9 +3075,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 35.0,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2297,227 +3095,6 @@
   "collecte": "2026-11-30T16:39:08.458708+00:00"
  },
  {
-  "id": "66c9e13f27f9",
-  "source": "lemagit",
-  "titre": "Comment Arquus prépare le déploiement de son ERP sur un cloud souverain",
-  "lien": "https://www.lemagit.fr/actualites/366655582/Comment-Arquus-prepare-le-deploiement-de-son-ERP-sur-un-cloud-souverain",
-  "date": "2026-11-30T10:14:00+00:00",
-  "resume": "L’industriel de la défense ne pouvait pas attendre S3NS et Bleu pour lancer son projet d’ERP hébergé dans un environnement SecNumCloud. Il a retenu S/4HANA et OVHcloud, avec le soutien de Sopra Steria, entre autres. Le déploiement en production est prévu au mois de janvier 2027.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 34,
-  "criteres": {
-   "source": 34.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:09.184297+00:00"
- },
- {
-  "id": "e2116cfd4757",
-  "source": "numerama",
-  "titre": "Le passe Navigo mensuel va passer à 93,40 € dès le 1er janvier 2027",
-  "lien": "https://www.numerama.com/vroom/2388033-le-passe-navigo-mensuel-va-passer-a-9340-e-des-le-1er-janvier-2027.html",
-  "date": "2026-11-30T15:21:39+00:00",
-  "resume": "Île-de-France Mobilités a confirmé ce lundi 30 novembre 2026 une hausse de 2,8 % de ses tarifs pour 2027, qui porte le passe Navigo mensuel à 93,40 €. C'est 2,60 € de plus qu'en 2026.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 34,
-  "criteres": {
-   "source": 28.8,
-   "criticite": 5,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "france"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:12.338266+00:00"
- },
- {
-  "id": "f8dc20d413bc",
-  "source": "numerama",
-  "titre": "Ariane 6 n’a qu’à bien se tenir : voilà la fusée européenne Spectrum Super Heavy, deux fois plus puissante",
-  "lien": "https://www.numerama.com/sciences/2387867-ariane-6-na-qua-bien-se-tenir-voila-la-fusee-europeenne-spectrum-super-heavy-deux-fois-plus-puissante.html",
-  "date": "2026-11-30T14:12:32+00:00",
-  "resume": "Isar Aerospace a présenté ce lundi 30 novembre 2026 la Spectrum Super Heavy, une fusée de 101 mètres en partie réutilisable, censée placer 50 tonnes en orbite basse à partir de 2031. La start-up allemande n'a atteint l'orbite pour la première fois qu'en septembre, avec une fusée qui emporte une tonne.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 34,
-  "criteres": {
-   "source": 28.8,
-   "criticite": 5,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "européen"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:12.338266+00:00"
- },
- {
-  "id": "5fb784fa24ac",
-  "source": "thn",
-  "titre": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-  "lien": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-  "date": "2026-11-30T12:04:14+00:00",
-  "resume": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently…",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H2:Usages & outils"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:16.382701+00:00"
- },
- {
-  "id": "120555713e88",
-  "source": "huggingface",
-  "titre": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-  "lien": "https://huggingface.co/blog/allenai/olmicro",
-  "date": "2026-11-30T16:17:39+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 27.8,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "introducing"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:18.907268+00:00"
- },
- {
-  "id": "1353e04a92a2",
-  "source": "itconnect",
-  "titre": "Roc 0.1.0 : après huit ans de développement, ce langage fonctionnel sort sa première version",
-  "lien": "https://www.it-connect.fr/roc-0-1-0-langage-fonctionnel-premiere-version/",
-  "date": "2026-11-30T16:27:00+00:00",
-  "resume": "Après huit ans de développement, le langage fonctionnel Roc sort sa version 0.1.0, avec un compilateur réécrit en Zig. Voici ce qu'il faut savoir. Le post Roc 0.1.0 : après huit ans de développement, ce langage fonctionnel sort sa première version a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 33,
-  "criteres": {
-   "source": 32.9,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.214477+00:00"
- },
- {
-  "id": "81ab5a10f096",
-  "source": "silicon",
-  "titre": "La cryptographie à l’épreuve de l’IA : la tension monte dans l’écosystème",
-  "lien": "https://www.silicon.fr/cybersecurite-1371/cryptographie-ia-tension-ecosysteme-230725",
-  "date": "2026-11-30T11:33:13+00:00",
-  "resume": "Un collectif de cryptologues universitaires appelle les « labos IA » à abandonner la logique de surenchère au profit d'une approche plus ouverte. ",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 32,
-  "criteres": {
-   "source": 31.7,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:11.224889+00:00"
- },
- {
   "id": "022143dfb0d7",
   "source": "heise",
   "titre": "KI und Kryptografie: Gerüchte um bevorstehende Bekanntgabe eines Durchbruchs",
@@ -2527,9 +3104,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.3,
+   "source": 33.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2545,6 +3122,72 @@
   "corrobore_par": [],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:14.203526+00:00"
+ },
+ {
+  "id": "6b87370254b6",
+  "source": "zataz",
+  "titre": "Grenoble : un accès à un pare-feu Fortinet mis en vente",
+  "lien": "https://www.zataz.com/grenoble-un-acces-a-un-pare-feu-fortinet-mis-en-vente/",
+  "date": "2026-11-30T19:43:35+00:00",
+  "resume": "Un pirate informatique vend des accès Fortinet et revendique plusieurs intrusions, dont deux entreprises françaises.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 33,
+  "criteres": {
+   "source": 28.4,
+   "criticite": 5,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "français"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.564096+00:00"
+ },
+ {
+  "id": "81ab5a10f096",
+  "source": "silicon",
+  "titre": "La cryptographie à l’épreuve de l’IA : la tension monte dans l’écosystème",
+  "lien": "https://www.silicon.fr/cybersecurite-1371/cryptographie-ia-tension-ecosysteme-230725",
+  "date": "2026-11-30T11:33:13+00:00",
+  "resume": "Un collectif de cryptologues universitaires appelle les « labos IA » à abandonner la logique de surenchère au profit d'une approche plus ouverte. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 32,
+  "criteres": {
+   "source": 31.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:11.224889+00:00"
  },
  {
   "id": "74b167564593",
@@ -2576,6 +3219,40 @@
   "collecte": "2026-11-30T16:39:15.039456+00:00"
  },
  {
+  "id": "b9fb929a85cd",
+  "source": "silicon",
+  "titre": "Sur une ligne de fracture, les SIEM prennent nettement le pli de l’IA",
+  "lien": "https://www.silicon.fr/cybersecurite-1371/siem-magic-quadrant-2026-230744",
+  "date": "2026-11-30T17:09:44+00:00",
+  "resume": "Quoique sujets à la « plateformisation », les SIEM continuent à évoluer pour eux-mêmes, notamment à renfort d'IA. ",
+  "horizon": "H2",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:SOC & SIEM"
+  ],
+  "score": 32,
+  "criteres": {
+   "source": 31.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:31.132362+00:00"
+ },
+ {
   "id": "0002bf6a6486",
   "source": "numerama",
   "titre": "Apple Music Replay 2026 est disponible : comment accéder à votre rétrospective de l’année ?",
@@ -2585,9 +3262,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 29,
+  "score": 30,
   "criteres": {
-   "source": 28.8,
+   "source": 29.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2616,9 +3293,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 29,
+  "score": 30,
   "criteres": {
-   "source": 28.8,
+   "source": 29.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2645,9 +3322,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 29,
+  "score": 30,
   "criteres": {
-   "source": 28.8,
+   "source": 29.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2674,9 +3351,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 29,
+  "score": 30,
   "criteres": {
-   "source": 28.8,
+   "source": 29.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2694,70 +3371,6 @@
   "collecte": "2026-11-30T16:39:12.338266+00:00"
  },
  {
-  "id": "71331debdae3",
-  "source": "huggingface",
-  "titre": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-  "lien": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-  "date": "2026-11-30T15:10:01+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 28,
-  "criteres": {
-   "source": 27.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:18.907268+00:00"
- },
- {
-  "id": "735dcabb1412",
-  "source": "huggingface",
-  "titre": "AutoFA: Towards Targeted AI Improvement",
-  "lien": "https://huggingface.co/blog/nvidia/autofa",
-  "date": "2026-11-30T13:56:10+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 28,
-  "criteres": {
-   "source": 27.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:18.907268+00:00"
- },
- {
   "id": "d870dbb6000c",
   "source": "huggingface",
   "titre": "Edge AI in wonderland",
@@ -2769,9 +3382,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 28,
+  "score": 29,
   "criteres": {
-   "source": 27.8,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2804,9 +3417,9 @@
    "H1:Menaces & APT",
    "H1:Phishing & fraude"
   ],
-  "score": 25,
+  "score": 26,
   "criteres": {
-   "source": 34.5,
+   "source": 34.8,
    "criticite": 6,
    "corroboration": 20,
    "bruit": -35,
@@ -2831,40 +3444,6 @@
   "collecte": "2026-11-30T16:39:16.382701+00:00"
  },
  {
-  "id": "08285b7eb118",
-  "source": "sans",
-  "titre": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
-  "lien": "https://isc.sans.edu/diary/rss/33558",
-  "date": "2026-11-30T02:00:03+00:00",
-  "resume": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-  "horizon": "H3",
-  "themes": [],
-  "sous_themes": [],
-  "score": 16,
-  "criteres": {
-   "source": 30.8,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": -35,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "bleeping",
-   "numerama",
-   "securityweek",
-   "theverge"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:17.773930+00:00"
- },
- {
   "id": "f8648b78a2f3",
   "source": "numerama",
   "titre": "GTA 6 reçoit une mise à jour avec 117 correctifs",
@@ -2878,9 +3457,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 1,
+  "score": 2,
   "criteres": {
-   "source": 28.8,
+   "source": 29.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": -35,
@@ -2898,5 +3477,34 @@
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:12.338266+00:00"
+ },
+ {
+  "id": "08285b7eb118",
+  "source": "sans",
+  "titre": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
+  "lien": "https://isc.sans.edu/diary/rss/33558",
+  "date": "2026-11-30T02:00:03+00:00",
+  "resume": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+  "horizon": "H3",
+  "themes": [],
+  "sous_themes": [],
+  "score": 0,
+  "criteres": {
+   "source": 31.1,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": -35,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:17.773930+00:00"
  }
 ]

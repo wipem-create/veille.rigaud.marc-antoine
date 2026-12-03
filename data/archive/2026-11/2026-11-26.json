@@ -16,7 +16,7 @@
   ],
   "score": 83,
   "criteres": {
-   "source": 35.6,
+   "source": 35.9,
    "criticite": 27,
    "corroboration": 20,
    "bruit": 0,
@@ -31,10 +31,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "certfr",
    "itconnect",
+   "securityweek",
    "theverge"
   ],
   "iteration": 2,
@@ -75,12 +76,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 8,
+  "corroboration": 9,
   "corrobore_par": [
    "bleeping",
-   "darkreading",
+   "certfr",
    "heise",
    "itconnect",
+   "silicon",
    "therecord",
    "theregister",
    "thn"
@@ -143,9 +145,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 79,
+  "score": 80,
   "criteres": {
-   "source": 34.5,
+   "source": 34.8,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -157,7 +159,7 @@
   },
   "retenu": true,
   "une": true,
-  "flash": false,
+  "flash": true,
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
@@ -175,54 +177,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "dceb582edd36",
-  "source": "lmi",
-  "titre": "Artex : les cyberattaquants intensifient l'utilisation d'agents IA offensifs",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-les-cyberattaquants-intensifient-l-utilisation-d-agents-ia-offensifs",
-  "date": "2026-11-26T07:30:00+00:00",
-  "resume": "L’utilisation d’Artex, un framework de tests d’intrusion piloté par des agents d’intelligence artificielle, progresse dans les campagnes malveillantes. Selon Microsoft Threat Intelligence, plusieurs groupes liés à des États et des acteurs cybercriminels l’exploitent pour automatiser la reconnaissance de réseaux, les…",
-  "horizon": "H2",
-  "themes": [
-   "H1",
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H2:Agents IA",
-   "H2:Régulation & éthique",
-   "H3:Automatisation & IA au SOC"
-  ],
-  "score": 77,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 24,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "exploit",
-    "agent",
-    "microsoft"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "lemagit",
-   "msft",
-   "therecord",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:34.108628+00:00"
- },
- {
   "id": "0411f920644e",
   "source": "thn",
   "titre": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
@@ -236,9 +190,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 76,
+  "score": 77,
   "criteres": {
-   "source": 34.5,
+   "source": 34.8,
    "criticite": 22,
    "corroboration": 20,
    "bruit": 0,
@@ -253,15 +207,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 8,
+  "corroboration": 7,
   "corrobore_par": [
    "bleeping",
+   "certfr",
    "darkreading",
    "heise",
    "itconnect",
-   "lmi",
-   "securityweek",
-   "theregister"
+   "securityweek"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -280,9 +233,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 72,
+  "score": 71,
   "criteres": {
-   "source": 35.0,
+   "source": 34.3,
    "criticite": 17,
    "corroboration": 20,
    "bruit": 0,
@@ -308,6 +261,92 @@
   "collecte": "2026-11-27T14:45:32.190203+00:00"
  },
  {
+  "id": "dceb582edd36",
+  "source": "lmi",
+  "titre": "Artex : les cyberattaquants intensifient l'utilisation d'agents IA offensifs",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-les-cyberattaquants-intensifient-l-utilisation-d-agents-ia-offensifs",
+  "date": "2026-11-26T07:30:00+00:00",
+  "resume": "L’utilisation d’Artex, un framework de tests d’intrusion piloté par des agents d’intelligence artificielle, progresse dans les campagnes malveillantes. Selon Microsoft Threat Intelligence, plusieurs groupes liés à des États et des acteurs cybercriminels l’exploitent pour automatiser la reconnaissance de réseaux, les…",
+  "horizon": "H2",
+  "themes": [
+   "H1",
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H2:Agents IA",
+   "H2:Régulation & éthique",
+   "H3:Automatisation & IA au SOC"
+  ],
+  "score": 70,
+  "criteres": {
+   "source": 32.0,
+   "criticite": 24,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "exploit",
+    "agent",
+    "microsoft"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lebigdata",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:34.108628+00:00"
+ },
+ {
+  "id": "d085bc8d57aa",
+  "source": "lemagit",
+  "titre": "Rançongiciels : une menace qui s’intensifie (nouveau magazine Information sécurité)",
+  "lien": "https://www.lemagit.fr/actualites/366655557/Rancongiciels-une-menace-qui-sintensifie",
+  "date": "2026-11-26T13:10:00+00:00",
+  "resume": "Si la France peut apparaître relativement protégée de l’intensification de la menace, il serait malvenu de baisser la garde. Car la menace des ransomwares change, qualitativement, avec un raccourcissement de la fenêtre de détection. C’est le sujet que nous abordons dans ce numéro 34 du magazine Information Sécurité.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion",
+   "H3:Détection & threat hunting"
+  ],
+  "score": 62,
+  "criteres": {
+   "source": 35.2,
+   "criticite": 13,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "rançongiciel",
+    "france"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "heise",
+   "securityweek"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:33.035912+00:00"
+ },
+ {
   "id": "ecbc7a930c32",
   "source": "itconnect",
   "titre": "La FIFA confirme une cyberattaque : le Handsome Boy Hacking Club revendique le vol de données",
@@ -321,9 +360,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 59,
+  "score": 60,
   "criteres": {
-   "source": 32.9,
+   "source": 33.6,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -337,39 +376,40 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 7,
   "corrobore_par": [
    "darkreading",
    "heise",
    "lmi",
    "securityweek",
-   "therecord"
+   "therecord",
+   "thn"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:32.032328+00:00"
  },
  {
-  "id": "b5ee3d4cf261",
-  "source": "lmi",
-  "titre": "Cyberattaque : la FIFA confirme le vol de données personnelles et professionnelles",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-la-fifa-confirme-le-vol-de-donnees-personnelles-et-professionnelles",
-  "date": "2026-11-26T13:46:15+00:00",
-  "resume": "La Fédération internationale de football (FIFA) a été victime d'une cyberattaque ayant permis à des pirates d'accéder à des informations personnelles et professionnelles. l'organisation assure que les documents liés à son projet controversé de cession d'une partie de ses activités commerciales n'ont pas été touchés.",
-  "horizon": "H1",
+  "id": "8f1b8ece031e",
+  "source": "bleeping",
+  "titre": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
+  "lien": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
+  "date": "2026-11-26T21:06:22+00:00",
+  "resume": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions"
+   "H2:Marché & industrie"
   ],
-  "score": 59,
+  "score": 60,
   "criteres": {
-   "source": 32.8,
-   "criticite": 6,
+   "source": 35.9,
+   "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "vol de données"
+    "openai"
    ]
   },
   "retenu": true,
@@ -378,15 +418,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 4,
   "corrobore_par": [
-   "heise",
-   "itconnect",
-   "securityweek",
-   "therecord"
+   "lebigdata",
+   "numerama",
+   "securityweek"
   ],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:34.108628+00:00"
+  "collecte": "2026-11-27T14:45:41.877946+00:00"
  },
  {
   "id": "a2a7759f5208",
@@ -402,9 +441,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 58,
+  "score": 59,
   "criteres": {
-   "source": 34.5,
+   "source": 35.2,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -428,6 +467,46 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:33.035912+00:00"
+ },
+ {
+  "id": "b5ee3d4cf261",
+  "source": "lmi",
+  "titre": "Cyberattaque : la FIFA confirme le vol de données personnelles et professionnelles",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-la-fifa-confirme-le-vol-de-donnees-personnelles-et-professionnelles",
+  "date": "2026-11-26T13:46:15+00:00",
+  "resume": "La Fédération internationale de football (FIFA) a été victime d'une cyberattaque ayant permis à des pirates d'accéder à des informations personnelles et professionnelles. l'organisation assure que les documents liés à son projet controversé de cession d'une partie de ses activités commerciales n'ont pas été touchés.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 58,
+  "criteres": {
+   "source": 32.0,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "vol de données"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "heise",
+   "itconnect",
+   "securityweek",
+   "therecord"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
   "id": "1b19f1a5b604",
@@ -462,54 +541,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 8,
+  "corroboration": 5,
   "corrobore_par": [
    "bleeping",
    "darkreading",
-   "lemagit",
-   "lmi",
-   "msft",
    "therecord",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "c850875f68cb",
-  "source": "theregister",
-  "titre": "'Significant number of customer records' pwned in Flight Centre Travel Group breach",
-  "lien": "https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360",
-  "date": "2026-11-26T15:29:00+00:00",
-  "resume": "The latest attack in spate of similar incidents targeting booking systems globally",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 58,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 6,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "numerama",
-   "securityweek",
-   "silicon",
    "thn"
   ],
   "iteration": 2,
@@ -543,14 +579,16 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 9,
   "corrobore_par": [
    "heise",
    "itconnect",
    "lemagit",
    "lmi",
    "therecord",
-   "theregister"
+   "theregister",
+   "theverge",
+   "thn"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:42.441940+00:00"
@@ -608,9 +646,9 @@
    "H1:Fuites & intrusions",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 54,
+  "score": 55,
   "criteres": {
-   "source": 34.5,
+   "source": 34.8,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -646,9 +684,9 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 54,
+  "score": 55,
   "criteres": {
-   "source": 34.5,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -680,9 +718,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 54,
+  "score": 55,
   "criteres": {
-   "source": 34.5,
+   "source": 35.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -704,31 +742,24 @@
   "collecte": "2026-11-27T14:45:33.035912+00:00"
  },
  {
-  "id": "d085bc8d57aa",
-  "source": "lemagit",
-  "titre": "Rançongiciels : une menace qui s’intensifie (nouveau magazine Information sécurité)",
-  "lien": "https://www.lemagit.fr/actualites/366655557/Rancongiciels-une-menace-qui-sintensifie",
-  "date": "2026-11-26T13:10:00+00:00",
-  "resume": "Si la France peut apparaître relativement protégée de l’intensification de la menace, il serait malvenu de baisser la garde. Car la menace des ransomwares change, qualitativement, avec un raccourcissement de la fenêtre de détection. C’est le sujet que nous abordons dans ce numéro 34 du magazine Information Sécurité.",
+  "id": "c2432cbd2f95",
+  "source": "thn",
+  "titre": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
+  "lien": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
+  "date": "2026-11-26T19:39:57+00:00",
+  "resume": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much.…",
   "horizon": "H1",
   "themes": [
-   "H1",
-   "H3"
+   "H2"
   ],
-  "sous_themes": [
-   "H1:Rançongiciels & extorsion",
-   "H3:Détection & threat hunting"
-  ],
-  "score": 54,
+  "sous_themes": [],
+  "score": 55,
   "criteres": {
-   "source": 34.5,
-   "criticite": 13,
-   "corroboration": 7,
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 20,
    "bruit": 0,
-   "motifs": [
-    "rançongiciel",
-    "france"
-   ]
+   "motifs": []
   },
   "retenu": true,
   "une": false,
@@ -736,12 +767,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 4,
   "corrobore_par": [
-   "securityweek"
+   "darkreading",
+   "lmi",
+   "theverge"
   ],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:33.035912+00:00"
+  "collecte": "2026-11-27T14:45:42.317291+00:00"
  },
  {
   "id": "6bda8080a61c",
@@ -757,9 +790,49 @@
   "sous_themes": [
    "H1:Phishing & fraude"
   ],
+  "score": 55,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "bleeping",
+   "darkreading",
+   "elastic",
+   "heise",
+   "securityweek"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:42.317291+00:00"
+ },
+ {
+  "id": "5c5cb06e0356",
+  "source": "itconnect",
+  "titre": "Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les États-Unis",
+  "lien": "https://www.it-connect.fr/navires-pirates-iran-fortigate/",
+  "date": "2026-11-26T16:14:00+00:00",
+  "resume": "Pétroliers, méthanier : jusqu'à 50 navires auraient subi une cyberattaque via des pare-feu FortiGate non patchés. Washington soupçonne l'Iran. Le post Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les États-Unis a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
+  ],
   "score": 54,
   "criteres": {
-   "source": 34.5,
+   "source": 33.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -773,13 +846,48 @@
   "signal_confirme": null,
   "corroboration": 5,
   "corrobore_par": [
-   "darkreading",
-   "elastic",
-   "heise",
-   "securityweek"
+   "lebigdata",
+   "numerama",
+   "silicon",
+   "zataz"
   ],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:42.317291+00:00"
+  "collecte": "2026-11-27T14:45:32.032328+00:00"
+ },
+ {
+  "id": "1cfcf26f6e5a",
+  "source": "itconnect",
+  "titre": "Signature NTLM : les mises à jour de novembre 2026 perturbent l’authentification sur Windows",
+  "lien": "https://www.it-connect.fr/windows-novembre-2026-echec-authentification-ntlm-proxy-sso/",
+  "date": "2026-11-26T05:17:49+00:00",
+  "resume": "Depuis les mises à jour Windows de novembre 2026, l'authentification NTLM peut échouer dans certains cas, notamment avec les proxys et certains SSO. Le post Signature NTLM : les mises à jour de novembre 2026 perturbent l’authentification sur Windows a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 54,
+  "criteres": {
+   "source": 33.6,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "certfr",
+   "heise",
+   "lemagit",
+   "numerama",
+   "theregister"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.032328+00:00"
  },
  {
   "id": "02b9563d2517",
@@ -795,7 +903,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 33.9,
+   "source": 34.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -807,49 +915,16 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "darkreading",
    "mittr",
+   "sans",
    "securityweek",
    "theverge"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:43.324469+00:00"
- },
- {
-  "id": "1cfcf26f6e5a",
-  "source": "itconnect",
-  "titre": "Signature NTLM : les mises à jour de novembre 2026 perturbent l’authentification sur Windows",
-  "lien": "https://www.it-connect.fr/windows-novembre-2026-echec-authentification-ntlm-proxy-sso/",
-  "date": "2026-11-26T05:17:49+00:00",
-  "resume": "Depuis les mises à jour Windows de novembre 2026, l'authentification NTLM peut échouer dans certains cas, notamment avec les proxys et certains SSO. Le post Signature NTLM : les mises à jour de novembre 2026 perturbent l’authentification sur Windows a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 53,
-  "criteres": {
-   "source": 32.9,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "certfr",
-   "heise",
-   "numerama",
-   "theregister"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.032328+00:00"
  },
  {
   "id": "763fc9247ff6",
@@ -861,9 +936,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 52,
+  "score": 53,
   "criteres": {
-   "source": 32.3,
+   "source": 33.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -897,9 +972,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 52,
+  "score": 53,
   "criteres": {
-   "source": 32.3,
+   "source": 33.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -933,9 +1008,113 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 33.2,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "certfr",
+   "itconnect",
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:39.067135+00:00"
+ },
+ {
+  "id": "d02ca1b7853a",
+  "source": "silicon",
+  "titre": "Datacenters dans l’espace : la FCC autorise SpaceX à déployer un million de satellites",
+  "lien": "https://www.silicon.fr/business-1367/datacenters-dans-lespace-la-fcc-autorise-spacex-a-deployer-un-million-de-satellites-230695",
+  "date": "2026-11-26T13:11:41+00:00",
+  "resume": "Le régulateur américain a validé le projet Starmind. Reste à prouver que le calcul en orbite est faisable, et qu'il vaut ses nuisances. ",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
   "score": 52,
   "criteres": {
-   "source": 32.3,
+   "source": 31.6,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "bleeping",
+   "itconnect",
+   "lemagit",
+   "theverge"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:35.409350+00:00"
+ },
+ {
+  "id": "29118c5b6887",
+  "source": "theregister",
+  "titre": "Wyoming uranium operation shuts down after cyberattack",
+  "lien": "https://www.theregister.com/security/2026/11/26/wyoming-uranium-operation-shuts-down-after-cyberattack/5312323",
+  "date": "2026-11-26T14:02:00+00:00",
+  "resume": "Peninsula Energy says plant and wellfield control systems were affected, with no restart date yet",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 52,
+  "criteres": {
+   "source": 31.8,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "energy"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
+  "id": "401d9c3e63d6",
+  "source": "theregister",
+  "titre": "Company was religious about backups but sinned by leaving them exposed",
+  "lien": "https://www.theregister.com/security/2026/11/26/company-was-religious-about-backups-but-sinned-by-leaving-them-exposed/5312234",
+  "date": "2026-11-26T13:22:00+00:00",
+  "resume": "Never put the backup server in the same Windows domain as production",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 52,
+  "criteres": {
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -949,12 +1128,45 @@
   "signal_confirme": null,
   "corroboration": 4,
   "corrobore_par": [
-   "itconnect",
+   "darkreading",
    "securityweek",
    "thn"
   ],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:39.067135+00:00"
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
+  "id": "d01b7ee1f1ae",
+  "source": "theregister",
+  "titre": "UK Home Office waved through border system without a working fix for bad data",
+  "lien": "https://www.theregister.com/security/2026/11/26/uk-home-office-waved-through-border-system-without-a-working-fix-for-bad-data/5312162",
+  "date": "2026-11-26T09:30:00+00:00",
+  "resume": "ICO reprimand follows failings that risked wrongful detention, with a temporary correction process taking more than a year to arrive",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 52,
+  "criteres": {
+   "source": 31.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "certfr",
+   "itconnect",
+   "therecord"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
   "id": "ef52318ca607",
@@ -970,9 +1182,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 50,
+  "score": 51,
   "criteres": {
-   "source": 32.9,
+   "source": 33.6,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -993,6 +1205,75 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:32.032328+00:00"
+ },
+ {
+  "id": "a8fc3dfa4b8f",
+  "source": "lemagit",
+  "titre": "Airbus branche ses données sur le temps réel",
+  "lien": "https://www.lemagit.fr/etude/Airbus-branche-ses-donnees-sur-le-temps-reel",
+  "date": "2026-11-26T07:55:00+00:00",
+  "resume": "Pendant dix ans, sa grande plateforme analytique a fait tourner les traitements par millions. Mais pour tenir ses cadences, Airbus ne peut plus toujours attendre le prochain batch. L’avionneur s’est donc construit un second socle, capable de réagir aux événements dès qu’ils surviennent.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 49,
+  "criteres": {
+   "source": 35.2,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lmi",
+   "numerama"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:33.035912+00:00"
+ },
+ {
+  "id": "ca212e2c7fbc",
+  "source": "thn",
+  "titre": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
+  "lien": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
+  "date": "2026-11-26T15:13:41+00:00",
+  "resume": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. \"These are real developers, not throwaway accounts,\"…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Menaces & APT"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "sans",
+   "securityweek"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:42.317291+00:00"
  },
  {
   "id": "8abd31101229",
@@ -1033,52 +1314,22 @@
   "collecte": "2026-11-27T14:45:42.441940+00:00"
  },
  {
-  "id": "a8fc3dfa4b8f",
-  "source": "lemagit",
-  "titre": "Airbus branche ses données sur le temps réel",
-  "lien": "https://www.lemagit.fr/etude/Airbus-branche-ses-donnees-sur-le-temps-reel",
-  "date": "2026-11-26T07:55:00+00:00",
-  "resume": "Pendant dix ans, sa grande plateforme analytique a fait tourner les traitements par millions. Mais pour tenir ses cadences, Airbus ne peut plus toujours attendre le prochain batch. L’avionneur s’est donc construit un second socle, capable de réagir aux événements dès qu’ils surviennent.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 48,
-  "criteres": {
-   "source": 34.5,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lmi",
-   "numerama"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:33.035912+00:00"
- },
- {
-  "id": "c2432cbd2f95",
-  "source": "thn",
-  "titre": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-  "lien": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-  "date": "2026-11-26T19:39:57+00:00",
-  "resume": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much.…",
+  "id": "de989c28c370",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans HPE Aruba Networking Airwave (26 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1628/",
+  "date": "2026-11-26T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Airwave. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
   "horizon": "H1",
   "themes": [
-   "H2"
+   "H1"
   ],
-  "sous_themes": [],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
   "score": 48,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1092,11 +1343,11 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "lmi",
-   "theverge"
+   "bleeping",
+   "thn"
   ],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:42.317291+00:00"
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
  },
  {
   "id": "cd5b01d2b4b4",
@@ -1112,9 +1363,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 47,
+  "score": 46,
   "criteres": {
-   "source": 32.8,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1135,150 +1386,19 @@
   "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
-  "id": "8f1b8ece031e",
-  "source": "bleeping",
-  "titre": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-  "lien": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-  "date": "2026-11-26T21:06:22+00:00",
-  "resume": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 47,
-  "criteres": {
-   "source": 35.6,
-   "criticite": 4,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "openai"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "numerama"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:41.877946+00:00"
- },
- {
-  "id": "d02ca1b7853a",
-  "source": "silicon",
-  "titre": "Datacenters dans l’espace : la FCC autorise SpaceX à déployer un million de satellites",
-  "lien": "https://www.silicon.fr/business-1367/datacenters-dans-lespace-la-fcc-autorise-spacex-a-deployer-un-million-de-satellites-230695",
-  "date": "2026-11-26T13:11:41+00:00",
-  "resume": "Le régulateur américain a validé le projet Starmind. Reste à prouver que le calcul en orbite est faisable, et qu'il vaut ses nuisances. ",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 46,
-  "criteres": {
-   "source": 31.7,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "theverge"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:35.409350+00:00"
- },
- {
-  "id": "401d9c3e63d6",
+  "id": "c850875f68cb",
   "source": "theregister",
-  "titre": "Company was religious about backups but sinned by leaving them exposed",
-  "lien": "https://www.theregister.com/security/2026/11/26/company-was-religious-about-backups-but-sinned-by-leaving-them-exposed/5312234",
-  "date": "2026-11-26T13:22:00+00:00",
-  "resume": "Never put the backup server in the same Windows domain as production",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 46,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "d01b7ee1f1ae",
-  "source": "theregister",
-  "titre": "UK Home Office waved through border system without a working fix for bad data",
-  "lien": "https://www.theregister.com/security/2026/11/26/uk-home-office-waved-through-border-system-without-a-working-fix-for-bad-data/5312162",
-  "date": "2026-11-26T09:30:00+00:00",
-  "resume": "ICO reprimand follows failings that risked wrongful detention, with a temporary correction process taking more than a year to arrive",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 46,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "certfr",
-   "itconnect"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "29118c5b6887",
-  "source": "theregister",
-  "titre": "Wyoming uranium operation shuts down after cyberattack",
-  "lien": "https://www.theregister.com/security/2026/11/26/wyoming-uranium-operation-shuts-down-after-cyberattack/5312323",
-  "date": "2026-11-26T14:02:00+00:00",
-  "resume": "Peninsula Energy says plant and wellfield control systems were affected, with no restart date yet",
+  "titre": "'Significant number of customer records' pwned in Flight Centre Travel Group breach",
+  "lien": "https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360",
+  "date": "2026-11-26T15:29:00+00:00",
+  "resume": "The latest attack in spate of similar incidents targeting booking systems globally",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
-  "sous_themes": [],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
   "score": 45,
   "criteres": {
    "source": 31.8,
@@ -1286,7 +1406,7 @@
    "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "energy"
+    "breach"
    ]
   },
   "retenu": true,
@@ -1297,7 +1417,7 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "darkreading"
+   "lemagit"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:40.548828+00:00"
@@ -1318,7 +1438,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 32.8,
+   "source": 32.9,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -1356,7 +1476,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 35.6,
+   "source": 35.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1385,9 +1505,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 40,
+  "score": 41,
   "criteres": {
-   "source": 32.9,
+   "source": 33.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1407,42 +1527,6 @@
   "collecte": "2026-11-27T14:45:32.032328+00:00"
  },
  {
-  "id": "5c5cb06e0356",
-  "source": "itconnect",
-  "titre": "Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les États-Unis",
-  "lien": "https://www.it-connect.fr/navires-pirates-iran-fortigate/",
-  "date": "2026-11-26T16:14:00+00:00",
-  "resume": "Pétroliers, méthanier : jusqu'à 50 navires auraient subi une cyberattaque via des pare-feu FortiGate non patchés. Washington soupçonne l'Iran. Le post Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les États-Unis a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 40,
-  "criteres": {
-   "source": 32.9,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "numerama"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.032328+00:00"
- },
- {
   "id": "49da20359108",
   "source": "huggingface",
   "titre": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
@@ -1454,9 +1538,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 40,
+  "score": 41,
   "criteres": {
-   "source": 27.8,
+   "source": 29.0,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -1490,9 +1574,9 @@
   "sous_themes": [
    "H2:Usages & outils"
   ],
-  "score": 39,
+  "score": 40,
   "criteres": {
-   "source": 34.5,
+   "source": 35.2,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -1512,6 +1596,72 @@
   "collecte": "2026-11-27T14:45:33.035912+00:00"
  },
  {
+  "id": "b56d3a50ee77",
+  "source": "heise",
+  "titre": "Autonome KI-Angriffe: BSI warnt vor Bedrohung durch AOF",
+  "lien": "https://www.heise.de/news/Kuenstliche-Intelligenz-als-Angreifer-Eine-neue-Aera-hat-begonnen-11539545.html",
+  "date": "2026-11-26T16:02:00+00:00",
+  "resume": "Attacken mit KI-Frameworks: Das BSI warnt und im heise security PRO-Talk diskutieren Sicherheitsverantwortliche, wie man die Gefahr in den Griff bekommen kann.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 33.2,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "numerama"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:39.067135+00:00"
+ },
+ {
+  "id": "7c456df374b7",
+  "source": "heise",
+  "titre": "Illegales IPTV: Europol-Aktion stört 57 Piraterie-Dienste",
+  "lien": "https://www.heise.de/news/Europol-Ermittler-folgen-der-Krypto-Spur-illegaler-IPTV-Dienste-11538501.html",
+  "date": "2026-11-26T06:41:00+00:00",
+  "resume": "Ermittler aus elf Ländern haben Krypto-Zahlungen an illegale IPTV-Dienste verfolgt. 57 Dienste wurden gestört, über 26 Millionen Euro zurückverfolgt.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 40,
+  "criteres": {
+   "source": 33.2,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lebigdata"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:39.067135+00:00"
+ },
+ {
   "id": "2d2082016426",
   "source": "heise",
   "titre": "1Password: Kundendaten entfleucht",
@@ -1525,9 +1675,9 @@
   "sous_themes": [
    "H1:Phishing & fraude"
   ],
-  "score": 39,
+  "score": 40,
   "criteres": {
-   "source": 32.3,
+   "source": 33.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1547,24 +1697,22 @@
   "collecte": "2026-11-27T14:45:39.067135+00:00"
  },
  {
-  "id": "dde8ea433cc1",
-  "source": "lmi",
-  "titre": "Les lunettes Meta dans le viseur de la justice néerlandaise",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-lunettes-meta-dans-le-viseur-de-la-justice-neerlandaise",
-  "date": "2026-11-26T16:18:59+00:00",
-  "resume": "Deux associations néerlandaises demandent à la justice de suspendre la commercialisation des lunettes connectées de Meta et Ray-Ban. Elles dénoncent un dispositif qui permet de filmer des personnes à leur insu, en contradiction avec les règles européennes sur la protection de la vie privée.",
+  "id": "57249ab311d4",
+  "source": "theregister",
+  "titre": "UK privacy watchdog faces probe into its workplace culture",
+  "lien": "https://www.theregister.com/public-sector/2026/11/26/uk-privacy-watchdog-faces-probe-into-its-workplace-culture/5312380",
+  "date": "2026-11-26T16:16:00+00:00",
+  "resume": "Independent review will examine leadership, accountability, and how staff concerns were handled before former commissioner John Edwards resigned",
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 38,
+  "score": 39,
   "criteres": {
-   "source": 32.8,
-   "criticite": 5,
-   "corroboration": 0,
+   "source": 31.8,
+   "criticite": 0,
+   "corroboration": 7,
    "bruit": 0,
-   "motifs": [
-    "européen"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -1572,10 +1720,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 2,
+  "corrobore_par": [
+   "bleeping"
+  ],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:34.108628+00:00"
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
   "id": "7e5a78bcb115",
@@ -1593,7 +1743,7 @@
   ],
   "score": 38,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1613,6 +1763,37 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
+  "id": "dde8ea433cc1",
+  "source": "lmi",
+  "titre": "Les lunettes Meta dans le viseur de la justice néerlandaise",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-lunettes-meta-dans-le-viseur-de-la-justice-neerlandaise",
+  "date": "2026-11-26T16:18:59+00:00",
+  "resume": "Deux associations néerlandaises demandent à la justice de suspendre la commercialisation des lunettes connectées de Meta et Ray-Ban. Elles dénoncent un dispositif qui permet de filmer des personnes à leur insu, en contradiction avec les règles européennes sur la protection de la vie privée.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 37,
+  "criteres": {
+   "source": 32.0,
+   "criticite": 5,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "européen"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:34.108628+00:00"
+ },
+ {
   "id": "f3901ac52050",
   "source": "huggingface",
   "titre": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
@@ -1626,9 +1807,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 36,
+  "score": 37,
   "criteres": {
-   "source": 27.8,
+   "source": 29.0,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -1648,204 +1829,6 @@
   "collecte": "2026-11-27T14:45:44.590005+00:00"
  },
  {
-  "id": "3f80f4237ce5",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Tenable (26 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1625/",
-  "date": "2026-11-26T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Tenable. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une injection SQL (SQLi) et un contournement de la politique de sécurité.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "df71bdb3e4ca",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits NetApp (26 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1626/",
-  "date": "2026-11-26T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits NetApp. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "f30285bb266a",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Mattermost Server (26 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1627/",
-  "date": "2026-11-26T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "f202339cc1f2",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans GitLab (26 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1624/",
-  "date": "2026-11-26T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "ba1a6e951d88",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Veeam (26 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1629/",
-  "date": "2026-11-26T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Veeam. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance. L'éditeur fournit également une mesure de contournement provisoire.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "de989c28c370",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans HPE Aruba Networking Airwave (26 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1628/",
-  "date": "2026-11-26T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Airwave. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
   "id": "7d45c1d0940a",
   "source": "theverge",
   "titre": "42 state AGs are trying to stop Character.AI from selling users’ chats",
@@ -1857,9 +1840,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 35,
+  "score": 37,
   "criteres": {
-   "source": 29.3,
+   "source": 31.0,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1892,9 +1875,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 34,
+  "score": 36,
   "criteres": {
-   "source": 30.0,
+   "source": 32.0,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -1914,40 +1897,6 @@
   "collecte": "2026-11-27T14:45:36.175315+00:00"
  },
  {
-  "id": "ca212e2c7fbc",
-  "source": "thn",
-  "titre": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-  "lien": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-  "date": "2026-11-26T15:13:41+00:00",
-  "resume": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. \"These are real developers, not throwaway accounts,\"…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Menaces & APT"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:42.317291+00:00"
- },
- {
   "id": "0ebbcaf4f771",
   "source": "itconnect",
   "titre": "Cyberattaque 1Password : devez-vous vous inquiéter pour vos mots de passe ?",
@@ -1961,9 +1910,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 33,
+  "score": 34,
   "criteres": {
-   "source": 32.9,
+   "source": 33.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1981,6 +1930,200 @@
   "collecte": "2026-11-27T14:45:32.032328+00:00"
  },
  {
+  "id": "3f80f4237ce5",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Tenable (26 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1625/",
+  "date": "2026-11-26T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Tenable. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une injection SQL (SQLi) et un contournement de la politique de sécurité.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "df71bdb3e4ca",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits NetApp (26 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1626/",
+  "date": "2026-11-26T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits NetApp. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "f30285bb266a",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Mattermost Server (26 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1627/",
+  "date": "2026-11-26T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "f202339cc1f2",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans GitLab (26 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1624/",
+  "date": "2026-11-26T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "ba1a6e951d88",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Veeam (26 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1629/",
+  "date": "2026-11-26T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Veeam. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance. L'éditeur fournit également une mesure de contournement provisoire.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "a4dd7057cc94",
+  "source": "heise",
+  "titre": "Cyberangriff auf US-Behörde gegen Finanzkriminalität",
+  "lien": "https://www.heise.de/news/Cyberangriff-auf-US-Behoerde-gegen-Finanzkriminalitaet-11539155.html",
+  "date": "2026-11-26T12:59:00+00:00",
+  "resume": "Eine weitere US-Behörde ist Opfer eines Cyberangriffs geworden. Dieses Mal trifft es eine Abteilung gegen Finanzkriminalität.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 33.2,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:39.067135+00:00"
+ },
+ {
   "id": "fc783a698f25",
   "source": "lmi",
   "titre": "RGPD : le registre allégé pour les entreprises de moins de 1 000 salariés",
@@ -1992,9 +2135,9 @@
   "sous_themes": [
    "H1:Réglementation & conformité"
   ],
-  "score": 33,
+  "score": 32,
   "criteres": {
-   "source": 32.8,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2025,9 +2168,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 33,
+  "score": 32,
   "criteres": {
-   "source": 32.8,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2058,7 +2201,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2095,7 +2238,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2113,80 +2256,22 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
-  "id": "b56d3a50ee77",
-  "source": "heise",
-  "titre": "Autonome KI-Angriffe: BSI warnt vor Bedrohung durch AOF",
-  "lien": "https://www.heise.de/news/Kuenstliche-Intelligenz-als-Angreifer-Eine-neue-Aera-hat-begonnen-11539545.html",
-  "date": "2026-11-26T16:02:00+00:00",
-  "resume": "Attacken mit KI-Frameworks: Das BSI warnt und im heise security PRO-Talk diskutieren Sicherheitsverantwortliche, wie man die Gefahr in den Griff bekommen kann.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 32,
-  "criteres": {
-   "source": 32.3,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:39.067135+00:00"
- },
- {
-  "id": "a4dd7057cc94",
-  "source": "heise",
-  "titre": "Cyberangriff auf US-Behörde gegen Finanzkriminalität",
-  "lien": "https://www.heise.de/news/Cyberangriff-auf-US-Behoerde-gegen-Finanzkriminalitaet-11539155.html",
-  "date": "2026-11-26T12:59:00+00:00",
-  "resume": "Eine weitere US-Behörde ist Opfer eines Cyberangriffs geworden. Dieses Mal trifft es eine Abteilung gegen Finanzkriminalität.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 32,
-  "criteres": {
-   "source": 32.3,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:39.067135+00:00"
- },
- {
-  "id": "7c456df374b7",
-  "source": "heise",
-  "titre": "Illegales IPTV: Europol-Aktion stört 57 Piraterie-Dienste",
-  "lien": "https://www.heise.de/news/Europol-Ermittler-folgen-der-Krypto-Spur-illegaler-IPTV-Dienste-11538501.html",
-  "date": "2026-11-26T06:41:00+00:00",
-  "resume": "Ermittler aus elf Ländern haben Krypto-Zahlungen an illegale IPTV-Dienste verfolgt. 57 Dienste wurden gestört, über 26 Millionen Euro zurückverfolgt.",
-  "horizon": "H1",
+  "id": "dacbac3e793e",
+  "source": "actuia",
+  "titre": "L'IA moins chère peut-elle appauvrir tout le monde ?",
+  "lien": "https://www.actuia.com/actualite/si-lia-produit-moins-cher-comment-peut-elle-detruire-de-la-valeur/",
+  "date": "2026-11-26T08:30:39+00:00",
+  "resume": "L'IA ne fait pas que déplacer la richesse : elle peut en supprimer, quand elle produit ce que personne ne lit, efface un signal comme la lettre de motivation sur Freelancer.com, se vend sous son coût dans les forfaits ou pousse chacun à reconstruire son outil au lieu d'entretenir les logiciels libres communs. Chacun…",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions"
+   "H2:Usages & outils"
   ],
   "score": 32,
   "criteres": {
-   "source": 32.3,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2201,36 +2286,7 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:39.067135+00:00"
- },
- {
-  "id": "57249ab311d4",
-  "source": "theregister",
-  "titre": "UK privacy watchdog faces probe into its workplace culture",
-  "lien": "https://www.theregister.com/public-sector/2026/11/26/uk-privacy-watchdog-faces-probe-into-its-workplace-culture/5312380",
-  "date": "2026-11-26T16:16:00+00:00",
-  "resume": "Independent review will examine leadership, accountability, and how staff concerns were handled before former commissioner John Edwards resigned",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 32,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
+  "collecte": "2026-11-27T14:45:36.175315+00:00"
  },
  {
   "id": "4f01a8f37f9e",
@@ -2266,39 +2322,6 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "dacbac3e793e",
-  "source": "actuia",
-  "titre": "L'IA moins chère peut-elle appauvrir tout le monde ?",
-  "lien": "https://www.actuia.com/actualite/si-lia-produit-moins-cher-comment-peut-elle-detruire-de-la-valeur/",
-  "date": "2026-11-26T08:30:39+00:00",
-  "resume": "L'IA ne fait pas que déplacer la richesse : elle peut en supprimer, quand elle produit ce que personne ne lit, efface un signal comme la lettre de motivation sur Freelancer.com, se vend sous son coût dans les forfaits ou pousse chacun à reconstruire son outil au lieu d'entretenir les logiciels libres communs. Chacun…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 30,
-  "criteres": {
-   "source": 30.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:36.175315+00:00"
- },
- {
   "id": "5905285b7b66",
   "source": "huggingface",
   "titre": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
@@ -2312,9 +2335,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 28,
+  "score": 29,
   "criteres": {
-   "source": 27.8,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2330,40 +2353,6 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:44.590005+00:00"
- },
- {
-  "id": "7785685bc9e0",
-  "source": "bleeping",
-  "titre": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-  "lien": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-  "date": "2026-11-26T17:58:42+00:00",
-  "resume": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 21,
-  "criteres": {
-   "source": 35.6,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": -35,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "darkreading",
-   "numerama",
-   "sans",
-   "theverge"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:41.877946+00:00"
  },
  {
   "id": "ca95ffff37ee",
@@ -2383,7 +2372,7 @@
   ],
   "score": 21,
   "criteres": {
-   "source": 35.6,
+   "source": 35.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,
@@ -2395,12 +2384,46 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 7,
   "corrobore_par": [
+   "itconnect",
    "securityweek",
    "silicon",
+   "therecord",
    "theverge",
    "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:41.877946+00:00"
+ },
+ {
+  "id": "7785685bc9e0",
+  "source": "bleeping",
+  "titre": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
+  "lien": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
+  "date": "2026-11-26T17:58:42+00:00",
+  "resume": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 15,
+  "criteres": {
+   "source": 35.9,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": -35,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "numerama"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:41.877946+00:00"
@@ -2417,7 +2440,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 32.9,
+   "source": 33.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

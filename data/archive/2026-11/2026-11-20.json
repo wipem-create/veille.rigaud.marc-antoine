@@ -13,9 +13,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 88,
+  "score": 89,
   "criteres": {
-   "source": 34.5,
+   "source": 34.8,
    "criticite": 40,
    "corroboration": 14,
    "bruit": 0,
@@ -101,9 +101,9 @@
    "H1:Phishing & fraude",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 71,
+  "score": 72,
   "criteres": {
-   "source": 34.5,
+   "source": 34.8,
    "criticite": 17,
    "corroboration": 20,
    "bruit": 0,
@@ -143,7 +143,7 @@
   ],
   "score": 68,
   "criteres": {
-   "source": 32.8,
+   "source": 32.9,
    "criticite": 15,
    "corroboration": 20,
    "bruit": 0,
@@ -163,6 +163,44 @@
    "therecord",
    "theregister",
    "thn"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "27408ba5dd80",
+  "source": "thn",
+  "titre": "New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It",
+  "lien": "https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html",
+  "date": "2026-11-20T05:30:01+00:00",
+  "resume": "FastUnlock, zero-day Windows non corrigé, permet de lancer des programmes sur un PC verrouillé avec un accès physique.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 64,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 15,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "0-day"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "securityweek"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -208,85 +246,6 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "27408ba5dd80",
-  "source": "thn",
-  "titre": "New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It",
-  "lien": "https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html",
-  "date": "2026-11-20T05:30:01+00:00",
-  "resume": "FastUnlock, zero-day Windows non corrigé, permet de lancer des programmes sur un PC verrouillé avec un accès physique.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 63,
-  "criteres": {
-   "source": 34.5,
-   "criticite": 15,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "0-day"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "securityweek"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "dce4ac6f5b4e",
-  "source": "silicon",
-  "titre": "Mistral installe son siège Asie-Pacifique à Singapour",
-  "lien": "https://www.silicon.fr/business-1367/mistral-installe-son-siege-asie-pacifique-a-singapour-230607",
-  "date": "2026-11-20T15:23:42+00:00",
-  "resume": "L’essentiel Mistral installe son siège pour l’Asie-Pacifique à Singapour, où l’éditeur français entend développer ses activités commerciales et scientifiques. Il cible en particulier les administrations, l’industrie de haute technologie et la robotique, avec une offre d’IA personnalisable et déployable sur les…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 61,
-  "criteres": {
-   "source": 31.7,
-   "criticite": 9,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "mistral",
-    "français"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "actuia",
-   "itconnect",
-   "lebigdata",
-   "lemagit"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:35.409350+00:00"
- },
- {
   "id": "735a685f77ed",
   "source": "actuia",
   "titre": "Mistral fait de Singapour son siège Asie-Pacifique et un pôle de recherche",
@@ -301,9 +260,9 @@
    "H2:Marché & industrie",
    "H2:Modèles & recherche"
   ],
-  "score": 60,
+  "score": 62,
   "criteres": {
-   "source": 30.0,
+   "source": 32.0,
    "criticite": 10,
    "corroboration": 20,
    "bruit": 0,
@@ -329,6 +288,85 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "dce4ac6f5b4e",
+  "source": "silicon",
+  "titre": "Mistral installe son siège Asie-Pacifique à Singapour",
+  "lien": "https://www.silicon.fr/business-1367/mistral-installe-son-siege-asie-pacifique-a-singapour-230607",
+  "date": "2026-11-20T15:23:42+00:00",
+  "resume": "L’essentiel Mistral installe son siège pour l’Asie-Pacifique à Singapour, où l’éditeur français entend développer ses activités commerciales et scientifiques. Il cible en particulier les administrations, l’industrie de haute technologie et la robotique, avec une offre d’IA personnalisable et déployable sur les…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 61,
+  "criteres": {
+   "source": 31.6,
+   "criticite": 9,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "mistral",
+    "français"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "actuia",
+   "itconnect",
+   "lebigdata",
+   "lemagit"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:35.409350+00:00"
+ },
+ {
+  "id": "839d4b870ab2",
+  "source": "thn",
+  "titre": "SonicWall Warns Gen 6 Firewalls Won't Get Security Patches, Even for Critical Flaws",
+  "lien": "https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html",
+  "date": "2026-11-20T10:38:22+00:00",
+  "resume": "Fin des correctifs pour les pare-feu SonicWall Gen 6 : remplacement immédiat recommandé.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 57,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 8,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "critical"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "heise",
+   "securityweek"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "33c8a84a3827",
   "source": "silicon",
   "titre": "Le déploiement de Matrix à la Commission européenne prend corps",
@@ -340,7 +378,7 @@
   "sous_themes": [],
   "score": 57,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -364,47 +402,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "3f66f24b0b4c",
-  "source": "darkreading",
-  "titre": "What We Missed: Nvidia CEO Scandal Rocks AI Industry",
-  "lien": "https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry",
-  "date": "2026-11-20T17:04:04+00:00",
-  "resume": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, from Jensen Huang's resignation from Nvidia to Microsoft's recent cloud outage.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 57,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 4,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "nvidia"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "actuia",
-   "mittr",
-   "silicon",
-   "theverge",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.039202+00:00"
- },
- {
   "id": "964e1c45606f",
   "source": "darkreading",
   "titre": "Microsoft Debuts Offensive, Defensive Security Tools for the AI Era",
@@ -421,7 +418,7 @@
   ],
   "score": 57,
   "criteres": {
-   "source": 32.8,
+   "source": 32.9,
    "criticite": 24,
    "corroboration": 0,
    "bruit": 0,
@@ -441,81 +438,6 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:43.039202+00:00"
- },
- {
-  "id": "839d4b870ab2",
-  "source": "thn",
-  "titre": "SonicWall Warns Gen 6 Firewalls Won't Get Security Patches, Even for Critical Flaws",
-  "lien": "https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html",
-  "date": "2026-11-20T10:38:22+00:00",
-  "resume": "Fin des correctifs pour les pare-feu SonicWall Gen 6 : remplacement immédiat recommandé.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 56,
-  "criteres": {
-   "source": 34.5,
-   "criticite": 8,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "critical"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "heise",
-   "securityweek"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "a700523f4b91",
-  "source": "silicon",
-  "titre": "Project Suncatcher : Google teste ses TPU dans l'espace",
-  "lien": "https://www.silicon.fr/business-1367/project-suncatcher-google-teste-ses-tpu-dans-lespace-230552",
-  "date": "2026-11-20T10:25:23+00:00",
-  "resume": "Google prépare une constellation de satellites équipés de TPU pour du calcul IA en orbite, premier lancement prévu en 2029.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 56,
-  "criteres": {
-   "source": 31.7,
-   "criticite": 10,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "lance",
-    "google"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "thn"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "805cb6935677",
@@ -552,46 +474,6 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "954dcf2f1c0a",
-  "source": "silicon",
-  "titre": "Signal bride les assistants IA des smartphones pour protéger ses messages",
-  "lien": "https://www.silicon.fr/cybersecurite-1371/signal-bride-les-assistants-ia-des-smartphones-pour-proteger-ses-messages-230568",
-  "date": "2026-11-20T12:38:39+00:00",
-  "resume": "Face à la généralisation des assistants IA intégrés aux systèmes d'exploitation, Signal active par défaut des protections contre la capture d'écran sur iOS et Android. Et réclame des mécanismes d'exclusion clairs ainsi qu'une transparence accrue sur l'accès aux données. ",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT",
-   "H2:Régulation & éthique",
-   "H2:Usages & outils"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 31.7,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "heise",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:35.409350+00:00"
- },
- {
   "id": "1eeffd410b46",
   "source": "elastic",
   "titre": "Mapping the AI threat landscape: MITRE ATLAS comes to Elastic Security",
@@ -607,9 +489,9 @@
    "H2:Usages & outils",
    "H3:Détection & threat hunting"
   ],
-  "score": 51,
+  "score": 53,
   "criteres": {
-   "source": 29.4,
+   "source": 31.2,
    "criticite": 22,
    "corroboration": 0,
    "bruit": 0,
@@ -631,6 +513,46 @@
   "collecte": "2026-11-27T14:45:44.077263+00:00"
  },
  {
+  "id": "954dcf2f1c0a",
+  "source": "silicon",
+  "titre": "Signal bride les assistants IA des smartphones pour protéger ses messages",
+  "lien": "https://www.silicon.fr/cybersecurite-1371/signal-bride-les-assistants-ia-des-smartphones-pour-proteger-ses-messages-230568",
+  "date": "2026-11-20T12:38:39+00:00",
+  "resume": "Face à la généralisation des assistants IA intégrés aux systèmes d'exploitation, Signal active par défaut des protections contre la capture d'écran sur iOS et Android. Et réclame des mécanismes d'exclusion clairs ainsi qu'une transparence accrue sur l'accès aux données. ",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H2:Régulation & éthique",
+   "H2:Usages & outils"
+  ],
+  "score": 52,
+  "criteres": {
+   "source": 31.6,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "heise",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:35.409350+00:00"
+ },
+ {
   "id": "24a9d0c6f149",
   "source": "thn",
   "titre": "The Path to AI Autonomy in the SOC",
@@ -647,9 +569,9 @@
    "H3:Automatisation & IA au SOC",
    "H3:SOC & SIEM"
   ],
-  "score": 49,
+  "score": 50,
   "criteres": {
-   "source": 34.5,
+   "source": 34.8,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -703,28 +625,28 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "2becaff4e49e",
-  "source": "thn",
-  "titre": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
-  "lien": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
-  "date": "2026-11-20T16:58:16+00:00",
-  "resume": "Bazuka, framework malveillant Android intégrant un LLM pour piloter les appareils infectés à grande échelle.",
-  "horizon": "H1",
+  "id": "3f66f24b0b4c",
+  "source": "darkreading",
+  "titre": "What We Missed: Nvidia CEO Scandal Rocks AI Industry",
+  "lien": "https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry",
+  "date": "2026-11-20T17:04:04+00:00",
+  "resume": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, from Jensen Huang's resignation from Nvidia to Microsoft's recent cloud outage.",
+  "horizon": "H2",
   "themes": [
-   "H1",
    "H2"
   ],
   "sous_themes": [
-   "H1:Menaces & APT",
-   "H2:Modèles & recherche"
+   "H2:Marché & industrie"
   ],
-  "score": 41,
+  "score": 44,
   "criteres": {
-   "source": 34.5,
-   "criticite": 0,
+   "source": 32.9,
+   "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "nvidia"
+   ]
   },
   "retenu": false,
   "une": false,
@@ -734,8 +656,44 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "bleeping"
+   "thn"
   ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.039202+00:00"
+ },
+ {
+  "id": "a700523f4b91",
+  "source": "silicon",
+  "titre": "Project Suncatcher : Google teste ses TPU dans l'espace",
+  "lien": "https://www.silicon.fr/business-1367/project-suncatcher-google-teste-ses-tpu-dans-lespace-230552",
+  "date": "2026-11-20T10:25:23+00:00",
+  "resume": "Google prépare une constellation de satellites équipés de TPU pour du calcul IA en orbite, premier lancement prévu en 2029.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 42,
+  "criteres": {
+   "source": 31.6,
+   "criticite": 10,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "lance",
+    "google"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": true,
+  "signal_termes": [
+   "tpu"
+  ],
+  "signal_confirme": false,
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
  },
@@ -753,9 +711,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 41,
+  "score": 42,
   "criteres": {
-   "source": 27.8,
+   "source": 29.0,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -790,9 +748,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 39,
+  "score": 40,
   "criteres": {
-   "source": 34.5,
+   "source": 34.8,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -827,7 +785,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -843,6 +801,41 @@
   "corrobore_par": [
    "itconnect"
   ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "12a96840525c",
+  "source": "mittr",
+  "titre": "The most misunderstood graph in AI just got a major update",
+  "lien": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
+  "date": "2026-11-20T18:15:15+00:00",
+  "resume": "Le rapport METR confirme une progression exponentielle des capacités des IA sur les tâches vérifiables.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 39,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "rapport"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
  },
@@ -880,27 +873,65 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "12a96840525c",
-  "source": "mittr",
-  "titre": "The most misunderstood graph in AI just got a major update",
-  "lien": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-  "date": "2026-11-20T18:15:15+00:00",
-  "resume": "Le rapport METR confirme une progression exponentielle des capacités des IA sur les tâches vérifiables.",
+  "id": "869f6fabfff4",
+  "source": "actuia",
+  "titre": "Styliser son raisonnement rend un modèle d'IA moins surveillable",
+  "lien": "https://www.actuia.com/actualite/styliser-son-raisonnement-rend-un-modele-dia-moins-surveillable/",
+  "date": "2026-11-20T06:30:00+00:00",
+  "resume": "Une prépublication montre qu'un modèle entraîné à reformuler son raisonnement devient plus difficile à surveiller automatiquement : nouvelle limite du contrôle des chaînes de pensée.",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
   "sous_themes": [
-   "H2:Modèles & recherche"
+   "H2:Modèles & recherche",
+   "H2:Sécurité de l'IA"
   ],
   "score": 38,
   "criteres": {
-   "source": 32.2,
+   "source": 32.0,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "rapport"
+    "prépublication"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": true,
+  "signal_termes": [
+   "surveillab"
+  ],
+  "signal_confirme": false,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "6d65577bf45a",
+  "source": "msft",
+  "titre": "Microsoft named a Leader in the 2026 Gartner Magic Quadrant for SIEM",
+  "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/",
+  "date": "2026-11-20T17:00:00+00:00",
+  "resume": "Microsoft Sentinel reconnu Leader du Magic Quadrant SIEM, intégré au SOC unifié de Defender.",
+  "horizon": "H3",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:SOC & SIEM"
+  ],
+  "score": 38,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "siem"
    ]
   },
   "retenu": false,
@@ -931,7 +962,7 @@
   ],
   "score": 38,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -951,28 +982,28 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
-  "id": "6d65577bf45a",
-  "source": "msft",
-  "titre": "Microsoft named a Leader in the 2026 Gartner Magic Quadrant for SIEM",
-  "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/",
-  "date": "2026-11-20T17:00:00+00:00",
-  "resume": "Microsoft Sentinel reconnu Leader du Magic Quadrant SIEM, intégré au SOC unifié de Defender.",
-  "horizon": "H3",
+  "id": "2becaff4e49e",
+  "source": "thn",
+  "titre": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
+  "lien": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
+  "date": "2026-11-20T16:58:16+00:00",
+  "resume": "Bazuka, framework malveillant Android intégrant un LLM pour piloter les appareils infectés à grande échelle.",
+  "horizon": "H1",
   "themes": [
-   "H3"
+   "H1",
+   "H2"
   ],
   "sous_themes": [
-   "H3:SOC & SIEM"
+   "H1:Menaces & APT",
+   "H2:Modèles & recherche"
   ],
-  "score": 37,
+  "score": 35,
   "criteres": {
-   "source": 28.5,
-   "criticite": 8,
+   "source": 34.8,
+   "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
-   "motifs": [
-    "siem"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -986,42 +1017,39 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "869f6fabfff4",
-  "source": "actuia",
-  "titre": "Styliser son raisonnement rend un modèle d'IA moins surveillable",
-  "lien": "https://www.actuia.com/actualite/styliser-son-raisonnement-rend-un-modele-dia-moins-surveillable/",
-  "date": "2026-11-20T06:30:00+00:00",
-  "resume": "Une prépublication montre qu'un modèle entraîné à reformuler son raisonnement devient plus difficile à surveiller automatiquement : nouvelle limite du contrôle des chaînes de pensée.",
+  "id": "daa5ed95b3ec",
+  "source": "huggingface",
+  "titre": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+  "lien": "https://huggingface.co/blog/harness-adapters-at-scale",
+  "date": "2026-11-20T00:00:00+00:00",
+  "resume": "",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
   "sous_themes": [
-   "H2:Modèles & recherche",
-   "H2:Sécurité de l'IA"
+   "H2:Modèles & recherche"
   ],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 30.0,
+   "source": 29.0,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "prépublication"
+    "introducing"
    ]
   },
   "retenu": false,
   "une": false,
   "flash": false,
-  "signal": true,
-  "signal_termes": [
-   "surveillab"
-  ],
-  "signal_confirme": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
   "corroboration": 1,
   "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.590005+00:00"
  },
  {
   "id": "838df4bf0e89",
@@ -1037,9 +1065,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 35.0,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1070,9 +1098,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 35.0,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1103,9 +1131,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 35.0,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1136,9 +1164,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 35.0,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1169,9 +1197,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 35.0,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1202,9 +1230,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 35.0,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1222,41 +1250,6 @@
   "collecte": "2026-11-27T14:45:32.190203+00:00"
  },
  {
-  "id": "daa5ed95b3ec",
-  "source": "huggingface",
-  "titre": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-  "lien": "https://huggingface.co/blog/harness-adapters-at-scale",
-  "date": "2026-11-20T00:00:00+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 27.8,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "introducing"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.590005+00:00"
- },
- {
   "id": "49cdbfe7fc1f",
   "source": "darkreading",
   "titre": "Nok et norsk energiselskap har blitt utsatt for et datainnbrudd på to dager",
@@ -1268,7 +1261,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.8,
+   "source": 32.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1301,7 +1294,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 32.8,
+   "source": 32.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1334,7 +1327,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1365,7 +1358,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1488,11 +1481,11 @@
   "horizon": "H3",
   "themes": [],
   "sous_themes": [],
-  "score": 3,
+  "score": 0,
   "criteres": {
-   "source": 30.8,
+   "source": 31.1,
    "criticite": 0,
-   "corroboration": 7,
+   "corroboration": 0,
    "bruit": -35,
    "motifs": []
   },
@@ -1502,10 +1495,8 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lmi"
-  ],
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:43.595837+00:00"
  }
