@@ -15,7 +15,7 @@
   ],
   "score": 83,
   "criteres": {
-   "source": 35.9,
+   "source": 35.7,
    "criticite": 27,
    "corroboration": 20,
    "bruit": 0,
@@ -57,7 +57,7 @@
   ],
   "score": 82,
   "criteres": {
-   "source": 35.9,
+   "source": 35.7,
    "criticite": 26,
    "corroboration": 20,
    "bruit": 0,
@@ -99,7 +99,7 @@
   ],
   "score": 82,
   "criteres": {
-   "source": 34.8,
+   "source": 34.9,
    "criticite": 27,
    "corroboration": 20,
    "bruit": 0,
@@ -143,7 +143,7 @@
   ],
   "score": 79,
   "criteres": {
-   "source": 33.6,
+   "source": 33.8,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -183,9 +183,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 78,
+  "score": 79,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 26,
    "corroboration": 20,
    "bruit": 0,
@@ -232,7 +232,7 @@
   ],
   "score": 76,
   "criteres": {
-   "source": 33.6,
+   "source": 33.8,
    "criticite": 22,
    "corroboration": 20,
    "bruit": 0,
@@ -277,7 +277,7 @@
   ],
   "score": 75,
   "criteres": {
-   "source": 34.8,
+   "source": 34.9,
    "criticite": 20,
    "corroboration": 20,
    "bruit": 0,
@@ -368,7 +368,7 @@
   ],
   "score": 70,
   "criteres": {
-   "source": 35.6,
+   "source": 36.3,
    "criticite": 14,
    "corroboration": 20,
    "bruit": 0,
@@ -409,7 +409,7 @@
   ],
   "score": 69,
   "criteres": {
-   "source": 35.9,
+   "source": 35.7,
    "criticite": 13,
    "corroboration": 20,
    "bruit": 0,
@@ -436,6 +436,47 @@
   "collecte": "2026-11-27T14:45:41.877946+00:00"
  },
  {
+  "id": "35c349686452",
+  "source": "securityweek",
+  "titre": "Hex Package Manager Warns of Potential Data Breach",
+  "lien": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
+  "date": "2026-11-27T07:44:49+00:00",
+  "resume": "A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 62,
+  "criteres": {
+   "source": 36.3,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "bleeping",
+   "itconnect",
+   "lemagit",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:42.441940+00:00"
+ },
+ {
   "id": "220dc8a1e75d",
   "source": "bleeping",
   "titre": "US Air Force cloud platform reportedly hacked in latest federal breach",
@@ -452,7 +493,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 35.9,
+   "source": 35.7,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -492,7 +533,7 @@
   "sous_themes": [],
   "score": 60,
   "criteres": {
-   "source": 31.8,
+   "source": 32.0,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -531,9 +572,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 59,
+  "score": 60,
   "criteres": {
-   "source": 34.2,
+   "source": 35.2,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -547,14 +588,15 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 8,
   "corrobore_par": [
    "certfr",
    "lmi",
    "numerama",
    "sans",
    "securityweek",
-   "theverge"
+   "theverge",
+   "thn"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:43.324469+00:00"
@@ -575,7 +617,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 32.9,
+   "source": 33.1,
    "criticite": 12,
    "corroboration": 14,
    "bruit": 0,
@@ -611,9 +653,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 57,
+  "score": 58,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -637,45 +679,6 @@
   "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
-  "id": "35c349686452",
-  "source": "securityweek",
-  "titre": "Hex Package Manager Warns of Potential Data Breach",
-  "lien": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
-  "date": "2026-11-27T07:44:49+00:00",
-  "resume": "A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 56,
-  "criteres": {
-   "source": 35.6,
-   "criticite": 6,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lemagit",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:42.441940+00:00"
- },
- {
   "id": "c77f68f5a0d0",
   "source": "securityweek",
   "titre": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
@@ -692,7 +695,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 35.6,
+   "source": 36.3,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -729,7 +732,7 @@
   "sous_themes": [],
   "score": 56,
   "criteres": {
-   "source": 35.9,
+   "source": 35.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -767,7 +770,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 34.8,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -779,13 +782,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 8,
   "corrobore_par": [
    "bleeping",
    "elastic",
    "heise",
    "itconnect",
    "lmi",
+   "numerama",
    "securityweek"
   ],
   "iteration": 2,
@@ -807,7 +811,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 34.8,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -829,45 +833,6 @@
   "collecte": "2026-11-27T14:45:42.317291+00:00"
  },
  {
-  "id": "f19c2c08c6a4",
-  "source": "numerama",
-  "titre": "Einstein, mécanique quantique et trous noirs : ce physicien propose une nouvelle théorie et GPT-6 Astra y est pour quelque chose",
-  "lien": "https://www.numerama.com/sciences/2385919-einstein-mecanique-quantique-et-trous-noirs-ce-physicien-propose-une-nouvelle-theorie-et-gpt-6-astra-y-est-pour-quelque-chose.html",
-  "date": "2026-11-27T10:16:30+00:00",
-  "resume": "Réconcilier la gravité d'Einstein et la mécanique quantique reste l'un des grands problèmes de la physique. Le 25 novembre, un physicien de Stanford a publié une nouvelle piste. Dans ses remerciements, il explique avoir développé une partie de ses démonstrations en discutant pendant des mois avec l'IA d'OpenAI.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 29.9,
-   "criticite": 4,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "openai"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "lebigdata",
-   "securityweek"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:37.496883+00:00"
- },
- {
   "id": "20716ef9721d",
   "source": "therecord",
   "titre": "Japan’s education ministry discloses breach of government procurement system",
@@ -881,9 +846,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 54,
+  "score": 55,
   "criteres": {
-   "source": 34.2,
+   "source": 35.2,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -920,9 +885,9 @@
    "H1:Fuites & intrusions",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 54,
+  "score": 55,
   "criteres": {
-   "source": 34.2,
+   "source": 35.2,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -954,9 +919,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 54,
+  "score": 55,
   "criteres": {
-   "source": 34.2,
+   "source": 35.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -978,6 +943,124 @@
   "collecte": "2026-11-27T14:45:43.324469+00:00"
  },
  {
+  "id": "f19c2c08c6a4",
+  "source": "numerama",
+  "titre": "Einstein, mécanique quantique et trous noirs : ce physicien propose une nouvelle théorie et GPT-6 Astra y est pour quelque chose",
+  "lien": "https://www.numerama.com/sciences/2385919-einstein-mecanique-quantique-et-trous-noirs-ce-physicien-propose-une-nouvelle-theorie-et-gpt-6-astra-y-est-pour-quelque-chose.html",
+  "date": "2026-11-27T10:16:30+00:00",
+  "resume": "Réconcilier la gravité d'Einstein et la mécanique quantique reste l'un des grands problèmes de la physique. Le 25 novembre, un physicien de Stanford a publié une nouvelle piste. Dans ses remerciements, il explique avoir développé une partie de ses démonstrations en discutant pendant des mois avec l'IA d'OpenAI.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 29.8,
+   "criticite": 4,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "openai"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "lebigdata",
+   "securityweek"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:37.496883+00:00"
+ },
+ {
+  "id": "48e8ce62c9f8",
+  "source": "lmi",
+  "titre": "Cyberattaque chez SAP : des soupçons d'accès au code source sur GitHub",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-chez-sap-des-soupcons-d-acces-au-code-source-sur-github",
+  "date": "2026-11-27T09:08:03+00:00",
+  "resume": "SAP a confirmé, le 27 novembre 2026, avoir détecté des activités suspectes dans son environnement informatique. Selon plusieurs médias allemands, des attaquants auraient utilisé des jetons d'authentification dérobés à des employés pour accéder à du code source sur GitHub. L'incident, désigné en interne sous le nom de…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 53,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "dérobé"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lebigdata",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:34.108628+00:00"
+ },
+ {
+  "id": "b556bfc01ecf",
+  "source": "lmi",
+  "titre": "MiniMax visé par des soupçons d'exposition de données, Apple retire Talkie de l'App Store",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/minimax-vise-par-des-soupcons-d-exposition-de-donnees-apple-retire-talkie-de-l-app-store",
+  "date": "2026-11-27T08:00:00+00:00",
+  "resume": "Le groupe chinois MiniMax fait face à deux affaires distinctes. Selon une enquête de Dragos révélée par Reuters le 26 novembre 2026, des liens confidentiels transmis à ses modèles d'intelligence artificielle auraient été consultés par des parties non identifiées, malgré des demandes de non-conservation des données.…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 53,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 8,
+  "corrobore_par": [
+   "actuia",
+   "bleeping",
+   "heise",
+   "itconnect",
+   "lebigdata",
+   "numerama",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:34.108628+00:00"
+ },
+ {
   "id": "6fe99ffbc744",
   "source": "heise",
   "titre": "Diverse Schwachstellen in Apache Tomcat",
@@ -989,7 +1072,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.2,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1026,7 +1109,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.2,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1060,7 +1143,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.2,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1097,7 +1180,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.2,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1121,84 +1204,6 @@
   "collecte": "2026-11-30T16:39:14.203526+00:00"
  },
  {
-  "id": "48e8ce62c9f8",
-  "source": "lmi",
-  "titre": "Cyberattaque chez SAP : des soupçons d'accès au code source sur GitHub",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-chez-sap-des-soupcons-d-acces-au-code-source-sur-github",
-  "date": "2026-11-27T09:08:03+00:00",
-  "resume": "SAP a confirmé, le 27 novembre 2026, avoir détecté des activités suspectes dans son environnement informatique. Selon plusieurs médias allemands, des attaquants auraient utilisé des jetons d'authentification dérobés à des employés pour accéder à du code source sur GitHub. L'incident, désigné en interne sous le nom de…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 6,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "dérobé"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lebigdata",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:34.108628+00:00"
- },
- {
-  "id": "b556bfc01ecf",
-  "source": "lmi",
-  "titre": "MiniMax visé par des soupçons d'exposition de données, Apple retire Talkie de l'App Store",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/minimax-vise-par-des-soupcons-d-exposition-de-donnees-apple-retire-talkie-de-l-app-store",
-  "date": "2026-11-27T08:00:00+00:00",
-  "resume": "Le groupe chinois MiniMax fait face à deux affaires distinctes. Selon une enquête de Dragos révélée par Reuters le 26 novembre 2026, des liens confidentiels transmis à ses modèles d'intelligence artificielle auraient été consultés par des parties non identifiées, malgré des demandes de non-conservation des données.…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 7,
-  "corrobore_par": [
-   "actuia",
-   "bleeping",
-   "heise",
-   "itconnect",
-   "lebigdata",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:34.108628+00:00"
- },
- {
   "id": "3cc8433825af",
   "source": "numerama",
   "titre": "Série noire aux États-Unis : des pirates se sont infiltrés dans Cloud One, la plateforme cloud géante de l’US Air Force",
@@ -1214,7 +1219,7 @@
   ],
   "score": 50,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1251,7 +1256,7 @@
   "sous_themes": [],
   "score": 50,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1284,7 +1289,7 @@
   "sous_themes": [],
   "score": 50,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1321,7 +1326,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 34.8,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1357,7 +1362,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 35.9,
+   "source": 35.7,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1390,7 +1395,7 @@
   "sous_themes": [],
   "score": 48,
   "criteres": {
-   "source": 33.6,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1411,6 +1416,78 @@
   "collecte": "2026-11-27T14:45:32.032328+00:00"
  },
  {
+  "id": "4b03dcacce38",
+  "source": "lmi",
+  "titre": "Cyberattaques en série, les systèmes IT sous pression",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-es-systemes-it-sous-pression",
+  "date": "2026-11-27T15:24:08+00:00",
+  "resume": "Cloud militaire américain, infrastructures critiques suisses, administration britannique, SAP et AFP ont été touchés par des incidents de sécurité ces derniers jours. Ces attaques mettent en évidence la diversité des cibles et la fragilité de systèmes devenus essentiels, alors que l'IA accélère déjà certaines…",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 48,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 8,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "critique"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lemagit"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:10.500140+00:00"
+ },
+ {
+  "id": "a36b99e24f87",
+  "source": "lmi",
+  "titre": "Binance rétablit les retraits après le piratage de 6,3 Md$ de crypto-actifs",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-retablit-les-retraits-apres-le-piratage-de-6-3-md-de-crypto-actifs",
+  "date": "2026-11-27T14:39:12+00:00",
+  "resume": "Près d’un mois après le vol de crypto-actifs survenu le 29 octobre, Binance annonce avoir achevé la remise en service des retraits sur sa plateforme. L’exchange avait suspendu cette fonctionnalité pour contenir l’incident et sécuriser ses infrastructures, après la compromission de plusieurs portefeuilles.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "heise",
+   "zataz"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:34.108628+00:00"
+ },
+ {
   "id": "e8b6a9105de0",
   "source": "numerama",
   "titre": "« Les mathématiques sont infinies » : face à la puissance de l’IA, le médaillé Fields Terence Tao a un plan, les maths 2.0",
@@ -1426,7 +1503,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -1467,7 +1544,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 33.2,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1499,7 +1576,7 @@
   "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 33.2,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1520,26 +1597,25 @@
   "collecte": "2026-11-27T14:45:39.067135+00:00"
  },
  {
-  "id": "4b03dcacce38",
-  "source": "lmi",
-  "titre": "Cyberattaques en série, les systèmes IT sous pression",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-es-systemes-it-sous-pression",
-  "date": "2026-11-27T15:24:08+00:00",
-  "resume": "Cloud militaire américain, infrastructures critiques suisses, administration britannique, SAP et AFP ont été touchés par des incidents de sécurité ces derniers jours. Ces attaques mettent en évidence la diversité des cibles et la fragilité de systèmes devenus essentiels, alors que l'IA accélère déjà certaines…",
+  "id": "68dd5fa77c7f",
+  "source": "lemagit",
+  "titre": "CADA Act : entre adaptation et influence, le double discours des acteurs américains",
+  "lien": "https://www.lemagit.fr/actualites/366655507/CADA-Act-entre-adaptation-et-influence-le-double-discours-des-acteurs-americains",
+  "date": "2026-11-27T10:59:00+00:00",
+  "resume": "Le CADA Act gêne les fournisseurs cloud qui prétendent à la commande publique. Malgré leurs efforts pour offrir davantage de contrôles locaux aux clients européens, le brouillon du texte fait la part belle aux concurrents européens. Un avantage qui risque de disparaître du texte final.",
   "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
+  "themes": [],
+  "sous_themes": [
+   "H1:Menaces & APT"
   ],
-  "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 32.0,
-   "criticite": 8,
+   "source": 35.2,
+   "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "critique"
+    "européen"
    ]
   },
   "retenu": true,
@@ -1550,46 +1626,10 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "lemagit"
+   "silicon"
   ],
   "iteration": 3,
-  "collecte": "2026-11-30T16:39:10.500140+00:00"
- },
- {
-  "id": "a36b99e24f87",
-  "source": "lmi",
-  "titre": "Binance rétablit les retraits après le piratage de 6,3 Md$ de crypto-actifs",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-retablit-les-retraits-apres-le-piratage-de-6-3-md-de-crypto-actifs",
-  "date": "2026-11-27T14:39:12+00:00",
-  "resume": "Près d’un mois après le vol de crypto-actifs survenu le 29 octobre, Binance annonce avoir achevé la remise en service des retraits sur sa plateforme. L’exchange avait suspendu cette fonctionnalité pour contenir l’incident et sécuriser ses infrastructures, après la compromission de plusieurs portefeuilles.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 46,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "heise",
-   "zataz"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:34.108628+00:00"
+  "collecte": "2026-11-30T16:39:09.184297+00:00"
  },
  {
   "id": "952d7b22e96a",
@@ -1603,7 +1643,7 @@
   "sous_themes": [],
   "score": 46,
   "criteres": {
-   "source": 31.8,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1635,7 +1675,7 @@
   "sous_themes": [],
   "score": 44,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1702,7 +1742,7 @@
   "sous_themes": [],
   "score": 43,
   "criteres": {
-   "source": 31.6,
+   "source": 31.7,
    "criticite": 11,
    "corroboration": 0,
    "bruit": 0,
@@ -1723,6 +1763,41 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
+  "id": "af4583dd487b",
+  "source": "lmi",
+  "titre": "Le Royaume-Uni rejette une pétition réclamant l’interdiction de nouveaux datacenters dédiés à l'IA",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-royaume-uni-rejette-une-petition-reclamant-l-interdiction-de-nouveaux-datacenters-dedies-a-l-ia",
+  "date": "2026-11-27T14:50:50+00:00",
+  "resume": "Le gouvernement britannique a déclaré qu’il n’a “aucune intention” d'interdire la construction de nouveaux centres de données destinés à l'IA, malgré une pétition parlementaire dénonçant leur consommation de ressources et leurs conséquences environnementales. Les autorités privilégient un examen au cas par cas des…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 10,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "interdi"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:10.500140+00:00"
+ },
+ {
   "id": "0d424d9d203a",
   "source": "securityweek",
   "titre": "100,000 Potentially Impacted by Colorado Data Breach",
@@ -1738,7 +1813,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 35.6,
+   "source": 36.3,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1773,7 +1848,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 33.6,
+   "source": 33.8,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -1826,41 +1901,6 @@
   "collecte": "2026-11-30T16:39:09.184297+00:00"
  },
  {
-  "id": "af4583dd487b",
-  "source": "lmi",
-  "titre": "Le Royaume-Uni rejette une pétition réclamant l’interdiction de nouveaux datacenters dédiés à l'IA",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-royaume-uni-rejette-une-petition-reclamant-l-interdiction-de-nouveaux-datacenters-dedies-a-l-ia",
-  "date": "2026-11-27T14:50:50+00:00",
-  "resume": "Le gouvernement britannique a déclaré qu’il n’a “aucune intention” d'interdire la construction de nouveaux centres de données destinés à l'IA, malgré une pétition parlementaire dénonçant leur consommation de ressources et leurs conséquences environnementales. Les autorités privilégient un examen au cas par cas des…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 10,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "interdi"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:10.500140+00:00"
- },
- {
   "id": "2990d1555b8d",
   "source": "itconnect",
   "titre": "GLPI AI : découvrez comment l’IA peut aider vos techniciens au quotidien",
@@ -1874,7 +1914,7 @@
   "sous_themes": [],
   "score": 41,
   "criteres": {
-   "source": 33.6,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1905,7 +1945,7 @@
   "sous_themes": [],
   "score": 41,
   "criteres": {
-   "source": 33.6,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1940,7 +1980,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 33.2,
+   "source": 33.1,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -1960,6 +2000,41 @@
   "collecte": "2026-11-27T14:45:39.067135+00:00"
  },
  {
+  "id": "6cd639b5586b",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Synology DSM et DSM Enterprise (27 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1630/",
+  "date": "2026-11-27T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Synology DSM et DSM Enterprise. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "heise"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
   "id": "7fef38fb362d",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans SPIP (27 novembre 2026)",
@@ -1975,7 +2050,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2028,39 +2103,6 @@
   "collecte": "2026-11-27T14:45:33.035912+00:00"
  },
  {
-  "id": "68dd5fa77c7f",
-  "source": "lemagit",
-  "titre": "CADA Act : entre adaptation et influence, le double discours des acteurs américains",
-  "lien": "https://www.lemagit.fr/actualites/366655507/CADA-Act-entre-adaptation-et-influence-le-double-discours-des-acteurs-americains",
-  "date": "2026-11-27T10:59:00+00:00",
-  "resume": "Le CADA Act gêne les fournisseurs cloud qui prétendent à la commande publique. Malgré leurs efforts pour offrir davantage de contrôles locaux aux clients européens, le brouillon du texte fait la part belle aux concurrents européens. Un avantage qui risque de disparaître du texte final.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [
-   "H1:Menaces & APT"
-  ],
-  "score": 40,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 5,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "européen"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:09.184297+00:00"
- },
- {
   "id": "466fafc1c8be",
   "source": "lemagit",
   "titre": "Stockage : Nvidia et Kioxia étendent la mémoire des GPU avec des SSD",
@@ -2107,7 +2149,7 @@
   "sous_themes": [],
   "score": 37,
   "criteres": {
-   "source": 31.6,
+   "source": 31.7,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -2138,7 +2180,7 @@
   "sous_themes": [],
   "score": 37,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2169,7 +2211,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 35.9,
+   "source": 35.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2198,7 +2240,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 35.9,
+   "source": 35.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2229,7 +2271,7 @@
   ],
   "score": 36,
   "criteres": {
-   "source": 35.9,
+   "source": 35.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2289,7 +2331,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -2324,7 +2366,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -2392,7 +2434,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 33.6,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2425,7 +2467,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2458,7 +2500,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2491,7 +2533,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2524,7 +2566,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2557,7 +2599,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2590,40 +2632,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
- },
- {
-  "id": "6cd639b5586b",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Synology DSM et DSM Enterprise (27 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1630/",
-  "date": "2026-11-27T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Synology DSM et DSM Enterprise. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2656,7 +2665,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2689,7 +2698,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2722,7 +2731,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2751,7 +2760,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.2,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2780,7 +2789,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.2,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2809,7 +2818,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.2,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2838,7 +2847,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.2,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2871,7 +2880,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.6,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2905,7 +2914,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.6,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2938,7 +2947,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.6,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2967,7 +2976,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2996,7 +3005,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3025,7 +3034,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3054,7 +3063,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.0,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3087,7 +3096,7 @@
   ],
   "score": 25,
   "criteres": {
-   "source": 34.8,
+   "source": 34.9,
    "criticite": 5,
    "corroboration": 20,
    "bruit": -35,
@@ -3125,7 +3134,7 @@
   "sous_themes": [],
   "score": 19,
   "criteres": {
-   "source": 33.6,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,
@@ -3158,7 +3167,7 @@
   "sous_themes": [],
   "score": 18,
   "criteres": {
-   "source": 33.2,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,
@@ -3195,7 +3204,7 @@
   ],
   "score": 1,
   "criteres": {
-   "source": 35.9,
+   "source": 35.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
@@ -3224,7 +3233,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
@@ -3253,7 +3262,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
@@ -3282,7 +3291,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

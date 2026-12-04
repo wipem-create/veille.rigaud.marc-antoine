@@ -15,7 +15,7 @@
   ],
   "score": 77,
   "criteres": {
-   "source": 34.8,
+   "source": 34.9,
    "criticite": 22,
    "corroboration": 20,
    "bruit": 0,
@@ -58,7 +58,7 @@
   ],
   "score": 72,
   "criteres": {
-   "source": 35.6,
+   "source": 36.3,
    "criticite": 16,
    "corroboration": 20,
    "bruit": 0,
@@ -86,29 +86,29 @@
   "collecte": "2026-12-03T06:30:35.079362+00:00"
  },
  {
-  "id": "298527045ed5",
-  "source": "bleeping",
-  "titre": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
-  "lien": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-  "date": "2026-12-02T17:18:56+00:00",
-  "resume": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions, and accountability. [...]",
-  "horizon": "H2",
+  "id": "01f49b91e438",
+  "source": "therecord",
+  "titre": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+  "lien": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+  "date": "2026-12-02T18:30:00+00:00",
+  "resume": "The technology companies Foxconn and Accenture each confirmed separate cybersecurity breaches following claims made by two ransomware gangs about stolen data.",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1"
   ],
   "sous_themes": [
-   "H2:Agents IA",
-   "H2:Usages & outils"
+   "H1:Fuites & intrusions",
+   "H1:Rançongiciels & extorsion"
   ],
-  "score": 70,
+  "score": 69,
   "criteres": {
-   "source": 35.9,
-   "criticite": 20,
-   "corroboration": 14,
+   "source": 35.2,
+   "criticite": 14,
+   "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "security",
-    "agent"
+    "ransomware",
+    "breach"
    ]
   },
   "retenu": true,
@@ -117,13 +117,15 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 5,
   "corrobore_par": [
+   "bleeping",
    "securityweek",
-   "thn"
+   "silicon",
+   "theregister"
   ],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:34.713338+00:00"
+  "collecte": "2026-12-03T06:30:35.955769+00:00"
  },
  {
   "id": "a93170b73456",
@@ -140,9 +142,9 @@
    "H2:Agents IA",
    "H2:Marché & industrie"
   ],
-  "score": 69,
+  "score": 68,
   "criteres": {
-   "source": 31.0,
+   "source": 30.5,
    "criticite": 18,
    "corroboration": 20,
    "bruit": 0,
@@ -169,47 +171,6 @@
   "collecte": "2026-12-03T06:30:36.948042+00:00"
  },
  {
-  "id": "01f49b91e438",
-  "source": "therecord",
-  "titre": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
-  "lien": "https://therecord.media/accenture-foxconn-ransomware-cyber",
-  "date": "2026-12-02T18:30:00+00:00",
-  "resume": "The technology companies Foxconn and Accenture each confirmed separate cybersecurity breaches following claims made by two ransomware gangs about stolen data.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Rançongiciels & extorsion"
-  ],
-  "score": 68,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 14,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "ransomware",
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "securityweek",
-   "silicon"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:35.955769+00:00"
- },
- {
   "id": "1ebc51df6248",
   "source": "securityweek",
   "titre": "Chrome 158 Update Patches 229 Vulnerabilities",
@@ -225,7 +186,7 @@
   ],
   "score": 64,
   "criteres": {
-   "source": 35.6,
+   "source": 36.3,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -250,6 +211,85 @@
   "collecte": "2026-12-03T06:30:35.079362+00:00"
  },
  {
+  "id": "dbe1379b2372",
+  "source": "bleeping",
+  "titre": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+  "lien": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+  "date": "2026-12-02T21:06:22+00:00",
+  "resume": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+  "horizon": "H2",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Modèles & recherche"
+  ],
+  "score": 63,
+  "criteres": {
+   "source": 35.7,
+   "criticite": 20,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "attack",
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:34.713338+00:00"
+ },
+ {
+  "id": "bfd78f3fd0bd",
+  "source": "bleeping",
+  "titre": "Foxconn confirms security breach after hackers demand $15 million",
+  "lien": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+  "date": "2026-12-02T19:28:48+00:00",
+  "resume": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 62,
+  "criteres": {
+   "source": 35.7,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "securityweek",
+   "therecord",
+   "theregister"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:34.713338+00:00"
+ },
+ {
   "id": "2b3ad2225874",
   "source": "securityweek",
   "titre": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
@@ -266,7 +306,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 35.6,
+   "source": 36.3,
    "criticite": 26,
    "corroboration": 0,
    "bruit": 0,
@@ -303,7 +343,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 35.6,
+   "source": 36.3,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -343,7 +383,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 35.6,
+   "source": 36.3,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -370,6 +410,45 @@
   "collecte": "2026-12-03T06:30:35.079362+00:00"
  },
  {
+  "id": "2069afb97ff4",
+  "source": "bleeping",
+  "titre": "FBI warns of scammers impersonating European venture capitalists",
+  "lien": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+  "date": "2026-12-02T10:16:28+00:00",
+  "resume": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Phishing & fraude"
+  ],
+  "score": 61,
+  "criteres": {
+   "source": 35.7,
+   "criticite": 5,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "europe"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "therecord",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:34.713338+00:00"
+ },
+ {
   "id": "7161c35755f1",
   "source": "itconnect",
   "titre": "Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné",
@@ -385,7 +464,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 33.6,
+   "source": 33.8,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -409,6 +488,125 @@
   "collecte": "2026-12-03T06:30:29.130423+00:00"
  },
  {
+  "id": "383f998bca8d",
+  "source": "theverge",
+  "titre": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+  "lien": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+  "date": "2026-12-02T15:55:09+00:00",
+  "resume": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 60,
+  "criteres": {
+   "source": 30.5,
+   "criticite": 10,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "introducing",
+    "meta"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "lmi",
+   "therecord"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:36.948042+00:00"
+ },
+ {
+  "id": "22c26db5b31a",
+  "source": "theverge",
+  "titre": "Anthropic seemed poised to end privacy — then its research dropped",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+  "date": "2026-12-02T18:55:08+00:00",
+  "resume": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche",
+   "H2:Usages & outils"
+  ],
+  "score": 60,
+  "criteres": {
+   "source": 30.5,
+   "criticite": 16,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "research",
+    "ipo",
+    "anthropic"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:36.948042+00:00"
+ },
+ {
+  "id": "14f26aac35e6",
+  "source": "theverge",
+  "titre": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+  "lien": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+  "date": "2026-12-02T14:24:31+00:00",
+  "resume": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 60,
+  "criteres": {
+   "source": 30.5,
+   "criticite": 16,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "security",
+    "nvidia"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:36.948042+00:00"
+ },
+ {
   "id": "ace932f3642d",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
@@ -424,7 +622,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -450,27 +648,29 @@
   "collecte": "2026-12-03T06:30:29.154230+00:00"
  },
  {
-  "id": "1588b721a55e",
-  "source": "krebs",
-  "titre": "Lawmakers Probe Data Security at ID Verification Firms",
-  "lien": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-  "date": "2026-12-02T15:17:48+00:00",
-  "resume": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining…",
-  "horizon": "H1",
+  "id": "a46c11126f37",
+  "source": "lemagit",
+  "titre": "Chiffrement vs IA : l’annonce d’Anthropic qui fait pschitt",
+  "lien": "https://www.lemagit.fr/actualites/366655673/Chiffrement-vs-IA-lannonce-dAnthropic-qui-fait-pschitt",
+  "date": "2026-12-02T12:31:00+00:00",
+  "resume": "Pendant plusieurs jours, la rumeur a couru au sujet d’une annonce fracassante à venir pour la cryptographie. Que nenni, un modèle d’Anthropic a trouvé une faiblesse essentiellement théorique concernant la QPC.",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions"
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
   ],
-  "score": 58,
+  "score": 59,
   "criteres": {
-   "source": 32.2,
-   "criticite": 6,
-   "corroboration": 20,
+   "source": 35.2,
+   "criticite": 10,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": [
-    "breach"
+    "annonce",
+    "anthropic"
    ]
   },
   "retenu": true,
@@ -479,17 +679,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 3,
   "corrobore_par": [
-   "bleeping",
-   "darkreading",
-   "securityweek",
-   "theregister",
-   "theverge",
-   "thn"
+   "itconnect",
+   "silicon"
   ],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:35.721000+00:00"
+  "collecte": "2026-12-03T06:30:29.629764+00:00"
  },
  {
   "id": "ad82e914012d",
@@ -546,7 +742,7 @@
   ],
   "score": 57,
   "criteres": {
-   "source": 31.8,
+   "source": 32.0,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -560,20 +756,58 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 10,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
    "darkreading",
-   "itconnect",
    "krebs",
-   "lemagit",
    "securityweek",
-   "silicon",
-   "therecord",
    "thn"
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:33.661369+00:00"
+ },
+ {
+  "id": "1588b721a55e",
+  "source": "krebs",
+  "titre": "Lawmakers Probe Data Security at ID Verification Firms",
+  "lien": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+  "date": "2026-12-02T15:17:48+00:00",
+  "resume": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 57,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 7,
+  "corrobore_par": [
+   "bleeping",
+   "darkreading",
+   "securityweek",
+   "theregister",
+   "theverge",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:35.721000+00:00"
  },
  {
   "id": "eb7de4ae658a",
@@ -591,7 +825,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 31.6,
+   "source": 31.7,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -630,7 +864,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 35.9,
+   "source": 35.7,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -653,29 +887,28 @@
   "collecte": "2026-12-03T06:30:34.713338+00:00"
  },
  {
-  "id": "dbe1379b2372",
+  "id": "298527045ed5",
   "source": "bleeping",
-  "titre": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-  "lien": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-  "date": "2026-12-02T21:06:22+00:00",
-  "resume": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+  "titre": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+  "lien": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+  "date": "2026-12-02T17:18:56+00:00",
+  "resume": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions, and accountability. [...]",
   "horizon": "H2",
   "themes": [
-   "H1",
    "H2"
   ],
   "sous_themes": [
    "H2:Agents IA",
-   "H2:Modèles & recherche"
+   "H2:Usages & outils"
   ],
   "score": 56,
   "criteres": {
-   "source": 35.9,
+   "source": 35.7,
    "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "attack",
+    "security",
     "agent"
    ]
   },
@@ -704,7 +937,7 @@
   "sous_themes": [],
   "score": 56,
   "criteres": {
-   "source": 35.9,
+   "source": 35.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -727,6 +960,44 @@
   "collecte": "2026-12-03T06:30:34.713338+00:00"
  },
  {
+  "id": "967415976068",
+  "source": "bleeping",
+  "titre": "HPE warns of hardcoded credentials in Networking COP platform",
+  "lien": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+  "date": "2026-12-02T11:31:04+00:00",
+  "resume": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 35.7,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "certfr",
+   "heise",
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:34.713338+00:00"
+ },
+ {
   "id": "3c7ae05e7e72",
   "source": "securityweek",
   "titre": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
@@ -743,7 +1014,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 35.6,
+   "source": 36.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -782,7 +1053,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 35.6,
+   "source": 36.3,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -816,7 +1087,7 @@
   "sous_themes": [],
   "score": 55,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -840,6 +1111,83 @@
   "collecte": "2026-12-03T06:30:32.003039+00:00"
  },
  {
+  "id": "92fbdd9d619c",
+  "source": "thn",
+  "titre": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+  "lien": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+  "date": "2026-12-02T15:30:43+00:00",
+  "resume": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "bleeping",
+   "certfr",
+   "darkreading",
+   "numerama",
+   "securityweek"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:35.008127+00:00"
+ },
+ {
+  "id": "d2a1aaccb6aa",
+  "source": "thn",
+  "titre": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+  "lien": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+  "date": "2026-12-02T13:30:23+00:00",
+  "resume": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K.…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 13,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "critical",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "securityweek"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:35.008127+00:00"
+ },
+ {
   "id": "a48d7dad5001",
   "source": "thn",
   "titre": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
@@ -855,7 +1203,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 34.8,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -877,30 +1225,30 @@
   "collecte": "2026-12-03T06:30:35.008127+00:00"
  },
  {
-  "id": "936d5698b016",
-  "source": "itconnect",
-  "titre": "Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
-  "lien": "https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/",
-  "date": "2026-12-02T20:27:58+00:00",
-  "resume": "Shadow a coupé ses services après une cyberattaque visant ses GPU, attribuée à des agents IA. Données, retour du service : voici ce que l'on sait. Le post Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU a été publié sur IT-Connect .",
-  "horizon": "H2",
+  "id": "54b7e111b52b",
+  "source": "thn",
+  "titre": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+  "lien": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+  "date": "2026-12-02T06:22:12+00:00",
+  "resume": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer…",
+  "horizon": "H1",
   "themes": [
    "H1",
    "H2"
   ],
   "sous_themes": [
-   "H2:Agents IA"
+   "H1:Fuites & intrusions",
+   "H1:Menaces & APT",
+   "H2:Sécurité de l'IA",
+   "H2:Usages & outils"
   ],
-  "score": 54,
+  "score": 55,
   "criteres": {
-   "source": 33.6,
-   "criticite": 20,
-   "corroboration": 0,
+   "source": 34.9,
+   "criticite": 0,
+   "corroboration": 20,
    "bruit": 0,
-   "motifs": [
-    "attaque",
-    "agent"
-   ]
+   "motifs": []
   },
   "retenu": true,
   "une": false,
@@ -908,10 +1256,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "heise",
+   "securityweek"
+  ],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.130423+00:00"
+  "collecte": "2026-12-03T06:30:35.008127+00:00"
  },
  {
   "id": "a308204b9a2d",
@@ -923,9 +1275,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 54,
+  "score": 55,
   "criteres": {
-   "source": 34.2,
+   "source": 35.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -959,9 +1311,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 54,
+  "score": 55,
   "criteres": {
-   "source": 34.2,
+   "source": 35.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -973,41 +1325,40 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "itconnect",
    "securityweek",
-   "theregister"
+   "theregister",
+   "thn"
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:35.955769+00:00"
  },
  {
-  "id": "22c26db5b31a",
-  "source": "theverge",
-  "titre": "Anthropic seemed poised to end privacy — then its research dropped",
-  "lien": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-  "date": "2026-12-02T18:55:08+00:00",
-  "resume": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial…",
+  "id": "936d5698b016",
+  "source": "itconnect",
+  "titre": "Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
+  "lien": "https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/",
+  "date": "2026-12-02T20:27:58+00:00",
+  "resume": "Shadow a coupé ses services après une cyberattaque visant ses GPU, attribuée à des agents IA. Données, retour du service : voici ce que l'on sait. Le post Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU a été publié sur IT-Connect .",
   "horizon": "H2",
   "themes": [
+   "H1",
    "H2"
   ],
   "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche",
-   "H2:Usages & outils"
+   "H2:Agents IA"
   ],
   "score": 54,
   "criteres": {
-   "source": 31.0,
-   "criticite": 16,
-   "corroboration": 7,
+   "source": 33.8,
+   "criticite": 20,
+   "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "research",
-    "ipo",
-    "anthropic"
+    "attaque",
+    "agent"
    ]
   },
   "retenu": true,
@@ -1016,50 +1367,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:36.948042+00:00"
- },
- {
-  "id": "14f26aac35e6",
-  "source": "theverge",
-  "titre": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-  "lien": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-  "date": "2026-12-02T14:24:31+00:00",
-  "resume": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 31.0,
-   "criticite": 16,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "security",
-    "nvidia"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:36.948042+00:00"
+  "collecte": "2026-12-03T06:30:29.130423+00:00"
  },
  {
   "id": "b073cc24ad03",
@@ -1077,7 +1388,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.6,
+   "source": 33.8,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -1111,7 +1422,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.2,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1144,7 +1455,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.2,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1185,7 +1496,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 31.1,
+   "source": 31.3,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -1208,40 +1519,6 @@
   "collecte": "2026-12-03T06:30:36.235402+00:00"
  },
  {
-  "id": "c5636ce764f7",
-  "source": "sekoia",
-  "titre": "Sekoia in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
-  "lien": "https://www.sekoia.com/blog/the-foundation-that-we-feel-is-behind-sekoias-inclusion-in-the-first-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems",
-  "date": "2026-12-02T16:10:00+00:00",
-  "resume": "We feel Sekoia’s place in the first Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems reflects a foundation built over years.",
-  "horizon": "H3",
-  "themes": [],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "darkreading",
-   "lemagit",
-   "msft",
-   "thn"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:31.941145+00:00"
- },
- {
   "id": "172625695dcd",
   "source": "silicon",
   "titre": "Cisco et Thales Alenia Space veulent traiter les données en orbite",
@@ -1253,7 +1530,7 @@
   "sous_themes": [],
   "score": 51,
   "criteres": {
-   "source": 31.6,
+   "source": 31.7,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -1290,9 +1567,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 51,
+  "score": 50,
   "criteres": {
-   "source": 27.0,
+   "source": 26.2,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -1330,9 +1607,9 @@
   "sous_themes": [
    "H2:Usages & outils"
   ],
-  "score": 51,
+  "score": 50,
   "criteres": {
-   "source": 27.0,
+   "source": 26.2,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -1356,18 +1633,18 @@
   "collecte": "2026-12-03T06:30:31.755981+00:00"
  },
  {
-  "id": "64a433089d0c",
-  "source": "numerama",
-  "titre": "« Si j’étais un PDG de la Silicon Valley, je serais viré » : sur Telegram, Pavel Durov lance un fil d’actualité volontairement moins addictif",
-  "lien": "https://www.numerama.com/tech/2390465-si-jetais-un-pdg-de-la-silicon-valley-je-serais-vire-sur-telegram-pavel-durov-lance-un-fil-dactualite-volontairement-moins-addictif.html",
-  "date": "2026-12-02T16:48:30+00:00",
-  "resume": "Le 2 décembre 2026, Pavel Durov a présenté un fil d'actualité qui rassemble les publications des chaînes Telegram et recommande des contenus de chaînes que vous ne suivez pas. Le fondateur de la messagerie promet un fil « éducatif et inspirant », moins addictif que celui des autres plateformes, et il assure que c'est…",
-  "horizon": "H1",
+  "id": "c5636ce764f7",
+  "source": "sekoia",
+  "titre": "Sekoia in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+  "lien": "https://www.sekoia.com/blog/the-foundation-that-we-feel-is-behind-sekoias-inclusion-in-the-first-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems",
+  "date": "2026-12-02T16:10:00+00:00",
+  "resume": "We feel Sekoia’s place in the first Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems reflects a foundation built over years.",
+  "horizon": "H3",
   "themes": [],
   "sous_themes": [],
   "score": 50,
   "criteres": {
-   "source": 29.9,
+   "source": 30.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1379,10 +1656,84 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 6,
   "corrobore_par": [
+   "darkreading",
+   "lemagit",
+   "mittr",
+   "msft",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:31.941145+00:00"
+ },
+ {
+  "id": "64a433089d0c",
+  "source": "numerama",
+  "titre": "« Si j’étais un PDG de la Silicon Valley, je serais viré » : sur Telegram, Pavel Durov lance un fil d’actualité volontairement moins addictif",
+  "lien": "https://www.numerama.com/tech/2390465-si-jetais-un-pdg-de-la-silicon-valley-je-serais-vire-sur-telegram-pavel-durov-lance-un-fil-dactualite-volontairement-moins-addictif.html",
+  "date": "2026-12-02T16:48:30+00:00",
+  "resume": "Le 2 décembre 2026, Pavel Durov a présenté un fil d'actualité qui rassemble les publications des chaînes Telegram et recommande des contenus de chaînes que vous ne suivez pas. Le fondateur de la messagerie promet un fil « éducatif et inspirant », moins addictif que celui des autres plateformes, et il assure que c'est…",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 50,
+  "criteres": {
+   "source": 29.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "heise",
    "securityweek",
    "theverge",
+   "zataz"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:32.003039+00:00"
+ },
+ {
+  "id": "3b99121eeaab",
+  "source": "numerama",
+  "titre": "Cyberattaque à la BRED Banque Populaire : l’établissement confirme une fuite de données et dit suspendre ses services en ligne",
+  "lien": "https://www.numerama.com/cyberguerre/2390289-cyberattaque-a-la-bred-banque-populaire-letablissement-coupe-lacces-a-ses-services-en-ligne.html",
+  "date": "2026-12-02T14:39:39+00:00",
+  "resume": "La BRED Banque Populaire a reconnu mercredi 2 décembre avoir subi la veille une attaque informatique qui a conduit à une fuite de données. La banque dit avoir suspendu par précaution l'accès à son site, à son application et à certaines opérations, même si aucune coupure générale n'était visible mercredi après-midi.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 50,
+  "criteres": {
+   "source": 29.8,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "fuite"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "therecord",
    "zataz"
   ],
   "iteration": 4,
@@ -1407,7 +1758,7 @@
   ],
   "score": 50,
   "criteres": {
-   "source": 35.9,
+   "source": 35.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1428,42 +1779,6 @@
   "collecte": "2026-12-03T06:30:34.713338+00:00"
  },
  {
-  "id": "967415976068",
-  "source": "bleeping",
-  "titre": "HPE warns of hardcoded credentials in Networking COP platform",
-  "lien": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-  "date": "2026-12-02T11:31:04+00:00",
-  "resume": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 50,
-  "criteres": {
-   "source": 35.9,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "certfr",
-   "thn"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:34.713338+00:00"
- },
- {
   "id": "83edb85f4d02",
   "source": "securityweek",
   "titre": "2026 CISO Salary Report: Company Size Matters More Than AI",
@@ -1477,7 +1792,7 @@
   "sous_themes": [],
   "score": 50,
   "criteres": {
-   "source": 35.6,
+   "source": 36.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1514,7 +1829,7 @@
   ],
   "score": 50,
   "criteres": {
-   "source": 35.6,
+   "source": 36.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1546,7 +1861,7 @@
   "sous_themes": [],
   "score": 49,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -1586,7 +1901,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 35.9,
+   "source": 35.7,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1608,267 +1923,6 @@
   "collecte": "2026-12-03T06:30:34.713338+00:00"
  },
  {
-  "id": "bfd78f3fd0bd",
-  "source": "bleeping",
-  "titre": "Foxconn confirms security breach after hackers demand $15 million",
-  "lien": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
-  "date": "2026-12-02T19:28:48+00:00",
-  "resume": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 49,
-  "criteres": {
-   "source": 35.9,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "therecord"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:34.713338+00:00"
- },
- {
-  "id": "92fbdd9d619c",
-  "source": "thn",
-  "titre": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-  "lien": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-  "date": "2026-12-02T15:30:43+00:00",
-  "resume": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 49,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "certfr",
-   "numerama"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:35.008127+00:00"
- },
- {
-  "id": "54b7e111b52b",
-  "source": "thn",
-  "titre": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-  "lien": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-  "date": "2026-12-02T06:22:12+00:00",
-  "resume": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer…",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Menaces & APT",
-   "H2:Sécurité de l'IA",
-   "H2:Usages & outils"
-  ],
-  "score": 49,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "securityweek"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:35.008127+00:00"
- },
- {
-  "id": "c529f634fd17",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Google Chrome (02 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
-  "date": "2026-12-02T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 48,
-  "criteres": {
-   "source": 34.3,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "securityweek"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.154230+00:00"
- },
- {
-  "id": "094e4bca042a",
-  "source": "theregister",
-  "titre": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
-  "lien": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
-  "date": "2026-12-01T23:38:28+00:00",
-  "resume": "Security safeguards were disabled for the test, but the models are evolving fast",
-  "horizon": "H2",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
-  ],
-  "score": 48,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 16,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "security",
-    "openai"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:33.661369+00:00"
- },
- {
-  "id": "2069afb97ff4",
-  "source": "bleeping",
-  "titre": "FBI warns of scammers impersonating European venture capitalists",
-  "lien": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-  "date": "2026-12-02T10:16:28+00:00",
-  "resume": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Phishing & fraude"
-  ],
-  "score": 48,
-  "criteres": {
-   "source": 35.9,
-   "criticite": 5,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "europe"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "theregister"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:34.713338+00:00"
- },
- {
-  "id": "d2a1aaccb6aa",
-  "source": "thn",
-  "titre": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-  "lien": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-  "date": "2026-12-02T13:30:23+00:00",
-  "resume": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K.…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 48,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 13,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "critical",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:35.008127+00:00"
- },
- {
   "id": "4063d3a66be3",
   "source": "therecord",
   "titre": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
@@ -1878,9 +1932,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 48,
+  "score": 49,
   "criteres": {
-   "source": 34.2,
+   "source": 35.2,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1901,28 +1955,106 @@
   "collecte": "2026-12-03T06:30:35.955769+00:00"
  },
  {
-  "id": "0d350f0b8ce6",
-  "source": "theverge",
-  "titre": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-  "lien": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-  "date": "2026-12-02T19:01:43+00:00",
-  "resume": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
+  "id": "c529f634fd17",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Google Chrome (02 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
+  "date": "2026-12-02T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 48,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "securityweek"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.154230+00:00"
+ },
+ {
+  "id": "4ddf0d5eaafc",
+  "source": "zataz",
+  "titre": "BDL, la vitrine d’extorsion de Silent Ransom Group",
+  "lien": "https://www.zataz.com/bld-la-vitrine-dextorsion-de-silent-ransom-group/",
+  "date": "2026-12-02T20:43:11+00:00",
+  "resume": "Un site diffuse des centaines de fuites de données de Silent Ransom Group. ZATAZ décrypte 142 victimes et le calcul des 85 milliards d’euros de revenus.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 48,
+  "criteres": {
+   "source": 27.8,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "fuite"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "lmi"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.564096+00:00"
+ },
+ {
+  "id": "094e4bca042a",
+  "source": "theregister",
+  "titre": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+  "lien": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+  "date": "2026-12-01T23:38:28+00:00",
+  "resume": "Security safeguards were disabled for the test, but the models are evolving fast",
   "horizon": "H2",
   "themes": [
+   "H1",
    "H2"
   ],
   "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H2:Marché & industrie",
    "H2:Modèles & recherche"
   ],
   "score": 48,
   "criteres": {
-   "source": 31.0,
-   "criticite": 10,
-   "corroboration": 7,
+   "source": 32.0,
+   "criticite": 16,
+   "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "launch",
-    "google"
+    "security",
+    "openai"
    ]
   },
   "retenu": true,
@@ -1931,34 +2063,31 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "itconnect"
-  ],
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:36.948042+00:00"
+  "collecte": "2026-12-03T06:30:33.661369+00:00"
  },
  {
-  "id": "383f998bca8d",
-  "source": "theverge",
-  "titre": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-  "lien": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-  "date": "2026-12-02T15:55:09+00:00",
-  "resume": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to…",
-  "horizon": "H2",
+  "id": "d9371c169208",
+  "source": "therecord",
+  "titre": "Russian hackers target Kyiv electric utility website amid widespread power outages",
+  "lien": "https://therecord.media/russia-kyiv-cyberattack-electricity",
+  "date": "2026-12-02T15:45:00+00:00",
+  "resume": "Russian hackers targeted the website of Kyiv’s electricity distribution company, disrupting a service that residents rely on to navigate prolonged power outages caused by Russian strikes on Ukraine’s energy infrastructure.",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1"
   ],
   "sous_themes": [],
   "score": 48,
   "criteres": {
-   "source": 31.0,
-   "criticite": 10,
+   "source": 35.2,
+   "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "introducing",
-    "meta"
+    "energy"
    ]
   },
   "retenu": true,
@@ -1969,10 +2098,10 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "lmi"
+   "theregister"
   ],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:36.948042+00:00"
+  "collecte": "2026-12-03T06:30:35.955769+00:00"
  },
  {
   "id": "d3b637d4dbe4",
@@ -2028,7 +2157,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 31.6,
+   "source": 31.7,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -2061,7 +2190,7 @@
   "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 33.2,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2099,7 +2228,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 32.9,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2120,25 +2249,28 @@
   "collecte": "2026-12-03T06:30:35.649601+00:00"
  },
  {
-  "id": "d9371c169208",
-  "source": "therecord",
-  "titre": "Russian hackers target Kyiv electric utility website amid widespread power outages",
-  "lien": "https://therecord.media/russia-kyiv-cyberattack-electricity",
-  "date": "2026-12-02T15:45:00+00:00",
-  "resume": "Russian hackers targeted the website of Kyiv’s electricity distribution company, disrupting a service that residents rely on to navigate prolonged power outages caused by Russian strikes on Ukraine’s energy infrastructure.",
-  "horizon": "H1",
+  "id": "0d350f0b8ce6",
+  "source": "theverge",
+  "titre": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+  "lien": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+  "date": "2026-12-02T19:01:43+00:00",
+  "resume": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H2"
   ],
-  "sous_themes": [],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
   "score": 47,
   "criteres": {
-   "source": 34.2,
-   "criticite": 6,
+   "source": 30.5,
+   "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "energy"
+    "launch",
+    "google"
    ]
   },
   "retenu": true,
@@ -2149,10 +2281,10 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "theregister"
+   "itconnect"
   ],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:35.955769+00:00"
+  "collecte": "2026-12-03T06:30:36.948042+00:00"
  },
  {
   "id": "3ac28d665761",
@@ -2170,7 +2302,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 33.6,
+   "source": 33.8,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -2247,7 +2379,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 16,
    "corroboration": 0,
    "bruit": 0,
@@ -2283,7 +2415,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 31.1,
+   "source": 31.3,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -2305,43 +2437,6 @@
   "collecte": "2026-12-03T06:30:36.235402+00:00"
  },
  {
-  "id": "a46c11126f37",
-  "source": "lemagit",
-  "titre": "Chiffrement vs IA : l’annonce d’Anthropic qui fait pschitt",
-  "lien": "https://www.lemagit.fr/actualites/366655673/Chiffrement-vs-IA-lannonce-dAnthropic-qui-fait-pschitt",
-  "date": "2026-12-02T12:31:00+00:00",
-  "resume": "Pendant plusieurs jours, la rumeur a couru au sujet d’une annonce fracassante à venir pour la cryptographie. Que nenni, un modèle d’Anthropic a trouvé une faiblesse essentiellement théorique concernant la QPC.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
-  ],
-  "score": 45,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 10,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "annonce",
-    "anthropic"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.629764+00:00"
- },
- {
   "id": "2e5cac4175a5",
   "source": "theregister",
   "titre": "Italy fines security firm €2M for watching the watchmen",
@@ -2357,7 +2452,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 31.8,
+   "source": 32.0,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -2392,7 +2487,7 @@
   "sous_themes": [],
   "score": 44,
   "criteres": {
-   "source": 31.6,
+   "source": 31.7,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -2412,43 +2507,6 @@
   "collecte": "2026-12-03T06:30:31.132362+00:00"
  },
  {
-  "id": "3b99121eeaab",
-  "source": "numerama",
-  "titre": "Cyberattaque à la BRED Banque Populaire : l’établissement confirme une fuite de données et dit suspendre ses services en ligne",
-  "lien": "https://www.numerama.com/cyberguerre/2390289-cyberattaque-a-la-bred-banque-populaire-letablissement-coupe-lacces-a-ses-services-en-ligne.html",
-  "date": "2026-12-02T14:39:39+00:00",
-  "resume": "La BRED Banque Populaire a reconnu mercredi 2 décembre avoir subi la veille une attaque informatique qui a conduit à une fuite de données. La banque dit avoir suspendu par précaution l'accès à son site, à son application et à certaines opérations, même si aucune coupure générale n'était visible mercredi après-midi.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 43,
-  "criteres": {
-   "source": 29.9,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "fuite"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "zataz"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:32.003039+00:00"
- },
- {
   "id": "3cc36e22bf77",
   "source": "bleeping",
   "titre": "New TZRat Android malware silently livestreams victims’ screens",
@@ -2466,7 +2524,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 35.9,
+   "source": 35.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2486,6 +2544,42 @@
   "collecte": "2026-12-03T06:30:34.713338+00:00"
  },
  {
+  "id": "2f31af7bc8d0",
+  "source": "securityweek",
+  "titre": "Mint Security Emerges From Stealth With $35 Million in Funding",
+  "lien": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
+  "date": "2026-12-02T14:24:38+00:00",
+  "resume": "The startup provides a unified platform that secures AI agents across enterprise environments. ",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Usages & outils"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 36.3,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "darkreading"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:35.079362+00:00"
+ },
+ {
   "id": "aa8d540101d4",
   "source": "huggingface",
   "titre": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
@@ -2501,7 +2595,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 29.0,
+   "source": 29.2,
    "criticite": 14,
    "corroboration": 0,
    "bruit": 0,
@@ -2535,7 +2629,7 @@
   "sous_themes": [],
   "score": 42,
   "criteres": {
-   "source": 28.4,
+   "source": 27.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2602,7 +2696,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 34.8,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2622,6 +2716,75 @@
   "collecte": "2026-12-03T06:30:35.008127+00:00"
  },
  {
+  "id": "84092ebddb44",
+  "source": "itconnect",
+  "titre": "WAPT 2.7 : du ProxyCache à la prise en charge du RBAC, découvrez les nouveautés",
+  "lien": "https://www.it-connect.fr/wapt-2-7-nouveautes-rbac-entra-id-proxycache/",
+  "date": "2026-12-02T08:00:00+00:00",
+  "resume": "Tranquil IT a publié WAPT 2.7 : console revue, rôles RBAC, connexion Entra ID et ProxyCache. Voici l'essentiel à savoir à propos de ces nouveautés. Le post WAPT 2.7 : du ProxyCache à la prise en charge du RBAC, découvrez les nouveautés a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [
+   "H1:Menaces & APT"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 33.8,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "bleeping"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.130423+00:00"
+ },
+ {
+  "id": "98ae061f3916",
+  "source": "numerama",
+  "titre": "Stratégie puces 2035 : la France choisit ses batailles plutôt que de vouloir tout fabriquer",
+  "lien": "https://www.numerama.com/tech/2390177-strategie-puces-2035-la-france-choisit-ses-batailles-plutot-que-de-vouloir-tout-fabriquer.html",
+  "date": "2026-12-02T16:05:23+00:00",
+  "resume": "Le gouvernement a présenté ce mardi 1er décembre 2026 sa Stratégie électronique 2035. Elle doit placer la France sur les puces pour une IA moins gourmande en énergie. Le seul budget chiffré, 550 millions d'euros, avait déjà été annoncé en mai.",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Régulation & éthique"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 29.8,
+   "criticite": 11,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "énergie",
+    "france"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:32.003039+00:00"
+ },
+ {
   "id": "9b0a960b267d",
   "source": "theverge",
   "titre": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
@@ -2633,9 +2796,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 42,
+  "score": 41,
   "criteres": {
-   "source": 31.0,
+   "source": 30.5,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
@@ -2670,9 +2833,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 42,
+  "score": 41,
   "criteres": {
-   "source": 31.0,
+   "source": 30.5,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
@@ -2694,6 +2857,41 @@
   "collecte": "2026-12-03T06:30:36.948042+00:00"
  },
  {
+  "id": "0800d0cf266e",
+  "source": "silicon",
+  "titre": "AWS étend le raisonnement automatisé au cadrage des agents IA",
+  "lien": "https://www.silicon.fr/data-ia-1372/aws-raisonnement-automatise-230780",
+  "date": "2026-12-02T13:49:47+00:00",
+  "resume": "Chez AWS, le raisonnement automatisé trouve un champ d'application supplémentaire, dans l'encadrement des agents IA. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 40,
+  "criteres": {
+   "source": 31.7,
+   "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:31.132362+00:00"
+ },
+ {
   "id": "a65ca91723f3",
   "source": "lebigdata",
   "titre": "IA en entreprise : selon DécisionIA, un salarié sur cinq s’en sert",
@@ -2707,9 +2905,9 @@
   "sous_themes": [
    "H2:Usages & outils"
   ],
-  "score": 41,
+  "score": 40,
   "criteres": {
-   "source": 27.0,
+   "source": 26.2,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2730,64 +2928,22 @@
   "collecte": "2026-12-03T06:30:31.755981+00:00"
  },
  {
-  "id": "98ae061f3916",
-  "source": "numerama",
-  "titre": "Stratégie puces 2035 : la France choisit ses batailles plutôt que de vouloir tout fabriquer",
-  "lien": "https://www.numerama.com/tech/2390177-strategie-puces-2035-la-france-choisit-ses-batailles-plutot-que-de-vouloir-tout-fabriquer.html",
-  "date": "2026-12-02T16:05:23+00:00",
-  "resume": "Le gouvernement a présenté ce mardi 1er décembre 2026 sa Stratégie électronique 2035. Elle doit placer la France sur les puces pour une IA moins gourmande en énergie. Le seul budget chiffré, 550 millions d'euros, avait déjà été annoncé en mai.",
+  "id": "fc30dc04143a",
+  "source": "heise",
+  "titre": "Nach Cyberangriff: Ausfälle und Abschaltungen bei Ionos",
+  "lien": "https://www.heise.de/news/Cyberangriff-auf-Ionos-Cloud-VPS-und-andere-Dienste-gestoert-11546123.html",
+  "date": "2026-12-02T12:53:00+00:00",
+  "resume": "Bereits seit der letzten Woche mehrten sich Hinweise auf Störungen und mögliche Sicherheitsvorfälle. Nun ist klar: Es gab einen Angriff auf die Public Cloud.",
   "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Régulation & éthique"
-  ],
-  "score": 41,
-  "criteres": {
-   "source": 29.9,
-   "criticite": 11,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "énergie",
-    "france"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:32.003039+00:00"
- },
- {
-  "id": "0800d0cf266e",
-  "source": "silicon",
-  "titre": "AWS étend le raisonnement automatisé au cadrage des agents IA",
-  "lien": "https://www.silicon.fr/data-ia-1372/aws-raisonnement-automatise-230780",
-  "date": "2026-12-02T13:49:47+00:00",
-  "resume": "Chez AWS, le raisonnement automatisé trouve un champ d'application supplémentaire, dans l'encadrement des agents IA. ",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
+  "themes": [],
+  "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 31.6,
-   "criticite": 8,
-   "corroboration": 0,
+   "source": 33.1,
+   "criticite": 0,
+   "corroboration": 7,
    "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -2795,10 +2951,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:31.132362+00:00"
+  "collecte": "2026-12-03T06:30:33.230900+00:00"
  },
  {
   "id": "ea021fd5b64d",
@@ -2819,7 +2977,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 32.9,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2852,7 +3010,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 32.9,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2887,7 +3045,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 28.4,
+   "source": 27.8,
    "criticite": 11,
    "corroboration": 0,
    "bruit": 0,
@@ -2908,6 +3066,41 @@
   "collecte": "2026-12-03T06:30:29.564096+00:00"
  },
  {
+  "id": "79d5befc22c3",
+  "source": "silicon",
+  "titre": "Discovery Loop : Jeff Dean lève 1,2 milliard $ pour automatiser la recherche scientifique",
+  "lien": "https://www.silicon.fr/business-1367/discovery-loop-jeff-dean-leve-12-milliard-pour-automatiser-la-recherche-scientifique-230818",
+  "date": "2026-12-02T16:27:27+00:00",
+  "resume": "Jeff Dean, ancien scientifique en chef de Google, lève 1,2 milliard $ pour Discovery Loop, sa startup qui veut automatiser la recherche scientifique grâce à l’IA. ",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 39,
+  "criteres": {
+   "source": 31.7,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "msft"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:31.132362+00:00"
+ },
+ {
   "id": "b623ae4d6501",
   "source": "lebigdata",
   "titre": "IPTV illégale : quelle est la responsabilité juridique de l’utilisateur en France ?",
@@ -2917,9 +3110,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 39,
+  "score": 38,
   "criteres": {
-   "source": 27.0,
+   "source": 26.2,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -2955,9 +3148,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 39,
+  "score": 38,
   "criteres": {
-   "source": 27.0,
+   "source": 26.2,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -2992,7 +3185,7 @@
   ],
   "score": 38,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -3062,7 +3255,7 @@
   ],
   "score": 36,
   "criteres": {
-   "source": 35.9,
+   "source": 35.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3080,40 +3273,6 @@
   "collecte": "2026-12-03T06:30:34.713338+00:00"
  },
  {
-  "id": "2f31af7bc8d0",
-  "source": "securityweek",
-  "titre": "Mint Security Emerges From Stealth With $35 Million in Funding",
-  "lien": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
-  "date": "2026-12-02T14:24:38+00:00",
-  "resume": "The startup provides a unified platform that secures AI agents across enterprise environments. ",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Usages & outils"
-  ],
-  "score": 36,
-  "criteres": {
-   "source": 35.6,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:35.079362+00:00"
- },
- {
   "id": "d68327d069b3",
   "source": "zataz",
   "titre": "Iran : le Basij mise sur l’IA pour cartographier les quartiers",
@@ -3127,7 +3286,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 28.4,
+   "source": 27.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3191,7 +3350,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -3222,7 +3381,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -3257,38 +3416,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 33.6,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.130423+00:00"
- },
- {
-  "id": "84092ebddb44",
-  "source": "itconnect",
-  "titre": "WAPT 2.7 : du ProxyCache à la prise en charge du RBAC, découvrez les nouveautés",
-  "lien": "https://www.it-connect.fr/wapt-2-7-nouveautes-rbac-entra-id-proxycache/",
-  "date": "2026-12-02T08:00:00+00:00",
-  "resume": "Tranquil IT a publié WAPT 2.7 : console revue, rôles RBAC, connexion Entra ID et ProxyCache. Voici l'essentiel à savoir à propos de ces nouveautés. Le post WAPT 2.7 : du ProxyCache à la prise en charge du RBAC, découvrez les nouveautés a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [
-   "H1:Menaces & APT"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 33.6,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3321,7 +3449,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3354,7 +3482,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3387,7 +3515,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3420,7 +3548,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3453,7 +3581,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3486,7 +3614,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3504,42 +3632,6 @@
   "collecte": "2026-12-03T06:30:29.154230+00:00"
  },
  {
-  "id": "4ddf0d5eaafc",
-  "source": "zataz",
-  "titre": "BDL, la vitrine d’extorsion de Silent Ransom Group",
-  "lien": "https://www.zataz.com/bld-la-vitrine-dextorsion-de-silent-ransom-group/",
-  "date": "2026-12-02T20:43:11+00:00",
-  "resume": "Un site diffuse des centaines de fuites de données de Silent Ransom Group. ZATAZ décrypte 142 victimes et le calcul des 85 milliards d’euros de revenus.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Rançongiciels & extorsion"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 28.4,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "fuite"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.564096+00:00"
- },
- {
   "id": "52ebc5b4cef8",
   "source": "lebigdata",
   "titre": "DNS alternatifs IPTV : fonctionnement, avantages, risques et limites",
@@ -3549,9 +3641,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 34,
+  "score": 33,
   "criteres": {
-   "source": 27.0,
+   "source": 26.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3582,7 +3674,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3611,36 +3703,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:33.230900+00:00"
- },
- {
-  "id": "fc30dc04143a",
-  "source": "heise",
-  "titre": "Nach Cyberangriff: Ausfälle und Abschaltungen bei Ionos",
-  "lien": "https://www.heise.de/news/Cyberangriff-auf-Ionos-Cloud-VPS-und-andere-Dienste-gestoert-11546123.html",
-  "date": "2026-12-02T12:53:00+00:00",
-  "resume": "Bereits seit der letzten Woche mehrten sich Hinweise auf Störungen und mögliche Sicherheitsvorfälle. Nun ist klar: Es gab einen Angriff auf die Public Cloud.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 33,
-  "criteres": {
-   "source": 33.2,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3669,7 +3732,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.2,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3704,7 +3767,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 32.9,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3720,39 +3783,6 @@
   "corrobore_par": [],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:35.649601+00:00"
- },
- {
-  "id": "79d5befc22c3",
-  "source": "silicon",
-  "titre": "Discovery Loop : Jeff Dean lève 1,2 milliard $ pour automatiser la recherche scientifique",
-  "lien": "https://www.silicon.fr/business-1367/discovery-loop-jeff-dean-leve-12-milliard-pour-automatiser-la-recherche-scientifique-230818",
-  "date": "2026-12-02T16:27:27+00:00",
-  "resume": "Jeff Dean, ancien scientifique en chef de Google, lève 1,2 milliard $ pour Discovery Loop, sa startup qui veut automatiser la recherche scientifique grâce à l’IA. ",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 32,
-  "criteres": {
-   "source": 31.6,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:31.132362+00:00"
  },
  {
   "id": "6b3a45eee048",
@@ -3773,7 +3803,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.6,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3806,7 +3836,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.6,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3835,7 +3865,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.6,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3864,7 +3894,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.6,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3897,7 +3927,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.8,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3932,7 +3962,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.8,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3963,9 +3993,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 27.0,
+   "source": 26.2,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -3999,9 +4029,9 @@
    "H2:Marché & industrie",
    "H2:Régulation & éthique"
   ],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 27.0,
+   "source": 26.2,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -4037,7 +4067,7 @@
   ],
   "score": 30,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4066,7 +4096,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4095,7 +4125,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4124,7 +4154,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4153,7 +4183,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4182,7 +4212,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.0,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4211,7 +4241,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.0,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4242,7 +4272,7 @@
   ],
   "score": 28,
   "criteres": {
-   "source": 28.4,
+   "source": 27.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4273,7 +4303,7 @@
   "sous_themes": [],
   "score": 28,
   "criteres": {
-   "source": 28.4,
+   "source": 27.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4304,7 +4334,7 @@
   "sous_themes": [],
   "score": 28,
   "criteres": {
-   "source": 28.4,
+   "source": 27.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4335,7 +4365,7 @@
   "sous_themes": [],
   "score": 28,
   "criteres": {
-   "source": 28.4,
+   "source": 27.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4362,9 +4392,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 27,
+  "score": 26,
   "criteres": {
-   "source": 27.0,
+   "source": 26.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4396,9 +4426,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 27,
+  "score": 26,
   "criteres": {
-   "source": 27.0,
+   "source": 26.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4427,7 +4457,7 @@
   "sous_themes": [],
   "score": 16,
   "criteres": {
-   "source": 31.1,
+   "source": 31.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,
@@ -4439,9 +4469,8 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 4,
   "corrobore_par": [
-   "mittr",
    "therecord",
    "theverge",
    "thn"
@@ -4461,7 +4490,7 @@
   "sous_themes": [],
   "score": 15,
   "criteres": {
-   "source": 29.9,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,
@@ -4499,7 +4528,7 @@
   ],
   "score": 0,
   "criteres": {
-   "source": 31.8,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
