@@ -79,8 +79,8 @@
    "bleeping",
    "darkreading",
    "heise",
-   "securityweek",
-   "theregister"
+   "theregister",
+   "zataz"
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:35.008127+00:00"
@@ -102,7 +102,7 @@
   ],
   "score": 75,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 28,
    "corroboration": 14,
    "bruit": 0,
@@ -173,6 +173,89 @@
   "collecte": "2026-12-03T06:30:35.008127+00:00"
  },
  {
+  "id": "5062823a047c",
+  "source": "thn",
+  "titre": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+  "lien": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+  "date": "2026-12-01T02:29:47+00:00",
+  "resume": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 71,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 16,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "attack",
+    "anthropic"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "securityweek",
+   "silicon"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:35.008127+00:00"
+ },
+ {
+  "id": "01c727c25c34",
+  "source": "bleeping",
+  "titre": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+  "lien": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+  "date": "2026-12-01T21:59:05+00:00",
+  "resume": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+  "horizon": "H2",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Agents IA",
+   "H2:Usages & outils"
+  ],
+  "score": 70,
+  "criteres": {
+   "source": 35.8,
+   "criticite": 20,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "vulnerab",
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "itconnect",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:34.713338+00:00"
+ },
+ {
   "id": "5d26389058a5",
   "source": "theverge",
   "titre": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
@@ -186,9 +269,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 68,
+  "score": 69,
   "criteres": {
-   "source": 30.5,
+   "source": 30.6,
    "criticite": 18,
    "corroboration": 20,
    "bruit": 0,
@@ -227,9 +310,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 68,
+  "score": 69,
   "criteres": {
-   "source": 30.5,
+   "source": 30.6,
    "criticite": 18,
    "corroboration": 20,
    "bruit": 0,
@@ -245,9 +328,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "actuia",
+   "bleeping",
    "sans",
    "therecord",
    "thn"
@@ -287,57 +371,16 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "bleeping",
-   "darkreading",
-   "heise",
-   "securityweek"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:35.008127+00:00"
- },
- {
-  "id": "d4f5b230f670",
-  "source": "theregister",
-  "titre": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
-  "lien": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
-  "date": "2026-12-01T19:15:38+00:00",
-  "resume": "Uncle Sam's alert follows similar disclosures from the UK and Canada",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [],
-  "score": 66,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 14,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "critical",
-    "critical infrastructure"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
   "corroboration": 6,
   "corrobore_par": [
    "bleeping",
    "darkreading",
-   "krebs",
-   "securityweek",
-   "thn"
+   "heise",
+   "itconnect",
+   "securityweek"
   ],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:33.661369+00:00"
+  "collecte": "2026-12-03T06:30:35.008127+00:00"
  },
  {
   "id": "fa32e5b9ea95",
@@ -411,8 +454,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
+   "darkreading",
    "lmi",
    "mittr",
    "securityweek",
@@ -422,70 +466,28 @@
   "collecte": "2026-12-03T06:30:35.008127+00:00"
  },
  {
-  "id": "5062823a047c",
-  "source": "thn",
-  "titre": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-  "lien": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-  "date": "2026-12-01T02:29:47+00:00",
-  "resume": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
-  ],
-  "score": 65,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 16,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "attack",
-    "anthropic"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "securityweek",
-   "silicon"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:35.008127+00:00"
- },
- {
-  "id": "3252c2f31807",
+  "id": "d4f5b230f670",
   "source": "theregister",
-  "titre": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
-  "lien": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
-  "date": "2026-12-01T17:23:00+00:00",
-  "resume": "Import/export system used for firearms, military goods breached as yet another human explicitly points an AI tool at govt systems",
+  "titre": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
+  "lien": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+  "date": "2026-12-01T19:15:38+00:00",
+  "resume": "Uncle Sam's alert follows similar disclosures from the UK and Canada",
   "horizon": "H1",
   "themes": [
    "H1",
-   "H2"
+   "H2",
+   "H3"
   ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H2:Usages & outils"
-  ],
-  "score": 63,
+  "sous_themes": [],
+  "score": 64,
   "criteres": {
-   "source": 32.0,
-   "criticite": 11,
+   "source": 30.0,
+   "criticite": 14,
    "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "breach",
-    "europe"
+    "critical",
+    "critical infrastructure"
    ]
   },
   "retenu": true,
@@ -494,45 +496,39 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 9,
+  "corroboration": 7,
   "corrobore_par": [
    "bleeping",
    "darkreading",
-   "itconnect",
    "krebs",
    "securityweek",
-   "therecord",
-   "theverge",
-   "thn"
+   "thn",
+   "zataz"
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:33.661369+00:00"
  },
  {
-  "id": "01c727c25c34",
-  "source": "bleeping",
-  "titre": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-  "lien": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-  "date": "2026-12-01T21:59:05+00:00",
-  "resume": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+  "id": "0db42535f64d",
+  "source": "lemagit",
+  "titre": "RPA ou agent IA ? Quelle technologie choisir pour automatiser quelle tâche ?",
+  "lien": "https://www.lemagit.fr/conseil/RPA-ou-agent-IA-Quelle-technologie-choisir-pour-automatiser-quelle-tache",
+  "date": "2026-12-01T11:03:00+00:00",
+  "resume": "La plupart des processus n’ont pas besoin d’un système qui décide seul de sa prochaine action. Ils ont besoin d’un enchaînement fiable, auditable et bon marché, avance le Responsable Centre de Compétences RDA/RPA d’Enedis.",
   "horizon": "H2",
   "themes": [
-   "H1",
    "H2"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H2:Agents IA",
-   "H2:Usages & outils"
+   "H2:Agents IA"
   ],
-  "score": 63,
+  "score": 62,
   "criteres": {
-   "source": 35.7,
-   "criticite": 20,
-   "corroboration": 7,
+   "source": 34.3,
+   "criticite": 8,
+   "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "vulnerab",
     "agent"
    ]
   },
@@ -542,12 +538,15 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 5,
   "corrobore_par": [
+   "bleeping",
+   "therecord",
+   "theregister",
    "thn"
   ],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:34.713338+00:00"
+  "collecte": "2026-12-03T06:30:29.629764+00:00"
  },
  {
   "id": "dd49b201580c",
@@ -568,7 +567,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 22,
    "corroboration": 7,
    "bruit": 0,
@@ -610,7 +609,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 35.7,
+   "source": 35.8,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -624,17 +623,66 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 8,
   "corrobore_par": [
    "darkreading",
    "krebs",
    "securityweek",
    "silicon",
    "theregister",
-   "thn"
+   "thn",
+   "zataz"
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:34.713338+00:00"
+ },
+ {
+  "id": "3252c2f31807",
+  "source": "theregister",
+  "titre": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
+  "lien": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
+  "date": "2026-12-01T17:23:00+00:00",
+  "resume": "Import/export system used for firearms, military goods breached as yet another human explicitly points an AI tool at govt systems",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H2:Usages & outils"
+  ],
+  "score": 61,
+  "criteres": {
+   "source": 30.0,
+   "criticite": 11,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "breach",
+    "europe"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 10,
+  "corrobore_par": [
+   "bleeping",
+   "darkreading",
+   "itconnect",
+   "krebs",
+   "securityweek",
+   "therecord",
+   "theverge",
+   "thn",
+   "zataz"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:33.661369+00:00"
  },
  {
   "id": "3da9dd9b6973",
@@ -669,7 +717,7 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 11,
+  "corroboration": 12,
   "corrobore_par": [
    "bleeping",
    "darkreading",
@@ -680,10 +728,52 @@
    "silicon",
    "therecord",
    "theregister",
-   "theverge"
+   "theverge",
+   "zataz"
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:35.008127+00:00"
+ },
+ {
+  "id": "bc0f0e0e6ab1",
+  "source": "theverge",
+  "titre": "Google will allow you to opt out of AI training without losing your search history",
+  "lien": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+  "date": "2026-12-01T22:16:34+00:00",
+  "resume": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 61,
+  "criteres": {
+   "source": 30.6,
+   "criticite": 10,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "report",
+    "google"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "darkreading",
+   "lmi",
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:36.948042+00:00"
  },
  {
   "id": "52bae9eaf0b9",
@@ -697,9 +787,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 60,
+  "score": 59,
   "criteres": {
-   "source": 35.2,
+   "source": 34.3,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -739,9 +829,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 60,
+  "score": 59,
   "criteres": {
-   "source": 35.2,
+   "source": 34.3,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -765,46 +855,6 @@
   "collecte": "2026-12-03T06:30:29.629764+00:00"
  },
  {
-  "id": "bc0f0e0e6ab1",
-  "source": "theverge",
-  "titre": "Google will allow you to opt out of AI training without losing your search history",
-  "lien": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-  "date": "2026-12-01T22:16:34+00:00",
-  "resume": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 60,
-  "criteres": {
-   "source": 30.5,
-   "criticite": 10,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "report",
-    "google"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "lmi",
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:36.948042+00:00"
- },
- {
   "id": "ee2e5243f190",
   "source": "itconnect",
   "titre": "Kyber Galaxy : Nvidia et SpaceX veulent mettre un système IA de 72 GPU en orbite en 2027",
@@ -820,7 +870,7 @@
   ],
   "score": 58,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -834,8 +884,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 7,
   "corrobore_par": [
+   "actuia",
    "bleeping",
    "lmi",
    "silicon",
@@ -886,12 +937,12 @@
   "collecte": "2026-12-03T06:30:31.132362+00:00"
  },
  {
-  "id": "0db42535f64d",
+  "id": "66f9987169e6",
   "source": "lemagit",
-  "titre": "RPA ou agent IA ? Quelle technologie choisir pour automatiser quelle tâche ?",
-  "lien": "https://www.lemagit.fr/conseil/RPA-ou-agent-IA-Quelle-technologie-choisir-pour-automatiser-quelle-tache",
-  "date": "2026-12-01T11:03:00+00:00",
-  "resume": "La plupart des processus n’ont pas besoin d’un système qui décide seul de sa prochaine action. Ils ont besoin d’un enchaînement fiable, auditable et bon marché, avance le Responsable Centre de Compétences RDA/RPA d’Enedis.",
+  "titre": "API : WSO2 devient Choreo Labs et se concentre sur l’IA agentique",
+  "lien": "https://www.lemagit.fr/actualites/366655606/API-WSO2-devient-Choreo-Labs-et-se-concentre-sur-lIA-agentique",
+  "date": "2026-12-01T12:08:00+00:00",
+  "resume": "Si l’éditeur d’origine sri lankaise change de nom, c’est pour mieux signifier la révision de sa stratégie commerciale et le développement de ses capacités d’IA. Reste que tous les spécialistes de la gestion d’API sont au rendez-vous de l’IA agentique.",
   "horizon": "H2",
   "themes": [
    "H2"
@@ -899,9 +950,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 57,
+  "score": 56,
   "criteres": {
-   "source": 35.2,
+   "source": 34.3,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -917,8 +968,8 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "therecord",
-   "theregister"
+   "numerama",
+   "silicon"
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:29.629764+00:00"
@@ -938,9 +989,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 57,
+  "score": 56,
   "criteres": {
-   "source": 35.2,
+   "source": 34.3,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -980,7 +1031,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 35.7,
+   "source": 35.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -992,8 +1043,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 7,
   "corrobore_par": [
+   "heise",
    "itconnect",
    "lmi",
    "numerama",
@@ -1111,15 +1163,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 8,
+  "corroboration": 6,
   "corrobore_par": [
    "darkreading",
-   "lemagit",
-   "lmi",
+   "heise",
    "mittr",
-   "numerama",
    "securityweek",
-   "theregister"
+   "theverge"
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:35.008127+00:00"
@@ -1163,6 +1213,43 @@
   "collecte": "2026-12-03T06:30:35.008127+00:00"
  },
  {
+  "id": "1b01fa4894d9",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
+  "date": "2026-12-01T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Shibboleth Service Provider. Elles permettent à un attaquant de provoquer une injection SQL (SQLi) et un contournement de la politique de sécurité.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "heise",
+   "itconnect",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.154230+00:00"
+ },
+ {
   "id": "400142427a7c",
   "source": "mittr",
   "titre": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
@@ -1177,9 +1264,9 @@
    "H2:Marché & industrie",
    "H2:Modèles & recherche"
   ],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 33.0,
+   "source": 32.3,
    "criticite": 22,
    "corroboration": 0,
    "bruit": 0,
@@ -1212,7 +1299,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.1,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1245,7 +1332,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.1,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1279,7 +1366,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.1,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1312,7 +1399,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.1,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1347,7 +1434,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.1,
+   "source": 33.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1359,7 +1446,7 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 10,
+  "corroboration": 11,
   "corrobore_par": [
    "bleeping",
    "certfr",
@@ -1369,7 +1456,8 @@
    "therecord",
    "theregister",
    "theverge",
-   "thn"
+   "thn",
+   "zataz"
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:35.649601+00:00"
@@ -1386,7 +1474,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.1,
+   "source": 33.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1425,7 +1513,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.1,
+   "source": 33.2,
    "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
@@ -1484,43 +1572,6 @@
   "collecte": "2026-12-03T06:30:31.132362+00:00"
  },
  {
-  "id": "66f9987169e6",
-  "source": "lemagit",
-  "titre": "API : WSO2 devient Choreo Labs et se concentre sur l’IA agentique",
-  "lien": "https://www.lemagit.fr/actualites/366655606/API-WSO2-devient-Choreo-Labs-et-se-concentre-sur-lIA-agentique",
-  "date": "2026-12-01T12:08:00+00:00",
-  "resume": "Si l’éditeur d’origine sri lankaise change de nom, c’est pour mieux signifier la révision de sa stratégie commerciale et le développement de ses capacités d’IA. Reste que tous les spécialistes de la gestion d’API sont au rendez-vous de l’IA agentique.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 50,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 8,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "silicon"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.629764+00:00"
- },
- {
   "id": "ecd0e78fb238",
   "source": "silicon",
   "titre": "Nvidia : Jensen Huang plaide sa cause à huis clos devant les élus américains",
@@ -1576,7 +1627,7 @@
   ],
   "score": 50,
   "criteres": {
-   "source": 35.7,
+   "source": 35.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1613,7 +1664,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 15,
    "corroboration": 0,
    "bruit": 0,
@@ -1683,7 +1734,7 @@
   "sous_themes": [],
   "score": 49,
   "criteres": {
-   "source": 29.4,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1721,7 +1772,7 @@
   "sous_themes": [],
   "score": 48,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1742,22 +1793,20 @@
   "collecte": "2026-12-03T06:30:29.130423+00:00"
  },
  {
-  "id": "1b01fa4894d9",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
-  "date": "2026-12-01T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Shibboleth Service Provider. Elles permettent à un attaquant de provoquer une injection SQL (SQLi) et un contournement de la politique de sécurité.",
+  "id": "1b3f160a3d65",
+  "source": "heise",
+  "titre": "Typo3 und Rejetto HFS werden attackiert",
+  "lien": "https://www.heise.de/news/Typo3-und-Rejetto-HFS-werden-attackiert-11543862.html",
+  "date": "2026-12-01T08:12:00+00:00",
+  "resume": "Die US-amerikanische IT-Sicherheitsbehörde CISA warnt vor Angriffen in freier Wildbahn auf Typo3 und Rejetto HTTP File Server.",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 48,
+  "sous_themes": [],
+  "score": 47,
   "criteres": {
-   "source": 34.5,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1771,47 +1820,11 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "heise",
-   "itconnect"
+   "bleeping",
+   "thn"
   ],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.154230+00:00"
- },
- {
-  "id": "a82987fd425e",
-  "source": "theregister",
-  "titre": "Phew! AI hasn’t broken encryption and thrown the world into chaos",
-  "lien": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561",
-  "date": "2026-12-01T04:19:46+00:00",
-  "resume": "After feverish speculation, Anthropic reveals slower, more expensive way to attack NIST’s post-quantum standards",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 48,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 16,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "attack",
-    "anthropic"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:33.661369+00:00"
+  "collecte": "2026-12-03T06:30:33.230900+00:00"
  },
  {
   "id": "4cff471191df",
@@ -1831,9 +1844,9 @@
    "H3:Automatisation & IA au SOC",
    "H3:Détection & threat hunting"
   ],
-  "score": 48,
+  "score": 47,
   "criteres": {
-   "source": 33.0,
+   "source": 32.3,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -1867,9 +1880,9 @@
    "H3"
   ],
   "sous_themes": [],
-  "score": 47,
+  "score": 46,
   "criteres": {
-   "source": 35.2,
+   "source": 34.3,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -1900,9 +1913,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 47,
+  "score": 46,
   "criteres": {
-   "source": 32.6,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1923,61 +1936,29 @@
   "collecte": "2026-12-03T06:30:32.282396+00:00"
  },
  {
-  "id": "1b3f160a3d65",
-  "source": "heise",
-  "titre": "Typo3 und Rejetto HFS werden attackiert",
-  "lien": "https://www.heise.de/news/Typo3-und-Rejetto-HFS-werden-attackiert-11543862.html",
-  "date": "2026-12-01T08:12:00+00:00",
-  "resume": "Die US-amerikanische IT-Sicherheitsbehörde CISA warnt vor Angriffen in freier Wildbahn auf Typo3 und Rejetto HTTP File Server.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 47,
-  "criteres": {
-   "source": 33.1,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "thn"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:33.230900+00:00"
- },
- {
-  "id": "8d43ae04bfd7",
+  "id": "a82987fd425e",
   "source": "theregister",
-  "titre": "UK ministers blame AI-assisted hackers for benefits system meltdown",
-  "lien": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
-  "date": "2026-12-01T11:00:00+00:00",
-  "resume": "Government orders three security reviews but offers no timeline for restoring online services",
-  "horizon": "H1",
+  "titre": "Phew! AI hasn’t broken encryption and thrown the world into chaos",
+  "lien": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561",
+  "date": "2026-12-01T04:19:46+00:00",
+  "resume": "After feverish speculation, Anthropic reveals slower, more expensive way to attack NIST’s post-quantum standards",
+  "horizon": "H2",
   "themes": [
-   "H1",
    "H2"
   ],
   "sous_themes": [
-   "H2:Sécurité de l'IA"
+   "H2:Marché & industrie"
   ],
   "score": 46,
   "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 14,
+   "source": 30.0,
+   "criticite": 16,
+   "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "attack",
+    "anthropic"
+   ]
   },
   "retenu": true,
   "une": false,
@@ -1985,11 +1966,8 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "securityweek"
-  ],
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:33.661369+00:00"
  },
@@ -2046,7 +2024,7 @@
   ],
   "score": 44,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -2065,6 +2043,43 @@
   "corrobore_par": [],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:29.130423+00:00"
+ },
+ {
+  "id": "8d43ae04bfd7",
+  "source": "theregister",
+  "titre": "UK ministers blame AI-assisted hackers for benefits system meltdown",
+  "lien": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
+  "date": "2026-12-01T11:00:00+00:00",
+  "resume": "Government orders three security reviews but offers no timeline for restoring online services",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Sécurité de l'IA"
+  ],
+  "score": 44,
+  "criteres": {
+   "source": 30.0,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "securityweek"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:33.661369+00:00"
  },
  {
   "id": "0c5eb59edebe",
@@ -2157,7 +2172,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -2192,7 +2207,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2223,7 +2238,7 @@
   "sous_themes": [],
   "score": 41,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2241,37 +2256,6 @@
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:29.130423+00:00"
- },
- {
-  "id": "4f2c521a56b2",
-  "source": "lemagit",
-  "titre": "Processeurs : comment l’Epyc 9006 bat tous les records de densité de calcul",
-  "lien": "https://www.lemagit.fr/actualites/366655607/Processeurs-comment-lEpyc-9006-bat-tous-les-records-de-densite-de-calcul",
-  "date": "2026-12-01T21:23:00+00:00",
-  "resume": "Même s’ils existent avec deux versions des cœurs de calcul, les derniers processeurs d’AMD se veulent dans tous les cas conçus à la fois pour la performance et la consommation limitée de l’énergie. Cette prouesse tient à une multitude d’optimisations inédites.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 41,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "énergie"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.629764+00:00"
  },
  {
   "id": "63d35511a261",
@@ -2312,27 +2296,23 @@
   "collecte": "2026-12-03T06:30:31.568409+00:00"
  },
  {
-  "id": "ad4261a61923",
-  "source": "mittr",
-  "titre": "Raising the stakes for enterprise networks with AI modernization",
-  "lien": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-  "date": "2026-12-01T12:00:00+00:00",
-  "resume": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 41,
+  "id": "4f2c521a56b2",
+  "source": "lemagit",
+  "titre": "Processeurs : comment l’Epyc 9006 bat tous les records de densité de calcul",
+  "lien": "https://www.lemagit.fr/actualites/366655607/Processeurs-comment-lEpyc-9006-bat-tous-les-records-de-densite-de-calcul",
+  "date": "2026-12-01T21:23:00+00:00",
+  "resume": "Même s’ils existent avec deux versions des cœurs de calcul, les derniers processeurs d’AMD se veulent dans tous les cas conçus à la fois pour la performance et la consommation limitée de l’énergie. Cette prouesse tient à une multitude d’optimisations inédites.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
   "criteres": {
-   "source": 33.0,
-   "criticite": 8,
+   "source": 34.3,
+   "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "agent"
+    "énergie"
    ]
   },
   "retenu": false,
@@ -2344,7 +2324,7 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:36.805534+00:00"
+  "collecte": "2026-12-03T06:30:29.629764+00:00"
  },
  {
   "id": "85a100188fa2",
@@ -2365,7 +2345,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2383,41 +2363,6 @@
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:30.482129+00:00"
- },
- {
-  "id": "ca682465ae6b",
-  "source": "theregister",
-  "titre": "AWS presents a new way to rein in rogue agents",
-  "lien": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
-  "date": "2026-12-01T16:30:00+00:00",
-  "resume": "'Greenlight' uses automated reasoning and other techniques to define more precisely what agents can and cannot do, and then ensure they stick to the rules",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 40,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 8,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:33.661369+00:00"
  },
  {
   "id": "0d2e809f5516",
@@ -2440,7 +2385,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 33.1,
+   "source": 33.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2460,6 +2405,76 @@
   "collecte": "2026-12-03T06:30:35.649601+00:00"
  },
  {
+  "id": "ad4261a61923",
+  "source": "mittr",
+  "titre": "Raising the stakes for enterprise networks with AI modernization",
+  "lien": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+  "date": "2026-12-01T12:00:00+00:00",
+  "resume": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 40,
+  "criteres": {
+   "source": 32.3,
+   "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:36.805534+00:00"
+ },
+ {
+  "id": "ca682465ae6b",
+  "source": "theregister",
+  "titre": "AWS presents a new way to rein in rogue agents",
+  "lien": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
+  "date": "2026-12-01T16:30:00+00:00",
+  "resume": "'Greenlight' uses automated reasoning and other techniques to define more precisely what agents can and cannot do, and then ensure they stick to the rules",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 38,
+  "criteres": {
+   "source": 30.0,
+   "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:33.661369+00:00"
+ },
+ {
   "id": "076e8150fb79",
   "source": "theregister",
   "titre": "Raspberry Pi moves to daily OS images in the name of security",
@@ -2469,9 +2484,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 39,
+  "score": 37,
   "criteres": {
-   "source": 32.0,
+   "source": 30.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2502,7 +2517,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 29.2,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2522,39 +2537,6 @@
   "collecte": "2026-12-03T06:30:36.894721+00:00"
  },
  {
-  "id": "630a3086d506",
-  "source": "lemagit",
-  "titre": "Des pirates auraient modifié du code source SAP : que faire pour se protéger ?",
-  "lien": "https://www.lemagit.fr/actualites/366655548/Des-pirates-auraient-modifie-du-code-source-SAP-que-faire-pour-se-proteger",
-  "date": "2026-12-01T09:28:00+00:00",
-  "resume": "Des attaquants auraient réussi à accéder à l’environnement GitHub de SAP. Le spécialiste de la cybersécurité Onapsis collabore avec l’éditeur et détaille les précautions à prendre côté clients.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.629764+00:00"
- },
- {
   "id": "0191f608a59c",
   "source": "itconnect",
   "titre": "Google Authenticator : la version 5.2.2 plante sur iOS 27, Google a publié un correctif",
@@ -2570,7 +2552,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2603,7 +2585,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2636,7 +2618,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2669,7 +2651,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2702,7 +2684,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2720,6 +2702,39 @@
   "collecte": "2026-12-03T06:30:29.154230+00:00"
  },
  {
+  "id": "630a3086d506",
+  "source": "lemagit",
+  "titre": "Des pirates auraient modifié du code source SAP : que faire pour se protéger ?",
+  "lien": "https://www.lemagit.fr/actualites/366655548/Des-pirates-auraient-modifie-du-code-source-SAP-que-faire-pour-se-proteger",
+  "date": "2026-12-01T09:28:00+00:00",
+  "resume": "Des attaquants auraient réussi à accéder à l’environnement GitHub de SAP. Le spécialiste de la cybersécurité Onapsis collabore avec l’éditeur et détaille les précautions à prendre côté clients.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.629764+00:00"
+ },
+ {
   "id": "a5127f773710",
   "source": "heise",
   "titre": "„Cyber Manual Movement“: Handbuchhöllen-Verhinderungsinitiative gegründet",
@@ -2731,7 +2746,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.1,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2760,7 +2775,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.1,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2789,7 +2804,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.1,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2818,7 +2833,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.1,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2851,7 +2866,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 33.1,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2869,35 +2884,6 @@
   "collecte": "2026-12-03T06:30:33.230900+00:00"
  },
  {
-  "id": "007a4beba914",
-  "source": "mittr",
-  "titre": "Building the next cognitive network",
-  "lien": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-  "date": "2026-12-01T15:00:00+00:00",
-  "resume": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature.…",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [],
-  "score": 33,
-  "criteres": {
-   "source": 33.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:36.805534+00:00"
- },
- {
   "id": "e4402b07176d",
   "source": "sans",
   "titre": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
@@ -2907,9 +2893,9 @@
   "horizon": "H3",
   "themes": [],
   "sous_themes": [],
-  "score": 31,
+  "score": 33,
   "criteres": {
-   "source": 31.3,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2925,6 +2911,35 @@
   "corrobore_par": [],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:36.235402+00:00"
+ },
+ {
+  "id": "007a4beba914",
+  "source": "mittr",
+  "titre": "Building the next cognitive network",
+  "lien": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+  "date": "2026-12-01T15:00:00+00:00",
+  "resume": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature.…",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 32,
+  "criteres": {
+   "source": 32.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:36.805534+00:00"
  },
  {
   "id": "3403f49e5d4c",
@@ -2944,7 +2959,7 @@
   ],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2971,9 +2986,9 @@
   "horizon": "H3",
   "themes": [],
   "sous_themes": [],
-  "score": 10,
+  "score": 12,
   "criteres": {
-   "source": 31.3,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 14,
    "bruit": -35,

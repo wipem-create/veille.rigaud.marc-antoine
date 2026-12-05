@@ -58,7 +58,7 @@
   ],
   "score": 87,
   "criteres": {
-   "source": 35.7,
+   "source": 35.8,
    "criticite": 31,
    "corroboration": 20,
    "bruit": 0,
@@ -101,7 +101,7 @@
   ],
   "score": 79,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -142,7 +142,7 @@
   ],
   "score": 69,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 15,
    "corroboration": 20,
    "bruit": 0,
@@ -180,9 +180,9 @@
    "H2:Agents IA",
    "H2:Usages & outils"
   ],
-  "score": 68,
+  "score": 69,
   "criteres": {
-   "source": 30.5,
+   "source": 30.6,
    "criticite": 18,
    "corroboration": 20,
    "bruit": 0,
@@ -198,9 +198,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
+   "darkreading",
    "lmi",
    "silicon",
    "thn"
@@ -220,7 +221,7 @@
   "sous_themes": [],
   "score": 66,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 13,
    "corroboration": 20,
    "bruit": 0,
@@ -263,7 +264,7 @@
   ],
   "score": 64,
   "criteres": {
-   "source": 29.8,
+   "source": 29.6,
    "criticite": 14,
    "corroboration": 20,
    "bruit": 0,
@@ -304,7 +305,7 @@
   ],
   "score": 64,
   "criteres": {
-   "source": 33.1,
+   "source": 33.2,
    "criticite": 24,
    "corroboration": 7,
    "bruit": 0,
@@ -326,6 +327,45 @@
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:35.649601+00:00"
+ },
+ {
+  "id": "e4cfdc0442d0",
+  "source": "thn",
+  "titre": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+  "lien": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+  "date": "2026-11-30T12:23:02+00:00",
+  "resume": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 63,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 8,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "critical"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "certfr",
+   "darkreading",
+   "securityweek"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:16.382701+00:00"
  },
  {
   "id": "ca062add49d1",
@@ -445,6 +485,46 @@
   "collecte": "2026-11-30T16:39:16.382701+00:00"
  },
  {
+  "id": "d1b1e43a7a23",
+  "source": "darkreading",
+  "titre": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+  "lien": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+  "date": "2026-11-30T19:36:32+00:00",
+  "resume": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Régulation & éthique"
+  ],
+  "score": 61,
+  "criteres": {
+   "source": 33.2,
+   "criticite": 8,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "critical"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:35.649601+00:00"
+ },
+ {
   "id": "945a2a69b369",
   "source": "itconnect",
   "titre": "Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement",
@@ -460,7 +540,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 18,
    "corroboration": 7,
    "bruit": 0,
@@ -498,7 +578,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -535,7 +615,7 @@
   ],
   "score": 58,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -549,97 +629,18 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 9,
+  "corroboration": 8,
   "corrobore_par": [
    "bleeping",
+   "darkreading",
    "lebigdata",
-   "lemagit",
    "numerama",
    "therecord",
-   "theregister",
    "theverge",
    "thn"
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:10.500140+00:00"
- },
- {
-  "id": "e4cfdc0442d0",
-  "source": "thn",
-  "titre": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-  "lien": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-  "date": "2026-11-30T12:23:02+00:00",
-  "resume": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 57,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 8,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "critical"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "certfr",
-   "darkreading"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:16.382701+00:00"
- },
- {
-  "id": "c3fe06df05bb",
-  "source": "mittr",
-  "titre": "Greater Zurich: A frontier lab for physical AI",
-  "lien": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-  "date": "2026-11-30T13:00:00+00:00",
-  "resume": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 57,
-  "criteres": {
-   "source": 33.0,
-   "criticite": 4,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "mistral"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "itconnect",
-   "lebigdata",
-   "lemagit",
-   "thn"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:18.707373+00:00"
  },
  {
   "id": "765754e8cc7a",
@@ -657,9 +658,9 @@
    "H2:Modèles & recherche",
    "H2:Régulation & éthique"
   ],
-  "score": 57,
+  "score": 58,
   "criteres": {
-   "source": 30.5,
+   "source": 30.6,
    "criticite": 20,
    "corroboration": 7,
    "bruit": 0,
@@ -698,7 +699,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 35.7,
+   "source": 35.8,
    "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
@@ -732,7 +733,7 @@
   "sous_themes": [],
   "score": 56,
   "criteres": {
-   "source": 35.7,
+   "source": 35.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -770,7 +771,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 35.7,
+   "source": 35.8,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -830,24 +831,28 @@
   "collecte": "2026-11-30T16:39:16.443192+00:00"
  },
  {
-  "id": "76c90a0290b0",
-  "source": "lemagit",
-  "titre": "Windows Server 2028 mettra l’accent sur la résilience, l’IA et la sécurité",
-  "lien": "https://www.lemagit.fr/actualites/366655562/Windows-Server-2028-mettra-laccent-sur-la-resilience-lIA-et-la-securite",
-  "date": "2026-11-30T02:30:00+00:00",
-  "resume": "Microsoft vient d’officialiser les préversions de son futur système pour serveurs. Parmi les premières améliorations notables, on note des fonctions de stockage et restauration plus riches, l’intégration d’Azure Foundry, ou encore des principes d’informatique confidentielle.",
-  "horizon": "H1",
+  "id": "c3fe06df05bb",
+  "source": "mittr",
+  "titre": "Greater Zurich: A frontier lab for physical AI",
+  "lien": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+  "date": "2026-11-30T13:00:00+00:00",
+  "resume": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it…",
+  "horizon": "H2",
   "themes": [
    "H2"
   ],
-  "sous_themes": [],
-  "score": 55,
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 56,
   "criteres": {
-   "source": 35.2,
-   "criticite": 0,
+   "source": 32.3,
+   "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "mistral"
+   ]
   },
   "retenu": true,
   "une": false,
@@ -855,16 +860,15 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 5,
   "corrobore_par": [
    "itconnect",
    "lebigdata",
-   "numerama",
-   "theregister",
+   "lemagit",
    "thn"
   ],
   "iteration": 3,
-  "collecte": "2026-11-30T16:39:09.184297+00:00"
+  "collecte": "2026-11-30T16:39:18.707373+00:00"
  },
  {
   "id": "ef45e401d393",
@@ -878,7 +882,7 @@
   "sous_themes": [],
   "score": 55,
   "criteres": {
-   "source": 29.8,
+   "source": 29.6,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -1019,45 +1023,6 @@
   "collecte": "2026-12-03T06:30:35.008127+00:00"
  },
  {
-  "id": "d1b1e43a7a23",
-  "source": "darkreading",
-  "titre": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
-  "lien": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
-  "date": "2026-11-30T19:36:32+00:00",
-  "resume": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Régulation & éthique"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 33.1,
-   "criticite": 8,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "critical"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "thn"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:35.649601+00:00"
- },
- {
   "id": "f73d5f5c28f2",
   "source": "itconnect",
   "titre": "Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque",
@@ -1072,7 +1037,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1110,7 +1075,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1150,7 +1115,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 29.8,
+   "source": 29.6,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -1174,46 +1139,6 @@
   "collecte": "2026-11-30T16:39:12.338266+00:00"
  },
  {
-  "id": "1c6d99edaf63",
-  "source": "lmi",
-  "titre": "pCloud Pass victime d'une cyberattaque, des données utilisateurs exposées",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pcloud-pass-victime-d-une-cyberattaque-des-donnees-utilisateurs-exposees",
-  "date": "2026-11-30T14:28:18+00:00",
-  "resume": "L'éditeur suisse pCloud a confirmé une intrusion visant son gestionnaire de mots de passe, après des alertes de connexions inhabituelles reçues par plusieurs utilisateurs. Si les adresses e-mail ont été exposées, l'entreprise assure que les coffres-forts numériques n'ont pas été compromis. L'incident ravive les…",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H3:Réponse à incident & forensic"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "bleeping",
-   "heise",
-   "itconnect",
-   "thn"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:10.500140+00:00"
- },
- {
   "id": "12fda0d92491",
   "source": "theverge",
   "titre": "Now Jensen Huang says Nvidia will get tough on AI export controls",
@@ -1227,9 +1152,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 53,
+  "score": 54,
   "criteres": {
-   "source": 30.5,
+   "source": 30.6,
    "criticite": 16,
    "corroboration": 7,
    "bruit": 0,
@@ -1252,6 +1177,46 @@
   "collecte": "2026-11-30T16:39:19.007621+00:00"
  },
  {
+  "id": "1c6d99edaf63",
+  "source": "lmi",
+  "titre": "pCloud Pass victime d'une cyberattaque, des données utilisateurs exposées",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pcloud-pass-victime-d-une-cyberattaque-des-donnees-utilisateurs-exposees",
+  "date": "2026-11-30T14:28:18+00:00",
+  "resume": "L'éditeur suisse pCloud a confirmé une intrusion visant son gestionnaire de mots de passe, après des alertes de connexions inhabituelles reçues par plusieurs utilisateurs. Si les adresses e-mail ont été exposées, l'entreprise assure que les coffres-forts numériques n'ont pas été compromis. L'incident ravive les…",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H3:Réponse à incident & forensic"
+  ],
+  "score": 53,
+  "criteres": {
+   "source": 32.7,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "bleeping",
+   "heise",
+   "itconnect",
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:10.500140+00:00"
+ },
+ {
   "id": "e96470e81f44",
   "source": "heise",
   "titre": "Raspberry Pi OS: täglich frische Downloads für höhere Sicherheit",
@@ -1263,7 +1228,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.1,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1341,7 +1306,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.1,
+   "source": 33.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1374,7 +1339,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.1,
+   "source": 33.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1407,9 +1372,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 53,
+  "score": 52,
   "criteres": {
-   "source": 33.0,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1442,9 +1407,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 53,
+  "score": 52,
   "criteres": {
-   "source": 33.0,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1466,58 +1431,22 @@
   "collecte": "2026-12-03T06:30:36.805534+00:00"
  },
  {
-  "id": "70f97dbed5c8",
-  "source": "theregister",
-  "titre": "Norway's biggest universities resist an identity crisis made in America",
-  "lien": "https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264",
-  "date": "2026-11-30T14:23:43+00:00",
-  "resume": "NTNU and Oslo oppose mandated US-owned access system over costs, missing features, and data control",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "darkreading",
-   "mittr",
-   "numerama"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:15.039456+00:00"
- },
- {
-  "id": "9348fea0edbe",
-  "source": "theregister",
-  "titre": "Malware devs weaponize tool that hinders AI-assisted reverse engineering",
-  "lien": "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478",
-  "date": "2026-11-30T20:32:07+00:00",
-  "resume": "Suspected banking malware masquerades as a security product, too",
+  "id": "068c527230ea",
+  "source": "numerama",
+  "titre": "Si vous visiez un TV OLED de 2026 pour les fêtes, le LG G6 55″ vient de baisser son prix pour le Cyber Monday",
+  "lien": "https://www.numerama.com/tech/2388157-si-vous-visiez-un-tv-oled-de-2026-pour-les-fetes-le-lg-g6-55-vient-de-baisser-son-prix-pour-le-cyber-monday.html",
+  "date": "2026-11-30T16:16:01+00:00",
+  "resume": "[Deal du jour] À moins d'un mois de Noël, Darty baisse le prix du TV LG OLED55G6, le modèle 55 pouces de la gamme OLED evo 2026, qui passe à 1 299 € au lieu de 1 788 € pour le Cyber Monday.",
   "horizon": "H1",
   "themes": [
-   "H1",
    "H2"
   ],
   "sous_themes": [
-   "H1:Menaces & APT",
-   "H2:Sécurité de l'IA",
-   "H2:Usages & outils"
+   "H2:Modèles & recherche"
   ],
-  "score": 52,
+  "score": 50,
   "criteres": {
-   "source": 32.0,
+   "source": 29.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1531,12 +1460,12 @@
   "signal_confirme": null,
   "corroboration": 4,
   "corrobore_par": [
-   "securityweek",
-   "therecord",
-   "thn"
+   "bleeping",
+   "darkreading",
+   "securityweek"
   ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:33.661369+00:00"
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:12.338266+00:00"
  },
  {
   "id": "9ed37879f1fa",
@@ -1552,7 +1481,7 @@
   "sous_themes": [],
   "score": 50,
   "criteres": {
-   "source": 29.8,
+   "source": 29.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1587,7 +1516,7 @@
   "sous_themes": [],
   "score": 50,
   "criteres": {
-   "source": 29.8,
+   "source": 29.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1607,6 +1536,40 @@
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:12.338266+00:00"
+ },
+ {
+  "id": "70f97dbed5c8",
+  "source": "theregister",
+  "titre": "Norway's biggest universities resist an identity crisis made in America",
+  "lien": "https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264",
+  "date": "2026-11-30T14:23:43+00:00",
+  "resume": "NTNU and Oslo oppose mandated US-owned access system over costs, missing features, and data control",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 50,
+  "criteres": {
+   "source": 30.0,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "darkreading",
+   "mittr",
+   "numerama",
+   "silicon"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:15.039456+00:00"
  },
  {
   "id": "e5095a2db734",
@@ -1641,6 +1604,46 @@
   "collecte": "2026-11-30T16:39:16.443192+00:00"
  },
  {
+  "id": "9348fea0edbe",
+  "source": "theregister",
+  "titre": "Malware devs weaponize tool that hinders AI-assisted reverse engineering",
+  "lien": "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478",
+  "date": "2026-11-30T20:32:07+00:00",
+  "resume": "Suspected banking malware masquerades as a security product, too",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H2:Sécurité de l'IA",
+   "H2:Usages & outils"
+  ],
+  "score": 50,
+  "criteres": {
+   "source": 30.0,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "securityweek",
+   "therecord",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:33.661369+00:00"
+ },
+ {
   "id": "6cf98889c133",
   "source": "bleeping",
   "titre": "AI-powered React2Keys campaign steals secrets from 400 organizations",
@@ -1657,7 +1660,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 35.7,
+   "source": 35.8,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1694,7 +1697,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 35.7,
+   "source": 35.8,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1714,6 +1717,40 @@
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:16.221733+00:00"
+ },
+ {
+  "id": "ae232e30c509",
+  "source": "therecord",
+  "titre": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
+  "lien": "https://therecord.media/russia-post-cyberattack-sentencing",
+  "date": "2026-11-30T15:00:00+00:00",
+  "resume": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 49,
+  "criteres": {
+   "source": 35.2,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "theregister",
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:17.535583+00:00"
  },
  {
   "id": "443fcdb6da1d",
@@ -1752,42 +1789,6 @@
   "collecte": "2026-11-30T16:39:17.535583+00:00"
  },
  {
-  "id": "5dbf0232018c",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
-  "date": "2026-11-30T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 48,
-  "criteres": {
-   "source": 34.5,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "thn"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
- },
- {
   "id": "e9b2053be10e",
   "source": "theverge",
   "titre": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
@@ -1802,9 +1803,9 @@
    "H2:Marché & industrie",
    "H2:Usages & outils"
   ],
-  "score": 48,
+  "score": 49,
   "criteres": {
-   "source": 30.5,
+   "source": 30.6,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -1827,6 +1828,42 @@
   "collecte": "2026-11-30T16:39:19.007621+00:00"
  },
  {
+  "id": "5dbf0232018c",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
+  "date": "2026-11-30T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 48,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
   "id": "394bc14931fc",
   "source": "lmi",
   "titre": "Artex : 8 choses à savoir sur l'IA agentique qui accélère les cyberattaques",
@@ -1846,7 +1883,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1883,7 +1920,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 33.1,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1904,6 +1941,80 @@
   "collecte": "2026-11-30T16:39:14.203526+00:00"
  },
  {
+  "id": "9d4dddf4b236",
+  "source": "sans",
+  "titre": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+  "lien": "https://isc.sans.edu/diary/rss/33556",
+  "date": "2026-11-30T16:34:34+00:00",
+  "resume": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org , spotted an interesting one that does a bit more than simply obfuscate code: obfuscator[.]tools.",
+  "horizon": "H3",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "theregister",
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:17.773930+00:00"
+ },
+ {
+  "id": "ddeb044c2cee",
+  "source": "huggingface",
+  "titre": "State of Open Source on Hugging Face: Fall 2026",
+  "lien": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "date": "2026-11-30T22:15:02+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 4,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "open source"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "heise",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:36.894721+00:00"
+ },
+ {
   "id": "56f18befbaa9",
   "source": "lmi",
   "titre": "Identité numérique : Docaposte lance Wallet Ready",
@@ -1915,7 +2026,7 @@
   "sous_themes": [],
   "score": 45,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -1937,58 +2048,20 @@
   "collecte": "2026-11-30T16:39:10.500140+00:00"
  },
  {
-  "id": "9d4dddf4b236",
-  "source": "sans",
-  "titre": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
-  "lien": "https://isc.sans.edu/diary/rss/33556",
-  "date": "2026-11-30T16:34:34+00:00",
-  "resume": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org , spotted an interesting one that does a bit more than simply obfuscate code: obfuscator[.]tools.",
-  "horizon": "H3",
+  "id": "f1fd51fc4d0e",
+  "source": "theregister",
+  "titre": "Russian Post hacking defendant ordered to undergo psychiatric treatment",
+  "lien": "https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391",
+  "date": "2026-11-30T16:15:00+00:00",
+  "resume": "Moscow court exempts programmer from criminal responsibility after finding he could not understand or control his actions",
+  "horizon": "H1",
   "themes": [
    "H1"
   ],
-  "sous_themes": [
-   "H1:Menaces & APT"
-  ],
-  "score": 45,
-  "criteres": {
-   "source": 31.3,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "theregister",
-   "thn"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:17.773930+00:00"
- },
- {
-  "id": "068c527230ea",
-  "source": "numerama",
-  "titre": "Si vous visiez un TV OLED de 2026 pour les fêtes, le LG G6 55″ vient de baisser son prix pour le Cyber Monday",
-  "lien": "https://www.numerama.com/tech/2388157-si-vous-visiez-un-tv-oled-de-2026-pour-les-fetes-le-lg-g6-55-vient-de-baisser-son-prix-pour-le-cyber-monday.html",
-  "date": "2026-11-30T16:16:01+00:00",
-  "resume": "[Deal du jour] À moins d'un mois de Noël, Darty baisse le prix du TV LG OLED55G6, le modèle 55 pouces de la gamme OLED evo 2026, qui passe à 1 299 € au lieu de 1 788 € pour le Cyber Monday.",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
+  "sous_themes": [],
   "score": 44,
   "criteres": {
-   "source": 29.8,
+   "source": 30.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2002,11 +2075,48 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "bleeping",
-   "darkreading"
+   "therecord",
+   "thn"
   ],
   "iteration": 3,
-  "collecte": "2026-11-30T16:39:12.338266+00:00"
+  "collecte": "2026-11-30T16:39:15.039456+00:00"
+ },
+ {
+  "id": "ba022eb3badf",
+  "source": "itconnect",
+  "titre": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
+  "lien": "https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/",
+  "date": "2026-11-30T15:38:19+00:00",
+  "resume": "nvdriver, un pilote noyau Linux open source pour GPU NVIDIA réécrit en Rust avec l'IA, et il promet de lever les bridages logiciels imposés par NVIDIA. Le post nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels a été publié sur IT-Connect .",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Usages & outils"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 33.9,
+   "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "nvidia",
+    "open source"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.214477+00:00"
  },
  {
   "id": "b449f394a99c",
@@ -2023,9 +2133,9 @@
    "H2:Agents IA",
    "H2:Régulation & éthique"
   ],
-  "score": 43,
+  "score": 42,
   "criteres": {
-   "source": 35.2,
+   "source": 34.3,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -2059,9 +2169,9 @@
   "sous_themes": [
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 43,
+  "score": 42,
   "criteres": {
-   "source": 35.2,
+   "source": 34.3,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -2094,9 +2204,9 @@
   "sous_themes": [
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 43,
+  "score": 42,
   "criteres": {
-   "source": 35.2,
+   "source": 34.3,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -2116,140 +2226,6 @@
   "collecte": "2026-12-03T06:30:29.629764+00:00"
  },
  {
-  "id": "ba022eb3badf",
-  "source": "itconnect",
-  "titre": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
-  "lien": "https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/",
-  "date": "2026-11-30T15:38:19+00:00",
-  "resume": "nvdriver, un pilote noyau Linux open source pour GPU NVIDIA réécrit en Rust avec l'IA, et il promet de lever les bridages logiciels imposés par NVIDIA. Le post nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels a été publié sur IT-Connect .",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Usages & outils"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 33.8,
-   "criticite": 8,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "nvidia",
-    "open source"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.214477+00:00"
- },
- {
-  "id": "66c9e13f27f9",
-  "source": "lemagit",
-  "titre": "Comment Arquus prépare le déploiement de son ERP sur un cloud souverain",
-  "lien": "https://www.lemagit.fr/actualites/366655582/Comment-Arquus-prepare-le-deploiement-de-son-ERP-sur-un-cloud-souverain",
-  "date": "2026-11-30T10:14:00+00:00",
-  "resume": "L’industriel de la défense ne pouvait pas attendre S3NS et Bleu pour lancer son projet d’ERP hébergé dans un environnement SecNumCloud. Il a retenu S/4HANA et OVHcloud, avec le soutien de Sopra Steria, entre autres. Le déploiement en production est prévu au mois de janvier 2027.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 42,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "silicon"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:09.184297+00:00"
- },
- {
-  "id": "aba4058e3c27",
-  "source": "lemagit",
-  "titre": "SAP envisage de se séparer de 9 % de ses employés",
-  "lien": "https://www.lemagit.fr/dessin/SAP-envisage-de-se-separer-de-9-de-ses-employes",
-  "date": "2026-11-30T03:35:00+00:00",
-  "resume": "La raison invoquée est, sans surprise, l’IA. L’ingénierie produit devrait être particulièrement touchée. Plusieurs experts anticipent que l’IA détruira entre 5 % et 15 % des effectifs, y compris en dehors du secteur tech.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 42,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "bleeping"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:09.184297+00:00"
- },
- {
-  "id": "ae232e30c509",
-  "source": "therecord",
-  "titre": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
-  "lien": "https://therecord.media/russia-post-cyberattack-sentencing",
-  "date": "2026-11-30T15:00:00+00:00",
-  "resume": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 42,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "theregister"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:17.535583+00:00"
- },
- {
   "id": "3818b1da3bc7",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans Apache Struts (30 novembre 2026)",
@@ -2265,7 +2241,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2300,7 +2276,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2335,7 +2311,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2353,6 +2329,103 @@
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
+  "id": "66c9e13f27f9",
+  "source": "lemagit",
+  "titre": "Comment Arquus prépare le déploiement de son ERP sur un cloud souverain",
+  "lien": "https://www.lemagit.fr/actualites/366655582/Comment-Arquus-prepare-le-deploiement-de-son-ERP-sur-un-cloud-souverain",
+  "date": "2026-11-30T10:14:00+00:00",
+  "resume": "L’industriel de la défense ne pouvait pas attendre S3NS et Bleu pour lancer son projet d’ERP hébergé dans un environnement SecNumCloud. Il a retenu S/4HANA et OVHcloud, avec le soutien de Sopra Steria, entre autres. Le déploiement en production est prévu au mois de janvier 2027.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 41,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "silicon"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:09.184297+00:00"
+ },
+ {
+  "id": "aba4058e3c27",
+  "source": "lemagit",
+  "titre": "SAP envisage de se séparer de 9 % de ses employés",
+  "lien": "https://www.lemagit.fr/dessin/SAP-envisage-de-se-separer-de-9-de-ses-employes",
+  "date": "2026-11-30T03:35:00+00:00",
+  "resume": "La raison invoquée est, sans surprise, l’IA. L’ingénierie produit devrait être particulièrement touchée. Plusieurs experts anticipent que l’IA détruira entre 5 % et 15 % des effectifs, y compris en dehors du secteur tech.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 41,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "bleeping"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:09.184297+00:00"
+ },
+ {
+  "id": "76c90a0290b0",
+  "source": "lemagit",
+  "titre": "Windows Server 2028 mettra l’accent sur la résilience, l’IA et la sécurité",
+  "lien": "https://www.lemagit.fr/actualites/366655562/Windows-Server-2028-mettra-laccent-sur-la-resilience-lIA-et-la-securite",
+  "date": "2026-11-30T02:30:00+00:00",
+  "resume": "Microsoft vient d’officialiser les préversions de son futur système pour serveurs. Parmi les premières améliorations notables, on note des fonctions de stockage et restauration plus riches, l’intégration d’Azure Foundry, ou encore des principes d’informatique confidentielle.",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 41,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "numerama"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:09.184297+00:00"
  },
  {
   "id": "6e507dc1fe42",
@@ -2404,7 +2477,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 33.1,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2435,7 +2508,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 33.1,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2473,7 +2546,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 33.1,
+   "source": 33.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2526,43 +2599,6 @@
   "collecte": "2026-11-30T16:39:17.535583+00:00"
  },
  {
-  "id": "ddeb044c2cee",
-  "source": "huggingface",
-  "titre": "State of Open Source on Hugging Face: Fall 2026",
-  "lien": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-  "date": "2026-11-30T22:15:02+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 40,
-  "criteres": {
-   "source": 29.2,
-   "criticite": 4,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "open source"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "heise"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:36.894721+00:00"
- },
- {
   "id": "ae76ba5eb202",
   "source": "numerama",
   "titre": "« Je n’en dirai pas plus » : un cryptographe français affirme avoir vu la percée de Claude qu’Anthropic s’apprêterait à dévoiler, et ce n’est pas ce que l’on croyait",
@@ -2578,7 +2614,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 29.8,
+   "source": 29.6,
    "criticite": 9,
    "corroboration": 0,
    "bruit": 0,
@@ -2599,39 +2635,6 @@
   "collecte": "2026-11-30T16:39:12.338266+00:00"
  },
  {
-  "id": "f1fd51fc4d0e",
-  "source": "theregister",
-  "titre": "Russian Post hacking defendant ordered to undergo psychiatric treatment",
-  "lien": "https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391",
-  "date": "2026-11-30T16:15:00+00:00",
-  "resume": "Moscow court exempts programmer from criminal responsibility after finding he could not understand or control his actions",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 39,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "therecord"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:15.039456+00:00"
- },
- {
   "id": "3d6a97717877",
   "source": "mittr",
   "titre": "AI learns from us. How can we learn from AI?",
@@ -2643,9 +2646,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 39,
+  "score": 38,
   "criteres": {
-   "source": 33.0,
+   "source": 32.3,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2712,7 +2715,7 @@
   "sous_themes": [],
   "score": 37,
   "criteres": {
-   "source": 29.8,
+   "source": 29.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2780,7 +2783,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 35.7,
+   "source": 35.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2813,7 +2816,7 @@
   ],
   "score": 36,
   "criteres": {
-   "source": 29.2,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2846,7 +2849,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 29.2,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2879,7 +2882,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 29.2,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2910,7 +2913,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 29.8,
+   "source": 29.6,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -2941,7 +2944,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 29.8,
+   "source": 29.6,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -2976,7 +2979,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 29.2,
+   "source": 29.4,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -3007,7 +3010,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3041,7 +3044,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3074,7 +3077,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3092,35 +3095,6 @@
   "collecte": "2026-11-30T16:39:08.458708+00:00"
  },
  {
-  "id": "022143dfb0d7",
-  "source": "heise",
-  "titre": "KI und Kryptografie: Gerüchte um bevorstehende Bekanntgabe eines Durchbruchs",
-  "lien": "https://www.heise.de/news/KI-und-Kryptografie-Geruechte-um-geknackte-Verschluesselung-11542342.html",
-  "date": "2026-11-30T10:13:00+00:00",
-  "resume": "In der Fachwelt kursieren Gerüchte, KI könnte etablierte Verschlüsselungsverfahren geknackt haben. Ein neues Expertengremium will Forschungsergebnisse bewerten.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 33,
-  "criteres": {
-   "source": 33.1,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:14.203526+00:00"
- },
- {
   "id": "6b87370254b6",
   "source": "zataz",
   "titre": "Grenoble : un accès à un pare-feu Fortinet mis en vente",
@@ -3134,9 +3108,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 33,
+  "score": 34,
   "criteres": {
-   "source": 27.8,
+   "source": 28.7,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -3154,6 +3128,35 @@
   "corrobore_par": [],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:29.564096+00:00"
+ },
+ {
+  "id": "022143dfb0d7",
+  "source": "heise",
+  "titre": "KI und Kryptografie: Gerüchte um bevorstehende Bekanntgabe eines Durchbruchs",
+  "lien": "https://www.heise.de/news/KI-und-Kryptografie-Geruechte-um-geknackte-Verschluesselung-11542342.html",
+  "date": "2026-11-30T10:13:00+00:00",
+  "resume": "In der Fachwelt kursieren Gerüchte, KI könnte etablierte Verschlüsselungsverfahren geknackt haben. Ein neues Expertengremium will Forschungsergebnisse bewerten.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 33.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:14.203526+00:00"
  },
  {
   "id": "81ab5a10f096",
@@ -3185,35 +3188,6 @@
   "corrobore_par": [],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:11.224889+00:00"
- },
- {
-  "id": "74b167564593",
-  "source": "theregister",
-  "titre": "Ofcom slaps porn providers with £875K in fines for skipping age checks",
-  "lien": "https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325",
-  "date": "2026-11-30T12:52:19+00:00",
-  "resume": "Regulator has plenty of practice issuing penalties, rather less success collecting them overseas",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 32,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:15.039456+00:00"
  },
  {
   "id": "b9fb929a85cd",
@@ -3250,40 +3224,6 @@
   "collecte": "2026-12-03T06:30:31.132362+00:00"
  },
  {
-  "id": "21a1efaa3420",
-  "source": "theregister",
-  "titre": "ARTEX may be dangerous, but it's also dumb enough to hack itself",
-  "lien": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498",
-  "date": "2026-11-30T21:28:18+00:00",
-  "resume": "AI-powered pentesting tool can't tell its 127.0.0.1 from a hole in the ground",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 32,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:33.661369+00:00"
- },
- {
   "id": "0002bf6a6486",
   "source": "numerama",
   "titre": "Apple Music Replay 2026 est disponible : comment accéder à votre rétrospective de l’année ?",
@@ -3295,7 +3235,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 29.8,
+   "source": 29.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3326,7 +3266,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 29.8,
+   "source": 29.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3355,7 +3295,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 29.8,
+   "source": 29.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3384,7 +3324,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 29.8,
+   "source": 29.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3400,6 +3340,69 @@
   "corrobore_par": [],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:12.338266+00:00"
+ },
+ {
+  "id": "74b167564593",
+  "source": "theregister",
+  "titre": "Ofcom slaps porn providers with £875K in fines for skipping age checks",
+  "lien": "https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325",
+  "date": "2026-11-30T12:52:19+00:00",
+  "resume": "Regulator has plenty of practice issuing penalties, rather less success collecting them overseas",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 30,
+  "criteres": {
+   "source": 30.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:15.039456+00:00"
+ },
+ {
+  "id": "21a1efaa3420",
+  "source": "theregister",
+  "titre": "ARTEX may be dangerous, but it's also dumb enough to hack itself",
+  "lien": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498",
+  "date": "2026-11-30T21:28:18+00:00",
+  "resume": "AI-powered pentesting tool can't tell its 127.0.0.1 from a hole in the ground",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 30,
+  "criteres": {
+   "source": 30.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:33.661369+00:00"
  },
  {
   "id": "640afe16e7e2",
@@ -3459,7 +3462,7 @@
   ],
   "score": 9,
   "criteres": {
-   "source": 29.8,
+   "source": 29.6,
    "criticite": 0,
    "corroboration": 14,
    "bruit": -35,
@@ -3491,7 +3494,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 31.3,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

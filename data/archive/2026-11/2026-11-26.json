@@ -1,47 +1,5 @@
 [
  {
-  "id": "d59fdb413953",
-  "source": "bleeping",
-  "titre": "Remus malware steals Gmail messages via fake Google Sheets extension",
-  "lien": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-  "date": "2026-11-26T15:23:28+00:00",
-  "resume": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 83,
-  "criteres": {
-   "source": 35.7,
-   "criticite": 27,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "zero-day",
-    "exploit"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": true,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "certfr",
-   "itconnect",
-   "securityweek",
-   "theverge"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:41.877946+00:00"
- },
- {
   "id": "4ebef3d6431b",
   "source": "securityweek",
   "titre": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
@@ -235,7 +193,7 @@
   ],
   "score": 71,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 17,
    "corroboration": 20,
    "bruit": 0,
@@ -281,7 +239,7 @@
   ],
   "score": 71,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 24,
    "corroboration": 14,
    "bruit": 0,
@@ -306,45 +264,43 @@
   "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
-  "id": "d085bc8d57aa",
-  "source": "lemagit",
-  "titre": "Rançongiciels : une menace qui s’intensifie (nouveau magazine Information sécurité)",
-  "lien": "https://www.lemagit.fr/actualites/366655557/Rancongiciels-une-menace-qui-sintensifie",
-  "date": "2026-11-26T13:10:00+00:00",
-  "resume": "Si la France peut apparaître relativement protégée de l’intensification de la menace, il serait malvenu de baisser la garde. Car la menace des ransomwares change, qualitativement, avec un raccourcissement de la fenêtre de détection. C’est le sujet que nous abordons dans ce numéro 34 du magazine Information Sécurité.",
+  "id": "d59fdb413953",
+  "source": "bleeping",
+  "titre": "Remus malware steals Gmail messages via fake Google Sheets extension",
+  "lien": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
+  "date": "2026-11-26T15:23:28+00:00",
+  "resume": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
   "horizon": "H1",
   "themes": [
-   "H1",
-   "H3"
+   "H1"
   ],
   "sous_themes": [
-   "H1:Rançongiciels & extorsion",
-   "H3:Détection & threat hunting"
+   "H1:Menaces & APT",
+   "H1:Vulnérabilités & correctifs"
   ],
-  "score": 62,
+  "score": 70,
   "criteres": {
-   "source": 35.2,
-   "criticite": 13,
-   "corroboration": 14,
+   "source": 35.8,
+   "criticite": 27,
+   "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "rançongiciel",
-    "france"
+    "zero-day",
+    "exploit"
    ]
   },
   "retenu": true,
-  "une": false,
+  "une": true,
   "flash": false,
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 2,
   "corrobore_par": [
-   "heise",
-   "securityweek"
+   "theverge"
   ],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:33.035912+00:00"
+  "collecte": "2026-11-27T14:45:41.877946+00:00"
  },
  {
   "id": "a47770a53d46",
@@ -387,6 +343,47 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "d085bc8d57aa",
+  "source": "lemagit",
+  "titre": "Rançongiciels : une menace qui s’intensifie (nouveau magazine Information sécurité)",
+  "lien": "https://www.lemagit.fr/actualites/366655557/Rancongiciels-une-menace-qui-sintensifie",
+  "date": "2026-11-26T13:10:00+00:00",
+  "resume": "Si la France peut apparaître relativement protégée de l’intensification de la menace, il serait malvenu de baisser la garde. Car la menace des ransomwares change, qualitativement, avec un raccourcissement de la fenêtre de détection. C’est le sujet que nous abordons dans ce numéro 34 du magazine Information Sécurité.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion",
+   "H3:Détection & threat hunting"
+  ],
+  "score": 61,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 13,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "rançongiciel",
+    "france"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "heise",
+   "securityweek"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:33.035912+00:00"
+ },
+ {
   "id": "ecbc7a930c32",
   "source": "itconnect",
   "titre": "La FIFA confirme une cyberattaque : le Handsome Boy Hacking Club revendique le vol de données",
@@ -402,7 +399,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -444,7 +441,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 35.7,
+   "source": 35.8,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -468,47 +465,6 @@
   "collecte": "2026-11-27T14:45:41.877946+00:00"
  },
  {
-  "id": "a2a7759f5208",
-  "source": "lemagit",
-  "titre": "IA sur site : Microsoft Azure s’associe à Dell",
-  "lien": "https://www.lemagit.fr/actualites/366655357/IA-sur-site-Microsoft-Azure-sassocie-a-Dell",
-  "date": "2026-11-26T16:53:00+00:00",
-  "resume": "Les deux acteurs élargissent leur partenariat autour des solutions physiques Azure Local pour que les machines censées déporter localement les fonctions du cloud de Microsoft intègrent des GPU B300 de Nvidia.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 59,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 4,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "microsoft"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "huggingface",
-   "itconnect",
-   "lebigdata",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:33.035912+00:00"
- },
- {
   "id": "b5ee3d4cf261",
   "source": "lmi",
   "titre": "Cyberattaque : la FIFA confirme le vol de données personnelles et professionnelles",
@@ -524,7 +480,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -565,9 +521,9 @@
    "H2:Agents IA",
    "H2:Usages & outils"
   ],
-  "score": 58,
+  "score": 56,
   "criteres": {
-   "source": 32.0,
+   "source": 30.0,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -587,6 +543,45 @@
    "darkreading",
    "therecord",
    "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
+  "id": "c850875f68cb",
+  "source": "theregister",
+  "titre": "'Significant number of customer records' pwned in Flight Centre Travel Group breach",
+  "lien": "https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360",
+  "date": "2026-11-26T15:29:00+00:00",
+  "resume": "The latest attack in spate of similar incidents targeting booking systems globally",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 30.0,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "lemagit",
+   "therecord"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:40.548828+00:00"
@@ -672,72 +667,6 @@
   "collecte": "2026-11-27T14:45:42.441940+00:00"
  },
  {
-  "id": "1504babfceb3",
-  "source": "lemagit",
-  "titre": "Avec Zscaler, CrowdStrike se transforme en colosse",
-  "lien": "https://www.lemagit.fr/tribune/Avec-Zscaler-CrowdStrike-se-transforme-en-colosse",
-  "date": "2026-11-26T13:22:00+00:00",
-  "resume": "L’acquisition vient tout juste d’être annoncée, mais les analystes d’Omdia estiment que les points positifs sont plus nombreux que les éventuelles difficultés.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 55,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "darkreading",
-   "silicon",
-   "theregister"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:33.035912+00:00"
- },
- {
-  "id": "a8fc3dfa4b8f",
-  "source": "lemagit",
-  "titre": "Airbus branche ses données sur le temps réel",
-  "lien": "https://www.lemagit.fr/etude/Airbus-branche-ses-donnees-sur-le-temps-reel",
-  "date": "2026-11-26T07:55:00+00:00",
-  "resume": "Pendant dix ans, sa grande plateforme analytique a fait tourner les traitements par millions. Mais pour tenir ses cadences, Airbus ne peut plus toujours attendre le prochain batch. L’avionneur s’est donc construit un second socle, capable de réagir aux événements dès qu’ils surviennent.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 55,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "lmi",
-   "numerama",
-   "securityweek"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:33.035912+00:00"
- },
- {
   "id": "c2432cbd2f95",
   "source": "thn",
   "titre": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
@@ -763,10 +692,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "darkreading",
    "lmi",
+   "securityweek",
    "theverge"
   ],
   "iteration": 2,
@@ -812,41 +742,6 @@
   "collecte": "2026-11-27T14:45:42.317291+00:00"
  },
  {
-  "id": "02b9563d2517",
-  "source": "therecord",
-  "titre": "UK’s long-awaited National Cyber Action Plan delayed until December",
-  "lien": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
-  "date": "2026-11-26T00:00:00+00:00",
-  "resume": "Officials, who had planned to publish the document in mid-November, now aim to unveil the strategy for defending the wider economy against state-backed and criminal hackers on December 9.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 55,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "darkreading",
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.324469+00:00"
- },
- {
   "id": "5c5cb06e0356",
   "source": "itconnect",
   "titre": "Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les États-Unis",
@@ -863,7 +758,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -875,10 +770,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "lebigdata",
    "numerama",
+   "securityweek",
    "silicon",
    "zataz"
   ],
@@ -897,7 +793,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -921,6 +817,72 @@
   "collecte": "2026-11-27T14:45:32.032328+00:00"
  },
  {
+  "id": "1504babfceb3",
+  "source": "lemagit",
+  "titre": "Avec Zscaler, CrowdStrike se transforme en colosse",
+  "lien": "https://www.lemagit.fr/tribune/Avec-Zscaler-CrowdStrike-se-transforme-en-colosse",
+  "date": "2026-11-26T13:22:00+00:00",
+  "resume": "L’acquisition vient tout juste d’être annoncée, mais les analystes d’Omdia estiment que les points positifs sont plus nombreux que les éventuelles difficultés.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 54,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "silicon",
+   "theregister"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:33.035912+00:00"
+ },
+ {
+  "id": "a8fc3dfa4b8f",
+  "source": "lemagit",
+  "titre": "Airbus branche ses données sur le temps réel",
+  "lien": "https://www.lemagit.fr/etude/Airbus-branche-ses-donnees-sur-le-temps-reel",
+  "date": "2026-11-26T07:55:00+00:00",
+  "resume": "Pendant dix ans, sa grande plateforme analytique a fait tourner les traitements par millions. Mais pour tenir ses cadences, Airbus ne peut plus toujours attendre le prochain batch. L’avionneur s’est donc construit un second socle, capable de réagir aux événements dès qu’ils surviennent.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 54,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "lmi",
+   "numerama",
+   "securityweek"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:33.035912+00:00"
+ },
+ {
   "id": "cd5b01d2b4b4",
   "source": "lmi",
   "titre": "De faux tests de recrutement ciblent les développeurs .NET via NuGet",
@@ -936,7 +898,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -969,7 +931,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.1,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1005,7 +967,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.1,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1041,7 +1003,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.1,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1062,6 +1024,44 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:39.067135+00:00"
+ },
+ {
+  "id": "a2a7759f5208",
+  "source": "lemagit",
+  "titre": "IA sur site : Microsoft Azure s’associe à Dell",
+  "lien": "https://www.lemagit.fr/actualites/366655357/IA-sur-site-Microsoft-Azure-sassocie-a-Dell",
+  "date": "2026-11-26T16:53:00+00:00",
+  "resume": "Les deux acteurs élargissent leur partenariat autour des solutions physiques Azure Local pour que les machines censées déporter localement les fonctions du cloud de Microsoft intègrent des GPU B300 de Nvidia.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 52,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 4,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "microsoft"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "huggingface",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:33.035912+00:00"
  },
  {
   "id": "d02ca1b7853a",
@@ -1098,146 +1098,6 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
-  "id": "c850875f68cb",
-  "source": "theregister",
-  "titre": "'Significant number of customer records' pwned in Flight Centre Travel Group breach",
-  "lien": "https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360",
-  "date": "2026-11-26T15:29:00+00:00",
-  "resume": "The latest attack in spate of similar incidents targeting booking systems globally",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 6,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lemagit",
-   "therecord"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "29118c5b6887",
-  "source": "theregister",
-  "titre": "Wyoming uranium operation shuts down after cyberattack",
-  "lien": "https://www.theregister.com/security/2026/11/26/wyoming-uranium-operation-shuts-down-after-cyberattack/5312323",
-  "date": "2026-11-26T14:02:00+00:00",
-  "resume": "Peninsula Energy says plant and wellfield control systems were affected, with no restart date yet",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 6,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "energy"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "401d9c3e63d6",
-  "source": "theregister",
-  "titre": "Company was religious about backups but sinned by leaving them exposed",
-  "lien": "https://www.theregister.com/security/2026/11/26/company-was-religious-about-backups-but-sinned-by-leaving-them-exposed/5312234",
-  "date": "2026-11-26T13:22:00+00:00",
-  "resume": "Never put the backup server in the same Windows domain as production",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "darkreading",
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "d01b7ee1f1ae",
-  "source": "theregister",
-  "titre": "UK Home Office waved through border system without a working fix for bad data",
-  "lien": "https://www.theregister.com/security/2026/11/26/uk-home-office-waved-through-border-system-without-a-working-fix-for-bad-data/5312162",
-  "date": "2026-11-26T09:30:00+00:00",
-  "resume": "ICO reprimand follows failings that risked wrongful detention, with a temporary correction process taking more than a year to arrive",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "certfr",
-   "itconnect",
-   "therecord"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
   "id": "6bc5b4d02c11",
   "source": "darkreading",
   "titre": "Cyprus Becomes Espionage Target for Iranian Hackers",
@@ -1253,7 +1113,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 33.1,
+   "source": 33.2,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -1291,7 +1151,7 @@
   ],
   "score": 51,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -1312,6 +1172,108 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:32.032328+00:00"
+ },
+ {
+  "id": "29118c5b6887",
+  "source": "theregister",
+  "titre": "Wyoming uranium operation shuts down after cyberattack",
+  "lien": "https://www.theregister.com/security/2026/11/26/wyoming-uranium-operation-shuts-down-after-cyberattack/5312323",
+  "date": "2026-11-26T14:02:00+00:00",
+  "resume": "Peninsula Energy says plant and wellfield control systems were affected, with no restart date yet",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 50,
+  "criteres": {
+   "source": 30.0,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "energy"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
+  "id": "401d9c3e63d6",
+  "source": "theregister",
+  "titre": "Company was religious about backups but sinned by leaving them exposed",
+  "lien": "https://www.theregister.com/security/2026/11/26/company-was-religious-about-backups-but-sinned-by-leaving-them-exposed/5312234",
+  "date": "2026-11-26T13:22:00+00:00",
+  "resume": "Never put the backup server in the same Windows domain as production",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 50,
+  "criteres": {
+   "source": 30.0,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
+  "id": "d01b7ee1f1ae",
+  "source": "theregister",
+  "titre": "UK Home Office waved through border system without a working fix for bad data",
+  "lien": "https://www.theregister.com/security/2026/11/26/uk-home-office-waved-through-border-system-without-a-working-fix-for-bad-data/5312162",
+  "date": "2026-11-26T09:30:00+00:00",
+  "resume": "ICO reprimand follows failings that risked wrongful detention, with a temporary correction process taking more than a year to arrive",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 50,
+  "criteres": {
+   "source": 30.0,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "certfr",
+   "itconnect",
+   "therecord"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
   "id": "16b86adf49a4",
@@ -1440,7 +1402,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1476,7 +1438,7 @@
   ],
   "score": 44,
   "criteres": {
-   "source": 29.2,
+   "source": 29.4,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -1514,7 +1476,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 35.7,
+   "source": 35.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1534,6 +1496,39 @@
   "collecte": "2026-11-27T14:45:41.877946+00:00"
  },
  {
+  "id": "02b9563d2517",
+  "source": "therecord",
+  "titre": "UK’s long-awaited National Cyber Action Plan delayed until December",
+  "lien": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
+  "date": "2026-11-26T00:00:00+00:00",
+  "resume": "Officials, who had planned to publish the document in mid-November, now aim to unveil the strategy for defending the wider economy against state-backed and criminal hackers on December 9.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 42,
+  "criteres": {
+   "source": 35.2,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "darkreading"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.324469+00:00"
+ },
+ {
   "id": "e09bd2e60dbe",
   "source": "itconnect",
   "titre": "AdGuard Home passe en version 1.0 : découvrez la nouvelle interface !",
@@ -1545,7 +1540,7 @@
   "sous_themes": [],
   "score": 41,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1578,7 +1573,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 29.2,
+   "source": 29.4,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -1599,41 +1594,6 @@
   "collecte": "2026-11-27T14:45:44.590005+00:00"
  },
  {
-  "id": "32090b267979",
-  "source": "lemagit",
-  "titre": "Les outils IA accélèrent la livraison logicielle… et la hausse des coûts IT (étude)",
-  "lien": "https://www.lemagit.fr/actualites/366655558/Les-outils-IA-accelerent-la-livraison-logicielle-et-la-hausse-des-couts-IT-etude",
-  "date": "2026-11-26T14:27:00+00:00",
-  "resume": "Dans son rapport Sate of Code Abundance consacré à trois pays européens, dont la France, Cloudbees observe l’accélération de la livraison logicielle au sein des entreprises. Le spécialiste des pipelines CI/CD estime toutefois que le coût de développement est en hausse et que la maîtrise des chaînes de livraison…",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 40,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 5,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "européen"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:33.035912+00:00"
- },
- {
   "id": "b56d3a50ee77",
   "source": "heise",
   "titre": "Autonome KI-Angriffe: BSI warnt vor Bedrohung durch AOF",
@@ -1645,7 +1605,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 33.1,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1680,7 +1640,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 33.1,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1715,7 +1675,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 33.1,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1735,22 +1695,28 @@
   "collecte": "2026-11-27T14:45:39.067135+00:00"
  },
  {
-  "id": "57249ab311d4",
-  "source": "theregister",
-  "titre": "UK privacy watchdog faces probe into its workplace culture",
-  "lien": "https://www.theregister.com/public-sector/2026/11/26/uk-privacy-watchdog-faces-probe-into-its-workplace-culture/5312380",
-  "date": "2026-11-26T16:16:00+00:00",
-  "resume": "Independent review will examine leadership, accountability, and how staff concerns were handled before former commissioner John Edwards resigned",
+  "id": "32090b267979",
+  "source": "lemagit",
+  "titre": "Les outils IA accélèrent la livraison logicielle… et la hausse des coûts IT (étude)",
+  "lien": "https://www.lemagit.fr/actualites/366655558/Les-outils-IA-accelerent-la-livraison-logicielle-et-la-hausse-des-couts-IT-etude",
+  "date": "2026-11-26T14:27:00+00:00",
+  "resume": "Dans son rapport Sate of Code Abundance consacré à trois pays européens, dont la France, Cloudbees observe l’accélération de la livraison logicielle au sein des entreprises. Le spécialiste des pipelines CI/CD estime toutefois que le coût de développement est en hausse et que la maîtrise des chaînes de livraison…",
   "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
   "score": 39,
   "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 7,
+   "source": 34.3,
+   "criticite": 5,
+   "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "européen"
+   ]
   },
   "retenu": false,
   "une": false,
@@ -1758,12 +1724,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "bleeping"
-  ],
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
+  "collecte": "2026-11-27T14:45:33.035912+00:00"
  },
  {
   "id": "dde8ea433cc1",
@@ -1777,7 +1741,7 @@
   "sous_themes": [],
   "score": 38,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -1832,6 +1796,37 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
+  "id": "57249ab311d4",
+  "source": "theregister",
+  "titre": "UK privacy watchdog faces probe into its workplace culture",
+  "lien": "https://www.theregister.com/public-sector/2026/11/26/uk-privacy-watchdog-faces-probe-into-its-workplace-culture/5312380",
+  "date": "2026-11-26T16:16:00+00:00",
+  "resume": "Independent review will examine leadership, accountability, and how staff concerns were handled before former commissioner John Edwards resigned",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 37,
+  "criteres": {
+   "source": 30.0,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "bleeping"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
   "id": "7d45c1d0940a",
   "source": "theverge",
   "titre": "42 state AGs are trying to stop Character.AI from selling users’ chats",
@@ -1843,9 +1838,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 36,
+  "score": 37,
   "criteres": {
-   "source": 30.5,
+   "source": 30.6,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1880,7 +1875,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1913,7 +1908,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1946,7 +1941,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1979,7 +1974,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2012,7 +2007,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2045,7 +2040,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2111,7 +2106,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2144,7 +2139,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2173,7 +2168,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.1,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2259,39 +2254,6 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
-  "id": "4f01a8f37f9e",
-  "source": "theregister",
-  "titre": "Hackers help themselves to 1Password's source code and customer data",
-  "lien": "https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317",
-  "date": "2026-11-26T11:02:00+00:00",
-  "resume": "An intruder planted malicious code in backend services, but the biz insists passwords are safe",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 32,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
   "id": "dacbac3e793e",
   "source": "actuia",
   "titre": "L'IA moins chère peut-elle appauvrir tout le monde ?",
@@ -2325,6 +2287,39 @@
   "collecte": "2026-11-27T14:45:36.175315+00:00"
  },
  {
+  "id": "4f01a8f37f9e",
+  "source": "theregister",
+  "titre": "Hackers help themselves to 1Password's source code and customer data",
+  "lien": "https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317",
+  "date": "2026-11-26T11:02:00+00:00",
+  "resume": "An intruder planted malicious code in backend services, but the biz insists passwords are safe",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 30,
+  "criteres": {
+   "source": 30.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
   "id": "5905285b7b66",
   "source": "huggingface",
   "titre": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
@@ -2340,7 +2335,7 @@
   ],
   "score": 29,
   "criteres": {
-   "source": 29.2,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2356,6 +2351,40 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:44.590005+00:00"
+ },
+ {
+  "id": "7785685bc9e0",
+  "source": "bleeping",
+  "titre": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
+  "lien": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
+  "date": "2026-11-26T17:58:42+00:00",
+  "resume": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 21,
+  "criteres": {
+   "source": 35.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": -35,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "darkreading",
+   "lebigdata",
+   "numerama",
+   "securityweek"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:41.877946+00:00"
  },
  {
   "id": "ca95ffff37ee",
@@ -2375,7 +2404,7 @@
   ],
   "score": 21,
   "criteres": {
-   "source": 35.7,
+   "source": 35.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,
@@ -2400,38 +2429,6 @@
   "collecte": "2026-11-27T14:45:41.877946+00:00"
  },
  {
-  "id": "7785685bc9e0",
-  "source": "bleeping",
-  "titre": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-  "lien": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-  "date": "2026-11-26T17:58:42+00:00",
-  "resume": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 15,
-  "criteres": {
-   "source": 35.7,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": -35,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "numerama"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:41.877946+00:00"
- },
- {
   "id": "1fee4ac8217e",
   "source": "itconnect",
   "titre": "Black Friday TerraMaster : jusqu’à 30 % de remise sur les NAS et boîtiers de stockage sur Amazon",
@@ -2443,7 +2440,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
