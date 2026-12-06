@@ -80,51 +80,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "4a2fe969df35",
-  "source": "elastic",
-  "titre": "AlertZero in Elastic Security: Every alert answered. Every decision yours",
-  "lien": "https://www.elastic.co/security-labs/blog/ai-soc-agents-alertzero-workers",
-  "date": "2026-11-23T11:12:50+00:00",
-  "resume": "Quatre équipes d'agents (triage, threat hunting, ingénierie de détection, forensic) avec autonomie réglable.",
-  "horizon": "H3",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H3:Automatisation & IA au SOC",
-   "H3:Détection & threat hunting",
-   "H3:Réponse à incident & forensic"
-  ],
-  "score": 75,
-  "criteres": {
-   "source": 31.2,
-   "criticite": 30,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "threat hunting",
-    "forensic",
-    "alert",
-    "détection"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "silicon",
-   "thn"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "63ca593d0a95",
   "source": "thn",
   "titre": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
@@ -168,6 +123,51 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "4a2fe969df35",
+  "source": "elastic",
+  "titre": "AlertZero in Elastic Security: Every alert answered. Every decision yours",
+  "lien": "https://www.elastic.co/security-labs/blog/ai-soc-agents-alertzero-workers",
+  "date": "2026-11-23T11:12:50+00:00",
+  "resume": "Quatre équipes d'agents (triage, threat hunting, ingénierie de détection, forensic) avec autonomie réglable.",
+  "horizon": "H3",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H3:Automatisation & IA au SOC",
+   "H3:Détection & threat hunting",
+   "H3:Réponse à incident & forensic"
+  ],
+  "score": 74,
+  "criteres": {
+   "source": 30.4,
+   "criticite": 30,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "threat hunting",
+    "forensic",
+    "alert",
+    "détection"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "silicon",
+   "thn"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "14ed1c99f4db",
   "source": "darkreading",
   "titre": "CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal",
@@ -186,9 +186,9 @@
    "H3:Durcissement & DevSecOps",
    "H3:SOC & SIEM"
   ],
-  "score": 73,
+  "score": 72,
   "criteres": {
-   "source": 33.2,
+   "source": 32.4,
    "criticite": 20,
    "corroboration": 20,
    "bruit": 0,
@@ -228,9 +228,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 70,
+  "score": 71,
   "criteres": {
-   "source": 30.0,
+   "source": 31.3,
    "criticite": 20,
    "corroboration": 20,
    "bruit": 0,
@@ -273,9 +273,9 @@
    "H2:Régulation & éthique",
    "H2:Usages & outils"
   ],
-  "score": 68,
+  "score": 67,
   "criteres": {
-   "source": 33.2,
+   "source": 32.4,
    "criticite": 15,
    "corroboration": 20,
    "bruit": 0,
@@ -293,48 +293,6 @@
   "corrobore_par": [
    "lmi",
    "numerama",
-   "securityweek",
-   "silicon",
-   "thn"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "767eaa89e7b0",
-  "source": "elastic",
-  "titre": "Thinking fast about prompt injection: New System 1 models in Elastic",
-  "lien": "https://www.elastic.co/security-labs/blog/prompt-injection-detection-ai-agents",
-  "date": "2026-11-23T08:00:15+00:00",
-  "resume": "Quatre petits modèles notent le trafic GenAI à l'indexation pour repérer les injections de prompt avant escalade vers un LLM.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche",
-   "H2:Sécurité de l'IA"
-  ],
-  "score": 63,
-  "criteres": {
-   "source": 31.2,
-   "criticite": 12,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "injection"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "bleeping",
-   "heise",
    "securityweek",
    "silicon",
    "thn"
@@ -378,6 +336,48 @@
    "lemagit",
    "lmi",
    "theregister",
+   "thn"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "767eaa89e7b0",
+  "source": "elastic",
+  "titre": "Thinking fast about prompt injection: New System 1 models in Elastic",
+  "lien": "https://www.elastic.co/security-labs/blog/prompt-injection-detection-ai-agents",
+  "date": "2026-11-23T08:00:15+00:00",
+  "resume": "Quatre petits modèles notent le trafic GenAI à l'indexation pour repérer les injections de prompt avant escalade vers un LLM.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche",
+   "H2:Sécurité de l'IA"
+  ],
+  "score": 62,
+  "criteres": {
+   "source": 30.4,
+   "criticite": 12,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "injection"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "bleeping",
+   "heise",
+   "securityweek",
+   "silicon",
    "thn"
   ],
   "iteration": 1,
@@ -478,9 +478,9 @@
    "H1:Fuites & intrusions",
    "H1:Phishing & fraude"
   ],
-  "score": 59,
+  "score": 58,
   "criteres": {
-   "source": 32.7,
+   "source": 31.9,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -502,6 +502,84 @@
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "a3b0598c755e",
+  "source": "theregister",
+  "titre": "Cleverbridge admits attackers stole customers' credit card and CVV numbers. Yep, you read that right",
+  "lien": "https://www.theregister.com/cyber-crime/2026/11/23/cleverbridge-admits-attackers-stole-customers-credit-card-and-cvv-numbers-yep-you-read-that-right/5311573",
+  "date": "2026-11-23T11:48:00+00:00",
+  "resume": "Payments platform hasn't disclosed how the data was captured or the scale of the breach",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Menaces & APT"
+  ],
+  "score": 57,
+  "criteres": {
+   "source": 31.3,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "thn",
+   "zataz"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
+  "id": "19aca882cd18",
+  "source": "theregister",
+  "titre": "$1 of GPT-5.1 tokens finds new ways around China’s Great Firewall",
+  "lien": "https://www.theregister.com/security/2026/11/23/1-of-gpt-51-tokens-finds-new-ways-around-chinas-great-firewall/5311532",
+  "date": "2026-11-23T00:23:31+00:00",
+  "resume": "PLUS: Lenovo's infra group finally makes big profit; Indonesia’s glaciers are gone; Australian bank releases its AI bug-finder; and more!",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 57,
+  "criteres": {
+   "source": 31.3,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "release"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "darkreading",
+   "sekoia",
+   "therecord",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
   "id": "46a2f9e8ab88",
@@ -541,84 +619,6 @@
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "a3b0598c755e",
-  "source": "theregister",
-  "titre": "Cleverbridge admits attackers stole customers' credit card and CVV numbers. Yep, you read that right",
-  "lien": "https://www.theregister.com/cyber-crime/2026/11/23/cleverbridge-admits-attackers-stole-customers-credit-card-and-cvv-numbers-yep-you-read-that-right/5311573",
-  "date": "2026-11-23T11:48:00+00:00",
-  "resume": "Payments platform hasn't disclosed how the data was captured or the scale of the breach",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Menaces & APT"
-  ],
-  "score": 56,
-  "criteres": {
-   "source": 30.0,
-   "criticite": 6,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "darkreading",
-   "thn",
-   "zataz"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "19aca882cd18",
-  "source": "theregister",
-  "titre": "$1 of GPT-5.1 tokens finds new ways around China’s Great Firewall",
-  "lien": "https://www.theregister.com/security/2026/11/23/1-of-gpt-51-tokens-finds-new-ways-around-chinas-great-firewall/5311532",
-  "date": "2026-11-23T00:23:31+00:00",
-  "resume": "PLUS: Lenovo's infra group finally makes big profit; Indonesia’s glaciers are gone; Australian bank releases its AI bug-finder; and more!",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 56,
-  "criteres": {
-   "source": 30.0,
-   "criticite": 6,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "release"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "darkreading",
-   "sekoia",
-   "therecord",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
   "id": "2b69983178be",
@@ -700,45 +700,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "e56f753ac0b1",
-  "source": "zataz",
-  "titre": "Cyberespionnage en Bulgarie, 62 millions de pages volées",
-  "lien": "https://www.zataz.com/cyberespionnage-en-bulgarie-62-millions-de-pages-volees/",
-  "date": "2026-11-23T10:59:22+00:00",
-  "resume": "Cinq années d'espionnage informatique contre les réseaux administratifs bulgares, au moins 62 millions de pages dérobées.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 28.7,
-   "criticite": 11,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "dérobé",
-    "espionnage"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lmi",
-   "thn"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "abe8481ffaa8",
   "source": "certfr",
   "titre": "Vulnérabilité dans Microsoft Office (23 novembre 2026)",
@@ -754,7 +715,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.3,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -792,7 +753,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.3,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -817,34 +778,28 @@
   "collecte": "2026-11-27T14:45:32.190203+00:00"
  },
  {
-  "id": "2b38b97acd88",
-  "source": "elastic",
-  "titre": "Press play on Elastic Security 9.6, banger after banger",
-  "lien": "https://www.elastic.co/security-labs/blog/elastic-security-9-6-release-highlights",
-  "date": "2026-11-23T12:34:52+00:00",
-  "resume": "AlertZero (agents IA de triage d'alertes soumis à approbation), protection ransomware Linux et analyse mémoire YARA.",
-  "horizon": "H3",
+  "id": "e56f753ac0b1",
+  "source": "zataz",
+  "titre": "Cyberespionnage en Bulgarie, 62 millions de pages volées",
+  "lien": "https://www.zataz.com/cyberespionnage-en-bulgarie-62-millions-de-pages-volees/",
+  "date": "2026-11-23T10:59:22+00:00",
+  "resume": "Cinq années d'espionnage informatique contre les réseaux administratifs bulgares, au moins 62 millions de pages dérobées.",
+  "horizon": "H1",
   "themes": [
-   "H1",
-   "H2",
-   "H3"
+   "H1"
   ],
   "sous_themes": [
-   "H1:Rançongiciels & extorsion",
-   "H2:Agents IA",
-   "H3:Automatisation & IA au SOC",
-   "H3:Détection & threat hunting"
+   "H1:Menaces & APT"
   ],
   "score": 53,
   "criteres": {
-   "source": 31.2,
-   "criticite": 22,
-   "corroboration": 0,
+   "source": 27.9,
+   "criticite": 11,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": [
-    "yara",
-    "alert",
-    "9.6"
+    "dérobé",
+    "espionnage"
    ]
   },
   "retenu": true,
@@ -853,8 +808,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 3,
+  "corrobore_par": [
+   "lmi",
+   "thn"
+  ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
  },
@@ -872,9 +830,9 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 52,
+  "score": 53,
   "criteres": {
-   "source": 30.0,
+   "source": 31.3,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -897,33 +855,34 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "cba4feb91c25",
+  "id": "2b38b97acd88",
   "source": "elastic",
-  "titre": "Elastic ships 143 detection rules for AI agents and LLM platforms",
-  "lien": "https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp",
-  "date": "2026-11-23T10:50:41+00:00",
-  "resume": "143 règles de détection couvrant agents de code, serveurs MCP malveillants et vol de clés API d'IA.",
-  "horizon": "H2",
+  "titre": "Press play on Elastic Security 9.6, banger after banger",
+  "lien": "https://www.elastic.co/security-labs/blog/elastic-security-9-6-release-highlights",
+  "date": "2026-11-23T12:34:52+00:00",
+  "resume": "AlertZero (agents IA de triage d'alertes soumis à approbation), protection ransomware Linux et analyse mémoire YARA.",
+  "horizon": "H3",
   "themes": [
+   "H1",
    "H2",
    "H3"
   ],
   "sous_themes": [
+   "H1:Rançongiciels & extorsion",
    "H2:Agents IA",
-   "H2:Modèles & recherche",
-   "H2:Usages & outils",
    "H3:Automatisation & IA au SOC",
    "H3:Détection & threat hunting"
   ],
-  "score": 51,
+  "score": 52,
   "criteres": {
-   "source": 31.2,
-   "criticite": 20,
+   "source": 30.4,
+   "criticite": 22,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "vol de",
-    "agent"
+    "yara",
+    "alert",
+    "9.6"
    ]
   },
   "retenu": true,
@@ -936,6 +895,44 @@
   "corrobore_par": [],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "7325cf4070ee",
+  "source": "theregister",
+  "titre": "Inception - possibly a ShinyHunters reboot - claims seven victims in a week",
+  "lien": "https://www.theregister.com/security/2026/11/23/inception-possibly-a-shinyhunters-reboot-claims-seven-victims-in-a-week/5311768",
+  "date": "2026-11-23T21:52:23+00:00",
+  "resume": "Whatever they call themselves these days: be on the lookout for voice phishing attempts",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Phishing & fraude",
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 51,
+  "criteres": {
+   "source": 31.3,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
   "id": "e810848afb95",
@@ -976,27 +973,34 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "7325cf4070ee",
-  "source": "theregister",
-  "titre": "Inception - possibly a ShinyHunters reboot - claims seven victims in a week",
-  "lien": "https://www.theregister.com/security/2026/11/23/inception-possibly-a-shinyhunters-reboot-claims-seven-victims-in-a-week/5311768",
-  "date": "2026-11-23T21:52:23+00:00",
-  "resume": "Whatever they call themselves these days: be on the lookout for voice phishing attempts",
-  "horizon": "H1",
+  "id": "cba4feb91c25",
+  "source": "elastic",
+  "titre": "Elastic ships 143 detection rules for AI agents and LLM platforms",
+  "lien": "https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp",
+  "date": "2026-11-23T10:50:41+00:00",
+  "resume": "143 règles de détection couvrant agents de code, serveurs MCP malveillants et vol de clés API d'IA.",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H2",
+   "H3"
   ],
   "sous_themes": [
-   "H1:Phishing & fraude",
-   "H1:Rançongiciels & extorsion"
+   "H2:Agents IA",
+   "H2:Modèles & recherche",
+   "H2:Usages & outils",
+   "H3:Automatisation & IA au SOC",
+   "H3:Détection & threat hunting"
   ],
   "score": 50,
   "criteres": {
-   "source": 30.0,
-   "criticite": 0,
-   "corroboration": 20,
+   "source": 30.4,
+   "criticite": 20,
+   "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "vol de",
+    "agent"
+   ]
   },
   "retenu": true,
   "une": false,
@@ -1004,14 +1008,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "f1d63006030b",
@@ -1065,9 +1065,9 @@
   "sous_themes": [
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 48,
+  "score": 47,
   "criteres": {
-   "source": 33.2,
+   "source": 32.4,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -1098,9 +1098,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 47,
+  "score": 46,
   "criteres": {
-   "source": 33.2,
+   "source": 32.4,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1136,9 +1136,9 @@
    "H1:Fuites & intrusions",
    "H3:Durcissement & DevSecOps"
   ],
-  "score": 44,
+  "score": 45,
   "criteres": {
-   "source": 30.0,
+   "source": 31.3,
    "criticite": 14,
    "corroboration": 0,
    "bruit": 0,
@@ -1147,7 +1147,7 @@
     "energy"
    ]
   },
-  "retenu": false,
+  "retenu": true,
   "une": false,
   "flash": false,
   "signal": false,
@@ -1172,9 +1172,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 42,
+  "score": 41,
   "criteres": {
-   "source": 28.7,
+   "source": 27.9,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1211,7 +1211,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 34.3,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1310,9 +1310,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 40,
+  "score": 39,
   "criteres": {
-   "source": 33.2,
+   "source": 32.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1332,41 +1332,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "d9fba9acb3ea",
-  "source": "huggingface",
-  "titre": "How to build and maintain an agentic evaluation",
-  "lien": "https://huggingface.co/blog/agentic-evals",
-  "date": "2026-11-23T00:00:00+00:00",
-  "resume": "Méthode pour concevoir et maintenir une évaluation d'agents IA fiable.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 37,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 8,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "a38cfb39bbdb",
   "source": "theregister",
   "titre": "Bluetooth brakes are broken as researchers find anyone can control them",
@@ -1382,9 +1347,9 @@
    "H1:Vulnérabilités & correctifs",
    "H2:Modèles & recherche"
   ],
-  "score": 37,
+  "score": 38,
   "criteres": {
-   "source": 30.0,
+   "source": 31.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1416,9 +1381,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 37,
+  "score": 38,
   "criteres": {
-   "source": 30.0,
+   "source": 31.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1491,7 +1456,7 @@
   ],
   "score": 36,
   "criteres": {
-   "source": 32.3,
+   "source": 31.5,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -1511,40 +1476,35 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "4f10e53b0b4c",
-  "source": "zataz",
-  "titre": "BlackHat Sector : une IA offensive à louer pour 500 €",
-  "lien": "https://www.zataz.com/blackhat-sector-une-ia-offensive-a-louer-pour-500-e/",
-  "date": "2026-11-23T10:29:10+00:00",
-  "resume": "Le groupe BlackHat Sector loue une IA conçue pour l'attaque après des intrusions revendiquées contre des entreprises françaises : nouveau modèle de cybercrime as-a-service.",
-  "horizon": "H1",
+  "id": "d9fba9acb3ea",
+  "source": "huggingface",
+  "titre": "How to build and maintain an agentic evaluation",
+  "lien": "https://huggingface.co/blog/agentic-evals",
+  "date": "2026-11-23T00:00:00+00:00",
+  "resume": "Méthode pour concevoir et maintenir une évaluation d'agents IA fiable.",
+  "horizon": "H2",
   "themes": [
-   "H1",
    "H2"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H2:Modèles & recherche",
-   "H2:Sécurité de l'IA"
+   "H2:Agents IA"
   ],
-  "score": 34,
+  "score": 36,
   "criteres": {
-   "source": 28.7,
-   "criticite": 5,
+   "source": 28.4,
+   "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "français"
+    "agent"
    ]
   },
   "retenu": false,
   "une": false,
   "flash": false,
-  "signal": true,
-  "signal_termes": [
-   "ia offensive"
-  ],
-  "signal_confirme": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 1,
@@ -1637,7 +1597,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1670,7 +1630,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1703,7 +1663,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1736,7 +1696,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1769,7 +1729,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1802,7 +1762,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1835,7 +1795,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1853,31 +1813,40 @@
   "collecte": "2026-11-27T14:45:32.190203+00:00"
  },
  {
-  "id": "eb2af57bdf01",
-  "source": "actuia",
-  "titre": "L'IA de conduite de Yokogawa devient une fonction standard de CENTUM",
-  "lien": "https://www.actuia.com/actualite/lia-de-conduite-de-yokogawa-devient-une-fonction-standard-de-centum/",
-  "date": "2026-11-23T13:56:32+00:00",
-  "resume": "Contrôle par apprentissage par renforcement et capteur logiciel IA intégrés au système industriel CENTUM.",
-  "horizon": "H2",
+  "id": "4f10e53b0b4c",
+  "source": "zataz",
+  "titre": "BlackHat Sector : une IA offensive à louer pour 500 €",
+  "lien": "https://www.zataz.com/blackhat-sector-une-ia-offensive-a-louer-pour-500-e/",
+  "date": "2026-11-23T10:29:10+00:00",
+  "resume": "Le groupe BlackHat Sector loue une IA conçue pour l'attaque après des intrusions revendiquées contre des entreprises françaises : nouveau modèle de cybercrime as-a-service.",
+  "horizon": "H1",
   "themes": [
+   "H1",
    "H2"
   ],
-  "sous_themes": [],
-  "score": 30,
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H2:Modèles & recherche",
+   "H2:Sécurité de l'IA"
+  ],
+  "score": 33,
   "criteres": {
-   "source": 29.9,
-   "criticite": 0,
+   "source": 27.9,
+   "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "français"
+   ]
   },
   "retenu": false,
   "une": false,
   "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
+  "signal": true,
+  "signal_termes": [
+   "ia offensive"
+  ],
+  "signal_confirme": false,
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 1,
@@ -1893,9 +1862,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 31,
   "criteres": {
-   "source": 30.0,
+   "source": 31.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1922,9 +1891,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 31,
   "criteres": {
-   "source": 30.0,
+   "source": 31.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1942,120 +1911,20 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "2575bbc783c0",
-  "source": "zataz",
-  "titre": "Courtiers en or piratés, dix personnes mises en examen",
-  "lien": "https://www.zataz.com/courtiers-en-or-pirates-dix-personnes-mises-en-examen/",
-  "date": "2026-11-23T12:05:22+00:00",
-  "resume": "Trois courtiers en métaux précieux piratés, clients visés par de faux policiers : dix mises en examen.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 29,
-  "criteres": {
-   "source": 28.7,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "5230452e5512",
-  "source": "zataz",
-  "titre": "L'aquaponey, un drôle de cadeau de Noël qui fait réfléchir !",
-  "lien": "https://www.zataz.com/laquaponey-un-drole-de-cadeau-de-noel-qui-fait-reflechir/",
-  "date": "2026-11-23T11:53:31+00:00",
-  "resume": "Sensibilisation sur la façon dont algorithmes et IA donnent du crédit à de fausses informations.",
-  "horizon": "H1",
+  "id": "eb2af57bdf01",
+  "source": "actuia",
+  "titre": "L'IA de conduite de Yokogawa devient une fonction standard de CENTUM",
+  "lien": "https://www.actuia.com/actualite/lia-de-conduite-de-yokogawa-devient-une-fonction-standard-de-centum/",
+  "date": "2026-11-23T13:56:32+00:00",
+  "resume": "Contrôle par apprentissage par renforcement et capteur logiciel IA intégrés au système industriel CENTUM.",
+  "horizon": "H2",
   "themes": [
    "H2"
   ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 29,
-  "criteres": {
-   "source": 28.7,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "81779a2c5f4a",
-  "source": "zataz",
-  "titre": "Cyberattaque contre AAAEP : 585 000 personnes exposées ?",
-  "lien": "https://www.zataz.com/cyberattaque-contre-aaaep-585-000-personnes-exposees/",
-  "date": "2026-11-23T10:19:58+00:00",
-  "resume": "L'AAAEP aurait été visée par BlackHatSect0r ; jusqu'à 585 000 personnes et des enregistrements d'appels potentiellement exposés.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
   "sous_themes": [],
-  "score": 29,
+  "score": 30,
   "criteres": {
-   "source": 28.7,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "f42662dcd780",
-  "source": "zataz",
-  "titre": "BlackHatSect0r : phishing bancaire, extorsion et industrie",
-  "lien": "https://www.zataz.com/blackhatsect0r-phishing-bancaire-extorsion-et-industrie/",
-  "date": "2026-11-23T09:51:37+00:00",
-  "resume": "Le groupe combine hameçonnage bancaire, chantage et destruction de sauvegardes, et cible des interfaces industrielles exposées.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Phishing & fraude",
-   "H1:Rançongiciels & extorsion"
-  ],
-  "score": 29,
-  "criteres": {
-   "source": 28.7,
+   "source": 29.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2111,6 +1980,137 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "2575bbc783c0",
+  "source": "zataz",
+  "titre": "Courtiers en or piratés, dix personnes mises en examen",
+  "lien": "https://www.zataz.com/courtiers-en-or-pirates-dix-personnes-mises-en-examen/",
+  "date": "2026-11-23T12:05:22+00:00",
+  "resume": "Trois courtiers en métaux précieux piratés, clients visés par de faux policiers : dix mises en examen.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 28,
+  "criteres": {
+   "source": 27.9,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "5230452e5512",
+  "source": "zataz",
+  "titre": "L'aquaponey, un drôle de cadeau de Noël qui fait réfléchir !",
+  "lien": "https://www.zataz.com/laquaponey-un-drole-de-cadeau-de-noel-qui-fait-reflechir/",
+  "date": "2026-11-23T11:53:31+00:00",
+  "resume": "Sensibilisation sur la façon dont algorithmes et IA donnent du crédit à de fausses informations.",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 28,
+  "criteres": {
+   "source": 27.9,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "81779a2c5f4a",
+  "source": "zataz",
+  "titre": "Cyberattaque contre AAAEP : 585 000 personnes exposées ?",
+  "lien": "https://www.zataz.com/cyberattaque-contre-aaaep-585-000-personnes-exposees/",
+  "date": "2026-11-23T10:19:58+00:00",
+  "resume": "L'AAAEP aurait été visée par BlackHatSect0r ; jusqu'à 585 000 personnes et des enregistrements d'appels potentiellement exposés.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 28,
+  "criteres": {
+   "source": 27.9,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "f42662dcd780",
+  "source": "zataz",
+  "titre": "BlackHatSect0r : phishing bancaire, extorsion et industrie",
+  "lien": "https://www.zataz.com/blackhatsect0r-phishing-bancaire-extorsion-et-industrie/",
+  "date": "2026-11-23T09:51:37+00:00",
+  "resume": "Le groupe combine hameçonnage bancaire, chantage et destruction de sauvegardes, et cible des interfaces industrielles exposées.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Phishing & fraude",
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 28,
+  "criteres": {
+   "source": 27.9,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "fa72f1f33ff3",
   "source": "algorithmwatch",
   "titre": "Statement zum Innenausschuss: AlgorithmWatch warnt vor Fiasko bei KI-Migrationsverwaltungsgesetz",
@@ -2151,7 +2151,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 32.6,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

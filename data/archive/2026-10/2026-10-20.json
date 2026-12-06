@@ -16,9 +16,9 @@
    "H3:Détection & threat hunting",
    "H3:SOC & SIEM"
   ],
-  "score": 51,
+  "score": 50,
   "criteres": {
-   "source": 30.0,
+   "source": 29.2,
    "criticite": 14,
    "corroboration": 7,
    "bruit": 0,
@@ -54,9 +54,9 @@
   "sous_themes": [
    "H3:SOC & SIEM"
   ],
-  "score": 45,
+  "score": 44,
   "criteres": {
-   "source": 30.0,
+   "source": 29.2,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -64,7 +64,7 @@
     "soc"
    ]
   },
-  "retenu": true,
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
@@ -92,9 +92,9 @@
    "H2:Modèles & recherche",
    "H2:Usages & outils"
   ],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 29.4,
+   "source": 28.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -110,66 +110,6 @@
   "corrobore_par": [
    "sekoia"
   ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.590005+00:00"
- },
- {
-  "id": "12716f82e903",
-  "source": "huggingface",
-  "titre": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
-  "lien": "https://huggingface.co/blog/hf-torchtpu",
-  "date": "2026-10-20T00:00:00+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 29,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.590005+00:00"
- },
- {
-  "id": "00624af5a69a",
-  "source": "huggingface",
-  "titre": "MPS in PyTorch 2.15",
-  "lien": "https://huggingface.co/blog/mps-pytorch-2-15",
-  "date": "2026-10-20T00:00:00+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [],
-  "score": 29,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:44.590005+00:00"
  },
@@ -205,5 +145,65 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:37.601812+00:00"
+ },
+ {
+  "id": "12716f82e903",
+  "source": "huggingface",
+  "titre": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
+  "lien": "https://huggingface.co/blog/hf-torchtpu",
+  "date": "2026-10-20T00:00:00+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 28,
+  "criteres": {
+   "source": 28.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.590005+00:00"
+ },
+ {
+  "id": "00624af5a69a",
+  "source": "huggingface",
+  "titre": "MPS in PyTorch 2.15",
+  "lien": "https://huggingface.co/blog/mps-pytorch-2-15",
+  "date": "2026-10-20T00:00:00+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 28,
+  "criteres": {
+   "source": 28.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.590005+00:00"
  }
 ]

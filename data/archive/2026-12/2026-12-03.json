@@ -208,9 +208,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 7,
   "corrobore_par": [
    "bleeping",
+   "darkreading",
    "sans",
    "therecord",
    "theregister",
@@ -275,9 +276,9 @@
    "H2:Marché & industrie",
    "H2:Usages & outils"
   ],
-  "score": 69,
+  "score": 68,
   "criteres": {
-   "source": 32.7,
+   "source": 31.9,
    "criticite": 16,
    "corroboration": 20,
    "bruit": 0,
@@ -359,7 +360,7 @@
   ],
   "score": 67,
   "criteres": {
-   "source": 30.6,
+   "source": 31.2,
    "criticite": 16,
    "corroboration": 20,
    "bruit": 0,
@@ -400,7 +401,7 @@
   ],
   "score": 66,
   "criteres": {
-   "source": 34.3,
+   "source": 34.4,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -507,46 +508,6 @@
   "collecte": "2026-12-04T06:45:55.844845+00:00"
  },
  {
-  "id": "5abeaccb4777",
-  "source": "therecord",
-  "titre": "UK moves forward on ransomware ban, waters down reporting requirements",
-  "lien": "https://therecord.media/ransomware-united-kingdom-ban",
-  "date": "2026-12-03T13:30:00+00:00",
-  "resume": "Britain will move forward with a plan to ban hospitals, schools, councils and critical infrastructure operators from making ransomware payments while scaling back previous plans to force victims to report such attacks.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Rançongiciels & extorsion",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 64,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 22,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "critical",
-    "ransomware",
-    "hospital"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "darkreading"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:58.024307+00:00"
- },
- {
   "id": "dc53220e83cb",
   "source": "thn",
   "titre": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
@@ -574,14 +535,55 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "darkreading",
    "sans",
-   "securityweek"
+   "securityweek",
+   "theregister"
   ],
   "iteration": 5,
   "collecte": "2026-12-04T06:45:55.757229+00:00"
+ },
+ {
+  "id": "5abeaccb4777",
+  "source": "therecord",
+  "titre": "UK moves forward on ransomware ban, waters down reporting requirements",
+  "lien": "https://therecord.media/ransomware-united-kingdom-ban",
+  "date": "2026-12-03T13:30:00+00:00",
+  "resume": "Britain will move forward with a plan to ban hospitals, schools, councils and critical infrastructure operators from making ransomware payments while scaling back previous plans to force victims to report such attacks.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 63,
+  "criteres": {
+   "source": 34.4,
+   "criticite": 22,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "critical",
+    "ransomware",
+    "hospital"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "darkreading"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:58.024307+00:00"
  },
  {
   "id": "51e3b5afe9c7",
@@ -797,9 +799,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 60,
+  "score": 59,
   "criteres": {
-   "source": 33.9,
+   "source": 33.2,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -837,9 +839,9 @@
    "H3"
   ],
   "sous_themes": [],
-  "score": 60,
+  "score": 59,
   "criteres": {
-   "source": 33.9,
+   "source": 33.2,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -861,48 +863,6 @@
   ],
   "iteration": 5,
   "collecte": "2026-12-04T06:45:49.929748+00:00"
- },
- {
-  "id": "10747d0e494f",
-  "source": "therecord",
-  "titre": "European Commission: Meta likely broke the law by allowing scam ads",
-  "lien": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
-  "date": "2026-12-03T20:18:00+00:00",
-  "resume": "An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Phishing & fraude"
-  ],
-  "score": 60,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 5,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "europe"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 7,
-  "corrobore_par": [
-   "bleeping",
-   "lebigdata",
-   "lmi",
-   "theregister",
-   "theverge",
-   "thn"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:58.024307+00:00"
  },
  {
   "id": "a7bed6f6ec35",
@@ -943,6 +903,48 @@
   "collecte": "2026-12-04T06:45:55.619859+00:00"
  },
  {
+  "id": "10747d0e494f",
+  "source": "therecord",
+  "titre": "European Commission: Meta likely broke the law by allowing scam ads",
+  "lien": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
+  "date": "2026-12-03T20:18:00+00:00",
+  "resume": "An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Phishing & fraude"
+  ],
+  "score": 59,
+  "criteres": {
+   "source": 34.4,
+   "criticite": 5,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "europe"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 7,
+  "corrobore_par": [
+   "bleeping",
+   "lebigdata",
+   "lmi",
+   "theregister",
+   "theverge",
+   "thn"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:58.024307+00:00"
+ },
+ {
   "id": "6353c0706885",
   "source": "bleeping",
   "titre": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
@@ -981,27 +983,28 @@
   "collecte": "2026-12-04T06:45:55.619859+00:00"
  },
  {
-  "id": "67a56b47dbf6",
-  "source": "silicon",
-  "titre": "Tech Creators : l’Europe de l’IA s’engage sur 4 chantiers",
-  "lien": "https://www.silicon.fr/business-1367/tech-creators-leurope-de-lia-sengage-sur-4-chantiers-230833",
-  "date": "2026-12-03T11:05:53+00:00",
-  "resume": "Huit industriels, six dirigeants politiques et une promesse à 150 milliards € de PIB par an. À l'Élysée, les Tech Creators de l'UE jouent la carte de l'union sacrée. ",
-  "horizon": "H1",
+  "id": "6d5583adc9e2",
+  "source": "lemagit",
+  "titre": "Monétisation des agents IA et des serveurs MCP : Salesforce serre la vis",
+  "lien": "https://www.lemagit.fr/actualites/366655642/Monetisation-des-agents-IA-et-des-serveurs-MCP-Salesforce-serre-la-vis",
+  "date": "2026-12-03T13:02:00+00:00",
+  "resume": "Dans son modèle tarifaire, Salesforce identifie désormais deux types d’agents IA, ceux des métiers et ceux des entreprises. Ces derniers, plus autonomes, consommeront des crédits flex lorsqu’ils utilisent le serveur MCP du géant du CRM.",
+  "horizon": "H2",
   "themes": [
    "H2"
   ],
   "sous_themes": [
-   "H2:Marché & industrie"
+   "H2:Agents IA",
+   "H2:Modèles & recherche"
   ],
   "score": 57,
   "criteres": {
-   "source": 31.7,
-   "criticite": 5,
-   "corroboration": 20,
+   "source": 35.1,
+   "criticite": 8,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": [
-    "europe"
+    "agent"
    ]
   },
   "retenu": true,
@@ -1010,16 +1013,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 3,
   "corrobore_par": [
-   "actuia",
-   "darkreading",
-   "lmi",
-   "securityweek",
-   "thn"
+   "lebigdata",
+   "silicon"
   ],
   "iteration": 5,
-  "collecte": "2026-12-04T06:45:52.285105+00:00"
+  "collecte": "2026-12-04T06:45:50.818029+00:00"
  },
  {
   "id": "b7d5b536f0f6",
@@ -1038,7 +1038,7 @@
   ],
   "score": 57,
   "criteres": {
-   "source": 30.6,
+   "source": 31.2,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -1077,7 +1077,7 @@
   ],
   "score": 57,
   "criteres": {
-   "source": 30.6,
+   "source": 31.2,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -1099,6 +1099,47 @@
   ],
   "iteration": 5,
   "collecte": "2026-12-04T06:45:59.119450+00:00"
+ },
+ {
+  "id": "67a56b47dbf6",
+  "source": "silicon",
+  "titre": "Tech Creators : l’Europe de l’IA s’engage sur 4 chantiers",
+  "lien": "https://www.silicon.fr/business-1367/tech-creators-leurope-de-lia-sengage-sur-4-chantiers-230833",
+  "date": "2026-12-03T11:05:53+00:00",
+  "resume": "Huit industriels, six dirigeants politiques et une promesse à 150 milliards € de PIB par an. À l'Élysée, les Tech Creators de l'UE jouent la carte de l'union sacrée. ",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 31.0,
+   "criticite": 5,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "europe"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "actuia",
+   "darkreading",
+   "lmi",
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:52.285105+00:00"
  },
  {
   "id": "18920f1c1e30",
@@ -1289,47 +1330,6 @@
   "collecte": "2026-12-04T06:45:55.844845+00:00"
  },
  {
-  "id": "5e4ec99d47e1",
-  "source": "zataz",
-  "titre": "Cyberattaque à la BRED : une fuite de données confirmée",
-  "lien": "https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/",
-  "date": "2026-12-03T05:32:25+00:00",
-  "resume": "La BRED Banque Populaire a suspendu sa banque en ligne et certaines opérations après une fuite de données. Ses premières vérifications n’ont révélé aucune transaction frauduleuse liée à l’attaque. Aprés Binance, aprés Arkéa et de nombreuses autres banques, c’est au tour de de la BRED Banque Populaire d’être visé par…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Phishing & fraude"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 28.7,
-   "criticite": 6,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "fuite"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "heise",
-   "lmi",
-   "numerama",
-   "therecord"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.564096+00:00"
- },
- {
   "id": "9d95113f992d",
   "source": "thn",
   "titre": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
@@ -1393,10 +1393,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 8,
+  "corroboration": 7,
   "corrobore_par": [
    "darkreading",
-   "huggingface",
    "msft",
    "numerama",
    "securityweek",
@@ -1445,6 +1444,84 @@
   "collecte": "2026-12-04T06:45:55.844845+00:00"
  },
  {
+  "id": "5e4ec99d47e1",
+  "source": "zataz",
+  "titre": "Cyberattaque à la BRED : une fuite de données confirmée",
+  "lien": "https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/",
+  "date": "2026-12-03T05:32:25+00:00",
+  "resume": "La BRED Banque Populaire a suspendu sa banque en ligne et certaines opérations après une fuite de données. Ses premières vérifications n’ont révélé aucune transaction frauduleuse liée à l’attaque. Aprés Binance, aprés Arkéa et de nombreuses autres banques, c’est au tour de de la BRED Banque Populaire d’être visé par…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Phishing & fraude"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 27.9,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "fuite"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "heise",
+   "lmi",
+   "numerama",
+   "therecord"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.564096+00:00"
+ },
+ {
+  "id": "291089f96484",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
+  "date": "2026-12-03T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Synology Secure SignIn Service pour DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 34.4,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "heise",
+   "lemagit",
+   "thn"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:50.174606+00:00"
+ },
+ {
   "id": "baf54ed7286f",
   "source": "darkreading",
   "titre": "Game Consoles, Smartwatches Lurk on Critical Networks",
@@ -1454,9 +1531,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 33.2,
+   "source": 32.4,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -1490,9 +1567,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 35.2,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1528,9 +1605,9 @@
    "H2:Marché & industrie",
    "H2:Modèles & recherche"
   ],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 35.2,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1565,9 +1642,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 54,
+  "score": 53,
   "criteres": {
-   "source": 33.9,
+   "source": 33.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1590,26 +1667,29 @@
   "collecte": "2026-12-04T06:45:49.929748+00:00"
  },
  {
-  "id": "291089f96484",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
-  "date": "2026-12-03T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Synology Secure SignIn Service pour DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-  "horizon": "H1",
+  "id": "72d8e72933a4",
+  "source": "silicon",
+  "titre": "Combien vont coûter les accès agentiques à Salesforce",
+  "lien": "https://www.silicon.fr/cloud-1370/salesforce-agents-tarification-230854",
+  "date": "2026-12-03T17:14:57+00:00",
+  "resume": "Salesforce a communiqué les grandes lignes du modèle économique qui gouvernera les accès headless à son CRM par des agents IA tiers. ",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H2:Agents IA",
+   "H2:Modèles & recherche"
   ],
-  "score": 54,
+  "score": 53,
   "criteres": {
-   "source": 34.3,
-   "criticite": 0,
-   "corroboration": 20,
+   "source": 31.0,
+   "criticite": 8,
+   "corroboration": 14,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "agent"
+   ]
   },
   "retenu": true,
   "une": false,
@@ -1617,14 +1697,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 3,
   "corrobore_par": [
-   "heise",
-   "lemagit",
-   "thn"
+   "lebigdata",
+   "lemagit"
   ],
   "iteration": 5,
-  "collecte": "2026-12-04T06:45:50.174606+00:00"
+  "collecte": "2026-12-04T06:45:52.285105+00:00"
  },
  {
   "id": "4b844dfe1ab5",
@@ -1642,7 +1721,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.3,
+   "source": 32.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1676,7 +1755,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.3,
+   "source": 32.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1700,6 +1779,43 @@
   "collecte": "2026-12-04T06:45:54.450093+00:00"
  },
  {
+  "id": "0d83388f8918",
+  "source": "theregister",
+  "titre": "UK tells public services to stop paying the ransomware racket",
+  "lien": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
+  "date": "2026-12-03T14:44:00+00:00",
+  "resume": "Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 53,
+  "criteres": {
+   "source": 31.3,
+   "criticite": 22,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "critical",
+    "ransomware",
+    "critical infrastructure"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:54.841811+00:00"
+ },
+ {
   "id": "5d4608608f6b",
   "source": "darkreading",
   "titre": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
@@ -1709,9 +1825,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 53,
+  "score": 52,
   "criteres": {
-   "source": 33.2,
+   "source": 32.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1742,9 +1858,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 53,
+  "score": 52,
   "criteres": {
-   "source": 33.2,
+   "source": 32.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1769,6 +1885,41 @@
   "collecte": "2026-12-04T06:45:57.833885+00:00"
  },
  {
+  "id": "828496264aba",
+  "source": "mittr",
+  "titre": "Building for two complementary modes of AI work",
+  "lien": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+  "date": "2026-12-03T14:00:00+00:00",
+  "resume": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy.…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 52,
+  "criteres": {
+   "source": 31.5,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "lemagit",
+   "msft",
+   "sekoia"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:58.893617+00:00"
+ },
+ {
   "id": "fe320338de5b",
   "source": "darkreading",
   "titre": "AWS Announces New Continuum Capabilities to Boost AI Security",
@@ -1780,9 +1931,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 53,
+  "score": 52,
   "criteres": {
-   "source": 33.2,
+   "source": 32.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1817,9 +1968,9 @@
    "H3"
   ],
   "sous_themes": [],
-  "score": 52,
+  "score": 51,
   "criteres": {
-   "source": 31.7,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1841,57 +1992,23 @@
   "collecte": "2026-12-04T06:45:52.285105+00:00"
  },
  {
-  "id": "0d83388f8918",
+  "id": "217263746945",
   "source": "theregister",
-  "titre": "UK tells public services to stop paying the ransomware racket",
-  "lien": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
-  "date": "2026-12-03T14:44:00+00:00",
-  "resume": "Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses",
+  "titre": "Nvidia ransomed again, crew claims execs didn’t care",
+  "lien": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
+  "date": "2026-12-03T20:07:51+00:00",
+  "resume": "Proprietary chip-related software, Meta and other customer projects, and Vera Rubin platform details purportedly swiped",
   "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Rançongiciels & extorsion"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 30.0,
-   "criticite": 22,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "critical",
-    "ransomware",
-    "critical infrastructure"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:54.841811+00:00"
- },
- {
-  "id": "828496264aba",
-  "source": "mittr",
-  "titre": "Building for two complementary modes of AI work",
-  "lien": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-  "date": "2026-12-03T14:00:00+00:00",
-  "resume": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy.…",
-  "horizon": "H2",
   "themes": [
    "H2"
   ],
-  "sous_themes": [],
-  "score": 52,
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Usages & outils"
+  ],
+  "score": 51,
   "criteres": {
-   "source": 32.3,
+   "source": 31.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1905,37 +2022,34 @@
   "signal_confirme": null,
   "corroboration": 4,
   "corrobore_par": [
-   "lemagit",
-   "msft",
-   "sekoia"
+   "actuia",
+   "itconnect",
+   "lmi"
   ],
   "iteration": 5,
-  "collecte": "2026-12-04T06:45:58.893617+00:00"
+  "collecte": "2026-12-04T06:45:54.841811+00:00"
  },
  {
-  "id": "3b133fcaf8e2",
-  "source": "silicon",
-  "titre": "OVHcloud s’associe à Inria pour accélérer sa R&D en IA et quantique",
-  "lien": "https://www.silicon.fr/data-ia-1372/ovhcloud-sassocie-a-inria-pour-accelerer-sa-rd-en-ia-et-230825",
-  "date": "2026-12-03T08:36:08+00:00",
-  "resume": "OVHcloud signe un partenariat de recherche avec l'Inria et ouvre un programme d'innovation à quatre startups européennes. Il veut transformer plus vite la recherche en produits, de la puce d'inférence au LLM. ",
-  "horizon": "H2",
+  "id": "8667c962aace",
+  "source": "theregister",
+  "titre": "Foxconn confirms cyberattack as extortion crew demands $15M",
+  "lien": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
+  "date": "2026-12-03T14:01:00+00:00",
+  "resume": "Apple supplier insists it's business as usual as WhiteArmor claims to have swiped 55 GB of sensitive data",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1"
   ],
   "sous_themes": [
-   "H2:Modèles & recherche"
+   "H1:Rançongiciels & extorsion"
   ],
-  "score": 50,
+  "score": 51,
   "criteres": {
-   "source": 31.7,
-   "criticite": 11,
-   "corroboration": 7,
+   "source": 31.3,
+   "criticite": 0,
+   "corroboration": 20,
    "bruit": 0,
-   "motifs": [
-    "recherche",
-    "européen"
-   ]
+   "motifs": []
   },
   "retenu": true,
   "une": false,
@@ -1943,12 +2057,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 4,
   "corrobore_par": [
-   "lemagit"
+   "bleeping",
+   "securityweek",
+   "therecord"
   ],
   "iteration": 5,
-  "collecte": "2026-12-04T06:45:52.285105+00:00"
+  "collecte": "2026-12-04T06:45:54.841811+00:00"
  },
  {
   "id": "ae08375c1f16",
@@ -2057,62 +2173,24 @@
   "collecte": "2026-12-04T06:45:53.165239+00:00"
  },
  {
-  "id": "217263746945",
-  "source": "theregister",
-  "titre": "Nvidia ransomed again, crew claims execs didn’t care",
-  "lien": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
-  "date": "2026-12-03T20:07:51+00:00",
-  "resume": "Proprietary chip-related software, Meta and other customer projects, and Vera Rubin platform details purportedly swiped",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Usages & outils"
-  ],
-  "score": 50,
-  "criteres": {
-   "source": 30.0,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "actuia",
-   "itconnect",
-   "lmi"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:54.841811+00:00"
- },
- {
-  "id": "8667c962aace",
-  "source": "theregister",
-  "titre": "Foxconn confirms cyberattack as extortion crew demands $15M",
-  "lien": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
-  "date": "2026-12-03T14:01:00+00:00",
-  "resume": "Apple supplier insists it's business as usual as WhiteArmor claims to have swiped 55 GB of sensitive data",
+  "id": "d46e1927d263",
+  "source": "bleeping",
+  "titre": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+  "lien": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+  "date": "2026-12-03T14:14:17+00:00",
+  "resume": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
   "sous_themes": [
-   "H1:Rançongiciels & extorsion"
+   "H1:Phishing & fraude"
   ],
   "score": 50,
   "criteres": {
-   "source": 30.0,
+   "source": 35.8,
    "criticite": 0,
-   "corroboration": 20,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": []
   },
@@ -2122,14 +2200,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 3,
   "corrobore_par": [
-   "bleeping",
-   "securityweek",
-   "therecord"
+   "itconnect",
+   "theregister"
   ],
   "iteration": 5,
-  "collecte": "2026-12-04T06:45:54.841811+00:00"
+  "collecte": "2026-12-04T06:45:55.619859+00:00"
  },
  {
   "id": "f2ae2bf357cd",
@@ -2233,61 +2310,28 @@
   "collecte": "2026-12-04T06:45:55.844845+00:00"
  },
  {
-  "id": "6133c0663f33",
-  "source": "huggingface",
-  "titre": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-  "lien": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-  "date": "2026-12-03T05:01:31+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [],
-  "score": 49,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "darkreading",
-   "numerama",
-   "thn"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:36.894721+00:00"
- },
- {
-  "id": "6d5583adc9e2",
-  "source": "lemagit",
-  "titre": "Monétisation des agents IA et des serveurs MCP : Salesforce serre la vis",
-  "lien": "https://www.lemagit.fr/actualites/366655642/Monetisation-des-agents-IA-et-des-serveurs-MCP-Salesforce-serre-la-vis",
-  "date": "2026-12-03T13:02:00+00:00",
-  "resume": "Dans son modèle tarifaire, Salesforce identifie désormais deux types d’agents IA, ceux des métiers et ceux des entreprises. Ces derniers, plus autonomes, consommeront des crédits flex lorsqu’ils utilisent le serveur MCP du géant du CRM.",
+  "id": "3b133fcaf8e2",
+  "source": "silicon",
+  "titre": "OVHcloud s’associe à Inria pour accélérer sa R&D en IA et quantique",
+  "lien": "https://www.silicon.fr/data-ia-1372/ovhcloud-sassocie-a-inria-pour-accelerer-sa-rd-en-ia-et-230825",
+  "date": "2026-12-03T08:36:08+00:00",
+  "resume": "OVHcloud signe un partenariat de recherche avec l'Inria et ouvre un programme d'innovation à quatre startups européennes. Il veut transformer plus vite la recherche en produits, de la puce d'inférence au LLM. ",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
   "sous_themes": [
-   "H2:Agents IA",
    "H2:Modèles & recherche"
   ],
   "score": 49,
   "criteres": {
-   "source": 34.3,
-   "criticite": 8,
+   "source": 31.0,
+   "criticite": 11,
    "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "agent"
+    "recherche",
+    "européen"
    ]
   },
   "retenu": true,
@@ -2298,10 +2342,10 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "silicon"
+   "lemagit"
   ],
   "iteration": 5,
-  "collecte": "2026-12-04T06:45:50.818029+00:00"
+  "collecte": "2026-12-04T06:45:52.285105+00:00"
  },
  {
   "id": "ed3f1dad17e0",
@@ -2320,7 +2364,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 30.6,
+   "source": 31.2,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -2343,38 +2387,6 @@
   "collecte": "2026-12-04T06:45:59.119450+00:00"
  },
  {
-  "id": "267af8562965",
-  "source": "itconnect",
-  "titre": "PhoneBox : transformer un vieux smartphone Android en dashboard tactile pour votre PC",
-  "lien": "https://www.it-connect.fr/tuto-phonebox-transformer-un-appareil-android-en-dashboard-tactile-pc/",
-  "date": "2026-12-03T17:00:00+00:00",
-  "resume": "Grâce à PhoneBox, créez votre alternative au Stream Deck ou au Xeneon Edge avec une tablette ou un smartphone Android piloté par Linux, Windows ou macOS. Le post PhoneBox : transformer un vieux smartphone Android en dashboard tactile pour votre PC a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 48,
-  "criteres": {
-   "source": 33.9,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "huggingface",
-   "numerama"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:49.929748+00:00"
- },
- {
   "id": "b8c057e272bf",
   "source": "certfr",
   "titre": "Vulnérabilité dans les produits HPE Aruba Networking (03 décembre 2026)",
@@ -2390,7 +2402,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 34.3,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2411,29 +2423,22 @@
   "collecte": "2026-12-04T06:45:50.174606+00:00"
  },
  {
-  "id": "72d8e72933a4",
-  "source": "silicon",
-  "titre": "Combien vont coûter les accès agentiques à Salesforce",
-  "lien": "https://www.silicon.fr/cloud-1370/salesforce-agents-tarification-230854",
-  "date": "2026-12-03T17:14:57+00:00",
-  "resume": "Salesforce a communiqué les grandes lignes du modèle économique qui gouvernera les accès headless à son CRM par des agents IA tiers. ",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Modèles & recherche"
-  ],
+  "id": "267af8562965",
+  "source": "itconnect",
+  "titre": "PhoneBox : transformer un vieux smartphone Android en dashboard tactile pour votre PC",
+  "lien": "https://www.it-connect.fr/tuto-phonebox-transformer-un-appareil-android-en-dashboard-tactile-pc/",
+  "date": "2026-12-03T17:00:00+00:00",
+  "resume": "Grâce à PhoneBox, créez votre alternative au Stream Deck ou au Xeneon Edge avec une tablette ou un smartphone Android piloté par Linux, Windows ou macOS. Le post PhoneBox : transformer un vieux smartphone Android en dashboard tactile pour votre PC a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 31.7,
-   "criticite": 8,
-   "corroboration": 7,
+   "source": 33.2,
+   "criticite": 0,
+   "corroboration": 14,
    "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
+   "motifs": []
   },
   "retenu": true,
   "une": false,
@@ -2441,12 +2446,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 3,
   "corrobore_par": [
-   "lemagit"
+   "huggingface",
+   "numerama"
   ],
   "iteration": 5,
-  "collecte": "2026-12-04T06:45:52.285105+00:00"
+  "collecte": "2026-12-04T06:45:49.929748+00:00"
  },
  {
   "id": "dd85f7ad1bbc",
@@ -2464,7 +2470,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 33.3,
+   "source": 32.5,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2497,9 +2503,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 47,
+  "score": 46,
   "criteres": {
-   "source": 33.2,
+   "source": 32.4,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2520,6 +2526,43 @@
   "collecte": "2026-12-04T06:45:57.833885+00:00"
  },
  {
+  "id": "02b1eb0d900d",
+  "source": "theverge",
+  "titre": "The head of Zocdoc is preparing for a world without websites",
+  "lien": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+  "date": "2026-12-03T15:28:29+00:00",
+  "resume": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation a…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 46,
+  "criteres": {
+   "source": 31.2,
+   "criticite": 8,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:59.119450+00:00"
+ },
+ {
   "id": "445b6c4a6027",
   "source": "sans",
   "titre": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
@@ -2533,9 +2576,9 @@
   "sous_themes": [
    "H3:Détection & threat hunting"
   ],
-  "score": 46,
+  "score": 45,
   "criteres": {
-   "source": 32.6,
+   "source": 31.8,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -2571,9 +2614,9 @@
    "H2:Agents IA",
    "H2:Marché & industrie"
   ],
-  "score": 46,
+  "score": 45,
   "criteres": {
-   "source": 31.7,
+   "source": 31.0,
    "criticite": 14,
    "corroboration": 0,
    "bruit": 0,
@@ -2607,9 +2650,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 46,
+  "score": 45,
   "criteres": {
-   "source": 33.2,
+   "source": 32.4,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -2629,118 +2672,6 @@
   ],
   "iteration": 5,
   "collecte": "2026-12-04T06:45:57.833885+00:00"
- },
- {
-  "id": "02b1eb0d900d",
-  "source": "theverge",
-  "titre": "The head of Zocdoc is preparing for a world without websites",
-  "lien": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-  "date": "2026-12-03T15:28:29+00:00",
-  "resume": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation a…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 46,
-  "criteres": {
-   "source": 30.6,
-   "criticite": 8,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:59.119450+00:00"
- },
- {
-  "id": "fee89272a97d",
-  "source": "elastic",
-  "titre": "How Elastic’s SOC decided to let AI close 12% of cases on its own",
-  "lien": "https://www.elastic.co/security-labs/blog/ai-alert-triage-auto-close-soc-cases",
-  "date": "2026-12-03T10:17:36+00:00",
-  "resume": "The post breaks down our AI alert triage accuracy at every confidence level and includes the ES|QL query that produced it, ready to run against your own cases.",
-  "horizon": "H3",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:Automatisation & IA au SOC",
-   "H3:SOC & SIEM"
-  ],
-  "score": 45,
-  "criteres": {
-   "source": 31.2,
-   "criticite": 14,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "soc",
-    "alert"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:58.678317+00:00"
- },
- {
-  "id": "a94cd98de61e",
-  "source": "silicon",
-  "titre": "Règlement CADA : ce qui alerte les associations de DSI européennes",
-  "lien": "https://www.silicon.fr/cloud-1370/cada-associations-dsi-230832",
-  "date": "2026-12-03T11:10:34+00:00",
-  "resume": "Le Cigref et trois homologues appellent l'UE à modifier quantité de dispositions inscrites dans la proposition de règlement CADA. ",
-  "horizon": "H1",
-  "themes": [
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:SOC & SIEM"
-  ],
-  "score": 44,
-  "criteres": {
-   "source": 31.7,
-   "criticite": 5,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "européen"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lemagit"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:52.285105+00:00"
  },
  {
   "id": "e86beceea03c",
@@ -2780,6 +2711,44 @@
   "collecte": "2026-12-04T06:45:55.619859+00:00"
  },
  {
+  "id": "fee89272a97d",
+  "source": "elastic",
+  "titre": "How Elastic’s SOC decided to let AI close 12% of cases on its own",
+  "lien": "https://www.elastic.co/security-labs/blog/ai-alert-triage-auto-close-soc-cases",
+  "date": "2026-12-03T10:17:36+00:00",
+  "resume": "The post breaks down our AI alert triage accuracy at every confidence level and includes the ES|QL query that produced it, ready to run against your own cases.",
+  "horizon": "H3",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Automatisation & IA au SOC",
+   "H3:SOC & SIEM"
+  ],
+  "score": 44,
+  "criteres": {
+   "source": 30.4,
+   "criticite": 14,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "soc",
+    "alert"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:58.678317+00:00"
+ },
+ {
   "id": "73294b65227c",
   "source": "msft",
   "titre": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
@@ -2816,6 +2785,43 @@
   "collecte": "2026-12-03T06:30:36.295407+00:00"
  },
  {
+  "id": "a94cd98de61e",
+  "source": "silicon",
+  "titre": "Règlement CADA : ce qui alerte les associations de DSI européennes",
+  "lien": "https://www.silicon.fr/cloud-1370/cada-associations-dsi-230832",
+  "date": "2026-12-03T11:10:34+00:00",
+  "resume": "Le Cigref et trois homologues appellent l'UE à modifier quantité de dispositions inscrites dans la proposition de règlement CADA. ",
+  "horizon": "H1",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:SOC & SIEM"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 31.0,
+   "criticite": 5,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "européen"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lemagit"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:52.285105+00:00"
+ },
+ {
   "id": "a59d3c4ed660",
   "source": "bleeping",
   "titre": "American Bar Association battles AI-powered cyberattack",
@@ -2850,74 +2856,6 @@
   "collecte": "2026-12-04T06:45:55.619859+00:00"
  },
  {
-  "id": "d46e1927d263",
-  "source": "bleeping",
-  "titre": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-  "lien": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-  "date": "2026-12-03T14:14:17+00:00",
-  "resume": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Phishing & fraude"
-  ],
-  "score": 43,
-  "criteres": {
-   "source": 35.8,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "itconnect"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:55.619859+00:00"
- },
- {
-  "id": "09e0335b1336",
-  "source": "therecord",
-  "titre": "Port of Rotterdam investigating theft of employee data",
-  "lien": "https://therecord.media/rotterdam-port-cyberattack-data",
-  "date": "2026-12-03T17:45:00+00:00",
-  "resume": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 42,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "bleeping"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:58.024307+00:00"
- },
- {
   "id": "56536f866570",
   "source": "theverge",
   "titre": "OpenAI slapped with a human rights complaint over its climate pollution",
@@ -2933,7 +2871,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 30.6,
+   "source": 31.2,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
@@ -2970,7 +2908,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 34.3,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2990,29 +2928,24 @@
   "collecte": "2026-12-04T06:45:50.174606+00:00"
  },
  {
-  "id": "cfb1d41c246e",
-  "source": "silicon",
-  "titre": "L’inférence hétérogène se réarchitecture pour l’IA agentique",
-  "lien": "https://www.silicon.fr/data-ia-1372/inference-desagregree-cerebras-aws-230842",
-  "date": "2026-12-03T14:16:39+00:00",
-  "resume": "Des architectures d'inférence désagrégée à base de SRAM sur puce émergent, ciblant les workloads agentiques. ",
-  "horizon": "H2",
+  "id": "09e0335b1336",
+  "source": "therecord",
+  "titre": "Port of Rotterdam investigating theft of employee data",
+  "lien": "https://therecord.media/rotterdam-port-cyberattack-data",
+  "date": "2026-12-03T17:45:00+00:00",
+  "resume": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1"
   ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Modèles & recherche"
-  ],
-  "score": 40,
+  "sous_themes": [],
+  "score": 41,
   "criteres": {
-   "source": 31.7,
-   "criticite": 8,
-   "corroboration": 0,
+   "source": 34.4,
+   "criticite": 0,
+   "corroboration": 7,
    "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -3020,10 +2953,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 2,
+  "corrobore_par": [
+   "bleeping"
+  ],
   "iteration": 5,
-  "collecte": "2026-12-04T06:45:52.285105+00:00"
+  "collecte": "2026-12-04T06:45:58.024307+00:00"
  },
  {
   "id": "1fa1fa7905bd",
@@ -3041,7 +2976,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 33.3,
+   "source": 32.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3072,7 +3007,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 33.3,
+   "source": 32.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3125,6 +3060,42 @@
   "collecte": "2026-12-04T06:45:58.366017+00:00"
  },
  {
+  "id": "cfb1d41c246e",
+  "source": "silicon",
+  "titre": "L’inférence hétérogène se réarchitecture pour l’IA agentique",
+  "lien": "https://www.silicon.fr/data-ia-1372/inference-desagregree-cerebras-aws-230842",
+  "date": "2026-12-03T14:16:39+00:00",
+  "resume": "Des architectures d'inférence désagrégée à base de SRAM sur puce émergent, ciblant les workloads agentiques. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Modèles & recherche"
+  ],
+  "score": 39,
+  "criteres": {
+   "source": 31.0,
+   "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:52.285105+00:00"
+ },
+ {
   "id": "e601b6267a33",
   "source": "silicon",
   "titre": "Coûts, souveraineté, infrastructures : les nouveaux arbitrages des DSI en 2027",
@@ -3138,9 +3109,9 @@
   "sous_themes": [
    "H2:Régulation & éthique"
   ],
-  "score": 39,
+  "score": 38,
   "criteres": {
-   "source": 31.7,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3158,6 +3129,68 @@
   ],
   "iteration": 5,
   "collecte": "2026-12-04T06:45:52.285105+00:00"
+ },
+ {
+  "id": "536707607dd7",
+  "source": "theregister",
+  "titre": "Socket polishes RubyGems to make packages nearly flawless",
+  "lien": "https://www.theregister.com/security/2026/12/03/socket-polishes-rubygems-to-make-packages-nearly-flawless/5314385",
+  "date": "2026-12-03T19:08:49+00:00",
+  "resume": "Not every flaw can be fixed, and not every fix is free",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 38,
+  "criteres": {
+   "source": 31.3,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:54.841811+00:00"
+ },
+ {
+  "id": "c7acddaa38f2",
+  "source": "theregister",
+  "titre": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat",
+  "lien": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
+  "date": "2026-12-03T16:33:38+00:00",
+  "resume": "Expert calms infosec's jets after a series of advisories and comments sent industry into panic mode",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 38,
+  "criteres": {
+   "source": 31.3,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "sans"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:54.841811+00:00"
  },
  {
   "id": "d3521159d532",
@@ -3255,68 +3288,6 @@
   "collecte": "2026-12-04T06:45:53.165239+00:00"
  },
  {
-  "id": "536707607dd7",
-  "source": "theregister",
-  "titre": "Socket polishes RubyGems to make packages nearly flawless",
-  "lien": "https://www.theregister.com/security/2026/12/03/socket-polishes-rubygems-to-make-packages-nearly-flawless/5314385",
-  "date": "2026-12-03T19:08:49+00:00",
-  "resume": "Not every flaw can be fixed, and not every fix is free",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 37,
-  "criteres": {
-   "source": 30.0,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:54.841811+00:00"
- },
- {
-  "id": "c7acddaa38f2",
-  "source": "theregister",
-  "titre": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat",
-  "lien": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
-  "date": "2026-12-03T16:33:38+00:00",
-  "resume": "Expert calms infosec's jets after a series of advisories and comments sent industry into panic mode",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 37,
-  "criteres": {
-   "source": 30.0,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "sans"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:54.841811+00:00"
- },
- {
   "id": "be75355eb76a",
   "source": "bleeping",
   "titre": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
@@ -3377,6 +3348,97 @@
   "corrobore_par": [],
   "iteration": 5,
   "collecte": "2026-12-04T06:45:55.619859+00:00"
+ },
+ {
+  "id": "6133c0663f33",
+  "source": "huggingface",
+  "titre": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "lien": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "date": "2026-12-03T05:01:31+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 35,
+  "criteres": {
+   "source": 28.4,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "darkreading"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:36.894721+00:00"
+ },
+ {
+  "id": "80960057a1e1",
+  "source": "lemagit",
+  "titre": "AWS dope ses services à DuckDB pour accélérer les requêtes IA",
+  "lien": "https://www.lemagit.fr/actualites/366655732/AWS-dope-ses-services-a-DuckDB-pour-accelerer-les-requetes-IA",
+  "date": "2026-12-03T11:21:00+00:00",
+  "resume": "Optimisé à l’extrême, que ce soit dans ses fonctions réduites à l’essentiel, comme dans son code conçu pour tirer parti des particularités de chaque processeur, ce nouveau moteur de requêtes devrait équiper tous les services de données de l’hyperscaler, courant 2027.",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 35,
+  "criteres": {
+   "source": 35.1,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:50.818029+00:00"
+ },
+ {
+  "id": "e54360c6202f",
+  "source": "lemagit",
+  "titre": "L’automatisation IT s’accélère, mais quid de la gouvernance ?",
+  "lien": "https://www.lemagit.fr/conseil/Lautomatisation-IT-saccelere-mais-quid-de-la-gouvernance",
+  "date": "2026-12-03T03:00:00+00:00",
+  "resume": "Une gouvernance efficace de l’automatisation IT concilie rapidité et contrôle, réduisant ainsi les risques et renforçant la responsabilité afin d’améliorer l’efficacité opérationnelle et de garantir la résilience de l’entreprise.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 35,
+  "criteres": {
+   "source": 35.1,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:50.818029+00:00"
  },
  {
   "id": "12eaf9e3bd5f",
@@ -3456,7 +3518,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 30.6,
+   "source": 31.2,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -3491,7 +3553,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3524,7 +3586,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3557,7 +3619,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3590,7 +3652,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3623,7 +3685,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3641,66 +3703,6 @@
   "collecte": "2026-12-04T06:45:50.174606+00:00"
  },
  {
-  "id": "80960057a1e1",
-  "source": "lemagit",
-  "titre": "AWS dope ses services à DuckDB pour accélérer les requêtes IA",
-  "lien": "https://www.lemagit.fr/actualites/366655732/AWS-dope-ses-services-a-DuckDB-pour-accelerer-les-requetes-IA",
-  "date": "2026-12-03T11:21:00+00:00",
-  "resume": "Optimisé à l’extrême, que ce soit dans ses fonctions réduites à l’essentiel, comme dans son code conçu pour tirer parti des particularités de chaque processeur, ce nouveau moteur de requêtes devrait équiper tous les services de données de l’hyperscaler, courant 2027.",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 34,
-  "criteres": {
-   "source": 34.3,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:50.818029+00:00"
- },
- {
-  "id": "e54360c6202f",
-  "source": "lemagit",
-  "titre": "L’automatisation IT s’accélère, mais quid de la gouvernance ?",
-  "lien": "https://www.lemagit.fr/conseil/Lautomatisation-IT-saccelere-mais-quid-de-la-gouvernance",
-  "date": "2026-12-03T03:00:00+00:00",
-  "resume": "Une gouvernance efficace de l’automatisation IT concilie rapidité et contrôle, réduisant ainsi les risques et renforçant la responsabilité afin d’améliorer l’efficacité opérationnelle et de garantir la résilience de l’entreprise.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 34,
-  "criteres": {
-   "source": 34.3,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:50.818029+00:00"
- },
- {
   "id": "f035331cbe34",
   "source": "heise",
   "titre": "Dobrindt sieht „Schattenfront“ mitten durch Deutschland und Europa",
@@ -3712,7 +3714,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.3,
+   "source": 32.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3730,37 +3732,6 @@
   "collecte": "2026-12-03T06:30:33.230900+00:00"
  },
  {
-  "id": "efa590b97486",
-  "source": "lmi",
-  "titre": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration",
-  "date": "2026-12-03T16:52:52+00:00",
-  "resume": "Après la divulgation de découvertes affectant la sécurité de certains systèmes cryptographiques, la NSA appelle à accélérer la transition vers la cryptographie post-quantique. L'agence américaine alerte particulièrement sur les équipements matériels difficiles à mettre à jour et demande aux fournisseurs d'anticiper…",
-  "horizon": "H1",
-  "themes": [
-   "H3"
-  ],
-  "sous_themes": [],
-  "score": 33,
-  "criteres": {
-   "source": 32.7,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:51.721431+00:00"
- },
- {
   "id": "a465ef6826de",
   "source": "heise",
   "titre": "Neue Schutzfunktionen für Pixel- und weitere Android-Smartphones",
@@ -3772,7 +3743,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.3,
+   "source": 32.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3801,7 +3772,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.3,
+   "source": 32.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3832,7 +3803,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.3,
+   "source": 32.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3850,6 +3821,68 @@
   "collecte": "2026-12-04T06:45:54.450093+00:00"
  },
  {
+  "id": "efa590b97486",
+  "source": "lmi",
+  "titre": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration",
+  "date": "2026-12-03T16:52:52+00:00",
+  "resume": "Après la divulgation de découvertes affectant la sécurité de certains systèmes cryptographiques, la NSA appelle à accélérer la transition vers la cryptographie post-quantique. L'agence américaine alerte particulièrement sur les équipements matériels difficiles à mettre à jour et demande aux fournisseurs d'anticiper…",
+  "horizon": "H1",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [],
+  "score": 32,
+  "criteres": {
+   "source": 31.9,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:51.721431+00:00"
+ },
+ {
+  "id": "ec769cbd38d0",
+  "source": "mittr",
+  "titre": "Rethinking governance for AI at scale",
+  "lien": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+  "date": "2026-12-03T14:00:00+00:00",
+  "resume": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 32,
+  "criteres": {
+   "source": 31.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:58.893617+00:00"
+ },
+ {
   "id": "64c935498455",
   "source": "silicon",
   "titre": "Smile : Valérie Lafdal, nouvelle Présidente-directrice générale",
@@ -3861,9 +3894,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.7,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3881,20 +3914,20 @@
   "collecte": "2026-12-04T06:45:52.285105+00:00"
  },
  {
-  "id": "ec769cbd38d0",
-  "source": "mittr",
-  "titre": "Rethinking governance for AI at scale",
-  "lien": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-  "date": "2026-12-03T14:00:00+00:00",
-  "resume": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That…",
-  "horizon": "H2",
+  "id": "a12dcc9e294b",
+  "source": "theregister",
+  "titre": "Upgrading encryption is Y2K without a deadline – but even more painful",
+  "lien": "https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456",
+  "date": "2026-12-03T22:51:23+00:00",
+  "resume": "No organization can live like this, making AI regulation imperative",
+  "horizon": "H1",
   "themes": [
    "H2"
   ],
   "sous_themes": [],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 32.3,
+   "source": 31.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3909,7 +3942,80 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 5,
-  "collecte": "2026-12-04T06:45:58.893617+00:00"
+  "collecte": "2026-12-04T06:45:54.841811+00:00"
+ },
+ {
+  "id": "0892923ee6db",
+  "source": "theregister",
+  "titre": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
+  "lien": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
+  "date": "2026-12-03T16:30:00+00:00",
+  "resume": "Luckily, it was a honeypot sensor - not a real MCP server - but it shows the threat is very, very, real",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H2:Agents IA",
+   "H3:Automatisation & IA au SOC",
+   "H3:Détection & threat hunting"
+  ],
+  "score": 31,
+  "criteres": {
+   "source": 31.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:54.841811+00:00"
+ },
+ {
+  "id": "2a04d7bc5768",
+  "source": "theregister",
+  "titre": "IT guy emailed passwords to his wife, who promptly lost them in a phishing attack",
+  "lien": "https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101",
+  "date": "2026-12-03T10:30:00+00:00",
+  "resume": "The company lost millions of dollars",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Phishing & fraude",
+   "H2:Sécurité de l'IA"
+  ],
+  "score": 31,
+  "criteres": {
+   "source": 31.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:54.841811+00:00"
  },
  {
   "id": "81da3929f61a",
@@ -4059,110 +4165,6 @@
   "collecte": "2026-12-04T06:45:53.165239+00:00"
  },
  {
-  "id": "a12dcc9e294b",
-  "source": "theregister",
-  "titre": "Upgrading encryption is Y2K without a deadline – but even more painful",
-  "lien": "https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456",
-  "date": "2026-12-03T22:51:23+00:00",
-  "resume": "No organization can live like this, making AI regulation imperative",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 30,
-  "criteres": {
-   "source": 30.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:54.841811+00:00"
- },
- {
-  "id": "0892923ee6db",
-  "source": "theregister",
-  "titre": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
-  "lien": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
-  "date": "2026-12-03T16:30:00+00:00",
-  "resume": "Luckily, it was a honeypot sensor - not a real MCP server - but it shows the threat is very, very, real",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H2:Agents IA",
-   "H3:Automatisation & IA au SOC",
-   "H3:Détection & threat hunting"
-  ],
-  "score": 30,
-  "criteres": {
-   "source": 30.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:54.841811+00:00"
- },
- {
-  "id": "2a04d7bc5768",
-  "source": "theregister",
-  "titre": "IT guy emailed passwords to his wife, who promptly lost them in a phishing attack",
-  "lien": "https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101",
-  "date": "2026-12-03T10:30:00+00:00",
-  "resume": "The company lost millions of dollars",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Phishing & fraude",
-   "H2:Sécurité de l'IA"
-  ],
-  "score": 30,
-  "criteres": {
-   "source": 30.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:54.841811+00:00"
- },
- {
   "id": "336fdff6cd8c",
   "source": "huggingface",
   "titre": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
@@ -4176,9 +4178,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 29,
+  "score": 28,
   "criteres": {
-   "source": 29.4,
+   "source": 28.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4196,6 +4198,47 @@
   "collecte": "2026-12-04T06:45:59.036682+00:00"
  },
  {
+  "id": "08f8e0d0135a",
+  "source": "thn",
+  "titre": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+  "lien": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+  "date": "2026-12-03T12:34:55+00:00",
+  "resume": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them…",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Phishing & fraude",
+   "H2:Régulation & éthique",
+   "H3:Durcissement & DevSecOps"
+  ],
+  "score": 19,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 12,
+   "corroboration": 7,
+   "bruit": -35,
+   "motifs": [
+    "hackers exploit"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "theverge"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:55.757229+00:00"
+ },
+ {
   "id": "ddec520e7194",
   "source": "sans",
   "titre": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
@@ -4205,9 +4248,9 @@
   "horizon": "H3",
   "themes": [],
   "sous_themes": [],
-  "score": 18,
+  "score": 17,
   "criteres": {
-   "source": 32.6,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,
@@ -4230,45 +4273,6 @@
   "collecte": "2026-12-03T06:30:36.235402+00:00"
  },
  {
-  "id": "08f8e0d0135a",
-  "source": "thn",
-  "titre": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-  "lien": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-  "date": "2026-12-03T12:34:55+00:00",
-  "resume": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them…",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Phishing & fraude",
-   "H2:Régulation & éthique",
-   "H3:Durcissement & DevSecOps"
-  ],
-  "score": 12,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 12,
-   "corroboration": 0,
-   "bruit": -35,
-   "motifs": [
-    "hackers exploit"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:55.757229+00:00"
- },
- {
   "id": "400b5bd3a0b0",
   "source": "theverge",
   "titre": "My AI shopping agent failed me on Black Friday",
@@ -4284,7 +4288,7 @@
   ],
   "score": 11,
   "criteres": {
-   "source": 30.6,
+   "source": 31.2,
    "criticite": 8,
    "corroboration": 7,
    "bruit": -35,
@@ -4383,9 +4387,9 @@
   "sous_themes": [
    "H3:Détection & threat hunting"
   ],
-  "score": 4,
+  "score": 3,
   "criteres": {
-   "source": 32.6,
+   "source": 31.8,
    "criticite": 6,
    "corroboration": 0,
    "bruit": -35,
