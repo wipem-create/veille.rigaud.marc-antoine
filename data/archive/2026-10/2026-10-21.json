@@ -54,9 +54,9 @@
    "H1:Vulnérabilités & correctifs",
    "H3:Détection & threat hunting"
   ],
-  "score": 57,
+  "score": 58,
   "criteres": {
-   "source": 30.4,
+   "source": 30.8,
    "criticite": 13,
    "corroboration": 14,
    "bruit": 0,
@@ -119,6 +119,41 @@
   "collecte": "2026-11-27T14:45:37.197241+00:00"
  },
  {
+  "id": "2942ecf11d15",
+  "source": "certfr",
+  "titre": "[Màj] Multiples vulnérabilités dans PHP (21 octobre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-014/",
+  "date": "2026-10-21T00:00:00+00:00",
+  "resume": "**[Mise à jour du 26 octobre 2026]** Le 23 octobre 2026, PHP a publié un avis de sécurité concernant la vulnérabilité CVE-2026-115560. Celle-ci permet une exécution de code arbitraire à distance. L'éditeur estime que les conditions d'exploitation exigent une combinaison d'options de configuration...",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 40,
+  "criteres": {
+   "source": 35.4,
+   "criticite": 5,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "cve-"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:13.900463+00:00"
+ },
+ {
   "id": "ac8ec5829f7f",
   "source": "krebs",
   "titre": "Widespread PHP Flaw May Cause Many Site Outages Today",
@@ -165,9 +200,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 28,
+  "score": 29,
   "criteres": {
-   "source": 28.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -194,9 +229,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 28,
+  "score": 29,
   "criteres": {
-   "source": 28.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,

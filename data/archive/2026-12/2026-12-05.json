@@ -31,11 +31,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 8,
   "corrobore_par": [
+   "bleeping",
    "certfr",
+   "heise",
    "lebigdata",
    "securityweek",
+   "therecord",
    "zataz"
   ],
   "iteration": 6,
@@ -162,11 +165,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "darkreading",
    "numerama",
-   "securityweek"
+   "securityweek",
+   "theregister"
   ],
   "iteration": 7,
   "collecte": "2026-12-06T14:13:33.861429+00:00"
@@ -185,9 +189,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 61,
+  "score": 62,
   "criteres": {
-   "source": 26.9,
+   "source": 27.5,
    "criticite": 14,
    "corroboration": 20,
    "bruit": 0,
@@ -213,6 +217,45 @@
   "collecte": "2026-12-06T14:13:30.568012+00:00"
  },
  {
+  "id": "4e617fc66a21",
+  "source": "bleeping",
+  "titre": "Mixpanel discloses new security breach impacting customers",
+  "lien": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+  "date": "2026-12-05T20:33:30+00:00",
+  "resume": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 61,
+  "criteres": {
+   "source": 35.8,
+   "criticite": 18,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "exploited",
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "securityweek"
+  ],
+  "iteration": 7,
+  "collecte": "2026-12-06T14:13:33.719606+00:00"
+ },
+ {
   "id": "351e78428f2b",
   "source": "theverge",
   "titre": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
@@ -228,7 +271,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 31.2,
+   "source": 31.3,
    "criticite": 22,
    "corroboration": 7,
    "bruit": 0,
@@ -250,45 +293,6 @@
   ],
   "iteration": 7,
   "collecte": "2026-12-06T14:13:35.795203+00:00"
- },
- {
-  "id": "3fd67a05aee9",
-  "source": "bleeping",
-  "titre": "CTM360: Fake Google Play and App Store pages push casino scams",
-  "lien": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-  "date": "2026-12-05T14:10:19+00:00",
-  "resume": "[...]",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Phishing & fraude"
-  ],
-  "score": 56,
-  "criteres": {
-   "source": 35.8,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "heise",
-   "itconnect",
-   "numerama",
-   "theverge",
-   "thn"
-  ],
-  "iteration": 7,
-  "collecte": "2026-12-06T14:13:33.719606+00:00"
  },
  {
   "id": "77d93dab5f6c",
@@ -316,12 +320,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 4,
   "corrobore_par": [
    "bleeping",
    "ncsc",
-   "theverge",
-   "thn"
+   "theverge"
   ],
   "iteration": 7,
   "collecte": "2026-12-06T14:13:33.948431+00:00"
@@ -350,11 +353,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 8,
+  "corroboration": 9,
   "corrobore_par": [
    "bleeping",
    "darkreading",
    "itconnect",
+   "lmi",
    "numerama",
    "securityweek",
    "theregister",
@@ -364,18 +368,57 @@
   "collecte": "2026-12-05T14:03:47.527822+00:00"
  },
  {
-  "id": "49d5bedd647e",
-  "source": "thn",
-  "titre": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-  "lien": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-  "date": "2026-12-05T05:55:22+00:00",
-  "resume": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace…",
+  "id": "65f3e0cf7072",
+  "source": "numerama",
+  "titre": "Rétrospectives de l’année, migration Revolut et cryptographie post-quantique – le récap tech de la semaine",
+  "lien": "https://www.numerama.com/tech/2392479-retrospectives-de-lannee-migration-revolut-et-cryptographie-post-quantique-le-recap-tech-de-la-semaine.html",
+  "date": "2026-12-05T16:10:00+00:00",
+  "resume": "Cette semaine, Spotify, Deezer, Apple Music, YouTube, Strava et la SNCF ont lancé leurs rétrospectives annuelles. Revolut, de son côté, est devenue une vraie banque en migrant ses 9 millions de clients français sur sa nouvelle entité bancaire. Enfin, sur un note plus négative, tous les acteurs de la tech ont fait peur…",
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
   "score": 55,
   "criteres": {
-   "source": 34.9,
+   "source": 29.6,
+   "criticite": 5,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "français"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "lebigdata",
+   "theverge"
+  ],
+  "iteration": 7,
+  "collecte": "2026-12-06T14:13:30.920382+00:00"
+ },
+ {
+  "id": "957dc09d88bd",
+  "source": "theverge",
+  "titre": "How to train your robot, with Odyssey CEO Oliver Cameron",
+  "lien": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+  "date": "2026-12-05T14:09:12+00:00",
+  "resume": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 51,
+  "criteres": {
+   "source": 31.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -387,52 +430,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 4,
   "corrobore_par": [
-   "bleeping",
-   "heise",
-   "itconnect",
-   "numerama"
+   "darkreading",
+   "silicon",
+   "thn"
   ],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:47.527822+00:00"
- },
- {
-  "id": "4e617fc66a21",
-  "source": "bleeping",
-  "titre": "Mixpanel discloses new security breach impacting customers",
-  "lien": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-  "date": "2026-12-05T20:33:30+00:00",
-  "resume": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 35.8,
-   "criticite": 18,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "exploited",
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
   "iteration": 7,
-  "collecte": "2026-12-06T14:13:33.719606+00:00"
+  "collecte": "2026-12-06T14:13:35.795203+00:00"
  },
  {
   "id": "6130ea7cddfc",
@@ -491,9 +496,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 7,
   "corrobore_par": [
    "certfr",
+   "lebigdata",
    "lmi",
    "silicon",
    "therecord",
@@ -501,6 +507,40 @@
   ],
   "iteration": 7,
   "collecte": "2026-12-06T14:13:30.920382+00:00"
+ },
+ {
+  "id": "5e580c41d879",
+  "source": "numerama",
+  "titre": "La France dit oui au Tesla FSD, Renault tourne le dos aux batteries sodium-ion et on a essayé la BMW i3 : le récap Vroom de la semaine",
+  "lien": "https://www.numerama.com/vroom/2392727-la-france-dit-oui-au-tesla-fsd-renault-tourne-le-dos-aux-batteries-sodium-ion-et-on-a-essaye-la-bmw-i3-le-recap-vroom-de-la-semaine.html",
+  "date": "2026-12-05T05:45:00+00:00",
+  "resume": "À la une sur Vroom cette semaine : la France dit finalement être en faveur de l'homologation du Tesla FSD en Europe, Renault teste de nouvelles cellules de batteries et on a essayé la BMW i3, sans doute la meilleure berline électrique du moment.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 49,
+  "criteres": {
+   "source": 29.6,
+   "criticite": 5,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "france"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "silicon",
+   "theregister"
+  ],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:45.736908+00:00"
  },
  {
   "id": "3765d9ff0b82",
@@ -538,42 +578,6 @@
   "corrobore_par": [],
   "iteration": 7,
   "collecte": "2026-12-06T14:13:33.719606+00:00"
- },
- {
-  "id": "957dc09d88bd",
-  "source": "theverge",
-  "titre": "How to train your robot, with Odyssey CEO Oliver Cameron",
-  "lien": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-  "date": "2026-12-05T14:09:12+00:00",
-  "resume": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 45,
-  "criteres": {
-   "source": 31.2,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "thn"
-  ],
-  "iteration": 7,
-  "collecte": "2026-12-06T14:13:35.795203+00:00"
  },
  {
   "id": "5017a3908cc2",
@@ -646,6 +650,41 @@
   "collecte": "2026-12-06T14:13:30.920382+00:00"
  },
  {
+  "id": "3fd67a05aee9",
+  "source": "bleeping",
+  "titre": "CTM360: Fake Google Play and App Store pages push casino scams",
+  "lien": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+  "date": "2026-12-05T14:10:19+00:00",
+  "resume": "[...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Phishing & fraude"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 35.8,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "theverge"
+  ],
+  "iteration": 7,
+  "collecte": "2026-12-06T14:13:33.719606+00:00"
+ },
+ {
   "id": "4d8ab301e1ec",
   "source": "thn",
   "titre": "The State of Cybersecurity in the Age of AI",
@@ -682,6 +721,37 @@
   "collecte": "2026-12-05T14:03:47.527822+00:00"
  },
  {
+  "id": "49d5bedd647e",
+  "source": "thn",
+  "titre": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+  "lien": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+  "date": "2026-12-05T05:55:22+00:00",
+  "resume": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace…",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 42,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "heise"
+  ],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:47.527822+00:00"
+ },
+ {
   "id": "bed815991e7d",
   "source": "numerama",
   "titre": "Vous avez raté la publicité Intermarché du loup pour Noël 2026 ? Voici comment et où la revoir",
@@ -710,39 +780,6 @@
   "corroboration": 2,
   "corrobore_par": [
    "lebigdata"
-  ],
-  "iteration": 7,
-  "collecte": "2026-12-06T14:13:30.920382+00:00"
- },
- {
-  "id": "65f3e0cf7072",
-  "source": "numerama",
-  "titre": "Rétrospectives de l’année, migration Revolut et cryptographie post-quantique – le récap tech de la semaine",
-  "lien": "https://www.numerama.com/tech/2392479-retrospectives-de-lannee-migration-revolut-et-cryptographie-post-quantique-le-recap-tech-de-la-semaine.html",
-  "date": "2026-12-05T16:10:00+00:00",
-  "resume": "Cette semaine, Spotify, Deezer, Apple Music, YouTube, Strava et la SNCF ont lancé leurs rétrospectives annuelles. Revolut, de son côté, est devenue une vraie banque en migrant ses 9 millions de clients français sur sa nouvelle entité bancaire. Enfin, sur un note plus négative, tous les acteurs de la tech ont fait peur…",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 42,
-  "criteres": {
-   "source": 29.6,
-   "criticite": 5,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "français"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "bleeping"
   ],
   "iteration": 7,
   "collecte": "2026-12-06T14:13:30.920382+00:00"
@@ -794,7 +831,7 @@
   "sous_themes": [],
   "score": 38,
   "criteres": {
-   "source": 31.2,
+   "source": 31.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -880,37 +917,6 @@
   "collecte": "2026-12-06T14:13:30.920382+00:00"
  },
  {
-  "id": "5e580c41d879",
-  "source": "numerama",
-  "titre": "La France dit oui au Tesla FSD, Renault tourne le dos aux batteries sodium-ion et on a essayé la BMW i3 : le récap Vroom de la semaine",
-  "lien": "https://www.numerama.com/vroom/2392727-la-france-dit-oui-au-tesla-fsd-renault-tourne-le-dos-aux-batteries-sodium-ion-et-on-a-essaye-la-bmw-i3-le-recap-vroom-de-la-semaine.html",
-  "date": "2026-12-05T05:45:00+00:00",
-  "resume": "À la une sur Vroom cette semaine : la France dit finalement être en faveur de l'homologation du Tesla FSD en Europe, Renault teste de nouvelles cellules de batteries et on a essayé la BMW i3, sans doute la meilleure berline électrique du moment.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 35,
-  "criteres": {
-   "source": 29.6,
-   "criticite": 5,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "france"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:45.736908+00:00"
- },
- {
   "id": "961182973fe8",
   "source": "zataz",
   "titre": "Opération Lotus, anatomie d’une fausse fuite de données",
@@ -925,9 +931,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 27.9,
+   "source": 29.0,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -956,9 +962,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 33,
+  "score": 34,
   "criteres": {
-   "source": 33.2,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1103,9 +1109,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 28,
+  "score": 29,
   "criteres": {
-   "source": 27.9,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1136,11 +1142,11 @@
   "sous_themes": [
    "H3:Durcissement & DevSecOps"
   ],
-  "score": 14,
+  "score": 20,
   "criteres": {
    "source": 29.6,
    "criticite": 5,
-   "corroboration": 14,
+   "corroboration": 20,
    "bruit": -35,
    "motifs": [
     "français"
@@ -1152,13 +1158,77 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 4,
   "corrobore_par": [
    "lemagit",
-   "lmi"
+   "lmi",
+   "zataz"
   ],
   "iteration": 7,
   "collecte": "2026-12-06T14:13:30.920382+00:00"
+ },
+ {
+  "id": "c265b1b7c4de",
+  "source": "numerama",
+  "titre": "GTA 6, Liberty City, mode zombies… Et si un moddeur avait découvert le prochain DLC de Rockstar ?",
+  "lien": "https://www.numerama.com/pop-culture/2392809-gta-6-liberty-city-mode-zombies-et-si-un-moddeur-avait-decouvert-le-prochain-dlc-de-rockstar.html",
+  "date": "2026-12-05T08:35:05+00:00",
+  "resume": "Rockstar Games aurait-il caché une nouvelle ville dans GTA 6 ? En explorant les fichiers du jeu, un moddeur a réussi à dévoiler l'intégralité du décor de Street Trash III, un mini-jeu mettant en scène des zombies. Avec ses cafés aux vitrines brisées et son terrain de basket, le quartier évoque Liberty City, la ville…",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 9,
+  "criteres": {
+   "source": 29.6,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": -35,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "zataz"
+  ],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:45.736908+00:00"
+ },
+ {
+  "id": "747ecf71cedb",
+  "source": "numerama",
+  "titre": "GTA 6 : vous pouvez acheter la carte officielle de Leonida pour 12 €, ou l’imprimer vous-même pour moins cher",
+  "lien": "https://www.numerama.com/pop-culture/2392837-gta-6-vous-pouvez-acheter-la-carte-officielle-de-leonida-pour-12-e-ou-limprimer-vous-meme-pour-moins-cher.html",
+  "date": "2026-12-05T09:44:25+00:00",
+  "resume": "Rockstar Games commercialise enfin la carte physique de GTA 6. Affichée à seulement 0,99 € sur sa boutique officielle, elle revient toutefois à près de 13 € avec les frais de livraison. Heureusement, une autre solution existe pour celles et ceux qui veulent absolument afficher la carte de Leonida sur leur mur.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 2,
+  "criteres": {
+   "source": 29.6,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": -35,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "zataz"
+  ],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:45.736908+00:00"
  },
  {
   "id": "7403f3b75720",
@@ -1188,64 +1258,6 @@
   "corrobore_par": [
    "securityweek"
   ],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:45.736908+00:00"
- },
- {
-  "id": "747ecf71cedb",
-  "source": "numerama",
-  "titre": "GTA 6 : vous pouvez acheter la carte officielle de Leonida pour 12 €, ou l’imprimer vous-même pour moins cher",
-  "lien": "https://www.numerama.com/pop-culture/2392837-gta-6-vous-pouvez-acheter-la-carte-officielle-de-leonida-pour-12-e-ou-limprimer-vous-meme-pour-moins-cher.html",
-  "date": "2026-12-05T09:44:25+00:00",
-  "resume": "Rockstar Games commercialise enfin la carte physique de GTA 6. Affichée à seulement 0,99 € sur sa boutique officielle, elle revient toutefois à près de 13 € avec les frais de livraison. Heureusement, une autre solution existe pour celles et ceux qui veulent absolument afficher la carte de Leonida sur leur mur.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 0,
-  "criteres": {
-   "source": 29.6,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": -35,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:45.736908+00:00"
- },
- {
-  "id": "c265b1b7c4de",
-  "source": "numerama",
-  "titre": "GTA 6, Liberty City, mode zombies… Et si un moddeur avait découvert le prochain DLC de Rockstar ?",
-  "lien": "https://www.numerama.com/pop-culture/2392809-gta-6-liberty-city-mode-zombies-et-si-un-moddeur-avait-decouvert-le-prochain-dlc-de-rockstar.html",
-  "date": "2026-12-05T08:35:05+00:00",
-  "resume": "Rockstar Games aurait-il caché une nouvelle ville dans GTA 6 ? En explorant les fichiers du jeu, un moddeur a réussi à dévoiler l'intégralité du décor de Street Trash III, un mini-jeu mettant en scène des zombies. Avec ses cafés aux vitrines brisées et son terrain de basket, le quartier évoque Liberty City, la ville…",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 0,
-  "criteres": {
-   "source": 29.6,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": -35,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
   "iteration": 6,
   "collecte": "2026-12-05T14:03:45.736908+00:00"
  }

@@ -143,11 +143,11 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 62,
+  "score": 55,
   "criteres": {
    "source": 34.9,
    "criticite": 13,
-   "corroboration": 14,
+   "corroboration": 7,
    "bruit": 0,
    "motifs": [
     "critical",
@@ -160,10 +160,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 2,
   "corrobore_par": [
-   "darkreading",
-   "securityweek"
+   "darkreading"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -182,9 +181,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 52,
+  "score": 53,
   "criteres": {
-   "source": 32.4,
+   "source": 33.4,
    "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
@@ -203,6 +202,42 @@
   "corrobore_par": [],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "65830991efd2",
+  "source": "theregister",
+  "titre": "PHP 8.6: Things are gonna get a lot more strict around here",
+  "lien": "https://www.theregister.com/devops/2026/11/20/php-86-things-are-gonna-get-a-lot-more-strict-around-here/5311486",
+  "date": "2026-11-20T23:28:47+00:00",
+  "resume": "Like a parent disciplining a misbehaving child, PHP’s annual update clamps down on loose default behaviors to curb malicious hacker horseplay.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 52,
+  "criteres": {
+   "source": 31.9,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "darkreading",
+   "mittr",
+   "sans",
+   "theverge"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
   "id": "cec5cefa403c",
@@ -242,42 +277,6 @@
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "65830991efd2",
-  "source": "theregister",
-  "titre": "PHP 8.6: Things are gonna get a lot more strict around here",
-  "lien": "https://www.theregister.com/devops/2026/11/20/php-86-things-are-gonna-get-a-lot-more-strict-around-here/5311486",
-  "date": "2026-11-20T23:28:47+00:00",
-  "resume": "Like a parent disciplining a misbehaving child, PHP’s annual update clamps down on loose default behaviors to curb malicious hacker horseplay.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 51,
-  "criteres": {
-   "source": 31.3,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "darkreading",
-   "mittr",
-   "sans",
-   "theverge"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
   "id": "3cc14de93930",

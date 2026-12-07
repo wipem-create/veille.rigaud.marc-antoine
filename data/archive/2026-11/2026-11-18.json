@@ -13,9 +13,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 62,
+  "score": 64,
   "criteres": {
-   "source": 31.5,
+   "source": 33.6,
    "criticite": 10,
    "corroboration": 20,
    "bruit": 0,
@@ -56,9 +56,9 @@
    "H2:Agents IA",
    "H2:Usages & outils"
   ],
-  "score": 60,
+  "score": 61,
   "criteres": {
-   "source": 32.4,
+   "source": 33.4,
    "criticite": 14,
    "corroboration": 14,
    "bruit": 0,
@@ -95,9 +95,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 59,
+  "score": 60,
   "criteres": {
-   "source": 31.3,
+   "source": 31.9,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -131,9 +131,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 56,
+  "score": 57,
   "criteres": {
-   "source": 31.0,
+   "source": 31.9,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -170,9 +170,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 55,
+  "score": 56,
   "criteres": {
-   "source": 31.0,
+   "source": 31.9,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -197,6 +197,84 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
+  "id": "933794cd5af3",
+  "source": "theregister",
+  "titre": "AI found more critical bugs in another widely used technology running 225M websites",
+  "lien": "https://www.theregister.com/security/2026/11/18/ai-found-more-critical-bugs-in-another-widely-used-technology-running-225m-websites/5310887",
+  "date": "2026-11-18T21:11:04+00:00",
+  "resume": "Open source NGINX joins patchapalooza",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Usages & outils"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 31.9,
+   "criticite": 8,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "critical"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "certfr",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
+  "id": "152be33c8f4d",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Oracle Java SE (18 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
+  "date": "2026-11-18T00:00:00+00:00",
+  "resume": "Le 17 novembre 2026, Oracle a publié un avis de sécurité concernant la vulnérabilité CVE-2026-114938, surnommée *java4shell*, qui affecte le décodeur Base64 de OpenJDK sur les processeurs x86-64 supportant AVX-512 VBMI. Celle-ci permet à un attaquant de provoquer une exécution de code arbitraire...",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 35.4,
+   "criticite": 5,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "theregister"
+  ],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:13.900463+00:00"
+ },
+ {
   "id": "43c2cbca071d",
   "source": "sans",
   "titre": "Java4Shell, NGINX2Shell and more: Why we are not at Yellow",
@@ -211,9 +289,9 @@
    "H1:Vulnérabilités & correctifs",
    "H3:Automatisation & IA au SOC"
   ],
-  "score": 52,
+  "score": 53,
   "criteres": {
-   "source": 31.8,
+   "source": 32.8,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -250,9 +328,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 52,
+  "score": 53,
   "criteres": {
-   "source": 32.4,
+   "source": 33.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -264,8 +342,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
+   "certfr",
    "sans",
    "theregister",
    "thn"
@@ -289,9 +368,9 @@
    "H1:Réglementation & conformité",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 52,
+  "score": 53,
   "criteres": {
-   "source": 32.4,
+   "source": 33.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -322,9 +401,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 51,
+  "score": 52,
   "criteres": {
-   "source": 31.0,
+   "source": 31.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -359,9 +438,9 @@
   "sous_themes": [
    "H1:Réglementation & conformité"
   ],
-  "score": 50,
+  "score": 51,
   "criteres": {
-   "source": 31.0,
+   "source": 31.9,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -402,9 +481,9 @@
    "H3:Automatisation & IA au SOC",
    "H3:Durcissement & DevSecOps"
   ],
-  "score": 47,
+  "score": 48,
   "criteres": {
-   "source": 30.4,
+   "source": 30.8,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -427,29 +506,27 @@
   "collecte": "2026-11-27T14:45:44.077263+00:00"
  },
  {
-  "id": "933794cd5af3",
-  "source": "theregister",
-  "titre": "AI found more critical bugs in another widely used technology running 225M websites",
-  "lien": "https://www.theregister.com/security/2026/11/18/ai-found-more-critical-bugs-in-another-widely-used-technology-running-225m-websites/5310887",
-  "date": "2026-11-18T21:11:04+00:00",
-  "resume": "Open source NGINX joins patchapalooza",
+  "id": "318722436f9f",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans F5 NGINX (18 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
+  "date": "2026-11-18T00:00:00+00:00",
+  "resume": "Le 18 novembre 2026, F5 a publié deux avis de sécurité concernant les vulnérabilités CVE-2026-123633 et CVE-2026-123007. Celles-ci affectent NGINX Open Source et NGINX Plus permettent à un attaquant non authentifié d'exécuter du code à distance, en utilisant le protocole HTTP en version 2. Le...",
   "horizon": "H1",
   "themes": [
-   "H1",
-   "H2"
+   "H1"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H2:Usages & outils"
+   "H1:Vulnérabilités & correctifs"
   ],
-  "score": 46,
+  "score": 47,
   "criteres": {
-   "source": 31.3,
-   "criticite": 8,
+   "source": 35.4,
+   "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "critical"
+    "cve-"
    ]
   },
   "retenu": true,
@@ -460,10 +537,10 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "thn"
+   "theregister"
   ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:13.900463+00:00"
  },
  {
   "id": "4c70ab4125ac",
@@ -549,9 +626,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 32,
+  "score": 34,
   "criteres": {
-   "source": 31.5,
+   "source": 33.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -578,9 +655,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 31,
+  "score": 32,
   "criteres": {
-   "source": 31.3,
+   "source": 31.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -614,9 +691,9 @@
    "H1:Menaces & APT",
    "H2:Agents IA"
   ],
-  "score": 31,
+  "score": 32,
   "criteres": {
-   "source": 31.3,
+   "source": 31.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -643,9 +720,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 31,
+  "score": 32,
   "criteres": {
-   "source": 31.3,
+   "source": 31.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -661,6 +738,130 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
+  "id": "8a6b5c2794b6",
+  "source": "huggingface",
+  "titre": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+  "lien": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+  "date": "2026-11-18T19:54:56+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 29,
+  "criteres": {
+   "source": 29.2,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.590005+00:00"
+ },
+ {
+  "id": "974cfba453ba",
+  "source": "huggingface",
+  "titre": "Why your fine-tuning job takes longer than the FLOPs say",
+  "lien": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+  "date": "2026-11-18T18:53:43+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 29,
+  "criteres": {
+   "source": 29.2,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.590005+00:00"
+ },
+ {
+  "id": "9e41dec45730",
+  "source": "huggingface",
+  "titre": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+  "lien": "https://huggingface.co/blog/moe-expert-streaming",
+  "date": "2026-11-18T00:00:00+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 29,
+  "criteres": {
+   "source": 29.2,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.590005+00:00"
+ },
+ {
+  "id": "2c130790b9d3",
+  "source": "huggingface",
+  "titre": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+  "lien": "https://huggingface.co/blog/rumble-2-flash",
+  "date": "2026-11-18T00:00:00+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 29,
+  "criteres": {
+   "source": 29.2,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.590005+00:00"
  },
  {
   "id": "747f88f77579",
@@ -696,130 +897,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "8a6b5c2794b6",
-  "source": "huggingface",
-  "titre": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-  "lien": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-  "date": "2026-11-18T19:54:56+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [],
-  "score": 28,
-  "criteres": {
-   "source": 28.4,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.590005+00:00"
- },
- {
-  "id": "974cfba453ba",
-  "source": "huggingface",
-  "titre": "Why your fine-tuning job takes longer than the FLOPs say",
-  "lien": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-  "date": "2026-11-18T18:53:43+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [],
-  "score": 28,
-  "criteres": {
-   "source": 28.4,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.590005+00:00"
- },
- {
-  "id": "9e41dec45730",
-  "source": "huggingface",
-  "titre": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-  "lien": "https://huggingface.co/blog/moe-expert-streaming",
-  "date": "2026-11-18T00:00:00+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 28,
-  "criteres": {
-   "source": 28.4,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.590005+00:00"
- },
- {
-  "id": "2c130790b9d3",
-  "source": "huggingface",
-  "titre": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-  "lien": "https://huggingface.co/blog/rumble-2-flash",
-  "date": "2026-11-18T00:00:00+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 28,
-  "criteres": {
-   "source": 28.4,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.590005+00:00"
- },
- {
   "id": "2f04635c5f2e",
   "source": "darkreading",
   "titre": "Russia's Cold Relic APT Turns One Cloud Breach Into Another",
@@ -834,9 +911,9 @@
    "H1:Fuites & intrusions",
    "H1:Menaces & APT"
   ],
-  "score": 22,
+  "score": 23,
   "criteres": {
-   "source": 32.4,
+   "source": 33.4,
    "criticite": 11,
    "corroboration": 14,
    "bruit": -35,
@@ -874,9 +951,9 @@
    "H1:Menaces & APT",
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 17,
+  "score": 18,
   "criteres": {
-   "source": 32.4,
+   "source": 33.4,
    "criticite": 13,
    "corroboration": 7,
    "bruit": -35,
@@ -908,9 +985,9 @@
   "horizon": "H3",
   "themes": [],
   "sous_themes": [],
-  "score": 4,
+  "score": 5,
   "criteres": {
-   "source": 31.8,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": -35,

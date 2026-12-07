@@ -143,9 +143,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 78,
+  "score": 79,
   "criteres": {
-   "source": 33.2,
+   "source": 33.8,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -185,9 +185,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 78,
+  "score": 79,
   "criteres": {
-   "source": 31.9,
+   "source": 33.4,
    "criticite": 26,
    "corroboration": 20,
    "bruit": 0,
@@ -232,9 +232,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 75,
+  "score": 76,
   "criteres": {
-   "source": 33.2,
+   "source": 33.8,
    "criticite": 22,
    "corroboration": 20,
    "bruit": 0,
@@ -489,7 +489,7 @@
   ],
   "score": 61,
   "criteres": {
-   "source": 35.1,
+   "source": 35.2,
    "criticite": 19,
    "corroboration": 7,
    "bruit": 0,
@@ -525,9 +525,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 59,
+  "score": 60,
   "criteres": {
-   "source": 31.3,
+   "source": 31.9,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -562,9 +562,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 59,
+  "score": 60,
   "criteres": {
-   "source": 34.4,
+   "source": 35.0,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -606,9 +606,9 @@
   "sous_themes": [
    "H2:Usages & outils"
   ],
-  "score": 58,
+  "score": 59,
   "criteres": {
-   "source": 32.4,
+   "source": 33.4,
    "criticite": 12,
    "corroboration": 14,
    "bruit": 0,
@@ -644,9 +644,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 57,
+  "score": 58,
   "criteres": {
-   "source": 31.9,
+   "source": 33.4,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -773,14 +773,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 8,
+  "corroboration": 5,
   "corrobore_par": [
    "bleeping",
    "elastic",
    "heise",
-   "itconnect",
-   "lmi",
-   "numerama",
    "securityweek"
   ],
   "iteration": 2,
@@ -824,6 +821,116 @@
   "collecte": "2026-11-27T14:45:42.317291+00:00"
  },
  {
+  "id": "20716ef9721d",
+  "source": "therecord",
+  "titre": "Japan’s education ministry discloses breach of government procurement system",
+  "lien": "https://therecord.media/japan-education-ministry-cyberattack",
+  "date": "2026-11-27T14:15:00+00:00",
+  "resume": "Japan’s education ministry disclosed earlier this week that hackers breached its government procurement system, potentially exposing records containing business information and email addresses.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 35.0,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "heise"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.324469+00:00"
+ },
+ {
+  "id": "d7f6f9df054d",
+  "source": "therecord",
+  "titre": "Software giant SAP confirms cyber incident amid reports of source code breach",
+  "lien": "https://therecord.media/sap-germany-cyberattack-github",
+  "date": "2026-11-27T13:15:00+00:00",
+  "resume": "German software giant SAP confirmed a cybersecurity incident following reports that hackers infiltrated its software development infrastructure, potentially gaining access to the company’s source code.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 35.0,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "heise",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.324469+00:00"
+ },
+ {
+  "id": "c91c6c1dee0e",
+  "source": "therecord",
+  "titre": "British government takes services offline following ‘cyber incident’",
+  "lien": "https://therecord.media/uk-department-work-pensions-cyber-incident",
+  "date": "2026-11-27T00:00:00+00:00",
+  "resume": "The Department for Work and Pensions said Friday that it had experienced a cyber incident, with several services taken down as a precaution.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 55,
+  "criteres": {
+   "source": 35.0,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "securityweek",
+   "theregister"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.324469+00:00"
+ },
+ {
   "id": "f19c2c08c6a4",
   "source": "numerama",
   "titre": "Einstein, mécanique quantique et trous noirs : ce physicien propose une nouvelle théorie et GPT-6 Astra y est pour quelque chose",
@@ -863,66 +970,27 @@
   "collecte": "2026-11-27T14:45:37.496883+00:00"
  },
  {
-  "id": "20716ef9721d",
-  "source": "therecord",
-  "titre": "Japan’s education ministry discloses breach of government procurement system",
-  "lien": "https://therecord.media/japan-education-ministry-cyberattack",
-  "date": "2026-11-27T14:15:00+00:00",
-  "resume": "Japan’s education ministry disclosed earlier this week that hackers breached its government procurement system, potentially exposing records containing business information and email addresses.",
+  "id": "48e8ce62c9f8",
+  "source": "lmi",
+  "titre": "Cyberattaque chez SAP : des soupçons d'accès au code source sur GitHub",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-chez-sap-des-soupcons-d-acces-au-code-source-sur-github",
+  "date": "2026-11-27T09:08:03+00:00",
+  "resume": "SAP a confirmé, le 27 novembre 2026, avoir détecté des activités suspectes dans son environnement informatique. Selon plusieurs médias allemands, des attaquants auraient utilisé des jetons d'authentification dérobés à des employés pour accéder à du code source sur GitHub. L'incident, désigné en interne sous le nom de…",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 34.4,
-   "criticite": 6,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "heise"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.324469+00:00"
- },
- {
-  "id": "d7f6f9df054d",
-  "source": "therecord",
-  "titre": "Software giant SAP confirms cyber incident amid reports of source code breach",
-  "lien": "https://therecord.media/sap-germany-cyberattack-github",
-  "date": "2026-11-27T13:15:00+00:00",
-  "resume": "German software giant SAP confirmed a cybersecurity incident following reports that hackers infiltrated its software development infrastructure, potentially gaining access to the company’s source code.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 54,
+  "score": 53,
   "criteres": {
-   "source": 34.4,
+   "source": 33.4,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
    "motifs": [
-    "breach"
+    "dérobé"
    ]
   },
   "retenu": true,
@@ -933,25 +1001,29 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "heise",
+   "lebigdata",
    "thn"
   ],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.324469+00:00"
+  "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
-  "id": "c91c6c1dee0e",
-  "source": "therecord",
-  "titre": "British government takes services offline following ‘cyber incident’",
-  "lien": "https://therecord.media/uk-department-work-pensions-cyber-incident",
-  "date": "2026-11-27T00:00:00+00:00",
-  "resume": "The Department for Work and Pensions said Friday that it had experienced a cyber incident, with several services taken down as a precaution.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 54,
+  "id": "b556bfc01ecf",
+  "source": "lmi",
+  "titre": "MiniMax visé par des soupçons d'exposition de données, Apple retire Talkie de l'App Store",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/minimax-vise-par-des-soupcons-d-exposition-de-donnees-apple-retire-talkie-de-l-app-store",
+  "date": "2026-11-27T08:00:00+00:00",
+  "resume": "Le groupe chinois MiniMax fait face à deux affaires distinctes. Selon une enquête de Dragos révélée par Reuters le 26 novembre 2026, des liens confidentiels transmis à ses modèles d'intelligence artificielle auraient été consultés par des parties non identifiées, malgré des demandes de non-conservation des données.…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 53,
   "criteres": {
-   "source": 34.4,
+   "source": 33.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -963,14 +1035,16 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 6,
   "corrobore_par": [
-   "bleeping",
-   "securityweek",
-   "theregister"
+   "actuia",
+   "heise",
+   "lebigdata",
+   "numerama",
+   "thn"
   ],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.324469+00:00"
+  "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
   "id": "6fe99ffbc744",
@@ -984,7 +1058,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 32.5,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1021,7 +1095,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 32.5,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1055,7 +1129,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 32.5,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1092,7 +1166,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 32.5,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1114,85 +1188,6 @@
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:14.203526+00:00"
- },
- {
-  "id": "48e8ce62c9f8",
-  "source": "lmi",
-  "titre": "Cyberattaque chez SAP : des soupçons d'accès au code source sur GitHub",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-chez-sap-des-soupcons-d-acces-au-code-source-sur-github",
-  "date": "2026-11-27T09:08:03+00:00",
-  "resume": "SAP a confirmé, le 27 novembre 2026, avoir détecté des activités suspectes dans son environnement informatique. Selon plusieurs médias allemands, des attaquants auraient utilisé des jetons d'authentification dérobés à des employés pour accéder à du code source sur GitHub. L'incident, désigné en interne sous le nom de…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 6,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "dérobé"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lebigdata",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:34.108628+00:00"
- },
- {
-  "id": "b556bfc01ecf",
-  "source": "lmi",
-  "titre": "MiniMax visé par des soupçons d'exposition de données, Apple retire Talkie de l'App Store",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/minimax-vise-par-des-soupcons-d-exposition-de-donnees-apple-retire-talkie-de-l-app-store",
-  "date": "2026-11-27T08:00:00+00:00",
-  "resume": "Le groupe chinois MiniMax fait face à deux affaires distinctes. Selon une enquête de Dragos révélée par Reuters le 26 novembre 2026, des liens confidentiels transmis à ses modèles d'intelligence artificielle auraient été consultés par des parties non identifiées, malgré des demandes de non-conservation des données.…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 8,
-  "corrobore_par": [
-   "actuia",
-   "bleeping",
-   "heise",
-   "itconnect",
-   "lebigdata",
-   "numerama",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
   "id": "3cc8433825af",
@@ -1302,6 +1297,43 @@
   "collecte": "2026-11-27T14:45:37.496883+00:00"
  },
  {
+  "id": "af4583dd487b",
+  "source": "lmi",
+  "titre": "Le Royaume-Uni rejette une pétition réclamant l’interdiction de nouveaux datacenters dédiés à l'IA",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-royaume-uni-rejette-une-petition-reclamant-l-interdiction-de-nouveaux-datacenters-dedies-a-l-ia",
+  "date": "2026-11-27T14:50:50+00:00",
+  "resume": "Le gouvernement britannique a déclaré qu’il n’a “aucune intention” d'interdire la construction de nouveaux centres de données destinés à l'IA, malgré une pétition parlementaire dénonçant leur consommation de ressources et leurs conséquences environnementales. Les autorités privilégient un examen au cas par cas des…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 50,
+  "criteres": {
+   "source": 33.4,
+   "criticite": 10,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "interdi"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lemagit"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:10.500140+00:00"
+ },
+ {
   "id": "f158cf3c21d0",
   "source": "thn",
   "titre": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
@@ -1338,27 +1370,27 @@
   "collecte": "2026-11-27T14:45:42.317291+00:00"
  },
  {
-  "id": "af4583dd487b",
-  "source": "lmi",
-  "titre": "Le Royaume-Uni rejette une pétition réclamant l’interdiction de nouveaux datacenters dédiés à l'IA",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-royaume-uni-rejette-une-petition-reclamant-l-interdiction-de-nouveaux-datacenters-dedies-a-l-ia",
-  "date": "2026-11-27T14:50:50+00:00",
-  "resume": "Le gouvernement britannique a déclaré qu’il n’a “aucune intention” d'interdire la construction de nouveaux centres de données destinés à l'IA, malgré une pétition parlementaire dénonçant leur consommation de ressources et leurs conséquences environnementales. Les autorités privilégient un examen au cas par cas des…",
-  "horizon": "H2",
+  "id": "48f503159353",
+  "source": "itconnect",
+  "titre": "VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés",
+  "lien": "https://www.it-connect.fr/blacknevas-ransomware-vmware-esxi-vcenter/",
+  "date": "2026-11-27T19:45:50+00:00",
+  "resume": "BlackNevas et The Gentlemen ont frappé des hyperviseurs VMware ESXi et Proxmox VE avec de simples identifiants volés ou stockés au mauvais endroit. Le post VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés a été publié sur IT-Connect .",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1"
   ],
   "sous_themes": [
-   "H2:Marché & industrie"
+   "H1:Rançongiciels & extorsion"
   ],
   "score": 49,
   "criteres": {
-   "source": 31.9,
-   "criticite": 10,
+   "source": 33.8,
+   "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "interdi"
+    "ransomware"
    ]
   },
   "retenu": true,
@@ -1369,10 +1401,10 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "lemagit"
+   "actuia"
   ],
   "iteration": 3,
-  "collecte": "2026-11-30T16:39:10.500140+00:00"
+  "collecte": "2026-11-30T16:39:08.214477+00:00"
  },
  {
   "id": "41594ca2325e",
@@ -1412,43 +1444,6 @@
   "collecte": "2026-11-30T16:39:16.221733+00:00"
  },
  {
-  "id": "48f503159353",
-  "source": "itconnect",
-  "titre": "VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés",
-  "lien": "https://www.it-connect.fr/blacknevas-ransomware-vmware-esxi-vcenter/",
-  "date": "2026-11-27T19:45:50+00:00",
-  "resume": "BlackNevas et The Gentlemen ont frappé des hyperviseurs VMware ESXi et Proxmox VE avec de simples identifiants volés ou stockés au mauvais endroit. Le post VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Rançongiciels & extorsion"
-  ],
-  "score": 48,
-  "criteres": {
-   "source": 33.2,
-   "criticite": 8,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "ransomware"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "actuia"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.214477+00:00"
- },
- {
   "id": "4f43316422cc",
   "source": "itconnect",
   "titre": "Le nouveau Clonezilla s’ouvre à ZFS et au clonage direct du RAID logiciel Linux",
@@ -1458,9 +1453,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 47,
+  "score": 48,
   "criteres": {
-   "source": 33.2,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1479,6 +1474,78 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:32.032328+00:00"
+ },
+ {
+  "id": "4b03dcacce38",
+  "source": "lmi",
+  "titre": "Cyberattaques en série, les systèmes IT sous pression",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-es-systemes-it-sous-pression",
+  "date": "2026-11-27T15:24:08+00:00",
+  "resume": "Cloud militaire américain, infrastructures critiques suisses, administration britannique, SAP et AFP ont été touchés par des incidents de sécurité ces derniers jours. Ces attaques mettent en évidence la diversité des cibles et la fragilité de systèmes devenus essentiels, alors que l'IA accélère déjà certaines…",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 48,
+  "criteres": {
+   "source": 33.4,
+   "criticite": 8,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "critique"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lemagit"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:10.500140+00:00"
+ },
+ {
+  "id": "a36b99e24f87",
+  "source": "lmi",
+  "titre": "Binance rétablit les retraits après le piratage de 6,3 Md$ de crypto-actifs",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-retablit-les-retraits-apres-le-piratage-de-6-3-md-de-crypto-actifs",
+  "date": "2026-11-27T14:39:12+00:00",
+  "resume": "Près d’un mois après le vol de crypto-actifs survenu le 29 octobre, Binance annonce avoir achevé la remise en service des retraits sur sa plateforme. L’exchange avait suspendu cette fonctionnalité pour contenir l’incident et sécuriser ses infrastructures, après la compromission de plusieurs portefeuilles.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 33.4,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "heise",
+   "zataz"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
   "id": "e8b6a9105de0",
@@ -1537,7 +1604,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 32.5,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1569,7 +1636,7 @@
   "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 32.5,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1603,7 +1670,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 35.1,
+   "source": 35.2,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -1625,78 +1692,6 @@
   "collecte": "2026-11-30T16:39:09.184297+00:00"
  },
  {
-  "id": "4b03dcacce38",
-  "source": "lmi",
-  "titre": "Cyberattaques en série, les systèmes IT sous pression",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-es-systemes-it-sous-pression",
-  "date": "2026-11-27T15:24:08+00:00",
-  "resume": "Cloud militaire américain, infrastructures critiques suisses, administration britannique, SAP et AFP ont été touchés par des incidents de sécurité ces derniers jours. Ces attaques mettent en évidence la diversité des cibles et la fragilité de systèmes devenus essentiels, alors que l'IA accélère déjà certaines…",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 47,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 8,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "critique"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lemagit"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:10.500140+00:00"
- },
- {
-  "id": "a36b99e24f87",
-  "source": "lmi",
-  "titre": "Binance rétablit les retraits après le piratage de 6,3 Md$ de crypto-actifs",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-retablit-les-retraits-apres-le-piratage-de-6-3-md-de-crypto-actifs",
-  "date": "2026-11-27T14:39:12+00:00",
-  "resume": "Près d’un mois après le vol de crypto-actifs survenu le 29 octobre, Binance annonce avoir achevé la remise en service des retraits sur sa plateforme. L’exchange avait suspendu cette fonctionnalité pour contenir l’incident et sécuriser ses infrastructures, après la compromission de plusieurs portefeuilles.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 46,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "heise",
-   "zataz"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:34.108628+00:00"
- },
- {
   "id": "952d7b22e96a",
   "source": "theregister",
   "titre": "British social security system techies yank services offline following 'cyber incident'",
@@ -1706,9 +1701,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 45,
+  "score": 46,
   "criteres": {
-   "source": 31.3,
+   "source": 31.9,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1808,7 +1803,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 35.1,
+   "source": 35.2,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -1837,9 +1832,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 42,
+  "score": 43,
   "criteres": {
-   "source": 31.0,
+   "source": 31.9,
    "criticite": 11,
    "corroboration": 0,
    "bruit": 0,
@@ -1895,74 +1890,6 @@
   "collecte": "2026-11-27T14:45:42.441940+00:00"
  },
  {
-  "id": "9355cbc4e6ef",
-  "source": "lemagit",
-  "titre": "SAP envisage de se séparer de 9 % de ses employés",
-  "lien": "https://www.lemagit.fr/actualites/366655442/SAP-envisage-de-se-separer-de-9-de-ses-employes",
-  "date": "2026-11-27T09:52:00+00:00",
-  "resume": "La raison invoquée est, sans surprise, l’IA. L’ingénierie produit devrait être particulièrement touchée. Plusieurs experts anticipent que l’IA détruira entre 5 % et 15 % des effectifs, y compris en dehors du secteur tech.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 42,
-  "criteres": {
-   "source": 35.1,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "bleeping"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:09.184297+00:00"
- },
- {
-  "id": "07cb26b9db92",
-  "source": "heise",
-  "titre": "Betrug an Ransomware-Opfern: FBI stellt Doppelfalle",
-  "lien": "https://www.heise.de/news/Betrug-an-Ransomware-Opfern-FBI-stellt-Doppelfalle-11539919.html",
-  "date": "2026-11-27T04:01:00+00:00",
-  "resume": "Ransomware-Opfer zahlten einer US-Firma Geld für Entschlüsselung von Daten. Stattdessen zahlte die Firma Lösegeld und behielt die Differenz, sagt die Anklage.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Rançongiciels & extorsion"
-  ],
-  "score": 41,
-  "criteres": {
-   "source": 32.5,
-   "criticite": 8,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "ransomware"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:39.067135+00:00"
- },
- {
   "id": "6cd639b5586b",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans Synology DSM et DSM Enterprise (27 novembre 2026)",
@@ -1976,9 +1903,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 41,
+  "score": 42,
   "criteres": {
-   "source": 34.4,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2011,9 +1938,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 41,
+  "score": 42,
   "criteres": {
-   "source": 34.4,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2033,6 +1960,39 @@
   "collecte": "2026-11-30T16:39:08.458708+00:00"
  },
  {
+  "id": "9355cbc4e6ef",
+  "source": "lemagit",
+  "titre": "SAP envisage de se séparer de 9 % de ses employés",
+  "lien": "https://www.lemagit.fr/actualites/366655442/SAP-envisage-de-se-separer-de-9-de-ses-employes",
+  "date": "2026-11-27T09:52:00+00:00",
+  "resume": "La raison invoquée est, sans surprise, l’IA. L’ingénierie produit devrait être particulièrement touchée. Plusieurs experts anticipent que l’IA détruira entre 5 % et 15 % des effectifs, y compris en dehors du secteur tech.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 42,
+  "criteres": {
+   "source": 35.2,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "bleeping"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:09.184297+00:00"
+ },
+ {
   "id": "2990d1555b8d",
   "source": "itconnect",
   "titre": "GLPI AI : découvrez comment l’IA peut aider vos techniciens au quotidien",
@@ -2044,9 +2004,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 40,
+  "score": 41,
   "criteres": {
-   "source": 33.2,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2075,9 +2035,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 40,
+  "score": 41,
   "criteres": {
-   "source": 33.2,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2097,6 +2057,41 @@
   "collecte": "2026-11-27T14:45:32.032328+00:00"
  },
  {
+  "id": "07cb26b9db92",
+  "source": "heise",
+  "titre": "Betrug an Ransomware-Opfern: FBI stellt Doppelfalle",
+  "lien": "https://www.heise.de/news/Betrug-an-Ransomware-Opfern-FBI-stellt-Doppelfalle-11539919.html",
+  "date": "2026-11-27T04:01:00+00:00",
+  "resume": "Ransomware-Opfer zahlten einer US-Firma Geld für Entschlüsselung von Daten. Stattdessen zahlte die Firma Lösegeld und behielt die Differenz, sagt die Anklage.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 33.3,
+   "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "ransomware"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:39.067135+00:00"
+ },
+ {
   "id": "290265b239da",
   "source": "lemagit",
   "titre": "Jules opte pour une passerelle de sécurité souveraine pour ses magasins",
@@ -2110,7 +2105,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 35.1,
+   "source": 35.2,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -2145,7 +2140,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 35.1,
+   "source": 35.2,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -2174,9 +2169,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 36,
+  "score": 37,
   "criteres": {
-   "source": 31.0,
+   "source": 31.9,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -2298,7 +2293,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 35.1,
+   "source": 35.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2382,41 +2377,6 @@
   "collecte": "2026-11-27T14:45:37.496883+00:00"
  },
  {
-  "id": "1c0d30ff7081",
-  "source": "lemagit",
-  "titre": "Artex : le DIVD donne un aperçu précieux de ce à quoi s’attendre",
-  "lien": "https://www.lemagit.fr/actualites/366655506/Artex-le-DIVD-donne-un-apercu-precieux-de-ce-a-quoi-sattendre",
-  "date": "2026-11-27T10:06:00+00:00",
-  "resume": "L’ère des cyberattaques organisées par des frameworks offensifs agentiques dopés à l’IA s’est ouverte. L’institut danois de divulgation des vulnérabilités semble en avoir fait l’expérience. Il la partage.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H2:Agents IA"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 35.1,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:09.184297+00:00"
- },
- {
   "id": "3194b9bfb71e",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans Xen (27 novembre 2026)",
@@ -2430,9 +2390,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.4,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2463,9 +2423,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.4,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2496,9 +2456,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.4,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2529,9 +2489,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.4,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2562,9 +2522,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.4,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2595,9 +2555,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.4,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2628,9 +2588,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.4,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2661,9 +2621,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.4,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2694,9 +2654,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.4,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2714,6 +2674,72 @@
   "collecte": "2026-11-30T16:39:08.458708+00:00"
  },
  {
+  "id": "1c0d30ff7081",
+  "source": "lemagit",
+  "titre": "Artex : le DIVD donne un aperçu précieux de ce à quoi s’attendre",
+  "lien": "https://www.lemagit.fr/actualites/366655506/Artex-le-DIVD-donne-un-apercu-precieux-de-ce-a-quoi-sattendre",
+  "date": "2026-11-27T10:06:00+00:00",
+  "resume": "L’ère des cyberattaques organisées par des frameworks offensifs agentiques dopés à l’IA s’est ouverte. L’institut danois de divulgation des vulnérabilités semble en avoir fait l’expérience. Il la partage.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Agents IA"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 35.2,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:09.184297+00:00"
+ },
+ {
+  "id": "05b3ca9507ae",
+  "source": "itconnect",
+  "titre": "Windows Server 2025 : Microsoft corrige en urgence un bug d’écran bleu lié à la mise à jour de novembre",
+  "lien": "https://www.it-connect.fr/windows-server-2025-kb5138318-hotpatch-ecran-bleu/",
+  "date": "2026-11-27T16:38:46+00:00",
+  "resume": "KB5138318 : Microsoft a corrigé en urgence les écrans bleus de la mort (erreur 0x139) causés par le hotpatch de novembre 2026 sur Windows Server 2025. Le post Windows Server 2025 : Microsoft corrige en urgence un bug d’écran bleu lié à la mise à jour de novembre a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 33.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.214477+00:00"
+ },
+ {
   "id": "b96812608870",
   "source": "heise",
   "titre": "GrapheneOS: Proof of Concept für RCS-Messenger ohne Google Messages",
@@ -2725,7 +2751,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.5,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2754,7 +2780,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.5,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2783,7 +2809,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.5,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2812,7 +2838,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.5,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2830,37 +2856,6 @@
   "collecte": "2026-11-27T14:45:39.067135+00:00"
  },
  {
-  "id": "05b3ca9507ae",
-  "source": "itconnect",
-  "titre": "Windows Server 2025 : Microsoft corrige en urgence un bug d’écran bleu lié à la mise à jour de novembre",
-  "lien": "https://www.it-connect.fr/windows-server-2025-kb5138318-hotpatch-ecran-bleu/",
-  "date": "2026-11-27T16:38:46+00:00",
-  "resume": "KB5138318 : Microsoft a corrigé en urgence les écrans bleus de la mort (erreur 0x139) causés par le hotpatch de novembre 2026 sur Windows Server 2025. Le post Windows Server 2025 : Microsoft corrige en urgence un bug d’écran bleu lié à la mise à jour de novembre a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 33,
-  "criteres": {
-   "source": 33.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.214477+00:00"
- },
- {
   "id": "570dd344c070",
   "source": "silicon",
   "titre": "L’IA générative récompense ceux qui osent se réorganiser",
@@ -2874,9 +2869,9 @@
   "sous_themes": [
    "H2:Usages & outils"
   ],
-  "score": 31,
+  "score": 32,
   "criteres": {
-   "source": 31.0,
+   "source": 31.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2908,9 +2903,9 @@
    "H2:Agents IA",
    "H2:Usages & outils"
   ],
-  "score": 31,
+  "score": 32,
   "criteres": {
-   "source": 31.0,
+   "source": 31.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2941,9 +2936,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 31,
+  "score": 32,
   "criteres": {
-   "source": 31.0,
+   "source": 31.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3057,9 +3052,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 28,
+  "score": 29,
   "criteres": {
-   "source": 28.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3128,9 +3123,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 18,
+  "score": 19,
   "criteres": {
-   "source": 33.2,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,
@@ -3163,7 +3158,7 @@
   "sous_themes": [],
   "score": 18,
   "criteres": {
-   "source": 32.5,
+   "source": 33.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,
