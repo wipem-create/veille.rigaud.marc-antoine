@@ -100,7 +100,7 @@
   ],
   "score": 72,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 16,
    "corroboration": 20,
    "bruit": 0,
@@ -145,7 +145,7 @@
   ],
   "score": 69,
   "criteres": {
-   "source": 35.0,
+   "source": 34.9,
    "criticite": 14,
    "corroboration": 20,
    "bruit": 0,
@@ -187,7 +187,7 @@
   ],
   "score": 69,
   "criteres": {
-   "source": 31.3,
+   "source": 31.5,
    "criticite": 18,
    "corroboration": 20,
    "bruit": 0,
@@ -203,10 +203,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 7,
   "corrobore_par": [
+   "actuia",
    "bleeping",
    "heise",
+   "numerama",
    "securityweek",
    "thn"
   ],
@@ -230,7 +232,7 @@
   ],
   "score": 65,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 10,
    "corroboration": 20,
    "bruit": 0,
@@ -295,6 +297,45 @@
   "collecte": "2026-12-03T06:30:34.713338+00:00"
  },
  {
+  "id": "d2a1aaccb6aa",
+  "source": "thn",
+  "titre": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+  "lien": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+  "date": "2026-12-02T13:30:23+00:00",
+  "resume": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K.…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 62,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 13,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "critical",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "securityweek"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:35.008127+00:00"
+ },
+ {
   "id": "2b3ad2225874",
   "source": "securityweek",
   "titre": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
@@ -311,7 +352,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 26,
    "corroboration": 0,
    "bruit": 0,
@@ -348,7 +389,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -362,9 +403,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 7,
   "corrobore_par": [
    "bleeping",
+   "darkreading",
    "elastic",
    "mittr",
    "sans",
@@ -390,7 +432,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -447,14 +489,131 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
+   "silicon",
    "therecord",
    "theregister",
    "thn"
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:34.713338+00:00"
+ },
+ {
+  "id": "d9371c169208",
+  "source": "therecord",
+  "titre": "Russian hackers target Kyiv electric utility website amid widespread power outages",
+  "lien": "https://therecord.media/russia-kyiv-cyberattack-electricity",
+  "date": "2026-12-02T15:45:00+00:00",
+  "resume": "Russian hackers targeted the website of Kyiv’s electricity distribution company, disrupting a service that residents rely on to navigate prolonged power outages caused by Russian strikes on Ukraine’s energy infrastructure.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 61,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "energy"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "heise",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:35.955769+00:00"
+ },
+ {
+  "id": "929ef556f4c3",
+  "source": "sans",
+  "titre": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+  "lien": "https://isc.sans.edu/diary/rss/33570",
+  "date": "2026-12-02T20:15:39+00:00",
+  "resume": "People who&#;x26;#;39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw , far more often than before.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 61,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 8,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "securityweek",
+   "therecord",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:36.235402+00:00"
+ },
+ {
+  "id": "0d350f0b8ce6",
+  "source": "theverge",
+  "titre": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+  "lien": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+  "date": "2026-12-02T19:01:43+00:00",
+  "resume": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 61,
+  "criteres": {
+   "source": 31.5,
+   "criticite": 10,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "launch",
+    "google"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "itconnect",
+   "lebigdata",
+   "securityweek"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:36.948042+00:00"
  },
  {
   "id": "383f998bca8d",
@@ -470,7 +629,7 @@
   "sous_themes": [],
   "score": 61,
   "criteres": {
-   "source": 31.3,
+   "source": 31.5,
    "criticite": 10,
    "corroboration": 20,
    "bruit": 0,
@@ -496,87 +655,6 @@
   "collecte": "2026-12-03T06:30:36.948042+00:00"
  },
  {
-  "id": "22c26db5b31a",
-  "source": "theverge",
-  "titre": "Anthropic seemed poised to end privacy — then its research dropped",
-  "lien": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-  "date": "2026-12-02T18:55:08+00:00",
-  "resume": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche",
-   "H2:Usages & outils"
-  ],
-  "score": 61,
-  "criteres": {
-   "source": 31.3,
-   "criticite": 16,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "research",
-    "ipo",
-    "anthropic"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:36.948042+00:00"
- },
- {
-  "id": "14f26aac35e6",
-  "source": "theverge",
-  "titre": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-  "lien": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-  "date": "2026-12-02T14:24:31+00:00",
-  "resume": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 61,
-  "criteres": {
-   "source": 31.3,
-   "criticite": 16,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "security",
-    "nvidia"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:36.948042+00:00"
- },
- {
   "id": "7161c35755f1",
   "source": "itconnect",
   "titre": "Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné",
@@ -592,7 +670,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -606,12 +684,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 4,
   "corrobore_par": [
    "bleeping",
-   "darkreading",
    "securityweek",
-   "thn"
+   "theregister"
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:29.130423+00:00"
@@ -632,7 +709,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -658,27 +735,27 @@
   "collecte": "2026-12-03T06:30:29.154230+00:00"
  },
  {
-  "id": "1ebc51df6248",
-  "source": "securityweek",
-  "titre": "Chrome 158 Update Patches 229 Vulnerabilities",
-  "lien": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
-  "date": "2026-12-02T13:59:24+00:00",
-  "resume": "Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’. ",
+  "id": "1588b721a55e",
+  "source": "krebs",
+  "titre": "Lawmakers Probe Data Security at ID Verification Firms",
+  "lien": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+  "date": "2026-12-02T15:17:48+00:00",
+  "resume": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining…",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H1:Fuites & intrusions"
   ],
   "score": 58,
   "criteres": {
-   "source": 36.3,
-   "criticite": 8,
-   "corroboration": 14,
+   "source": 32.2,
+   "criticite": 6,
+   "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "critical"
+    "breach"
    ]
   },
   "retenu": true,
@@ -687,13 +764,18 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 8,
   "corrobore_par": [
-   "heise",
-   "thn"
+   "bleeping",
+   "darkreading",
+   "securityweek",
+   "theregister",
+   "theverge",
+   "thn",
+   "zataz"
   ],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:35.079362+00:00"
+  "collecte": "2026-12-03T06:30:35.721000+00:00"
  },
  {
   "id": "ad82e914012d",
@@ -711,7 +793,7 @@
   ],
   "score": 57,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -734,20 +816,15 @@
   "collecte": "2026-12-03T06:30:29.629764+00:00"
  },
  {
-  "id": "8575d00d926d",
-  "source": "theregister",
-  "titre": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms",
-  "lien": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012",
-  "date": "2026-12-02T20:23:33+00:00",
-  "resume": "Spanish and UK customers especially affected, although many individuals across Europe, Australia, and Canada also affected",
+  "id": "172625695dcd",
+  "source": "silicon",
+  "titre": "Cisco et Thales Alenia Space veulent traiter les données en orbite",
+  "lien": "https://www.silicon.fr/business-1367/cisco-et-thales-alenia-space-veulent-traiter-des-donnees-en-230804",
+  "date": "2026-12-02T15:16:42+00:00",
+  "resume": "Cisco et Thales Alenia Space s'allient pour traiter directement en orbite les données générées dans l'espace. Cette infrastructure européenne doit former avec les réseaux terrestres un ensemble unique, sécurisé et supervisable. ",
   "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Usages & outils"
-  ],
+  "themes": [],
+  "sous_themes": [],
   "score": 57,
   "criteres": {
    "source": 31.9,
@@ -755,7 +832,7 @@
    "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "europe"
+    "européen"
    ]
   },
   "retenu": true,
@@ -764,56 +841,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 4,
   "corrobore_par": [
-   "bleeping",
-   "darkreading",
-   "krebs",
-   "securityweek",
-   "thn",
-   "zataz"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:33.661369+00:00"
- },
- {
-  "id": "894b2793885b",
-  "source": "lemagit",
-  "titre": "La vague de l’IA agentique offensive s’étend",
-  "lien": "https://www.lemagit.fr/dessin/La-vague-de-lAI-agentique-offensive-setend",
-  "date": "2026-12-02T04:20:00+00:00",
-  "resume": "Apparue en Asie courant septembre, la vague de cyberattaques impliquant des frameworks offensifs agentiques comme Artex s’étend inexorablement. Mais la situation n’est pas désespérée.",
-  "horizon": "H2",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 57,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 8,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lmi",
+   "certfr",
+   "lemagit",
    "numerama"
   ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:14.537457+00:00"
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:31.132362+00:00"
  },
  {
   "id": "eb7de4ae658a",
@@ -853,6 +888,49 @@
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:31.132362+00:00"
+ },
+ {
+  "id": "8575d00d926d",
+  "source": "theregister",
+  "titre": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms",
+  "lien": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012",
+  "date": "2026-12-02T20:23:33+00:00",
+  "resume": "Spanish and UK customers especially affected, although many individuals across Europe, Australia, and Canada also affected",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Usages & outils"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 5,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "europe"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 7,
+  "corrobore_par": [
+   "bleeping",
+   "darkreading",
+   "krebs",
+   "securityweek",
+   "thn",
+   "zataz"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:33.661369+00:00"
  },
  {
   "id": "a1bc01fb69ac",
@@ -1060,7 +1138,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1100,7 +1178,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1120,82 +1198,6 @@
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:35.079362+00:00"
- },
- {
-  "id": "4ddf0d5eaafc",
-  "source": "zataz",
-  "titre": "BDL, la vitrine d’extorsion de Silent Ransom Group",
-  "lien": "https://www.zataz.com/bld-la-vitrine-dextorsion-de-silent-ransom-group/",
-  "date": "2026-12-02T20:43:11+00:00",
-  "resume": "Un site diffuse des centaines de fuites de données de Silent Ransom Group. ZATAZ décrypte 142 victimes et le calcul des 85 milliards d’euros de revenus.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Rançongiciels & extorsion"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 29.0,
-   "criticite": 6,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "fuite"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "actuia",
-   "darkreading",
-   "heise",
-   "lmi"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.564096+00:00"
- },
- {
-  "id": "59b7f4da652b",
-  "source": "numerama",
-  "titre": "« Autonome » sur un rail : la capsule française Urbanloop ressemble surtout à un métro automatique",
-  "lien": "https://www.numerama.com/vroom/2390061-autonome-sur-un-rail-la-capsule-francaise-urbanloop-ressemble-surtout-a-un-metro-automatique.html",
-  "date": "2026-12-02T15:44:47+00:00",
-  "resume": "Dans un reportage diffusé sur M6, on découvre une entreprise française qui développe une nouvelle solution de transport autonome. Dit comme ça, ça sonne bien. Mais quand on voit l'engin à l'œuvre, on ne sait plus s'il faut rire ou pleurer.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 55,
-  "criteres": {
-   "source": 29.6,
-   "criticite": 5,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "français"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "heise",
-   "lemagit",
-   "lmi"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:32.003039+00:00"
  },
  {
   "id": "92fbdd9d619c",
@@ -1240,44 +1242,6 @@
   "collecte": "2026-12-03T06:30:35.008127+00:00"
  },
  {
-  "id": "d2a1aaccb6aa",
-  "source": "thn",
-  "titre": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-  "lien": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-  "date": "2026-12-02T13:30:23+00:00",
-  "resume": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K.…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 13,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "critical",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "securityweek"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:35.008127+00:00"
- },
- {
   "id": "a48d7dad5001",
   "source": "thn",
   "titre": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
@@ -1305,8 +1269,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 8,
   "corrobore_par": [
+   "bleeping",
    "darkreading",
    "heise",
    "itconnect",
@@ -1359,82 +1324,6 @@
   "collecte": "2026-12-03T06:30:35.008127+00:00"
  },
  {
-  "id": "1588b721a55e",
-  "source": "krebs",
-  "titre": "Lawmakers Probe Data Security at ID Verification Firms",
-  "lien": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-  "date": "2026-12-02T15:17:48+00:00",
-  "resume": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 6,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 8,
-  "corrobore_par": [
-   "bleeping",
-   "darkreading",
-   "securityweek",
-   "theregister",
-   "theverge",
-   "thn",
-   "zataz"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:35.721000+00:00"
- },
- {
-  "id": "a308204b9a2d",
-  "source": "therecord",
-  "titre": "Flock announces major staff reduction amid ongoing backlash",
-  "lien": "https://therecord.media/flock-safety-cameras-layoffs",
-  "date": "2026-12-02T21:30:00+00:00",
-  "resume": "Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its automated license plate reader (ALPR) cameras.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 55,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "sans",
-   "theverge",
-   "thn"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:35.955769+00:00"
- },
- {
   "id": "4063d3a66be3",
   "source": "therecord",
   "titre": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
@@ -1446,7 +1335,7 @@
   "sous_themes": [],
   "score": 55,
   "criteres": {
-   "source": 35.0,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1463,42 +1352,6 @@
    "numerama",
    "securityweek",
    "theverge",
-   "thn"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:35.955769+00:00"
- },
- {
-  "id": "d9371c169208",
-  "source": "therecord",
-  "titre": "Russian hackers target Kyiv electric utility website amid widespread power outages",
-  "lien": "https://therecord.media/russia-kyiv-cyberattack-electricity",
-  "date": "2026-12-02T15:45:00+00:00",
-  "resume": "Russian hackers targeted the website of Kyiv’s electricity distribution company, disrupting a service that residents rely on to navigate prolonged power outages caused by Russian strikes on Ukraine’s energy infrastructure.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 55,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 6,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "energy"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "theregister",
    "thn"
   ],
   "iteration": 4,
@@ -1524,7 +1377,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 32.8,
+   "source": 33.0,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -1547,45 +1400,6 @@
   "collecte": "2026-12-03T06:30:36.235402+00:00"
  },
  {
-  "id": "0d350f0b8ce6",
-  "source": "theverge",
-  "titre": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-  "lien": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-  "date": "2026-12-02T19:01:43+00:00",
-  "resume": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 31.3,
-   "criticite": 10,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "launch",
-    "google"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "itconnect",
-   "securityweek"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:36.948042+00:00"
- },
- {
   "id": "936d5698b016",
   "source": "itconnect",
   "titre": "Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
@@ -1602,7 +1416,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
@@ -1623,6 +1437,47 @@
   "collecte": "2026-12-03T06:30:29.130423+00:00"
  },
  {
+  "id": "4ddf0d5eaafc",
+  "source": "zataz",
+  "titre": "BDL, la vitrine d’extorsion de Silent Ransom Group",
+  "lien": "https://www.zataz.com/bld-la-vitrine-dextorsion-de-silent-ransom-group/",
+  "date": "2026-12-02T20:43:11+00:00",
+  "resume": "Un site diffuse des centaines de fuites de données de Silent Ransom Group. ZATAZ décrypte 142 victimes et le calcul des 85 milliards d’euros de revenus.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 28.4,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "fuite"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "actuia",
+   "darkreading",
+   "heise",
+   "lmi"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.564096+00:00"
+ },
+ {
   "id": "b073cc24ad03",
   "source": "itconnect",
   "titre": "USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux",
@@ -1638,7 +1493,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -1677,7 +1532,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -1711,7 +1566,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1744,7 +1599,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1777,7 +1632,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1813,7 +1668,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1825,8 +1680,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 6,
   "corrobore_par": [
+   "bleeping",
+   "mittr",
    "therecord",
    "thn",
    "zataz"
@@ -1898,12 +1755,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "actuia",
    "bleeping",
    "numerama",
-   "securityweek"
+   "securityweek",
+   "therecord"
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:31.755981+00:00"
@@ -1948,40 +1806,6 @@
   "collecte": "2026-12-03T06:30:31.755981+00:00"
  },
  {
-  "id": "172625695dcd",
-  "source": "silicon",
-  "titre": "Cisco et Thales Alenia Space veulent traiter les données en orbite",
-  "lien": "https://www.silicon.fr/business-1367/cisco-et-thales-alenia-space-veulent-traiter-des-donnees-en-230804",
-  "date": "2026-12-02T15:16:42+00:00",
-  "resume": "Cisco et Thales Alenia Space s'allient pour traiter directement en orbite les données générées dans l'espace. Cette infrastructure européenne doit former avec les réseaux terrestres un ensemble unique, sécurisé et supervisable. ",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 51,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 5,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "européen"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "certfr",
-   "lemagit"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:31.132362+00:00"
- },
- {
   "id": "95a8fc3515e2",
   "source": "silicon",
   "titre": "Du shadow IT au shadow AI, le nouveau défi qui laisse les dirigeants dans l’ombre",
@@ -2015,6 +1839,42 @@
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:31.132362+00:00"
+ },
+ {
+  "id": "c5636ce764f7",
+  "source": "sekoia",
+  "titre": "Sekoia in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+  "lien": "https://www.sekoia.com/blog/the-foundation-that-we-feel-is-behind-sekoias-inclusion-in-the-first-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems",
+  "date": "2026-12-02T16:10:00+00:00",
+  "resume": "We feel Sekoia’s place in the first Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems reflects a foundation built over years.",
+  "horizon": "H3",
+  "themes": [],
+  "sous_themes": [],
+  "score": 50,
+  "criteres": {
+   "source": 30.2,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 7,
+  "corrobore_par": [
+   "darkreading",
+   "lemagit",
+   "mittr",
+   "msft",
+   "silicon",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:31.941145+00:00"
  },
  {
   "id": "64a433089d0c",
@@ -2102,7 +1962,7 @@
   "sous_themes": [],
   "score": 50,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2123,20 +1983,58 @@
   "collecte": "2026-12-03T06:30:35.079362+00:00"
  },
  {
-  "id": "c5636ce764f7",
-  "source": "sekoia",
-  "titre": "Sekoia in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
-  "lien": "https://www.sekoia.com/blog/the-foundation-that-we-feel-is-behind-sekoias-inclusion-in-the-first-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems",
-  "date": "2026-12-02T16:10:00+00:00",
-  "resume": "We feel Sekoia’s place in the first Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems reflects a foundation built over years.",
-  "horizon": "H3",
+  "id": "894b2793885b",
+  "source": "lemagit",
+  "titre": "La vague de l’IA agentique offensive s’étend",
+  "lien": "https://www.lemagit.fr/dessin/La-vague-de-lAI-agentique-offensive-setend",
+  "date": "2026-12-02T04:20:00+00:00",
+  "resume": "Apparue en Asie courant septembre, la vague de cyberattaques impliquant des frameworks offensifs agentiques comme Artex s’étend inexorablement. Mais la situation n’est pas désespérée.",
+  "horizon": "H2",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 50,
+  "criteres": {
+   "source": 35.1,
+   "criticite": 8,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lmi"
+  ],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:14.537457+00:00"
+ },
+ {
+  "id": "02d18d138399",
+  "source": "lemagit",
+  "titre": "Cloud de confiance : ServiceNow rejoint SAP et OpenText sur S3NS",
+  "lien": "https://www.lemagit.fr/actualites/366655617/Cloud-de-confiance-ServiceNow-rejoint-SAP-et-OpenText-sur-S3NS",
+  "date": "2026-12-02T11:12:00+00:00",
+  "resume": "Thales gérera l’offre sur son infrastructure SecNumCloud. Pour ServiceNow, il s’agit d’une continuité logique de son approche mixte – cloud et on prem – et de ses partenariats souverains en Allemagne.",
+  "horizon": "H1",
   "themes": [],
   "sous_themes": [],
   "score": 49,
   "criteres": {
-   "source": 29.2,
+   "source": 35.1,
    "criticite": 0,
-   "corroboration": 20,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": []
   },
@@ -2146,50 +2044,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "darkreading",
-   "lemagit",
-   "mittr",
-   "msft",
-   "thn"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:31.941145+00:00"
- },
- {
-  "id": "ffc0fba0ca36",
-  "source": "numerama",
-  "titre": "Que sont les réacteurs nucléaires EPR 2 qui verront le jour en France ?",
-  "lien": "https://www.numerama.com/sciences/850551-que-sont-les-reacteurs-nucleaires-epr-2-qui-verront-le-jour-en-france.html",
-  "date": "2026-12-02T15:28:49+00:00",
-  "resume": "En France, la nouvelle génération des réacteurs nucléaires s'appelle EPR, dont Flamanville accueille la tête de série. Mais il existe aussi le projet dit d'EPR 2. Il s'agit d'une évolution de l'EPR censée être plus facile à construire, à entretenir et à opérer, mais aussi moins chère.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 49,
-  "criteres": {
-   "source": 29.6,
-   "criticite": 5,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "france"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "lemagit",
-   "lmi"
+   "silicon",
+   "theregister"
   ],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:32.003039+00:00"
+  "collecte": "2026-12-03T06:30:29.629764+00:00"
  },
  {
   "id": "7758dc18fddf",
@@ -2246,7 +2107,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -2268,25 +2129,26 @@
   "collecte": "2026-12-03T06:30:35.079362+00:00"
  },
  {
-  "id": "61acfe265953",
-  "source": "therecord",
-  "titre": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
-  "lien": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
-  "date": "2026-12-02T17:55:00+00:00",
-  "resume": "In a joint statement, the NSA, CISA and the Office of the National Cyber Director said multiple AI companies had disclosed discoveries \"that impact the security of some cryptographic systems currently in use.\"",
-  "horizon": "H1",
+  "id": "9b0a960b267d",
+  "source": "theverge",
+  "titre": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+  "lien": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+  "date": "2026-12-02T12:27:57+00:00",
+  "resume": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode…",
+  "horizon": "H2",
   "themes": [
-   "H1",
    "H2"
   ],
   "sous_themes": [],
   "score": 49,
   "criteres": {
-   "source": 35.0,
-   "criticite": 0,
+   "source": 31.5,
+   "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "google"
+   ]
   },
   "retenu": true,
   "une": false,
@@ -2296,11 +2158,11 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "itconnect",
-   "theregister"
+   "securityweek",
+   "thn"
   ],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:35.955769+00:00"
+  "collecte": "2026-12-03T06:30:36.948042+00:00"
  },
  {
   "id": "9a1ef77fd284",
@@ -2318,7 +2180,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 31.3,
+   "source": 31.5,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -2341,120 +2203,6 @@
   "collecte": "2026-12-03T06:30:36.948042+00:00"
  },
  {
-  "id": "a65ca91723f3",
-  "source": "lebigdata",
-  "titre": "IA en entreprise : selon DécisionIA, un salarié sur cinq s’en sert",
-  "lien": "https://www.lebigdata.fr/ia-entreprise-selon-decisionia",
-  "date": "2026-12-02T11:10:48+00:00",
-  "resume": "Selon DécisionIA, qui accompagne des PME et des ETI, un salarié sur cinq utilise réellement au quotidien les outils d'IA mis à disposition. Ce constat concerne les entreprises qui se sont contentées de les déployer. Cet article IA en entreprise : selon DécisionIA, un salarié sur cinq s’en sert a été publié sur…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 48,
-  "criteres": {
-   "source": 27.5,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "lmi",
-   "numerama",
-   "thn",
-   "zataz"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:31.755981+00:00"
- },
- {
-  "id": "094e4bca042a",
-  "source": "theregister",
-  "titre": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
-  "lien": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
-  "date": "2026-12-01T23:38:28+00:00",
-  "resume": "Security safeguards were disabled for the test, but the models are evolving fast",
-  "horizon": "H2",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
-  ],
-  "score": 48,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 16,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "security",
-    "openai"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:33.661369+00:00"
- },
- {
-  "id": "929ef556f4c3",
-  "source": "sans",
-  "titre": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-  "lien": "https://isc.sans.edu/diary/rss/33570",
-  "date": "2026-12-02T20:15:39+00:00",
-  "resume": "People who&#;x26;#;39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw , far more often than before.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 48,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 8,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "securityweek"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:36.235402+00:00"
- },
- {
   "id": "d3b637d4dbe4",
   "source": "lemagit",
   "titre": "Harnais IA : chez AWS, Kiro passe en mode collaboratif",
@@ -2471,7 +2219,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -2530,6 +2278,43 @@
   "collecte": "2026-12-03T06:30:31.132362+00:00"
  },
  {
+  "id": "0800d0cf266e",
+  "source": "silicon",
+  "titre": "AWS étend le raisonnement automatisé au cadrage des agents IA",
+  "lien": "https://www.silicon.fr/data-ia-1372/aws-raisonnement-automatise-230780",
+  "date": "2026-12-02T13:49:47+00:00",
+  "resume": "Chez AWS, le raisonnement automatisé trouve un champ d'application supplémentaire, dans l'encadrement des agents IA. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 31.9,
+   "criticite": 8,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "numerama"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:31.132362+00:00"
+ },
+ {
   "id": "e6feacd9091a",
   "source": "heise",
   "titre": "„USB2SHELL“: Manipulierter USB-Stick führt zu Root-Rechten in Linux",
@@ -2541,7 +2326,7 @@
   "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2562,6 +2347,45 @@
   "collecte": "2026-12-03T06:30:33.230900+00:00"
  },
  {
+  "id": "094e4bca042a",
+  "source": "theregister",
+  "titre": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+  "lien": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+  "date": "2026-12-01T23:38:28+00:00",
+  "resume": "Security safeguards were disabled for the test, but the models are evolving fast",
+  "horizon": "H2",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 16,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "security",
+    "openai"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:33.661369+00:00"
+ },
+ {
   "id": "b6abab335930",
   "source": "darkreading",
   "titre": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
@@ -2579,7 +2403,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2600,6 +2424,81 @@
   "collecte": "2026-12-03T06:30:35.649601+00:00"
  },
  {
+  "id": "22c26db5b31a",
+  "source": "theverge",
+  "titre": "Anthropic seemed poised to end privacy — then its research dropped",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+  "date": "2026-12-02T18:55:08+00:00",
+  "resume": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche",
+   "H2:Usages & outils"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 31.5,
+   "criticite": 16,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "research",
+    "ipo",
+    "anthropic"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:36.948042+00:00"
+ },
+ {
+  "id": "14f26aac35e6",
+  "source": "theverge",
+  "titre": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+  "lien": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+  "date": "2026-12-02T14:24:31+00:00",
+  "resume": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 31.5,
+   "criticite": 16,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "security",
+    "nvidia"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:36.948042+00:00"
+ },
+ {
   "id": "3ac28d665761",
   "source": "itconnect",
   "titre": "NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance",
@@ -2615,7 +2514,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -2688,9 +2587,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 45,
+  "score": 44,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -2698,7 +2597,7 @@
     "breach"
    ]
   },
-  "retenu": true,
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
@@ -2712,24 +2611,28 @@
   "collecte": "2026-12-03T06:30:33.661369+00:00"
  },
  {
-  "id": "ddd756d7beb2",
-  "source": "zataz",
-  "titre": "NoName : débranchés de Telegram, les pirates rebondissent",
-  "lien": "https://www.zataz.com/noname-debranches-de-telegram-les-pirates-rebondissent/",
-  "date": "2026-12-02T17:21:55+00:00",
-  "resume": "NoName perd ses canaux Telegram, réactive ses communications et accélère sa migration vers des réseaux décentralisés.",
+  "id": "1ebc51df6248",
+  "source": "securityweek",
+  "titre": "Chrome 158 Update Patches 229 Vulnerabilities",
+  "lien": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+  "date": "2026-12-02T13:59:24+00:00",
+  "resume": "Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’. ",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
-  "sous_themes": [],
-  "score": 43,
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 44,
   "criteres": {
-   "source": 29.0,
-   "criticite": 0,
-   "corroboration": 14,
+   "source": 36.2,
+   "criticite": 8,
+   "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "critical"
+   ]
   },
   "retenu": false,
   "une": false,
@@ -2737,47 +2640,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "numerama",
-   "securityweek"
-  ],
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.564096+00:00"
- },
- {
-  "id": "d68327d069b3",
-  "source": "zataz",
-  "titre": "Iran : le Basij mise sur l’IA pour cartographier les quartiers",
-  "lien": "https://www.zataz.com/iran-le-basij-mise-sur-lia-pour-cartographier-les-quartiers/",
-  "date": "2026-12-02T16:35:10+00:00",
-  "resume": "En Iran, le Basij mise sur l’IA et les mosquées pour organiser l’aide locale. Qui pourra consulter les données ?",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 43,
-  "criteres": {
-   "source": 29.0,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "itconnect",
-   "securityweek"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.564096+00:00"
+  "collecte": "2026-12-03T06:30:35.079362+00:00"
  },
  {
   "id": "3cc36e22bf77",
@@ -2833,7 +2699,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2868,7 +2734,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 29.2,
+   "source": 29.5,
    "criticite": 14,
    "corroboration": 0,
    "bruit": 0,
@@ -2889,20 +2755,22 @@
   "collecte": "2026-12-03T06:30:36.894721+00:00"
  },
  {
-  "id": "02d18d138399",
-  "source": "lemagit",
-  "titre": "Cloud de confiance : ServiceNow rejoint SAP et OpenText sur S3NS",
-  "lien": "https://www.lemagit.fr/actualites/366655617/Cloud-de-confiance-ServiceNow-rejoint-SAP-et-OpenText-sur-S3NS",
-  "date": "2026-12-02T11:12:00+00:00",
-  "resume": "Thales gérera l’offre sur son infrastructure SecNumCloud. Pour ServiceNow, il s’agit d’une continuité logique de son approche mixte – cloud et on prem – et de ses partenariats souverains en Allemagne.",
+  "id": "ddd756d7beb2",
+  "source": "zataz",
+  "titre": "NoName : débranchés de Telegram, les pirates rebondissent",
+  "lien": "https://www.zataz.com/noname-debranches-de-telegram-les-pirates-rebondissent/",
+  "date": "2026-12-02T17:21:55+00:00",
+  "resume": "NoName perd ses canaux Telegram, réactive ses communications et accélère sa migration vers des réseaux décentralisés.",
   "horizon": "H1",
-  "themes": [],
+  "themes": [
+   "H1"
+  ],
   "sous_themes": [],
   "score": 42,
   "criteres": {
-   "source": 35.2,
+   "source": 28.4,
    "criticite": 0,
-   "corroboration": 7,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": []
   },
@@ -2912,12 +2780,80 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 3,
   "corrobore_par": [
-   "silicon"
+   "numerama",
+   "securityweek"
   ],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.629764+00:00"
+  "collecte": "2026-12-03T06:30:29.564096+00:00"
+ },
+ {
+  "id": "d68327d069b3",
+  "source": "zataz",
+  "titre": "Iran : le Basij mise sur l’IA pour cartographier les quartiers",
+  "lien": "https://www.zataz.com/iran-le-basij-mise-sur-lia-pour-cartographier-les-quartiers/",
+  "date": "2026-12-02T16:35:10+00:00",
+  "resume": "En Iran, le Basij mise sur l’IA et les mosquées pour organiser l’aide locale. Qui pourra consulter les données ?",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 42,
+  "criteres": {
+   "source": 28.4,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "itconnect",
+   "securityweek"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.564096+00:00"
+ },
+ {
+  "id": "59b7f4da652b",
+  "source": "numerama",
+  "titre": "« Autonome » sur un rail : la capsule française Urbanloop ressemble surtout à un métro automatique",
+  "lien": "https://www.numerama.com/vroom/2390061-autonome-sur-un-rail-la-capsule-francaise-urbanloop-ressemble-surtout-a-un-metro-automatique.html",
+  "date": "2026-12-02T15:44:47+00:00",
+  "resume": "Dans un reportage diffusé sur M6, on découvre une entreprise française qui développe une nouvelle solution de transport autonome. Dit comme ça, ça sonne bien. Mais quand on voit l'engin à l'œuvre, on ne sait plus s'il faut rire ou pleurer.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 42,
+  "criteres": {
+   "source": 29.6,
+   "criticite": 5,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "français"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "heise"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:32.003039+00:00"
  },
  {
   "id": "d8e25cc9439e",
@@ -2955,26 +2891,22 @@
   "collecte": "2026-12-03T06:30:35.008127+00:00"
  },
  {
-  "id": "9b0a960b267d",
-  "source": "theverge",
-  "titre": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-  "lien": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-  "date": "2026-12-02T12:27:57+00:00",
-  "resume": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
+  "id": "a308204b9a2d",
+  "source": "therecord",
+  "titre": "Flock announces major staff reduction amid ongoing backlash",
+  "lien": "https://therecord.media/flock-safety-cameras-layoffs",
+  "date": "2026-12-02T21:30:00+00:00",
+  "resume": "Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its automated license plate reader (ALPR) cameras.",
+  "horizon": "H1",
+  "themes": [],
   "sous_themes": [],
   "score": 42,
   "criteres": {
-   "source": 31.3,
-   "criticite": 4,
+   "source": 34.9,
+   "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
-   "motifs": [
-    "google"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -2987,7 +2919,7 @@
    "thn"
   ],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:36.948042+00:00"
+  "collecte": "2026-12-03T06:30:35.955769+00:00"
  },
  {
   "id": "98ae061f3916",
@@ -3024,77 +2956,6 @@
   "corrobore_par": [],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:32.003039+00:00"
- },
- {
-  "id": "10dd54e00568",
-  "source": "zataz",
-  "titre": "Paramount : des pirates pakistanais revendiquent un vol de données",
-  "lien": "https://www.zataz.com/paramount-des-pirates-pakistanais-revendiquent-un-vol-de-donnees/",
-  "date": "2026-12-02T17:58:25+00:00",
-  "resume": "Des pirates pakistanais revendiquent le vol de 20 Go de données de Paramount et ciblent des entreprises françaises.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 40,
-  "criteres": {
-   "source": 29.0,
-   "criticite": 11,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "vol de données",
-    "français"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.564096+00:00"
- },
- {
-  "id": "0800d0cf266e",
-  "source": "silicon",
-  "titre": "AWS étend le raisonnement automatisé au cadrage des agents IA",
-  "lien": "https://www.silicon.fr/data-ia-1372/aws-raisonnement-automatise-230780",
-  "date": "2026-12-02T13:49:47+00:00",
-  "resume": "Chez AWS, le raisonnement automatisé trouve un champ d'application supplémentaire, dans l'encadrement des agents IA. ",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 40,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 8,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:31.132362+00:00"
  },
  {
   "id": "b623ae4d6501",
@@ -3183,7 +3044,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3221,7 +3082,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3239,6 +3100,42 @@
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:35.649601+00:00"
+ },
+ {
+  "id": "10dd54e00568",
+  "source": "zataz",
+  "titre": "Paramount : des pirates pakistanais revendiquent un vol de données",
+  "lien": "https://www.zataz.com/paramount-des-pirates-pakistanais-revendiquent-un-vol-de-donnees/",
+  "date": "2026-12-02T17:58:25+00:00",
+  "resume": "Des pirates pakistanais revendiquent le vol de 20 Go de données de Paramount et ciblent des entreprises françaises.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 39,
+  "criteres": {
+   "source": 28.4,
+   "criticite": 11,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "vol de données",
+    "français"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.564096+00:00"
  },
  {
   "id": "79d5befc22c3",
@@ -3271,6 +3168,44 @@
   "corroboration": 2,
   "corrobore_par": [
    "msft"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:31.132362+00:00"
+ },
+ {
+  "id": "6b3a45eee048",
+  "source": "silicon",
+  "titre": "Pourquoi l’IA repère les pannes de stockage mais pas leur cause",
+  "lien": "https://www.silicon.fr/data-ia-1372/scality-et-inria-lia-repere-les-pannes-de-stockage-pas-leur-230802",
+  "date": "2026-12-02T15:58:19+00:00",
+  "resume": "Scality et Inria ont confronté 18 méthodes de détection et cinq LLM à 132 pannes de stockage. Aucun de ces outils ne sait encore dire de façon fiable quel composant est touché, ni pourquoi. ",
+  "horizon": "H2",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche",
+   "H2:Usages & outils",
+   "H3:Détection & threat hunting"
+  ],
+  "score": 39,
+  "criteres": {
+   "source": 31.9,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "numerama"
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:31.132362+00:00"
@@ -3311,28 +3246,22 @@
   "collecte": "2026-12-03T06:30:32.003039+00:00"
  },
  {
-  "id": "e4c9f447d3a8",
-  "source": "elastic",
-  "titre": "94% noise and 20 silent rules: What our first automated detection tuning run found",
-  "lien": "https://www.elastic.co/security-labs/blog/detection-rule-tuning-elastic-workflows",
-  "date": "2026-12-02T10:02:24+00:00",
-  "resume": "A weekly Elastic Workflow now handles our detection rule tuning, scoring every rule for noise, volume and silence. The noisiest rules surface before an analyst ever asks us to look.",
-  "horizon": "H3",
-  "themes": [
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:Détection & threat hunting"
-  ],
+  "id": "b2a33b6851d0",
+  "source": "numerama",
+  "titre": "5 films à voir avec vos ados sur Netflix",
+  "lien": "https://www.numerama.com/pop-culture/872761-5-films-a-faire-decouvrir-a-vos-ados-sur-netflix.html",
+  "date": "2026-12-02T15:05:00+00:00",
+  "resume": "Pour une soirée ciné en famille de qualité, voici 5 films à découvrir en compagnie de vos ados sur Netflix : Super Mario Bros., le film, Lolita malgré moi, Lady Bird, Nimona, ainsi qu'Enola Holmes.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
   "score": 37,
   "criteres": {
-   "source": 30.8,
-   "criticite": 6,
-   "corroboration": 0,
+   "source": 29.6,
+   "criticite": 0,
+   "corroboration": 7,
    "bruit": 0,
-   "motifs": [
-    "detection"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -3340,10 +3269,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 2,
+  "corrobore_par": [
+   "theverge"
+  ],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:36.598227+00:00"
+  "collecte": "2026-12-03T06:30:32.003039+00:00"
  },
  {
   "id": "33cab89d4b81",
@@ -3379,6 +3310,41 @@
   "collecte": "2026-12-03T06:30:34.713338+00:00"
  },
  {
+  "id": "e4c9f447d3a8",
+  "source": "elastic",
+  "titre": "94% noise and 20 silent rules: What our first automated detection tuning run found",
+  "lien": "https://www.elastic.co/security-labs/blog/detection-rule-tuning-elastic-workflows",
+  "date": "2026-12-02T10:02:24+00:00",
+  "resume": "A weekly Elastic Workflow now handles our detection rule tuning, scoring every rule for noise, volume and silence. The noisiest rules surface before an analyst ever asks us to look.",
+  "horizon": "H3",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Détection & threat hunting"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 30.2,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "detection"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:36.598227+00:00"
+ },
+ {
   "id": "a59d2371ef9d",
   "source": "certfr",
   "titre": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
@@ -3394,7 +3360,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3427,7 +3393,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3460,7 +3426,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3493,7 +3459,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3526,7 +3492,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3559,7 +3525,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3592,7 +3558,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3610,6 +3576,39 @@
   "collecte": "2026-12-03T06:30:29.154230+00:00"
  },
  {
+  "id": "eecda593da06",
+  "source": "zataz",
+  "titre": "Supermarchés : les pirates s’entraînent sur les frigos ?",
+  "lien": "https://www.zataz.com/supermarches-les-pirates-sentrainent-sur-les-frigos/",
+  "date": "2026-12-02T17:48:38+00:00",
+  "resume": "Des pirates communiquent sur des équipements connectés des supermarchés. Faut-il craindre de nouveaux sabotages ?",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 35,
+  "criteres": {
+   "source": 28.4,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lemagit"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.564096+00:00"
+ },
+ {
   "id": "6172194a4c43",
   "source": "lemagit",
   "titre": "AWS lance Amplify pour passer du code à l’application en moins d’une minute",
@@ -3625,7 +3624,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3705,6 +3704,37 @@
   "collecte": "2026-12-03T06:30:32.003039+00:00"
  },
  {
+  "id": "ffc0fba0ca36",
+  "source": "numerama",
+  "titre": "Que sont les réacteurs nucléaires EPR 2 qui verront le jour en France ?",
+  "lien": "https://www.numerama.com/sciences/850551-que-sont-les-reacteurs-nucleaires-epr-2-qui-verront-le-jour-en-france.html",
+  "date": "2026-12-02T15:28:49+00:00",
+  "resume": "En France, la nouvelle génération des réacteurs nucléaires s'appelle EPR, dont Flamanville accueille la tête de série. Mais il existe aussi le projet dit d'EPR 2. Il s'agit d'une évolution de l'EPR censée être plus facile à construire, à entretenir et à opérer, mais aussi moins chère.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 35,
+  "criteres": {
+   "source": 29.6,
+   "criticite": 5,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "france"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:32.003039+00:00"
+ },
+ {
   "id": "2e36adba3fb9",
   "source": "numerama",
   "titre": "Netflix : la France en tête du box office de la plateforme avec le nouveau Quasimodo",
@@ -3736,6 +3766,38 @@
   "collecte": "2026-12-03T06:30:32.003039+00:00"
  },
  {
+  "id": "61acfe265953",
+  "source": "therecord",
+  "titre": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
+  "lien": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+  "date": "2026-12-02T17:55:00+00:00",
+  "resume": "In a joint statement, the NSA, CISA and the Office of the National Cyber Director said multiple AI companies had disclosed discoveries \"that impact the security of some cryptographic systems currently in use.\"",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 35,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:35.955769+00:00"
+ },
+ {
   "id": "20f7c2214914",
   "source": "itconnect",
   "titre": "Sync-in 2.7 : l’envoi par blocs règle le problème des gros fichiers derrière un reverse proxy ou Cloudflare",
@@ -3751,7 +3813,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3782,7 +3844,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3800,6 +3862,35 @@
   "collecte": "2026-12-03T06:30:29.130423+00:00"
  },
  {
+  "id": "f68b2e8e8190",
+  "source": "ncsc",
+  "titre": "NCSC advises urgent action on migration to post-quantum cryptography",
+  "lien": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+  "date": "2026-12-02T12:00:00+00:00",
+  "resume": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:32.282396+00:00"
+ },
+ {
   "id": "0f93cd6936ba",
   "source": "heise",
   "titre": "BSI: 60 Prozent der On-Premises-Exchange-Server in Deutschland unsicher",
@@ -3811,7 +3902,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3840,7 +3931,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3856,42 +3947,6 @@
   "corrobore_par": [],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:33.230900+00:00"
- },
- {
-  "id": "6b3a45eee048",
-  "source": "silicon",
-  "titre": "Pourquoi l’IA repère les pannes de stockage mais pas leur cause",
-  "lien": "https://www.silicon.fr/data-ia-1372/scality-et-inria-lia-repere-les-pannes-de-stockage-pas-leur-230802",
-  "date": "2026-12-02T15:58:19+00:00",
-  "resume": "Scality et Inria ont confronté 18 méthodes de détection et cinq LLM à 132 pannes de stockage. Aucun de ces outils ne sait encore dire de façon fiable quel composant est touché, ni pourquoi. ",
-  "horizon": "H2",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche",
-   "H2:Usages & outils",
-   "H3:Détection & threat hunting"
-  ],
-  "score": 32,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:31.132362+00:00"
  },
  {
   "id": "882e18525006",
@@ -4027,35 +4082,6 @@
   "collecte": "2026-12-03T06:30:31.755981+00:00"
  },
  {
-  "id": "f68b2e8e8190",
-  "source": "ncsc",
-  "titre": "NCSC advises urgent action on migration to post-quantum cryptography",
-  "lien": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
-  "date": "2026-12-02T12:00:00+00:00",
-  "resume": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 32,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:32.282396+00:00"
- },
- {
   "id": "b27d387f46ef",
   "source": "theregister",
   "titre": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
@@ -4069,9 +4095,9 @@
   "sous_themes": [
    "H2:Sécurité de l'IA"
   ],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4104,9 +4130,9 @@
    "H1:Fuites & intrusions",
    "H2:Agents IA"
   ],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4245,159 +4271,6 @@
   "collecte": "2026-12-03T06:30:32.003039+00:00"
  },
  {
-  "id": "b2a33b6851d0",
-  "source": "numerama",
-  "titre": "5 films à voir avec vos ados sur Netflix",
-  "lien": "https://www.numerama.com/pop-culture/872761-5-films-a-faire-decouvrir-a-vos-ados-sur-netflix.html",
-  "date": "2026-12-02T15:05:00+00:00",
-  "resume": "Pour une soirée ciné en famille de qualité, voici 5 films à découvrir en compagnie de vos ados sur Netflix : Super Mario Bros., le film, Lolita malgré moi, Lady Bird, Nimona, ainsi qu'Enola Holmes.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 30,
-  "criteres": {
-   "source": 29.6,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:32.003039+00:00"
- },
- {
-  "id": "62b5cefb001f",
-  "source": "zataz",
-  "titre": "Mattel visé par une revendication de cyberextorsion",
-  "lien": "https://www.zataz.com/mattel-vise-par-une-revendication-de-cyberextorsion/",
-  "date": "2026-12-02T21:23:06+00:00",
-  "resume": "n0n revendique des données de 29 salariés de Mattel. ZATAZ retrace les annonces et analyse 317 victimes de cyberextorsion.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [
-   "H1:Rançongiciels & extorsion"
-  ],
-  "score": 29,
-  "criteres": {
-   "source": 29.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.564096+00:00"
- },
- {
-  "id": "eecda593da06",
-  "source": "zataz",
-  "titre": "Supermarchés : les pirates s’entraînent sur les frigos ?",
-  "lien": "https://www.zataz.com/supermarches-les-pirates-sentrainent-sur-les-frigos/",
-  "date": "2026-12-02T17:48:38+00:00",
-  "resume": "Des pirates communiquent sur des équipements connectés des supermarchés. Faut-il craindre de nouveaux sabotages ?",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 29,
-  "criteres": {
-   "source": 29.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.564096+00:00"
- },
- {
-  "id": "1b67c6e9d0e2",
-  "source": "zataz",
-  "titre": "Loyer de décembre, le piège du faux RIB",
-  "lien": "https://www.zataz.com/loyer-de-decembre-le-piege-du-faux-rib/",
-  "date": "2026-12-02T17:00:31+00:00",
-  "resume": "Un faux service comptable redirige des locataires et transmet un RIB pirate pour détourner leur loyer.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 29,
-  "criteres": {
-   "source": 29.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.564096+00:00"
- },
- {
-  "id": "8c43d019bb10",
-  "source": "zataz",
-  "titre": "À Lyon, un faux prêtre créé par IA suscite des confidences",
-  "lien": "https://www.zataz.com/a-lyon-un-faux-pretre-cree-par-ia-suscite-des-confidences/",
-  "date": "2026-12-02T16:17:41+00:00",
-  "resume": "À Lyon, un faux prêtre généré par IA affirme avoir veillé 4 000 mourants. Sa vidéo virale suscite de vraies confidences.",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 29,
-  "criteres": {
-   "source": 29.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.564096+00:00"
- },
- {
   "id": "1ffe85df2d9e",
   "source": "huggingface",
   "titre": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
@@ -4409,7 +4282,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.2,
+   "source": 29.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4438,7 +4311,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.2,
+   "source": 29.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4454,6 +4327,99 @@
   "corrobore_par": [],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:36.894721+00:00"
+ },
+ {
+  "id": "62b5cefb001f",
+  "source": "zataz",
+  "titre": "Mattel visé par une revendication de cyberextorsion",
+  "lien": "https://www.zataz.com/mattel-vise-par-une-revendication-de-cyberextorsion/",
+  "date": "2026-12-02T21:23:06+00:00",
+  "resume": "n0n revendique des données de 29 salariés de Mattel. ZATAZ retrace les annonces et analyse 317 victimes de cyberextorsion.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 28,
+  "criteres": {
+   "source": 28.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.564096+00:00"
+ },
+ {
+  "id": "1b67c6e9d0e2",
+  "source": "zataz",
+  "titre": "Loyer de décembre, le piège du faux RIB",
+  "lien": "https://www.zataz.com/loyer-de-decembre-le-piege-du-faux-rib/",
+  "date": "2026-12-02T17:00:31+00:00",
+  "resume": "Un faux service comptable redirige des locataires et transmet un RIB pirate pour détourner leur loyer.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 28,
+  "criteres": {
+   "source": 28.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.564096+00:00"
+ },
+ {
+  "id": "8c43d019bb10",
+  "source": "zataz",
+  "titre": "À Lyon, un faux prêtre créé par IA suscite des confidences",
+  "lien": "https://www.zataz.com/a-lyon-un-faux-pretre-cree-par-ia-suscite-des-confidences/",
+  "date": "2026-12-02T16:17:41+00:00",
+  "resume": "À Lyon, un faux prêtre généré par IA affirme avoir veillé 4 000 mourants. Sa vidéo virale suscite de vraies confidences.",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 28,
+  "criteres": {
+   "source": 28.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.564096+00:00"
  },
  {
   "id": "be34faa06833",
@@ -4519,21 +4485,25 @@
   "collecte": "2026-12-03T06:30:31.755981+00:00"
  },
  {
-  "id": "7411d97654e4",
-  "source": "sans",
-  "titre": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
-  "lien": "https://isc.sans.edu/diary/rss/33566",
-  "date": "2026-12-02T02:00:02+00:00",
-  "resume": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-  "horizon": "H3",
-  "themes": [],
-  "sous_themes": [],
-  "score": 18,
+  "id": "a65ca91723f3",
+  "source": "lebigdata",
+  "titre": "IA en entreprise : selon DécisionIA, un salarié sur cinq s’en sert",
+  "lien": "https://www.lebigdata.fr/ia-entreprise-selon-decisionia",
+  "date": "2026-12-02T11:10:48+00:00",
+  "resume": "Selon DécisionIA, qui accompagne des PME et des ETI, un salarié sur cinq utilise réellement au quotidien les outils d'IA mis à disposition. Ce constat concerne les entreprises qui se sont contentées de les déployer. Cet article IA en entreprise : selon DécisionIA, un salarié sur cinq s’en sert a été publié sur…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 28,
   "criteres": {
-   "source": 32.8,
+   "source": 27.5,
    "criticite": 0,
-   "corroboration": 20,
-   "bruit": -35,
+   "corroboration": 0,
+   "bruit": 0,
    "motifs": []
   },
   "retenu": false,
@@ -4542,14 +4512,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "therecord",
-   "theverge",
-   "thn"
-  ],
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:36.235402+00:00"
+  "collecte": "2026-12-03T06:30:31.755981+00:00"
  },
  {
   "id": "60ee5598e1d9",
@@ -4598,7 +4564,7 @@
   ],
   "score": 0,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
@@ -4614,5 +4580,34 @@
   "corrobore_par": [],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:33.661369+00:00"
+ },
+ {
+  "id": "7411d97654e4",
+  "source": "sans",
+  "titre": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
+  "lien": "https://isc.sans.edu/diary/rss/33566",
+  "date": "2026-12-02T02:00:02+00:00",
+  "resume": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+  "horizon": "H3",
+  "themes": [],
+  "sous_themes": [],
+  "score": 0,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": -35,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:36.235402+00:00"
  }
 ]

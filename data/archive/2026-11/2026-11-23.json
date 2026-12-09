@@ -97,9 +97,9 @@
    "H3:Détection & threat hunting",
    "H3:Réponse à incident & forensic"
   ],
-  "score": 75,
+  "score": 74,
   "criteres": {
-   "source": 30.8,
+   "source": 30.2,
    "criticite": 30,
    "corroboration": 14,
    "bruit": 0,
@@ -125,49 +125,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "63ca593d0a95",
-  "source": "thn",
-  "titre": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
-  "lien": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
-  "date": "2026-11-23T12:28:09+00:00",
-  "resume": "SSRF critique CVE-2026-134624 découverte lors de l'enquête sur la violation de Mail Assure et SpamExperts.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 74,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 19,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "critical",
-    "breach",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "bleeping",
-   "certfr",
-   "darkreading",
-   "securityweek"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "14ed1c99f4db",
   "source": "darkreading",
   "titre": "CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal",
@@ -188,7 +145,7 @@
   ],
   "score": 73,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 20,
    "corroboration": 20,
    "bruit": 0,
@@ -228,9 +185,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 72,
+  "score": 71,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 20,
    "corroboration": 20,
    "bruit": 0,
@@ -256,6 +213,47 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
+  "id": "63ca593d0a95",
+  "source": "thn",
+  "titre": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
+  "lien": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
+  "date": "2026-11-23T12:28:09+00:00",
+  "resume": "SSRF critique CVE-2026-134624 découverte lors de l'enquête sur la violation de Mail Assure et SpamExperts.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 68,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 19,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "critical",
+    "breach",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "certfr",
+   "securityweek"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "a9554f24cb82",
   "source": "darkreading",
   "titre": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
@@ -275,7 +273,7 @@
   ],
   "score": 68,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 15,
    "corroboration": 20,
    "bruit": 0,
@@ -293,48 +291,6 @@
   "corrobore_par": [
    "lmi",
    "numerama",
-   "securityweek",
-   "silicon",
-   "thn"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "767eaa89e7b0",
-  "source": "elastic",
-  "titre": "Thinking fast about prompt injection: New System 1 models in Elastic",
-  "lien": "https://www.elastic.co/security-labs/blog/prompt-injection-detection-ai-agents",
-  "date": "2026-11-23T08:00:15+00:00",
-  "resume": "Quatre petits modèles notent le trafic GenAI à l'indexation pour repérer les injections de prompt avant escalade vers un LLM.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche",
-   "H2:Sécurité de l'IA"
-  ],
-  "score": 63,
-  "criteres": {
-   "source": 30.8,
-   "criticite": 12,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "injection"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "bleeping",
-   "heise",
    "securityweek",
    "silicon",
    "thn"
@@ -372,12 +328,53 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 5,
   "corrobore_par": [
    "lebigdata",
-   "lemagit",
    "lmi",
    "theregister",
+   "thn"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "767eaa89e7b0",
+  "source": "elastic",
+  "titre": "Thinking fast about prompt injection: New System 1 models in Elastic",
+  "lien": "https://www.elastic.co/security-labs/blog/prompt-injection-detection-ai-agents",
+  "date": "2026-11-23T08:00:15+00:00",
+  "resume": "Quatre petits modèles notent le trafic GenAI à l'indexation pour repérer les injections de prompt avant escalade vers un LLM.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche",
+   "H2:Sécurité de l'IA"
+  ],
+  "score": 62,
+  "criteres": {
+   "source": 30.2,
+   "criticite": 12,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "injection"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "bleeping",
+   "heise",
+   "securityweek",
+   "silicon",
    "thn"
   ],
   "iteration": 1,
@@ -504,84 +501,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "a3b0598c755e",
-  "source": "theregister",
-  "titre": "Cleverbridge admits attackers stole customers' credit card and CVV numbers. Yep, you read that right",
-  "lien": "https://www.theregister.com/cyber-crime/2026/11/23/cleverbridge-admits-attackers-stole-customers-credit-card-and-cvv-numbers-yep-you-read-that-right/5311573",
-  "date": "2026-11-23T11:48:00+00:00",
-  "resume": "Payments platform hasn't disclosed how the data was captured or the scale of the breach",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Menaces & APT"
-  ],
-  "score": 58,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 6,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "darkreading",
-   "thn",
-   "zataz"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "19aca882cd18",
-  "source": "theregister",
-  "titre": "$1 of GPT-5.1 tokens finds new ways around China’s Great Firewall",
-  "lien": "https://www.theregister.com/security/2026/11/23/1-of-gpt-51-tokens-finds-new-ways-around-chinas-great-firewall/5311532",
-  "date": "2026-11-23T00:23:31+00:00",
-  "resume": "PLUS: Lenovo's infra group finally makes big profit; Indonesia’s glaciers are gone; Australian bank releases its AI bug-finder; and more!",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 58,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 6,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "release"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "darkreading",
-   "sekoia",
-   "therecord",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
   "id": "46a2f9e8ab88",
   "source": "actuia",
   "titre": "Les prix de près d'un marchand sur deux échappent aux robots d'IA",
@@ -595,9 +514,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 55,
+  "score": 58,
   "criteres": {
-   "source": 28.9,
+   "source": 32.2,
    "criticite": 19,
    "corroboration": 7,
    "bruit": 0,
@@ -619,6 +538,87 @@
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "2b69983178be",
+  "source": "actuia",
+  "titre": "Les agents d'OpenAI surveillent mieux les entraînements qu'ils ne codent",
+  "lien": "https://www.actuia.com/actualite/les-agents-dopenai-surveillent-mieux-les-entrainements-quils-ne-codent/",
+  "date": "2026-11-23T15:30:00+00:00",
+  "resume": "Second bilan d'OpenAI sur l'usage d'agents de code en recherche : autonomie très variable selon la tâche.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 57,
+  "criteres": {
+   "source": 32.2,
+   "criticite": 18,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "agent",
+    "recherche",
+    "openai"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "darkreading"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "a3b0598c755e",
+  "source": "theregister",
+  "titre": "Cleverbridge admits attackers stole customers' credit card and CVV numbers. Yep, you read that right",
+  "lien": "https://www.theregister.com/cyber-crime/2026/11/23/cleverbridge-admits-attackers-stole-customers-credit-card-and-cvv-numbers-yep-you-read-that-right/5311573",
+  "date": "2026-11-23T11:48:00+00:00",
+  "resume": "Payments platform hasn't disclosed how the data was captured or the scale of the breach",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Menaces & APT"
+  ],
+  "score": 57,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "thn",
+   "zataz"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
   "id": "d3eee9148f71",
@@ -659,44 +659,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "abe8481ffaa8",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Microsoft Office (23 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1604/",
-  "date": "2026-11-23T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 35.4,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "algorithmwatch",
-   "itconnect",
-   "silicon",
-   "theregister"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
   "id": "2cdd023b46c5",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans les produits Palo Alto Networks (23 novembre 2026)",
@@ -712,7 +674,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -750,9 +712,9 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 54,
+  "score": 53,
   "criteres": {
-   "source": 29.0,
+   "source": 28.4,
    "criticite": 11,
    "corroboration": 14,
    "bruit": 0,
@@ -776,47 +738,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "2b69983178be",
-  "source": "actuia",
-  "titre": "Les agents d'OpenAI surveillent mieux les entraînements qu'ils ne codent",
-  "lien": "https://www.actuia.com/actualite/les-agents-dopenai-surveillent-mieux-les-entrainements-quils-ne-codent/",
-  "date": "2026-11-23T15:30:00+00:00",
-  "resume": "Second bilan d'OpenAI sur l'usage d'agents de code en recherche : autonomie très variable selon la tâche.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 28.9,
-   "criticite": 18,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "agent",
-    "recherche",
-    "openai"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "darkreading"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "ccfdc9ea16cd",
   "source": "theregister",
   "titre": "Google claims last week’s critical VMware bug was under attack in September",
@@ -830,9 +751,9 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 54,
+  "score": 53,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -855,6 +776,44 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
+  "id": "e810848afb95",
+  "source": "actuia",
+  "titre": "OpenRouter durcit son option Zero Data Retention après l'enquête de Dragos",
+  "lien": "https://www.actuia.com/actualite/openrouter-durcit-son-option-zero-data-retention-apres-lenquete-de-dragos/",
+  "date": "2026-11-23T15:10:00+00:00",
+  "resume": "OpenRouter retire plusieurs fournisseurs d'inférence de son option sans rétention après des incidents révélés par Dragos ; renouvellement des clés d'API conseillé.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche",
+   "H2:Sécurité de l'IA"
+  ],
+  "score": 52,
+  "criteres": {
+   "source": 32.2,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "lmi",
+   "thn"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "2b38b97acd88",
   "source": "elastic",
   "titre": "Press play on Elastic Security 9.6, banger after banger",
@@ -873,9 +832,9 @@
    "H3:Automatisation & IA au SOC",
    "H3:Détection & threat hunting"
   ],
-  "score": 53,
+  "score": 52,
   "criteres": {
-   "source": 30.8,
+   "source": 30.2,
    "criticite": 22,
    "corroboration": 0,
    "bruit": 0,
@@ -911,9 +870,9 @@
    "H1:Phishing & fraude",
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 52,
+  "score": 51,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -953,9 +912,9 @@
    "H3:Automatisation & IA au SOC",
    "H3:Détection & threat hunting"
   ],
-  "score": 51,
+  "score": 50,
   "criteres": {
-   "source": 30.8,
+   "source": 30.2,
    "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
@@ -972,44 +931,6 @@
   "signal_confirme": null,
   "corroboration": 1,
   "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "e810848afb95",
-  "source": "actuia",
-  "titre": "OpenRouter durcit son option Zero Data Retention après l'enquête de Dragos",
-  "lien": "https://www.actuia.com/actualite/openrouter-durcit-son-option-zero-data-retention-apres-lenquete-de-dragos/",
-  "date": "2026-11-23T15:10:00+00:00",
-  "resume": "OpenRouter retire plusieurs fournisseurs d'inférence de son option sans rétention après des incidents révélés par Dragos ; renouvellement des clés d'API conseillé.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche",
-   "H2:Sécurité de l'IA"
-  ],
-  "score": 49,
-  "criteres": {
-   "source": 28.9,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "darkreading",
-   "lmi",
-   "thn"
-  ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
  },
@@ -1067,7 +988,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -1100,7 +1021,7 @@
   "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1136,9 +1057,9 @@
    "H1:Fuites & intrusions",
    "H3:Durcissement & DevSecOps"
   ],
-  "score": 46,
+  "score": 45,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 14,
    "corroboration": 0,
    "bruit": 0,
@@ -1159,109 +1080,6 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "2faa98dfd7df",
-  "source": "zataz",
-  "titre": "Cleverbridge confirme un vol de données bancaires",
-  "lien": "https://www.zataz.com/cleverbridge-confirme-un-vol-de-donnees-bancaires/",
-  "date": "2026-11-23T10:51:12+00:00",
-  "resume": "La plateforme de paiement Cleverbridge reconnaît le vol de numéros de cartes, dates d'expiration et CVV.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 29.0,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "vol de données"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "theregister"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "06bfc2478693",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Microsoft Edge (23 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1603/",
-  "date": "2026-11-23T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 35.4,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "huggingface"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "e778e18d90f3",
-  "source": "darkreading",
-  "titre": "Industrial Serial Gateways Broadcast That They're Insecure",
-  "lien": "https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure",
-  "date": "2026-11-23T22:02:46+00:00",
-  "resume": "Des passerelles série industrielles annoncent publiquement l'absence d'authentification.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 40,
-  "criteres": {
-   "source": 33.4,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "f2ea8af31204",
   "source": "actuia",
   "titre": "La résolution mondiale sur l'IA à l'école vise d'abord les éditeurs",
@@ -1275,9 +1093,9 @@
   "sous_themes": [
    "H2:Régulation & éthique"
   ],
-  "score": 39,
+  "score": 42,
   "criteres": {
-   "source": 28.9,
+   "source": 32.2,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -1310,14 +1128,190 @@
   "sous_themes": [
    "H2:Régulation & éthique"
   ],
-  "score": 39,
+  "score": 42,
   "criteres": {
-   "source": 28.9,
+   "source": 32.2,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
     "cedh"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "06bfc2478693",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Microsoft Edge (23 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1603/",
+  "date": "2026-11-23T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 35.3,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "huggingface"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "2faa98dfd7df",
+  "source": "zataz",
+  "titre": "Cleverbridge confirme un vol de données bancaires",
+  "lien": "https://www.zataz.com/cleverbridge-confirme-un-vol-de-donnees-bancaires/",
+  "date": "2026-11-23T10:51:12+00:00",
+  "resume": "La plateforme de paiement Cleverbridge reconnaît le vol de numéros de cartes, dates d'expiration et CVV.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 28.4,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "vol de données"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "theregister"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "e778e18d90f3",
+  "source": "darkreading",
+  "titre": "Industrial Serial Gateways Broadcast That They're Insecure",
+  "lien": "https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure",
+  "date": "2026-11-23T22:02:46+00:00",
+  "resume": "Des passerelles série industrielles annoncent publiquement l'absence d'authentification.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 32.7,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "e0d53a6ae8b8",
+  "source": "actuia",
+  "titre": "AMD mise jusqu'à 2,9 milliards de dollars sur les puces à modèle unique",
+  "lien": "https://www.actuia.com/actualite/amd-mise-jusqua-29-milliards-de-dollars-sur-les-puces-a-modele-unique/",
+  "date": "2026-11-23T07:35:50+00:00",
+  "resume": "AMD rachète Taalas, qui grave les poids d'un modèle d'IA directement dans le silicium, pour jusqu'à 2,9 Md$.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 38,
+  "criteres": {
+   "source": 32.2,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "milliard"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "bd0756bfa731",
+  "source": "mittr",
+  "titre": "A legendary philosopher isn't buying Anthropic's consciousness argument",
+  "lien": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
+  "date": "2026-11-23T17:36:08+00:00",
+  "resume": "Thomas Nagel rejette l'idée d'une conscience des modèles d'IA.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche",
+   "H2:Régulation & éthique"
+  ],
+  "score": 38,
+  "criteres": {
+   "source": 33.8,
+   "criticite": 4,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "anthropic"
    ]
   },
   "retenu": false,
@@ -1347,9 +1341,9 @@
    "H1:Vulnérabilités & correctifs",
    "H2:Modèles & recherche"
   ],
-  "score": 39,
+  "score": 38,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1381,9 +1375,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 39,
+  "score": 38,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1403,43 +1397,6 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "bd0756bfa731",
-  "source": "mittr",
-  "titre": "A legendary philosopher isn't buying Anthropic's consciousness argument",
-  "lien": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-  "date": "2026-11-23T17:36:08+00:00",
-  "resume": "Thomas Nagel rejette l'idée d'une conscience des modèles d'IA.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche",
-   "H2:Régulation & éthique"
-  ],
-  "score": 38,
-  "criteres": {
-   "source": 33.6,
-   "criticite": 4,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "anthropic"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "d9fba9acb3ea",
   "source": "huggingface",
   "titre": "How to build and maintain an agentic evaluation",
@@ -1455,7 +1412,7 @@
   ],
   "score": 37,
   "criteres": {
-   "source": 29.2,
+   "source": 29.5,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -1475,28 +1432,95 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "e0d53a6ae8b8",
+  "id": "19aca882cd18",
+  "source": "theregister",
+  "titre": "$1 of GPT-5.1 tokens finds new ways around China’s Great Firewall",
+  "lien": "https://www.theregister.com/security/2026/11/23/1-of-gpt-51-tokens-finds-new-ways-around-chinas-great-firewall/5311532",
+  "date": "2026-11-23T00:23:31+00:00",
+  "resume": "PLUS: Lenovo's infra group finally makes big profit; Indonesia’s glaciers are gone; Australian bank releases its AI bug-finder; and more!",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 37,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "release"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
+  "id": "c44d222e325a",
   "source": "actuia",
-  "titre": "AMD mise jusqu'à 2,9 milliards de dollars sur les puces à modèle unique",
-  "lien": "https://www.actuia.com/actualite/amd-mise-jusqua-29-milliards-de-dollars-sur-les-puces-a-modele-unique/",
-  "date": "2026-11-23T07:35:50+00:00",
-  "resume": "AMD rachète Taalas, qui grave les poids d'un modèle d'IA directement dans le silicium, pour jusqu'à 2,9 Md$.",
+  "titre": "Nvidia rappelle Jensen Huang à sa tête onze jours après sa démission",
+  "lien": "https://www.actuia.com/actualite/nvidia-rappelle-jensen-huang-a-sa-tete-onze-jours-apres-sa-demission/",
+  "date": "2026-11-23T17:50:26+00:00",
+  "resume": "Le conseil de Nvidia vote le retour de Jensen Huang à la direction générale ; une enquête interne se poursuit.",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
   "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
+   "H2:Marché & industrie"
   ],
-  "score": 35,
+  "score": 36,
   "criteres": {
-   "source": 28.9,
-   "criticite": 6,
+   "source": 32.2,
+   "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "milliard"
+    "nvidia"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "b423867a4c69",
+  "source": "actuia",
+  "titre": "L'action Anthropic frôle son prix d'introduction à sa deuxième séance",
+  "lien": "https://www.actuia.com/actualite/laction-anthropic-frole-son-prix-dintroduction-a-sa-deuxieme-seance/",
+  "date": "2026-11-23T09:30:00+00:00",
+  "resume": "Après une première séance euphorique, l'action Anthropic recule vers son prix d'introduction dans un marché tech en repli.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 32.2,
+   "criticite": 4,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "anthropic"
    ]
   },
   "retenu": false,
@@ -1527,7 +1551,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1560,7 +1584,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1593,7 +1617,40 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "abe8481ffaa8",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Microsoft Office (23 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1604/",
+  "date": "2026-11-23T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1626,7 +1683,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1659,7 +1716,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1692,7 +1749,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1725,7 +1782,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1759,9 +1816,9 @@
    "H2:Modèles & recherche",
    "H2:Sécurité de l'IA"
   ],
-  "score": 34,
+  "score": 33,
   "criteres": {
-   "source": 29.0,
+   "source": 28.4,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -1783,63 +1840,24 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "c44d222e325a",
+  "id": "eb2af57bdf01",
   "source": "actuia",
-  "titre": "Nvidia rappelle Jensen Huang à sa tête onze jours après sa démission",
-  "lien": "https://www.actuia.com/actualite/nvidia-rappelle-jensen-huang-a-sa-tete-onze-jours-apres-sa-demission/",
-  "date": "2026-11-23T17:50:26+00:00",
-  "resume": "Le conseil de Nvidia vote le retour de Jensen Huang à la direction générale ; une enquête interne se poursuit.",
+  "titre": "L'IA de conduite de Yokogawa devient une fonction standard de CENTUM",
+  "lien": "https://www.actuia.com/actualite/lia-de-conduite-de-yokogawa-devient-une-fonction-standard-de-centum/",
+  "date": "2026-11-23T13:56:32+00:00",
+  "resume": "Contrôle par apprentissage par renforcement et capteur logiciel IA intégrés au système industriel CENTUM.",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 33,
+  "sous_themes": [],
+  "score": 32,
   "criteres": {
-   "source": 28.9,
-   "criticite": 4,
+   "source": 32.2,
+   "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
-   "motifs": [
-    "nvidia"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "b423867a4c69",
-  "source": "actuia",
-  "titre": "L'action Anthropic frôle son prix d'introduction à sa deuxième séance",
-  "lien": "https://www.actuia.com/actualite/laction-anthropic-frole-son-prix-dintroduction-a-sa-deuxieme-seance/",
-  "date": "2026-11-23T09:30:00+00:00",
-  "resume": "Après une première séance euphorique, l'action Anthropic recule vers son prix d'introduction dans un marché tech en repli.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 33,
-  "criteres": {
-   "source": 28.9,
-   "criticite": 4,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "anthropic"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -1862,9 +1880,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1891,9 +1909,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1909,168 +1927,6 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "2575bbc783c0",
-  "source": "zataz",
-  "titre": "Courtiers en or piratés, dix personnes mises en examen",
-  "lien": "https://www.zataz.com/courtiers-en-or-pirates-dix-personnes-mises-en-examen/",
-  "date": "2026-11-23T12:05:22+00:00",
-  "resume": "Trois courtiers en métaux précieux piratés, clients visés par de faux policiers : dix mises en examen.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 29,
-  "criteres": {
-   "source": 29.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "5230452e5512",
-  "source": "zataz",
-  "titre": "L'aquaponey, un drôle de cadeau de Noël qui fait réfléchir !",
-  "lien": "https://www.zataz.com/laquaponey-un-drole-de-cadeau-de-noel-qui-fait-reflechir/",
-  "date": "2026-11-23T11:53:31+00:00",
-  "resume": "Sensibilisation sur la façon dont algorithmes et IA donnent du crédit à de fausses informations.",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 29,
-  "criteres": {
-   "source": 29.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "81779a2c5f4a",
-  "source": "zataz",
-  "titre": "Cyberattaque contre AAAEP : 585 000 personnes exposées ?",
-  "lien": "https://www.zataz.com/cyberattaque-contre-aaaep-585-000-personnes-exposees/",
-  "date": "2026-11-23T10:19:58+00:00",
-  "resume": "L'AAAEP aurait été visée par BlackHatSect0r ; jusqu'à 585 000 personnes et des enregistrements d'appels potentiellement exposés.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 29,
-  "criteres": {
-   "source": 29.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "f42662dcd780",
-  "source": "zataz",
-  "titre": "BlackHatSect0r : phishing bancaire, extorsion et industrie",
-  "lien": "https://www.zataz.com/blackhatsect0r-phishing-bancaire-extorsion-et-industrie/",
-  "date": "2026-11-23T09:51:37+00:00",
-  "resume": "Le groupe combine hameçonnage bancaire, chantage et destruction de sauvegardes, et cible des interfaces industrielles exposées.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Phishing & fraude",
-   "H1:Rançongiciels & extorsion"
-  ],
-  "score": 29,
-  "criteres": {
-   "source": 29.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "eb2af57bdf01",
-  "source": "actuia",
-  "titre": "L'IA de conduite de Yokogawa devient une fonction standard de CENTUM",
-  "lien": "https://www.actuia.com/actualite/lia-de-conduite-de-yokogawa-devient-une-fonction-standard-de-centum/",
-  "date": "2026-11-23T13:56:32+00:00",
-  "resume": "Contrôle par apprentissage par renforcement et capteur logiciel IA intégrés au système industriel CENTUM.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 29,
-  "criteres": {
-   "source": 28.9,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "43faf558c917",
@@ -2107,6 +1963,137 @@
    "darkreading",
    "sans"
   ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "2575bbc783c0",
+  "source": "zataz",
+  "titre": "Courtiers en or piratés, dix personnes mises en examen",
+  "lien": "https://www.zataz.com/courtiers-en-or-pirates-dix-personnes-mises-en-examen/",
+  "date": "2026-11-23T12:05:22+00:00",
+  "resume": "Trois courtiers en métaux précieux piratés, clients visés par de faux policiers : dix mises en examen.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 28,
+  "criteres": {
+   "source": 28.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "5230452e5512",
+  "source": "zataz",
+  "titre": "L'aquaponey, un drôle de cadeau de Noël qui fait réfléchir !",
+  "lien": "https://www.zataz.com/laquaponey-un-drole-de-cadeau-de-noel-qui-fait-reflechir/",
+  "date": "2026-11-23T11:53:31+00:00",
+  "resume": "Sensibilisation sur la façon dont algorithmes et IA donnent du crédit à de fausses informations.",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 28,
+  "criteres": {
+   "source": 28.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "81779a2c5f4a",
+  "source": "zataz",
+  "titre": "Cyberattaque contre AAAEP : 585 000 personnes exposées ?",
+  "lien": "https://www.zataz.com/cyberattaque-contre-aaaep-585-000-personnes-exposees/",
+  "date": "2026-11-23T10:19:58+00:00",
+  "resume": "L'AAAEP aurait été visée par BlackHatSect0r ; jusqu'à 585 000 personnes et des enregistrements d'appels potentiellement exposés.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 28,
+  "criteres": {
+   "source": 28.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "f42662dcd780",
+  "source": "zataz",
+  "titre": "BlackHatSect0r : phishing bancaire, extorsion et industrie",
+  "lien": "https://www.zataz.com/blackhatsect0r-phishing-bancaire-extorsion-et-industrie/",
+  "date": "2026-11-23T09:51:37+00:00",
+  "resume": "Le groupe combine hameçonnage bancaire, chantage et destruction de sauvegardes, et cible des interfaces industrielles exposées.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Phishing & fraude",
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 28,
+  "criteres": {
+   "source": 28.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
  },
@@ -2151,7 +2138,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 32.8,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

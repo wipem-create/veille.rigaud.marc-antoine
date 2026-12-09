@@ -19,7 +19,7 @@
   ],
   "score": 83,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 27,
    "corroboration": 20,
    "bruit": 0,
@@ -64,7 +64,7 @@
   ],
   "score": 81,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -121,11 +121,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 8,
+  "corroboration": 7,
   "corrobore_par": [
    "bleeping",
    "certfr",
-   "darkreading",
    "itconnect",
    "securityweek",
    "silicon",
@@ -193,7 +192,7 @@
   ],
   "score": 72,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 17,
    "corroboration": 20,
    "bruit": 0,
@@ -217,51 +216,6 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "dceb582edd36",
-  "source": "lmi",
-  "titre": "Artex : les cyberattaquants intensifient l'utilisation d'agents IA offensifs",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-les-cyberattaquants-intensifient-l-utilisation-d-agents-ia-offensifs",
-  "date": "2026-11-26T07:30:00+00:00",
-  "resume": "L’utilisation d’Artex, un framework de tests d’intrusion piloté par des agents d’intelligence artificielle, progresse dans les campagnes malveillantes. Selon Microsoft Threat Intelligence, plusieurs groupes liés à des États et des acteurs cybercriminels l’exploitent pour automatiser la reconnaissance de réseaux, les…",
-  "horizon": "H2",
-  "themes": [
-   "H1",
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H2:Agents IA",
-   "H2:Régulation & éthique",
-   "H3:Automatisation & IA au SOC"
-  ],
-  "score": 71,
-  "criteres": {
-   "source": 33.4,
-   "criticite": 24,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "exploit",
-    "agent",
-    "microsoft"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lebigdata",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
   "id": "d59fdb413953",
@@ -320,7 +274,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 13,
    "corroboration": 14,
    "bruit": 0,
@@ -399,7 +353,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -505,30 +459,34 @@
   "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
-  "id": "1b19f1a5b604",
-  "source": "theregister",
-  "titre": "Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems",
-  "lien": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433",
-  "date": "2026-11-26T19:04:00+00:00",
-  "resume": "Agentic offensive framework automates familiar attack techniques, with weak defenses potentially breached in minutes",
-  "horizon": "H1",
+  "id": "dceb582edd36",
+  "source": "lmi",
+  "titre": "Artex : les cyberattaquants intensifient l'utilisation d'agents IA offensifs",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-les-cyberattaquants-intensifient-l-utilisation-d-agents-ia-offensifs",
+  "date": "2026-11-26T07:30:00+00:00",
+  "resume": "L’utilisation d’Artex, un framework de tests d’intrusion piloté par des agents d’intelligence artificielle, progresse dans les campagnes malveillantes. Selon Microsoft Threat Intelligence, plusieurs groupes liés à des États et des acteurs cybercriminels l’exploitent pour automatiser la reconnaissance de réseaux, les…",
+  "horizon": "H2",
   "themes": [
    "H1",
-   "H2"
+   "H2",
+   "H3"
   ],
   "sous_themes": [
    "H1:Fuites & intrusions",
    "H2:Agents IA",
-   "H2:Usages & outils"
+   "H2:Régulation & éthique",
+   "H3:Automatisation & IA au SOC"
   ],
-  "score": 58,
+  "score": 57,
   "criteres": {
-   "source": 31.9,
-   "criticite": 6,
-   "corroboration": 20,
+   "source": 33.4,
+   "criticite": 24,
+   "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "breach"
+    "exploit",
+    "agent",
+    "microsoft"
    ]
   },
   "retenu": true,
@@ -537,15 +495,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "bleeping",
-   "darkreading",
-   "therecord",
-   "thn"
-  ],
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
+  "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
   "id": "c850875f68cb",
@@ -561,9 +514,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 58,
+  "score": 57,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -602,7 +555,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -644,7 +597,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -678,7 +631,7 @@
   "sous_themes": [],
   "score": 55,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -695,39 +648,6 @@
    "darkreading",
    "silicon",
    "theregister"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:33.035912+00:00"
- },
- {
-  "id": "a8fc3dfa4b8f",
-  "source": "lemagit",
-  "titre": "Airbus branche ses données sur le temps réel",
-  "lien": "https://www.lemagit.fr/etude/Airbus-branche-ses-donnees-sur-le-temps-reel",
-  "date": "2026-11-26T07:55:00+00:00",
-  "resume": "Pendant dix ans, sa grande plateforme analytique a fait tourner les traitements par millions. Mais pour tenir ses cadences, Airbus ne peut plus toujours attendre le prochain batch. L’avionneur s’est donc construit un second socle, capable de réagir aux événements dès qu’ils surviennent.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 55,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "lmi",
-   "numerama",
-   "securityweek"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:33.035912+00:00"
@@ -796,11 +716,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 5,
   "corrobore_par": [
    "bleeping",
    "darkreading",
-   "elastic",
    "heise",
    "securityweek"
   ],
@@ -824,7 +743,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -859,7 +778,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -898,7 +817,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -969,7 +888,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1005,7 +924,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1041,7 +960,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1098,108 +1017,6 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
-  "id": "29118c5b6887",
-  "source": "theregister",
-  "titre": "Wyoming uranium operation shuts down after cyberattack",
-  "lien": "https://www.theregister.com/security/2026/11/26/wyoming-uranium-operation-shuts-down-after-cyberattack/5312323",
-  "date": "2026-11-26T14:02:00+00:00",
-  "resume": "Peninsula Energy says plant and wellfield control systems were affected, with no restart date yet",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 6,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "energy"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "401d9c3e63d6",
-  "source": "theregister",
-  "titre": "Company was religious about backups but sinned by leaving them exposed",
-  "lien": "https://www.theregister.com/security/2026/11/26/company-was-religious-about-backups-but-sinned-by-leaving-them-exposed/5312234",
-  "date": "2026-11-26T13:22:00+00:00",
-  "resume": "Never put the backup server in the same Windows domain as production",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "darkreading",
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "d01b7ee1f1ae",
-  "source": "theregister",
-  "titre": "UK Home Office waved through border system without a working fix for bad data",
-  "lien": "https://www.theregister.com/security/2026/11/26/uk-home-office-waved-through-border-system-without-a-working-fix-for-bad-data/5312162",
-  "date": "2026-11-26T09:30:00+00:00",
-  "resume": "ICO reprimand follows failings that risked wrongful detention, with a temporary correction process taking more than a year to arrive",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "certfr",
-   "itconnect",
-   "therecord"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
   "id": "6bc5b4d02c11",
   "source": "darkreading",
   "titre": "Cyprus Becomes Espionage Target for Iranian Hackers",
@@ -1215,7 +1032,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -1253,7 +1070,7 @@
   ],
   "score": 51,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -1274,6 +1091,39 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:32.032328+00:00"
+ },
+ {
+  "id": "401d9c3e63d6",
+  "source": "theregister",
+  "titre": "Company was religious about backups but sinned by leaving them exposed",
+  "lien": "https://www.theregister.com/security/2026/11/26/company-was-religious-about-backups-but-sinned-by-leaving-them-exposed/5312234",
+  "date": "2026-11-26T13:22:00+00:00",
+  "resume": "Never put the backup server in the same Windows domain as production",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 51,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
   "id": "16b86adf49a4",
@@ -1327,7 +1177,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1401,7 +1251,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1423,6 +1273,46 @@
   "collecte": "2026-11-27T14:45:42.441940+00:00"
  },
  {
+  "id": "1b19f1a5b604",
+  "source": "theregister",
+  "titre": "Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems",
+  "lien": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433",
+  "date": "2026-11-26T19:04:00+00:00",
+  "resume": "Agentic offensive framework automates familiar attack techniques, with weak defenses potentially breached in minutes",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H2:Agents IA",
+   "H2:Usages & outils"
+  ],
+  "score": 44,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "bleeping"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
   "id": "f3901ac52050",
   "source": "huggingface",
   "titre": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
@@ -1438,7 +1328,7 @@
   ],
   "score": 44,
   "criteres": {
-   "source": 29.2,
+   "source": 29.5,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -1496,6 +1386,37 @@
   "collecte": "2026-11-27T14:45:41.877946+00:00"
  },
  {
+  "id": "a8fc3dfa4b8f",
+  "source": "lemagit",
+  "titre": "Airbus branche ses données sur le temps réel",
+  "lien": "https://www.lemagit.fr/etude/Airbus-branche-ses-donnees-sur-le-temps-reel",
+  "date": "2026-11-26T07:55:00+00:00",
+  "resume": "Pendant dix ans, sa grande plateforme analytique a fait tourner les traitements par millions. Mais pour tenir ses cadences, Airbus ne peut plus toujours attendre le prochain batch. L’avionneur s’est donc construit un second socle, capable de réagir aux événements dès qu’ils surviennent.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 42,
+  "criteres": {
+   "source": 35.1,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "securityweek"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:33.035912+00:00"
+ },
+ {
   "id": "02b9563d2517",
   "source": "therecord",
   "titre": "UK’s long-awaited National Cyber Action Plan delayed until December",
@@ -1509,7 +1430,7 @@
   "sous_themes": [],
   "score": 42,
   "criteres": {
-   "source": 35.0,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1540,7 +1461,7 @@
   "sous_themes": [],
   "score": 41,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1573,7 +1494,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 29.2,
+   "source": 29.5,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -1609,7 +1530,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -1640,7 +1561,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1675,7 +1596,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1710,7 +1631,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1728,37 +1649,6 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:39.067135+00:00"
- },
- {
-  "id": "57249ab311d4",
-  "source": "theregister",
-  "titre": "UK privacy watchdog faces probe into its workplace culture",
-  "lien": "https://www.theregister.com/public-sector/2026/11/26/uk-privacy-watchdog-faces-probe-into-its-workplace-culture/5312380",
-  "date": "2026-11-26T16:16:00+00:00",
-  "resume": "Independent review will examine leadership, accountability, and how staff concerns were handled before former commissioner John Edwards resigned",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 39,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "bleeping"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
   "id": "dde8ea433cc1",
@@ -1827,6 +1717,101 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
+  "id": "57249ab311d4",
+  "source": "theregister",
+  "titre": "UK privacy watchdog faces probe into its workplace culture",
+  "lien": "https://www.theregister.com/public-sector/2026/11/26/uk-privacy-watchdog-faces-probe-into-its-workplace-culture/5312380",
+  "date": "2026-11-26T16:16:00+00:00",
+  "resume": "Independent review will examine leadership, accountability, and how staff concerns were handled before former commissioner John Edwards resigned",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 38,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "bleeping"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
+  "id": "d01b7ee1f1ae",
+  "source": "theregister",
+  "titre": "UK Home Office waved through border system without a working fix for bad data",
+  "lien": "https://www.theregister.com/security/2026/11/26/uk-home-office-waved-through-border-system-without-a-working-fix-for-bad-data/5312162",
+  "date": "2026-11-26T09:30:00+00:00",
+  "resume": "ICO reprimand follows failings that risked wrongful detention, with a temporary correction process taking more than a year to arrive",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 38,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "itconnect"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
+  "id": "29118c5b6887",
+  "source": "theregister",
+  "titre": "Wyoming uranium operation shuts down after cyberattack",
+  "lien": "https://www.theregister.com/security/2026/11/26/wyoming-uranium-operation-shuts-down-after-cyberattack/5312323",
+  "date": "2026-11-26T14:02:00+00:00",
+  "resume": "Peninsula Energy says plant and wellfield control systems were affected, with no restart date yet",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 37,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "energy"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
   "id": "7d45c1d0940a",
   "source": "theverge",
   "titre": "42 state AGs are trying to stop Character.AI from selling users’ chats",
@@ -1840,7 +1825,7 @@
   "sous_themes": [],
   "score": 37,
   "criteres": {
-   "source": 31.3,
+   "source": 31.5,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1860,6 +1845,41 @@
   "collecte": "2026-11-27T14:45:44.690857+00:00"
  },
  {
+  "id": "6c23964717ce",
+  "source": "actuia",
+  "titre": "OpenAI revendique une limite de vitesse pour le calcul qui fait tourner l'IA",
+  "lien": "https://www.actuia.com/actualite/openai-revendique-une-limite-de-vitesse-pour-le-calcul-qui-fait-tourner-lia/",
+  "date": "2026-11-26T08:20:48+00:00",
+  "resume": "OpenAI affirme que l'exposant de la multiplication de matrices vaut exactement 9/4, soit 2,25 : multiplier deux matrices de taille n demanderait au moins la moitié de n puissance 2,25 multiplications, ce qui exclut l'exposant 2 longtemps espéré. L'algorithme qui atteint 2,25, publié en octobre, a été refait par Rafael…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 32.2,
+   "criticite": 4,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "openai"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:36.175315+00:00"
+ },
+ {
   "id": "3f80f4237ce5",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans les produits Tenable (26 novembre 2026)",
@@ -1875,7 +1895,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1908,7 +1928,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1941,7 +1961,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1974,7 +1994,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2007,7 +2027,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2040,7 +2060,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2122,41 +2142,6 @@
   "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
-  "id": "6c23964717ce",
-  "source": "actuia",
-  "titre": "OpenAI revendique une limite de vitesse pour le calcul qui fait tourner l'IA",
-  "lien": "https://www.actuia.com/actualite/openai-revendique-une-limite-de-vitesse-pour-le-calcul-qui-fait-tourner-lia/",
-  "date": "2026-11-26T08:20:48+00:00",
-  "resume": "OpenAI affirme que l'exposant de la multiplication de matrices vaut exactement 9/4, soit 2,25 : multiplier deux matrices de taille n demanderait au moins la moitié de n puissance 2,25 multiplications, ce qui exclut l'exposant 2 longtemps espéré. L'algorithme qui atteint 2,25, publié en octobre, a été refait par Rafael…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 33,
-  "criteres": {
-   "source": 28.9,
-   "criticite": 4,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "openai"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:36.175315+00:00"
- },
- {
   "id": "a4dd7057cc94",
   "source": "heise",
   "titre": "Cyberangriff auf US-Behörde gegen Finanzkriminalität",
@@ -2168,7 +2153,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2254,39 +2239,6 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
-  "id": "4f01a8f37f9e",
-  "source": "theregister",
-  "titre": "Hackers help themselves to 1Password's source code and customer data",
-  "lien": "https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317",
-  "date": "2026-11-26T11:02:00+00:00",
-  "resume": "An intruder planted malicious code in backend services, but the biz insists passwords are safe",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 32,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
   "id": "dacbac3e793e",
   "source": "actuia",
   "titre": "L'IA moins chère peut-elle appauvrir tout le monde ?",
@@ -2300,9 +2252,9 @@
   "sous_themes": [
    "H2:Usages & outils"
   ],
-  "score": 29,
+  "score": 32,
   "criteres": {
-   "source": 28.9,
+   "source": 32.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2320,6 +2272,39 @@
   "collecte": "2026-11-27T14:45:36.175315+00:00"
  },
  {
+  "id": "4f01a8f37f9e",
+  "source": "theregister",
+  "titre": "Hackers help themselves to 1Password's source code and customer data",
+  "lien": "https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317",
+  "date": "2026-11-26T11:02:00+00:00",
+  "resume": "An intruder planted malicious code in backend services, but the biz insists passwords are safe",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 31,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
   "id": "5905285b7b66",
   "source": "huggingface",
   "titre": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
@@ -2335,7 +2320,7 @@
   ],
   "score": 29,
   "criteres": {
-   "source": 29.2,
+   "source": 29.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2440,7 +2425,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

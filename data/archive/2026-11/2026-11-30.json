@@ -1,47 +1,5 @@
 [
  {
-  "id": "e67bb0cb5653",
-  "source": "thn",
-  "titre": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-  "lien": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-  "date": "2026-11-30T05:46:07+00:00",
-  "resume": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 90,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 35,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "exploit",
-    "10.0",
-    "critical",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": true,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "darkreading",
-   "securityweek"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:16.382701+00:00"
- },
- {
   "id": "6b3f6591a608",
   "source": "bleeping",
   "titre": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
@@ -85,6 +43,47 @@
   "collecte": "2026-11-30T16:39:16.221733+00:00"
  },
  {
+  "id": "e67bb0cb5653",
+  "source": "thn",
+  "titre": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+  "lien": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+  "date": "2026-11-30T05:46:07+00:00",
+  "resume": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 84,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 35,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "exploit",
+    "10.0",
+    "critical",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": true,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "securityweek"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:16.382701+00:00"
+ },
+ {
   "id": "28d62c3d3f8b",
   "source": "itconnect",
   "titre": "WP Rocket : cette faille critique (CVE-2026-125812) est exploitée pour pirater des sites WordPress",
@@ -101,7 +100,7 @@
   ],
   "score": 79,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -142,7 +141,7 @@
   ],
   "score": 69,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 15,
    "corroboration": 20,
    "bruit": 0,
@@ -182,7 +181,7 @@
   ],
   "score": 69,
   "criteres": {
-   "source": 31.3,
+   "source": 31.5,
    "criticite": 18,
    "corroboration": 20,
    "bruit": 0,
@@ -205,6 +204,46 @@
    "lmi",
    "silicon",
    "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:19.007621+00:00"
+ },
+ {
+  "id": "12fda0d92491",
+  "source": "theverge",
+  "titre": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+  "date": "2026-11-30T15:06:45+00:00",
+  "resume": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 67,
+  "criteres": {
+   "source": 31.5,
+   "criticite": 16,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "security",
+    "nvidia"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "ncsc",
+   "securityweek"
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:19.007621+00:00"
@@ -263,7 +302,7 @@
   ],
   "score": 64,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 24,
    "corroboration": 7,
    "bruit": 0,
@@ -326,42 +365,6 @@
   "collecte": "2026-11-30T16:39:16.382701+00:00"
  },
  {
-  "id": "ca062add49d1",
-  "source": "thn",
-  "titre": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-  "lien": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-  "date": "2026-11-30T10:43:14+00:00",
-  "resume": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory corruption bug in…",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 63,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 8,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "critical"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "bleeping",
-   "darkreading",
-   "itconnect",
-   "theregister"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:16.382701+00:00"
- },
- {
   "id": "42cf042a13d6",
   "source": "bleeping",
   "titre": "RuneScape dev discloses breach, warns players to change passwords",
@@ -417,7 +420,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -471,56 +474,16 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
-   "sans",
+   "darkreading",
+   "heise",
    "securityweek",
-   "therecord",
-   "theregister",
-   "theverge"
+   "theregister"
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:16.382701+00:00"
- },
- {
-  "id": "12fda0d92491",
-  "source": "theverge",
-  "titre": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-  "lien": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-  "date": "2026-11-30T15:06:45+00:00",
-  "resume": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 61,
-  "criteres": {
-   "source": 31.3,
-   "criticite": 16,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "security",
-    "nvidia"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "ncsc",
-   "securityweek"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:19.007621+00:00"
  },
  {
   "id": "d1b1e43a7a23",
@@ -539,7 +502,7 @@
   ],
   "score": 61,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -578,7 +541,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 18,
    "corroboration": 7,
    "bruit": 0,
@@ -599,46 +562,6 @@
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:08.214477+00:00"
- },
- {
-  "id": "db9899216832",
-  "source": "lmi",
-  "titre": "Cyberattaque au CHU de Bordeaux : 30 Go de données volés",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles",
-  "date": "2026-11-30T14:09:17+00:00",
-  "resume": "Le CHU de Bordeaux a été victime d'une intrusion informatique détectée le 23 novembre. Selon les premières investigations, près de 30 Go de données ont été consultés et exfiltrés, dont une partie provient du dossier patient informatisé.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 59,
-  "criteres": {
-   "source": 33.4,
-   "criticite": 6,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "chu"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "lebigdata",
-   "numerama",
-   "thn",
-   "zataz"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:10.500140+00:00"
  },
  {
   "id": "60190b4ba497",
@@ -668,18 +591,60 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 8,
+  "corroboration": 9,
   "corrobore_par": [
    "bleeping",
    "darkreading",
    "lebigdata",
    "numerama",
+   "silicon",
    "therecord",
    "theverge",
    "thn"
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:10.500140+00:00"
+ },
+ {
+  "id": "dc1404d57c8d",
+  "source": "numerama",
+  "titre": "« La seule façon de garantir que tout le monde respecte les règles » : Dario Amodei déroule ses cinq principes pour imposer un rythme aux géants de l’IA",
+  "lien": "https://www.numerama.com/tech/2388089-la-seule-facon-de-garantir-que-tout-le-monde-respecte-les-regles-dario-amodei-deroule-ses-cinq-principes-pour-imposer-un-rythme-aux-geants-de-lia.html",
+  "date": "2026-11-30T16:35:28+00:00",
+  "resume": "Le patron d'Anthropic a publié ce lundi 30 novembre la suite de son essai « We Must Pace the Frontier ». Il y propose cinq principes pour une loi encadrant les modèles d'IA les plus avancés.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche",
+   "H2:Régulation & éthique"
+  ],
+  "score": 58,
+  "criteres": {
+   "source": 29.6,
+   "criticite": 14,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "loi",
+    "anthropic"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "sekoia",
+   "theverge"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:12.338266+00:00"
  },
  {
   "id": "765754e8cc7a",
@@ -699,7 +664,7 @@
   ],
   "score": 58,
   "criteres": {
-   "source": 31.3,
+   "source": 31.5,
    "criticite": 20,
    "corroboration": 7,
    "bruit": 0,
@@ -721,6 +686,40 @@
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:19.007621+00:00"
+ },
+ {
+  "id": "ca062add49d1",
+  "source": "thn",
+  "titre": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+  "lien": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+  "date": "2026-11-30T10:43:14+00:00",
+  "resume": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory corruption bug in…",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 57,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 8,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "critical"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "theregister"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:16.382701+00:00"
  },
  {
   "id": "5edebe382758",
@@ -784,11 +783,50 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "numerama",
    "securityweek",
+   "theregister",
    "theverge",
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:16.221733+00:00"
+ },
+ {
+  "id": "0f26f4c85294",
+  "source": "bleeping",
+  "titre": "easyDNS data breach exposes customer personal info, AWS keys",
+  "lien": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+  "date": "2026-11-30T08:53:56+00:00",
+  "resume": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 35.8,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "theregister",
    "thn"
   ],
   "iteration": 3,
@@ -806,7 +844,7 @@
   "sous_themes": [],
   "score": 56,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -841,7 +879,7 @@
   "sous_themes": [],
   "score": 56,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -880,7 +918,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -929,10 +967,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 4,
   "corrobore_par": [
    "certfr",
-   "lemagit",
    "lmi",
    "therecord"
   ],
@@ -1009,11 +1046,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "darkreading",
    "securityweek",
-   "silicon"
+   "silicon",
+   "zataz"
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:16.382701+00:00"
@@ -1035,7 +1073,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 31.3,
+   "source": 31.5,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -1059,44 +1097,6 @@
   "collecte": "2026-11-30T16:39:19.007621+00:00"
  },
  {
-  "id": "21364e6df1b3",
-  "source": "thn",
-  "titre": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-  "lien": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-  "date": "2026-11-30T16:38:52+00:00",
-  "resume": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "darkreading",
-   "securityweek",
-   "theregister",
-   "theverge"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:35.008127+00:00"
- },
- {
   "id": "f73d5f5c28f2",
   "source": "itconnect",
   "titre": "Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque",
@@ -1111,7 +1111,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1187,7 +1187,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 33.6,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1222,7 +1222,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 33.6,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1299,7 +1299,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 32.8,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1332,7 +1332,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1410,7 +1410,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1422,11 +1422,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "securityweek",
    "silicon",
-   "thn"
+   "thn",
+   "zataz"
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:35.649601+00:00"
@@ -1443,7 +1444,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1474,9 +1475,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 52,
+  "score": 51,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1515,9 +1516,9 @@
    "H2:Sécurité de l'IA",
    "H2:Usages & outils"
   ],
-  "score": 52,
+  "score": 51,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1537,46 +1538,6 @@
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:33.661369+00:00"
- },
- {
-  "id": "dc1404d57c8d",
-  "source": "numerama",
-  "titre": "« La seule façon de garantir que tout le monde respecte les règles » : Dario Amodei déroule ses cinq principes pour imposer un rythme aux géants de l’IA",
-  "lien": "https://www.numerama.com/tech/2388089-la-seule-facon-de-garantir-que-tout-le-monde-respecte-les-regles-dario-amodei-deroule-ses-cinq-principes-pour-imposer-un-rythme-aux-geants-de-lia.html",
-  "date": "2026-11-30T16:35:28+00:00",
-  "resume": "Le patron d'Anthropic a publié ce lundi 30 novembre la suite de son essai « We Must Pace the Frontier ». Il y propose cinq principes pour une loi encadrant les modèles d'IA les plus avancés.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche",
-   "H2:Régulation & éthique"
-  ],
-  "score": 51,
-  "criteres": {
-   "source": 29.6,
-   "criticite": 14,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "loi",
-    "anthropic"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "theverge"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:12.338266+00:00"
  },
  {
   "id": "068c527230ea",
@@ -1722,6 +1683,45 @@
   "collecte": "2026-11-30T16:39:12.338266+00:00"
  },
  {
+  "id": "ba022eb3badf",
+  "source": "itconnect",
+  "titre": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
+  "lien": "https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/",
+  "date": "2026-11-30T15:38:19+00:00",
+  "resume": "nvdriver, un pilote noyau Linux open source pour GPU NVIDIA réécrit en Rust avec l'IA, et il promet de lever les bridages logiciels imposés par NVIDIA. Le post nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels a été publié sur IT-Connect .",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Usages & outils"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 33.9,
+   "criticite": 8,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "nvidia",
+    "open source"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.214477+00:00"
+ },
+ {
   "id": "3818b1da3bc7",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans Apache Struts (30 novembre 2026)",
@@ -1737,7 +1737,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1773,7 +1773,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1832,43 +1832,6 @@
   "collecte": "2026-11-30T16:39:16.221733+00:00"
  },
  {
-  "id": "0f26f4c85294",
-  "source": "bleeping",
-  "titre": "easyDNS data breach exposes customer personal info, AWS keys",
-  "lien": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-  "date": "2026-11-30T08:53:56+00:00",
-  "resume": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 49,
-  "criteres": {
-   "source": 35.8,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:16.221733+00:00"
- },
- {
   "id": "ae232e30c509",
   "source": "therecord",
   "titre": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
@@ -1882,7 +1845,7 @@
   "sous_themes": [],
   "score": 49,
   "criteres": {
-   "source": 35.0,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1918,7 +1881,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 35.0,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1937,6 +1900,42 @@
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:17.535583+00:00"
+ },
+ {
+  "id": "21364e6df1b3",
+  "source": "thn",
+  "titre": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+  "lien": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+  "date": "2026-11-30T16:38:52+00:00",
+  "resume": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "theregister"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:35.008127+00:00"
  },
  {
   "id": "394bc14931fc",
@@ -1995,7 +1994,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2027,7 +2026,7 @@
   "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2061,7 +2060,7 @@
   "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 33.6,
+   "source": 33.8,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -2098,7 +2097,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 29.2,
+   "source": 29.5,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -2121,24 +2120,28 @@
   "collecte": "2026-12-03T06:30:36.894721+00:00"
  },
  {
-  "id": "f1fd51fc4d0e",
-  "source": "theregister",
-  "titre": "Russian Post hacking defendant ordered to undergo psychiatric treatment",
-  "lien": "https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391",
-  "date": "2026-11-30T16:15:00+00:00",
-  "resume": "Moscow court exempts programmer from criminal responsibility after finding he could not understand or control his actions",
+  "id": "db9899216832",
+  "source": "lmi",
+  "titre": "Cyberattaque au CHU de Bordeaux : 30 Go de données volés",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles",
+  "date": "2026-11-30T14:09:17+00:00",
+  "resume": "Le CHU de Bordeaux a été victime d'une intrusion informatique détectée le 23 novembre. Selon les premières investigations, près de 30 Go de données ont été consultés et exfiltrés, dont une partie provient du dossier patient informatisé.",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
-  "sous_themes": [],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
   "score": 46,
   "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 14,
+   "source": 33.4,
+   "criticite": 6,
+   "corroboration": 7,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "chu"
+   ]
   },
   "retenu": true,
   "une": false,
@@ -2146,13 +2149,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 2,
   "corrobore_par": [
-   "therecord",
-   "thn"
+   "zataz"
   ],
   "iteration": 3,
-  "collecte": "2026-11-30T16:39:15.039456+00:00"
+  "collecte": "2026-11-30T16:39:10.500140+00:00"
  },
  {
   "id": "56f18befbaa9",
@@ -2188,6 +2190,40 @@
   "collecte": "2026-11-30T16:39:10.500140+00:00"
  },
  {
+  "id": "f1fd51fc4d0e",
+  "source": "theregister",
+  "titre": "Russian Post hacking defendant ordered to undergo psychiatric treatment",
+  "lien": "https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391",
+  "date": "2026-11-30T16:15:00+00:00",
+  "resume": "Moscow court exempts programmer from criminal responsibility after finding he could not understand or control his actions",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 45,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "therecord",
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:15.039456+00:00"
+ },
+ {
   "id": "c3fe06df05bb",
   "source": "mittr",
   "titre": "Greater Zurich: A frontier lab for physical AI",
@@ -2203,7 +2239,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 33.6,
+   "source": 33.8,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
@@ -2241,7 +2277,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -2261,6 +2297,42 @@
   "collecte": "2026-11-30T16:39:09.184297+00:00"
  },
  {
+  "id": "71331debdae3",
+  "source": "huggingface",
+  "titre": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "lien": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "date": "2026-11-30T15:10:01+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 29.5,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "actuia",
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:18.907268+00:00"
+ },
+ {
   "id": "eb242d642b94",
   "source": "lemagit",
   "titre": "Ransomware : un affidé Rhysida s’est également mis à l’IA",
@@ -2277,7 +2349,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -2312,7 +2384,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -2332,43 +2404,6 @@
   "collecte": "2026-12-03T06:30:29.629764+00:00"
  },
  {
-  "id": "ba022eb3badf",
-  "source": "itconnect",
-  "titre": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
-  "lien": "https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/",
-  "date": "2026-11-30T15:38:19+00:00",
-  "resume": "nvdriver, un pilote noyau Linux open source pour GPU NVIDIA réécrit en Rust avec l'IA, et il promet de lever les bridages logiciels imposés par NVIDIA. Le post nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels a été publié sur IT-Connect .",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Usages & outils"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 33.8,
-   "criticite": 8,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "nvidia",
-    "open source"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.214477+00:00"
- },
- {
   "id": "2858dc39f895",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans GLPI (30 novembre 2026)",
@@ -2384,7 +2419,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2419,7 +2454,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2450,7 +2485,7 @@
   "sous_themes": [],
   "score": 42,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2483,7 +2518,7 @@
   "sous_themes": [],
   "score": 42,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2516,7 +2551,7 @@
   "sous_themes": [],
   "score": 42,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2554,7 +2589,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 35.0,
+   "source": 34.9,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2585,7 +2620,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2623,7 +2658,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2656,7 +2691,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 35.0,
+   "source": 34.9,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -2876,41 +2911,6 @@
   "collecte": "2026-11-30T16:39:16.221733+00:00"
  },
  {
-  "id": "71331debdae3",
-  "source": "huggingface",
-  "titre": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-  "lien": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-  "date": "2026-11-30T15:10:01+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 36,
-  "criteres": {
-   "source": 29.2,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "actuia"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:18.907268+00:00"
- },
- {
   "id": "735dcabb1412",
   "source": "huggingface",
   "titre": "AutoFA: Towards Targeted AI Improvement",
@@ -2924,7 +2924,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 29.2,
+   "source": 29.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2957,7 +2957,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 29.2,
+   "source": 29.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2993,7 +2993,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3026,7 +3026,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3121,7 +3121,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 29.2,
+   "source": 29.5,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -3152,7 +3152,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3170,6 +3170,35 @@
   "collecte": "2026-11-30T16:39:08.214477+00:00"
  },
  {
+  "id": "022143dfb0d7",
+  "source": "heise",
+  "titre": "KI und Kryptografie: Gerüchte um bevorstehende Bekanntgabe eines Durchbruchs",
+  "lien": "https://www.heise.de/news/KI-und-Kryptografie-Geruechte-um-geknackte-Verschluesselung-11542342.html",
+  "date": "2026-11-30T10:13:00+00:00",
+  "resume": "In der Fachwelt kursieren Gerüchte, KI könnte etablierte Verschlüsselungsverfahren geknackt haben. Ein neues Expertengremium will Forschungsergebnisse bewerten.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:14.203526+00:00"
+ },
+ {
   "id": "6b87370254b6",
   "source": "zataz",
   "titre": "Grenoble : un accès à un pare-feu Fortinet mis en vente",
@@ -3183,9 +3212,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 34,
+  "score": 33,
   "criteres": {
-   "source": 29.0,
+   "source": 28.4,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -3203,35 +3232,6 @@
   "corrobore_par": [],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:29.564096+00:00"
- },
- {
-  "id": "022143dfb0d7",
-  "source": "heise",
-  "titre": "KI und Kryptografie: Gerüchte um bevorstehende Bekanntgabe eines Durchbruchs",
-  "lien": "https://www.heise.de/news/KI-und-Kryptografie-Geruechte-um-geknackte-Verschluesselung-11542342.html",
-  "date": "2026-11-30T10:13:00+00:00",
-  "resume": "In der Fachwelt kursieren Gerüchte, KI könnte etablierte Verschlüsselungsverfahren geknackt haben. Ein neues Expertengremium will Forschungsergebnisse bewerten.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 33,
-  "criteres": {
-   "source": 33.3,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:14.203526+00:00"
  },
  {
   "id": "81ab5a10f096",
@@ -3263,35 +3263,6 @@
   "corrobore_par": [],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:11.224889+00:00"
- },
- {
-  "id": "74b167564593",
-  "source": "theregister",
-  "titre": "Ofcom slaps porn providers with £875K in fines for skipping age checks",
-  "lien": "https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325",
-  "date": "2026-11-30T12:52:19+00:00",
-  "resume": "Regulator has plenty of practice issuing penalties, rather less success collecting them overseas",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 32,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:15.039456+00:00"
  },
  {
   "id": "b9fb929a85cd",
@@ -3328,6 +3299,35 @@
   "collecte": "2026-12-03T06:30:31.132362+00:00"
  },
  {
+  "id": "74b167564593",
+  "source": "theregister",
+  "titre": "Ofcom slaps porn providers with £875K in fines for skipping age checks",
+  "lien": "https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325",
+  "date": "2026-11-30T12:52:19+00:00",
+  "resume": "Regulator has plenty of practice issuing penalties, rather less success collecting them overseas",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 31,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:15.039456+00:00"
+ },
+ {
   "id": "21a1efaa3420",
   "source": "theregister",
   "titre": "ARTEX may be dangerous, but it's also dumb enough to hack itself",
@@ -3342,9 +3342,9 @@
   "sous_themes": [
    "H2:Usages & outils"
   ],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3453,12 +3453,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
    "certfr",
    "itconnect",
-   "securityweek"
+   "securityweek",
+   "theregister"
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:16.382701+00:00"
@@ -3512,7 +3513,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 32.8,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

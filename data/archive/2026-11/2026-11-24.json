@@ -59,11 +59,11 @@
    "H2:Agents IA",
    "H2:Régulation & éthique"
   ],
-  "score": 89,
+  "score": 82,
   "criteres": {
    "source": 34.9,
    "criticite": 40,
-   "corroboration": 14,
+   "corroboration": 7,
    "bruit": 0,
    "motifs": [
     "zero-day",
@@ -79,9 +79,8 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 2,
   "corrobore_par": [
-   "darkreading",
    "theverge"
   ],
   "iteration": 1,
@@ -250,86 +249,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "79075960ac41",
-  "source": "securityweek",
-  "titre": "VMware Updates Patch Critical ESX, vCenter Vulnerabilities",
-  "lien": "https://www.securityweek.com/vmware-updates-patch-critical-esx-vcenter-vulnerabilities/",
-  "date": "2026-11-24T16:32:56+00:00",
-  "resume": "Correctifs pour des failles critiques ESX et vCenter, dont un contournement d'authentification.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 64,
-  "criteres": {
-   "source": 36.3,
-   "criticite": 8,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "critical"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "heise",
-   "thn"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "c5cc39736b57",
-  "source": "theregister",
-  "titre": "European Commission confirms personal data stolen in AI-assisted cyberattack",
-  "lien": "https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834",
-  "date": "2026-11-24T11:32:41+00:00",
-  "resume": "EU Academy names and email addresses exposed, with users warned via website notice rather than contacted directly",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Sécurité de l'IA"
-  ],
-  "score": 63,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 11,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "stolen",
-    "europe"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "itconnect",
-   "silicon"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
   "id": "51d7ec861501",
   "source": "bleeping",
   "titre": "ShinyHunters claims to return after FBI arrests, uses old PGP keys as proof",
@@ -464,7 +383,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -478,18 +397,57 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 8,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
    "darkreading",
    "elastic",
    "heise",
-   "therecord",
-   "theregister",
    "thn"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "c5cc39736b57",
+  "source": "theregister",
+  "titre": "European Commission confirms personal data stolen in AI-assisted cyberattack",
+  "lien": "https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834",
+  "date": "2026-11-24T11:32:41+00:00",
+  "resume": "EU Academy names and email addresses exposed, with users warned via website notice rather than contacted directly",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Sécurité de l'IA"
+  ],
+  "score": 62,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 11,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "stolen",
+    "europe"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "itconnect",
+   "silicon"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
   "id": "c2510bd23f3d",
@@ -587,7 +545,7 @@
   ],
   "score": 61,
   "criteres": {
-   "source": 31.3,
+   "source": 31.5,
    "criticite": 10,
    "corroboration": 20,
    "bruit": 0,
@@ -630,7 +588,7 @@
   ],
   "score": 58,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -802,7 +760,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -840,7 +798,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -862,43 +820,6 @@
   "collecte": "2026-11-27T14:45:33.035912+00:00"
  },
  {
-  "id": "05e0a7251671",
-  "source": "itconnect",
-  "titre": "ElixirOffice : une suite bureautique open source qui s'adresse aux habitués de Microsoft Office",
-  "lien": "https://www.it-connect.fr/elixiroffice-suite-bureautique-libre-microsoft-office/",
-  "date": "2026-11-24T17:00:00+00:00",
-  "resume": "Suite libre basée sur Euro-Office qui reprend l'interface ruban de Microsoft Office pour faciliter la transition.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 33.8,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "algorithmwatch",
-   "certfr",
-   "lemagit",
-   "silicon",
-   "theregister"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "3adde04a43fc",
   "source": "itconnect",
   "titre": "Free lance Traduction Live : vos appels traduits en direct dans 10 langues, sans application",
@@ -910,7 +831,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -922,9 +843,8 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 4,
   "corrobore_par": [
-   "certfr",
    "lemagit",
    "theregister",
    "thn"
@@ -949,7 +869,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
@@ -972,42 +892,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "b2e7a87cfb90",
-  "source": "lemagit",
-  "titre": "Flex Credits de Workday : où en sont réellement les clients européens ? (Entretien)",
-  "lien": "https://www.lemagit.fr/actualites/366655373/Workday-face-aux-Flex-Credits-ou-en-sont-reellement-les-clients-europeens-Entretien",
-  "date": "2026-11-24T03:45:00+00:00",
-  "resume": "Achats prudents, périmètre limité, simulation pour anticiper les coûts : en Europe du Sud, les grands comptes sont en train de tester les crédits de Workday pour l’IA. Côté contrat, comptez 3 à 4 mois de négociation en plus, selon Hervé Uzan, group vice president EMEA South, qui anticipe un passage réel à l’échelle en…",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 54,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 5,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "européen"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:33.035912+00:00"
- },
- {
   "id": "e207f9d49eea",
   "source": "itconnect",
   "titre": "Entra Connect Health : une faille exploitée a exposé les e-mails des admins de tenants Microsoft",
@@ -1023,7 +907,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
@@ -1045,34 +929,38 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "55c29acf0e7a",
-  "source": "darkreading",
-  "titre": "Satellites Have a Ground-Level Cybersecurity Problem",
-  "lien": "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
-  "date": "2026-11-24T22:05:34+00:00",
-  "resume": "Les infrastructures terrestres des services satellitaires deviennent un point faible émergent.",
+  "id": "79075960ac41",
+  "source": "securityweek",
+  "titre": "VMware Updates Patch Critical ESX, vCenter Vulnerabilities",
+  "lien": "https://www.securityweek.com/vmware-updates-patch-critical-esx-vcenter-vulnerabilities/",
+  "date": "2026-11-24T16:32:56+00:00",
+  "resume": "Correctifs pour des failles critiques ESX et vCenter, dont un contournement d'authentification.",
   "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 53,
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 51,
   "criteres": {
-   "source": 33.4,
-   "criticite": 0,
-   "corroboration": 20,
+   "source": 36.2,
+   "criticite": 8,
+   "corroboration": 7,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "critical"
+   ]
   },
   "retenu": true,
   "une": false,
   "flash": false,
   "signal": false,
   "signal_termes": [],
-  "signal_confirme": false,
-  "corroboration": 4,
+  "signal_confirme": null,
+  "corroboration": 2,
   "corrobore_par": [
-   "itconnect",
-   "theregister",
-   "thn"
+   "bleeping"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -1091,9 +979,9 @@
   "sous_themes": [
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 52,
+  "score": 51,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1125,9 +1013,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 52,
+  "score": 51,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1144,40 +1032,6 @@
    "darkreading",
    "lemagit",
    "silicon"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "b287c3cee04b",
-  "source": "theregister",
-  "titre": "Orgs that leak data 'prioritize corporate interests over customers' says Have I Been Pwned’s Troy Hunt",
-  "lien": "https://www.theregister.com/security/2026/11/24/orgs-that-leak-data-prioritize-corporate-interests-over-customers-says-have-i-been-pwneds-troy-hunt/5311802",
-  "date": "2026-11-24T05:13:51+00:00",
-  "resume": "Leakers move through denial, bargaining, delay, legal threats, then claiming Hunt is the real villain",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "darkreading",
-   "itconnect",
-   "securityweek",
-   "thn"
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:40.548828+00:00"
@@ -1200,9 +1054,9 @@
    "H2:Marché & industrie",
    "H3:Durcissement & DevSecOps"
   ],
-  "score": 52,
+  "score": 51,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1241,7 +1095,7 @@
   ],
   "score": 50,
   "criteres": {
-   "source": 31.3,
+   "source": 31.5,
    "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
@@ -1501,7 +1355,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 13,
    "corroboration": 0,
    "bruit": 0,
@@ -1537,7 +1391,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1574,7 +1428,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1610,7 +1464,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -1651,7 +1505,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -1689,7 +1543,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1726,7 +1580,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -1782,6 +1636,38 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "b287c3cee04b",
+  "source": "theregister",
+  "titre": "Orgs that leak data 'prioritize corporate interests over customers' says Have I Been Pwned’s Troy Hunt",
+  "lien": "https://www.theregister.com/security/2026/11/24/orgs-that-leak-data-prioritize-corporate-interests-over-customers-says-have-i-been-pwneds-troy-hunt/5311802",
+  "date": "2026-11-24T05:13:51+00:00",
+  "resume": "Leakers move through denial, bargaining, delay, legal threats, then claiming Hunt is the real villain",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 45,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "itconnect",
+   "securityweek"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
   "id": "cbdcfcb23a63",
   "source": "bleeping",
   "titre": "Turnitin discloses cyberattack affecting customer-facing systems",
@@ -1815,6 +1701,40 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "a07c2bdb26f0",
+  "source": "actuia",
+  "titre": "À Choose France, les 3 milliards de centres de données datent de juillet",
+  "lien": "https://www.actuia.com/actualite/a-choose-france-les-3-milliards-de-centres-de-donnees-datent-de-juillet/",
+  "date": "2026-11-24T13:01:00+00:00",
+  "resume": "Le seul projet numérique chiffré en milliards présenté à Choose France avait été annoncé plusieurs mois plus tôt.",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 32.2,
+   "criticite": 11,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "milliard",
+    "france"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "798e905bbe23",
   "source": "lemagit",
   "titre": "IA : tout savoir sur l'émergence des modèles de décision",
@@ -1834,7 +1754,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -1854,27 +1774,24 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "a07c2bdb26f0",
-  "source": "actuia",
-  "titre": "À Choose France, les 3 milliards de centres de données datent de juillet",
-  "lien": "https://www.actuia.com/actualite/a-choose-france-les-3-milliards-de-centres-de-donnees-datent-de-juillet/",
-  "date": "2026-11-24T13:01:00+00:00",
-  "resume": "Le seul projet numérique chiffré en milliards présenté à Choose France avait été annoncé plusieurs mois plus tôt.",
-  "horizon": "H2",
+  "id": "05e0a7251671",
+  "source": "itconnect",
+  "titre": "ElixirOffice : une suite bureautique open source qui s'adresse aux habitués de Microsoft Office",
+  "lien": "https://www.it-connect.fr/elixiroffice-suite-bureautique-libre-microsoft-office/",
+  "date": "2026-11-24T17:00:00+00:00",
+  "resume": "Suite libre basée sur Euro-Office qui reprend l'interface ruban de Microsoft Office pour faciliter la transition.",
+  "horizon": "H1",
   "themes": [],
   "sous_themes": [
-   "H2:Marché & industrie"
+   "H1:Vulnérabilités & correctifs"
   ],
-  "score": 40,
+  "score": 41,
   "criteres": {
-   "source": 28.9,
-   "criticite": 11,
-   "corroboration": 0,
+   "source": 33.9,
+   "criticite": 0,
+   "corroboration": 7,
    "bruit": 0,
-   "motifs": [
-    "milliard",
-    "france"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -1882,8 +1799,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 2,
+  "corrobore_par": [
+   "lemagit"
+  ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
  },
@@ -1924,6 +1843,39 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "b2e7a87cfb90",
+  "source": "lemagit",
+  "titre": "Flex Credits de Workday : où en sont réellement les clients européens ? (Entretien)",
+  "lien": "https://www.lemagit.fr/actualites/366655373/Workday-face-aux-Flex-Credits-ou-en-sont-reellement-les-clients-europeens-Entretien",
+  "date": "2026-11-24T03:45:00+00:00",
+  "resume": "Achats prudents, périmètre limité, simulation pour anticiper les coûts : en Europe du Sud, les grands comptes sont en train de tester les crédits de Workday pour l’IA. Côté contrat, comptez 3 à 4 mois de négociation en plus, selon Hervé Uzan, group vice president EMEA South, qui anticipe un passage réel à l’échelle en…",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 35.1,
+   "criticite": 5,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "européen"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:33.035912+00:00"
+ },
+ {
   "id": "3ab7933eead0",
   "source": "sans",
   "titre": "Scanning from Subnet 109.160.32.0/24",
@@ -1939,7 +1891,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 32.8,
+   "source": 33.0,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1974,7 +1926,7 @@
   ],
   "score": 38,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -2010,7 +1962,7 @@
   "sous_themes": [],
   "score": 38,
   "criteres": {
-   "source": 31.3,
+   "source": 31.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2043,7 +1995,7 @@
   "sous_themes": [],
   "score": 38,
   "criteres": {
-   "source": 31.3,
+   "source": 31.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2107,7 +2059,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2140,7 +2092,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2173,7 +2125,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2206,7 +2158,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2239,7 +2191,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2272,7 +2224,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2305,7 +2257,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2338,7 +2290,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2389,6 +2341,68 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "55c29acf0e7a",
+  "source": "darkreading",
+  "titre": "Satellites Have a Ground-Level Cybersecurity Problem",
+  "lien": "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
+  "date": "2026-11-24T22:05:34+00:00",
+  "resume": "Les infrastructures terrestres des services satellitaires deviennent un point faible émergent.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 32.7,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": false,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "a110e0a0aa96",
+  "source": "actuia",
+  "titre": "De la stratégie aux usages métiers : quelles compétences pour piloter et déployer l'intelligence artificielle ?",
+  "lien": "https://www.actuia.com/actualite/de-la-strategie-aux-usages-metiers-quelles-competences-pour-piloter-et-deployer-lintelligence-artificielle-1/",
+  "date": "2026-11-24T12:21:25+00:00",
+  "resume": "Présentation de trois parcours de formation à l'IA proposés par IMT-BS.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 32,
+  "criteres": {
+   "source": 32.2,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "eca3ffd83db3",
   "source": "theregister",
   "titre": "An AI coding agent, a browser, and a Mac tool found a financial firm's access key in under 6 minutes",
@@ -2405,9 +2419,9 @@
    "H2:Agents IA",
    "H2:Usages & outils"
   ],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2423,39 +2437,6 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "a110e0a0aa96",
-  "source": "actuia",
-  "titre": "De la stratégie aux usages métiers : quelles compétences pour piloter et déployer l'intelligence artificielle ?",
-  "lien": "https://www.actuia.com/actualite/de-la-strategie-aux-usages-metiers-quelles-competences-pour-piloter-et-deployer-lintelligence-artificielle-1/",
-  "date": "2026-11-24T12:21:25+00:00",
-  "resume": "Présentation de trois parcours de formation à l'IA proposés par IMT-BS.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 29,
-  "criteres": {
-   "source": 28.9,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "3dbb1f81fb16",
@@ -2577,11 +2558,11 @@
    "H1:Vulnérabilités & correctifs",
    "H2:Sécurité de l'IA"
   ],
-  "score": 15,
+  "score": 8,
   "criteres": {
    "source": 35.8,
    "criticite": 0,
-   "corroboration": 14,
+   "corroboration": 7,
    "bruit": -35,
    "motifs": []
   },
@@ -2591,45 +2572,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 2,
   "corrobore_par": [
-   "darkreading",
-   "thn"
+   "darkreading"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "706315e6af29",
-  "source": "sans",
-  "titre": "ISC Stormcast For Tuesday, November 24th, 2026 https://isc.sans.edu/podcastdetail/10192, (Tue, Nov 24th)",
-  "lien": "https://isc.sans.edu/diary/rss/33552",
-  "date": "2026-11-24T02:00:04+00:00",
-  "resume": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-  "horizon": "H3",
-  "themes": [],
-  "sous_themes": [],
-  "score": 12,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": -35,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "theverge",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.595837+00:00"
  },
  {
   "id": "e3ea05c0b6ef",
@@ -2643,7 +2591,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
@@ -2723,5 +2671,34 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:36.911689+00:00"
+ },
+ {
+  "id": "706315e6af29",
+  "source": "sans",
+  "titre": "ISC Stormcast For Tuesday, November 24th, 2026 https://isc.sans.edu/podcastdetail/10192, (Tue, Nov 24th)",
+  "lien": "https://isc.sans.edu/diary/rss/33552",
+  "date": "2026-11-24T02:00:04+00:00",
+  "resume": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+  "horizon": "H3",
+  "themes": [],
+  "sous_themes": [],
+  "score": 0,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": -35,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.595837+00:00"
  }
 ]

@@ -35,58 +35,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 4,
   "corrobore_par": [
    "bleeping",
    "heise",
-   "sans",
-   "securityweek",
-   "therecord",
-   "theverge"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:55.757229+00:00"
- },
- {
-  "id": "c297f710d47d",
-  "source": "thn",
-  "titre": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-  "lien": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-  "date": "2026-12-03T17:04:49+00:00",
-  "resume": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as…",
-  "horizon": "H2",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT",
-   "H2:Agents IA",
-   "H2:Usages & outils"
-  ],
-  "score": 81,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 26,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "security",
-    "agent",
-    "report"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": true,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "darkreading",
-   "securityweek",
-   "theverge"
+   "securityweek"
   ],
   "iteration": 5,
   "collecte": "2026-12-04T06:45:55.757229+00:00"
@@ -126,9 +79,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "bleeping",
+   "darkreading",
    "lmi",
    "securityweek"
   ],
@@ -177,6 +131,49 @@
   "collecte": "2026-12-04T06:45:55.757229+00:00"
  },
  {
+  "id": "c297f710d47d",
+  "source": "thn",
+  "titre": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+  "lien": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+  "date": "2026-12-03T17:04:49+00:00",
+  "resume": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as…",
+  "horizon": "H2",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H2:Agents IA",
+   "H2:Usages & outils"
+  ],
+  "score": 75,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 26,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "security",
+    "agent",
+    "report"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "securityweek",
+   "theverge"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:55.757229+00:00"
+ },
+ {
   "id": "ef8f65d622f7",
   "source": "securityweek",
   "titre": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
@@ -192,7 +189,7 @@
   ],
   "score": 70,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 14,
    "corroboration": 20,
    "bruit": 0,
@@ -236,7 +233,7 @@
   ],
   "score": 70,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 14,
    "corroboration": 20,
    "bruit": 0,
@@ -345,45 +342,6 @@
   "collecte": "2026-12-04T06:45:55.757229+00:00"
  },
  {
-  "id": "d09e4832c64b",
-  "source": "securityweek",
-  "titre": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
-  "lien": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
-  "date": "2026-12-03T12:13:50+00:00",
-  "resume": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 68,
-  "criteres": {
-   "source": 36.3,
-   "criticite": 12,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "exploit"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "heise",
-   "theverge",
-   "thn"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:55.844845+00:00"
- },
- {
   "id": "0601c7794c9f",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans les produits Mitel (03 décembre 2026)",
@@ -399,7 +357,7 @@
   ],
   "score": 67,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -439,7 +397,7 @@
   ],
   "score": 67,
   "criteres": {
-   "source": 31.3,
+   "source": 31.5,
    "criticite": 16,
    "corroboration": 20,
    "bruit": 0,
@@ -495,10 +453,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 7,
   "corrobore_par": [
    "bleeping",
+   "darkreading",
    "krebs",
+   "silicon",
    "therecord",
    "theregister"
   ],
@@ -560,7 +520,7 @@
   ],
   "score": 64,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -602,7 +562,7 @@
   ],
   "score": 64,
   "criteres": {
-   "source": 35.0,
+   "source": 34.9,
    "criticite": 22,
    "corroboration": 7,
    "bruit": 0,
@@ -624,6 +584,86 @@
   ],
   "iteration": 5,
   "collecte": "2026-12-04T06:45:58.024307+00:00"
+ },
+ {
+  "id": "27a3c7058274",
+  "source": "actuia",
+  "titre": "Les industriels européens sont invités à financer la conception de leurs propres puces d'IA",
+  "lien": "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/",
+  "date": "2026-12-03T03:54:39+00:00",
+  "resume": "Huit groupes européens ont annoncé à l'Élysée des projets communs dans les puces, le calcul et l'IA industrielle, sans montant de financement. L'Élysée en attend jusqu'à 150 milliards d'euros de PIB supplémentaire par an. Le rapport Snabe, endossé par le sommet, propose une maison de conception de puces financée par…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 63,
+  "criteres": {
+   "source": 32.2,
+   "criticite": 17,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "rapport",
+    "milliard",
+    "européen"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lmi",
+   "silicon"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:31.568409+00:00"
+ },
+ {
+  "id": "6d5583adc9e2",
+  "source": "lemagit",
+  "titre": "Monétisation des agents IA et des serveurs MCP : Salesforce serre la vis",
+  "lien": "https://www.lemagit.fr/actualites/366655642/Monetisation-des-agents-IA-et-des-serveurs-MCP-Salesforce-serre-la-vis",
+  "date": "2026-12-03T13:02:00+00:00",
+  "resume": "Dans son modèle tarifaire, Salesforce identifie désormais deux types d’agents IA, ceux des métiers et ceux des entreprises. Ces derniers, plus autonomes, consommeront des crédits flex lorsqu’ils utilisent le serveur MCP du géant du CRM.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Modèles & recherche"
+  ],
+  "score": 63,
+  "criteres": {
+   "source": 35.1,
+   "criticite": 8,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "actuia",
+   "lebigdata",
+   "silicon"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:50.818029+00:00"
  },
  {
   "id": "dc53220e83cb",
@@ -653,15 +693,93 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "darkreading",
+   "itconnect",
    "sans",
    "securityweek",
    "theregister"
   ],
   "iteration": 5,
   "collecte": "2026-12-04T06:45:55.757229+00:00"
+ },
+ {
+  "id": "e1af643ee74a",
+  "source": "bleeping",
+  "titre": "Port of Rotterdam Authority discloses data breach after cyberattack",
+  "lien": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+  "date": "2026-12-03T09:08:34+00:00",
+  "resume": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 62,
+  "criteres": {
+   "source": 35.8,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "therecord",
+   "theverge",
+   "thn"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:55.619859+00:00"
+ },
+ {
+  "id": "d09e4832c64b",
+  "source": "securityweek",
+  "titre": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+  "lien": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+  "date": "2026-12-03T12:13:50+00:00",
+  "resume": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 62,
+  "criteres": {
+   "source": 36.2,
+   "criticite": 12,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "exploit"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "theverge",
+   "thn"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:55.844845+00:00"
  },
  {
   "id": "08417843f416",
@@ -691,17 +809,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 10,
+  "corroboration": 7,
   "corrobore_par": [
-   "bleeping",
    "darkreading",
    "heise",
    "lmi",
    "msft",
-   "securityweek",
    "sekoia",
-   "therecord",
-   "theregister"
+   "silicon"
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:35.008127+00:00"
@@ -738,39 +853,39 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "krebs",
    "sans",
    "securityweek",
+   "theregister",
    "theverge"
   ],
   "iteration": 5,
   "collecte": "2026-12-04T06:45:55.757229+00:00"
  },
  {
-  "id": "2c4886d75b86",
-  "source": "thn",
-  "titre": "Patches Take Weeks, Here's What to Do Until Then",
-  "lien": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-  "date": "2026-12-03T12:03:32+00:00",
-  "resume": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations…",
+  "id": "f8c048d576bb",
+  "source": "securityweek",
+  "titre": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+  "lien": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+  "date": "2026-12-03T16:04:12+00:00",
+  "resume": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. ",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs"
+   "H1:Menaces & APT"
   ],
   "score": 61,
   "criteres": {
-   "source": 34.9,
-   "criticite": 6,
+   "source": 36.2,
+   "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "breach"
+    "espionage"
    ]
   },
   "retenu": true,
@@ -781,52 +896,12 @@
   "signal_confirme": null,
   "corroboration": 4,
   "corrobore_par": [
-   "heise",
-   "securityweek",
-   "theverge"
+   "darkreading",
+   "theverge",
+   "thn"
   ],
   "iteration": 5,
-  "collecte": "2026-12-04T06:45:55.757229+00:00"
- },
- {
-  "id": "27a3c7058274",
-  "source": "actuia",
-  "titre": "Les industriels européens sont invités à financer la conception de leurs propres puces d'IA",
-  "lien": "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/",
-  "date": "2026-12-03T03:54:39+00:00",
-  "resume": "Huit groupes européens ont annoncé à l'Élysée des projets communs dans les puces, le calcul et l'IA industrielle, sans montant de financement. L'Élysée en attend jusqu'à 150 milliards d'euros de PIB supplémentaire par an. Le rapport Snabe, endossé par le sommet, propose une maison de conception de puces financée par…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 60,
-  "criteres": {
-   "source": 28.9,
-   "criticite": 17,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "rapport",
-    "milliard",
-    "européen"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lmi",
-   "silicon"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:31.568409+00:00"
+  "collecte": "2026-12-04T06:45:55.844845+00:00"
  },
  {
   "id": "e18c7df687f9",
@@ -843,7 +918,7 @@
   "sous_themes": [],
   "score": 60,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -867,6 +942,46 @@
   "collecte": "2026-12-04T06:45:49.929748+00:00"
  },
  {
+  "id": "72d8e72933a4",
+  "source": "silicon",
+  "titre": "Combien vont coûter les accès agentiques à Salesforce",
+  "lien": "https://www.silicon.fr/cloud-1370/salesforce-agents-tarification-230854",
+  "date": "2026-12-03T17:14:57+00:00",
+  "resume": "Salesforce a communiqué les grandes lignes du modèle économique qui gouvernera les accès headless à son CRM par des agents IA tiers. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Modèles & recherche"
+  ],
+  "score": 60,
+  "criteres": {
+   "source": 31.9,
+   "criticite": 8,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "actuia",
+   "lebigdata",
+   "lemagit"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:52.285105+00:00"
+ },
+ {
   "id": "10747d0e494f",
   "source": "therecord",
   "titre": "European Commission: Meta likely broke the law by allowing scam ads",
@@ -882,7 +997,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 35.0,
+   "source": 34.9,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -896,11 +1011,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 8,
   "corrobore_par": [
    "bleeping",
    "lebigdata",
    "lmi",
+   "silicon",
    "theregister",
    "theverge",
    "thn"
@@ -947,45 +1063,6 @@
   "collecte": "2026-12-04T06:45:55.619859+00:00"
  },
  {
-  "id": "6d5583adc9e2",
-  "source": "lemagit",
-  "titre": "Monétisation des agents IA et des serveurs MCP : Salesforce serre la vis",
-  "lien": "https://www.lemagit.fr/actualites/366655642/Monetisation-des-agents-IA-et-des-serveurs-MCP-Salesforce-serre-la-vis",
-  "date": "2026-12-03T13:02:00+00:00",
-  "resume": "Dans son modèle tarifaire, Salesforce identifie désormais deux types d’agents IA, ceux des métiers et ceux des entreprises. Ces derniers, plus autonomes, consommeront des crédits flex lorsqu’ils utilisent le serveur MCP du géant du CRM.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Modèles & recherche"
-  ],
-  "score": 57,
-  "criteres": {
-   "source": 35.2,
-   "criticite": 8,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lebigdata",
-   "silicon"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:50.818029+00:00"
- },
- {
   "id": "67a56b47dbf6",
   "source": "silicon",
   "titre": "Tech Creators : l’Europe de l’IA s’engage sur 4 chantiers",
@@ -1015,13 +1092,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 7,
   "corrobore_par": [
    "actuia",
    "darkreading",
    "lmi",
    "securityweek",
-   "thn"
+   "thn",
+   "zataz"
   ],
   "iteration": 5,
   "collecte": "2026-12-04T06:45:52.285105+00:00"
@@ -1043,7 +1121,7 @@
   ],
   "score": 57,
   "criteres": {
-   "source": 31.3,
+   "source": 31.5,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -1082,7 +1160,7 @@
   ],
   "score": 57,
   "criteres": {
-   "source": 31.3,
+   "source": 31.5,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -1129,8 +1207,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 8,
   "corrobore_par": [
+   "heise",
    "itconnect",
    "lmi",
    "securityweek",
@@ -1183,44 +1262,6 @@
   "collecte": "2026-12-04T06:45:55.619859+00:00"
  },
  {
-  "id": "e1af643ee74a",
-  "source": "bleeping",
-  "titre": "Port of Rotterdam Authority discloses data breach after cyberattack",
-  "lien": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-  "date": "2026-12-03T09:08:34+00:00",
-  "resume": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 56,
-  "criteres": {
-   "source": 35.8,
-   "criticite": 6,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "therecord",
-   "theverge"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:55.619859+00:00"
- },
- {
   "id": "1b71874bbe71",
   "source": "securityweek",
   "titre": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
@@ -1236,7 +1277,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1248,12 +1289,15 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 8,
   "corrobore_par": [
    "darkreading",
+   "huggingface",
+   "mittr",
    "numerama",
    "silicon",
-   "thn"
+   "thn",
+   "zataz"
   ],
   "iteration": 5,
   "collecte": "2026-12-04T06:45:55.844845+00:00"
@@ -1270,7 +1314,7 @@
   "sous_themes": [],
   "score": 56,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1292,47 +1336,6 @@
   "collecte": "2026-12-04T06:45:55.844845+00:00"
  },
  {
-  "id": "5e4ec99d47e1",
-  "source": "zataz",
-  "titre": "Cyberattaque à la BRED : une fuite de données confirmée",
-  "lien": "https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/",
-  "date": "2026-12-03T05:32:25+00:00",
-  "resume": "La BRED Banque Populaire a suspendu sa banque en ligne et certaines opérations après une fuite de données. Ses premières vérifications n’ont révélé aucune transaction frauduleuse liée à l’attaque. Aprés Binance, aprés Arkéa et de nombreuses autres banques, c’est au tour de de la BRED Banque Populaire d’être visé par…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Phishing & fraude"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 29.0,
-   "criticite": 6,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "fuite"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "heise",
-   "lmi",
-   "numerama",
-   "therecord"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.564096+00:00"
- },
- {
   "id": "291089f96484",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
@@ -1348,7 +1351,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1409,6 +1412,45 @@
   "collecte": "2026-12-04T06:45:55.757229+00:00"
  },
  {
+  "id": "2c4886d75b86",
+  "source": "thn",
+  "titre": "Patches Take Weeks, Here's What to Do Until Then",
+  "lien": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+  "date": "2026-12-03T12:03:32+00:00",
+  "resume": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "theverge"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:55.757229+00:00"
+ },
+ {
   "id": "a3215500ae4d",
   "source": "thn",
   "titre": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
@@ -1436,55 +1478,17 @@
   "signal_confirme": null,
   "corroboration": 9,
   "corrobore_par": [
-   "bleeping",
    "darkreading",
+   "huggingface",
+   "mittr",
    "msft",
    "numerama",
    "securityweek",
    "sekoia",
-   "therecord",
-   "zataz"
+   "silicon"
   ],
   "iteration": 5,
   "collecte": "2026-12-04T06:45:55.757229+00:00"
- },
- {
-  "id": "f8c048d576bb",
-  "source": "securityweek",
-  "titre": "GitHub History Exposes Two Years of Chinese Espionage Orders",
-  "lien": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
-  "date": "2026-12-03T16:04:12+00:00",
-  "resume": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 36.3,
-   "criticite": 5,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "espionage"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "theverge",
-   "thn"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:55.844845+00:00"
  },
  {
   "id": "baf54ed7286f",
@@ -1498,7 +1502,7 @@
   "sous_themes": [],
   "score": 55,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -1521,41 +1525,6 @@
   "collecte": "2026-12-04T06:45:57.833885+00:00"
  },
  {
-  "id": "5a0afbfd0e9e",
-  "source": "therecord",
-  "titre": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
-  "lien": "https://therecord.media/france-cyberattack-bred-breach",
-  "date": "2026-12-03T16:15:00+00:00",
-  "resume": "French cooperative bank BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions following a cyberattack that exposed customers’ personal and banking information.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 55,
-  "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "numerama",
-   "securityweek",
-   "zataz"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:58.024307+00:00"
- },
- {
   "id": "6bf357aa9437",
   "source": "therecord",
   "titre": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
@@ -1572,7 +1541,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 35.0,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1612,7 +1581,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 31.3,
+   "source": 31.5,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -1636,6 +1605,80 @@
   "collecte": "2026-12-04T06:45:59.119450+00:00"
  },
  {
+  "id": "5e4ec99d47e1",
+  "source": "zataz",
+  "titre": "Cyberattaque à la BRED : une fuite de données confirmée",
+  "lien": "https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/",
+  "date": "2026-12-03T05:32:25+00:00",
+  "resume": "La BRED Banque Populaire a suspendu sa banque en ligne et certaines opérations après une fuite de données. Ses premières vérifications n’ont révélé aucune transaction frauduleuse liée à l’attaque. Aprés Binance, aprés Arkéa et de nombreuses autres banques, c’est au tour de de la BRED Banque Populaire d’être visé par…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Phishing & fraude"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 28.4,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "fuite"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "heise",
+   "lmi",
+   "numerama",
+   "therecord"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.564096+00:00"
+ },
+ {
+  "id": "267af8562965",
+  "source": "itconnect",
+  "titre": "PhoneBox : transformer un vieux smartphone Android en dashboard tactile pour votre PC",
+  "lien": "https://www.it-connect.fr/tuto-phonebox-transformer-un-appareil-android-en-dashboard-tactile-pc/",
+  "date": "2026-12-03T17:00:00+00:00",
+  "resume": "Grâce à PhoneBox, créez votre alternative au Stream Deck ou au Xeneon Edge avec une tablette ou un smartphone Android piloté par Linux, Windows ou macOS. Le post PhoneBox : transformer un vieux smartphone Android en dashboard tactile pour votre PC a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 54,
+  "criteres": {
+   "source": 33.9,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "certfr",
+   "huggingface",
+   "numerama"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:49.929748+00:00"
+ },
+ {
   "id": "2be9d898616a",
   "source": "itconnect",
   "titre": "pCloud Pass : les pirates ont bien accédé aux coffres-forts chiffrés des utilisateurs",
@@ -1649,7 +1692,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1672,82 +1715,6 @@
   "collecte": "2026-12-04T06:45:49.929748+00:00"
  },
  {
-  "id": "72d8e72933a4",
-  "source": "silicon",
-  "titre": "Combien vont coûter les accès agentiques à Salesforce",
-  "lien": "https://www.silicon.fr/cloud-1370/salesforce-agents-tarification-230854",
-  "date": "2026-12-03T17:14:57+00:00",
-  "resume": "Salesforce a communiqué les grandes lignes du modèle économique qui gouvernera les accès headless à son CRM par des agents IA tiers. ",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Modèles & recherche"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 8,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lebigdata",
-   "lemagit"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:52.285105+00:00"
- },
- {
-  "id": "0d83388f8918",
-  "source": "theregister",
-  "titre": "UK tells public services to stop paying the ransomware racket",
-  "lien": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
-  "date": "2026-12-03T14:44:00+00:00",
-  "resume": "Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Rançongiciels & extorsion"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 22,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "critical",
-    "ransomware",
-    "critical infrastructure"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:54.841811+00:00"
- },
- {
   "id": "828496264aba",
   "source": "mittr",
   "titre": "Building for two complementary modes of AI work",
@@ -1761,7 +1728,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 33.6,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1798,7 +1765,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1833,7 +1800,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1858,6 +1825,43 @@
   "collecte": "2026-12-04T06:45:54.450093+00:00"
  },
  {
+  "id": "0d83388f8918",
+  "source": "theregister",
+  "titre": "UK tells public services to stop paying the ransomware racket",
+  "lien": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
+  "date": "2026-12-03T14:44:00+00:00",
+  "resume": "Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 53,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 22,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "critical",
+    "ransomware",
+    "critical infrastructure"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:54.841811+00:00"
+ },
+ {
   "id": "5d4608608f6b",
   "source": "darkreading",
   "titre": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
@@ -1869,7 +1873,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1902,7 +1906,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1914,17 +1918,57 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 9,
   "corrobore_par": [
    "actuia",
    "heise",
    "lmi",
    "numerama",
+   "securityweek",
    "therecord",
+   "thn",
    "zataz"
   ],
   "iteration": 5,
   "collecte": "2026-12-04T06:45:57.833885+00:00"
+ },
+ {
+  "id": "02b1eb0d900d",
+  "source": "theverge",
+  "titre": "The head of Zocdoc is preparing for a world without websites",
+  "lien": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+  "date": "2026-12-03T15:28:29+00:00",
+  "resume": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation a…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 53,
+  "criteres": {
+   "source": 31.5,
+   "criticite": 8,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "thn"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:59.119450+00:00"
  },
  {
   "id": "fe320338de5b",
@@ -1940,7 +1984,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1952,8 +1996,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 8,
   "corrobore_par": [
+   "bleeping",
    "heise",
    "lmi",
    "securityweek",
@@ -2014,9 +2059,9 @@
    "H2:Marché & industrie",
    "H2:Usages & outils"
   ],
-  "score": 52,
+  "score": 51,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -2051,9 +2096,9 @@
   "sous_themes": [
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 52,
+  "score": 51,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -2183,75 +2228,6 @@
   "collecte": "2026-12-04T06:45:53.165239+00:00"
  },
  {
-  "id": "f2ae2bf357cd",
-  "source": "bleeping",
-  "titre": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-  "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-  "date": "2026-12-03T07:25:58+00:00",
-  "resume": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 50,
-  "criteres": {
-   "source": 35.8,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "thn"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:55.619859+00:00"
- },
- {
-  "id": "1e6e885918f8",
-  "source": "securityweek",
-  "titre": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
-  "lien": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
-  "date": "2026-12-03T10:32:11+00:00",
-  "resume": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Phishing & fraude",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 50,
-  "criteres": {
-   "source": 36.3,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "heise",
-   "thn"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:55.844845+00:00"
- },
- {
   "id": "1fb6c27fac77",
   "source": "securityweek",
   "titre": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
@@ -2263,7 +2239,7 @@
   "sous_themes": [],
   "score": 50,
   "criteres": {
-   "source": 36.3,
+   "source": 36.2,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2299,7 +2275,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2320,18 +2296,20 @@
   "collecte": "2026-12-04T06:45:50.174606+00:00"
  },
  {
-  "id": "267af8562965",
-  "source": "itconnect",
-  "titre": "PhoneBox : transformer un vieux smartphone Android en dashboard tactile pour votre PC",
-  "lien": "https://www.it-connect.fr/tuto-phonebox-transformer-un-appareil-android-en-dashboard-tactile-pc/",
-  "date": "2026-12-03T17:00:00+00:00",
-  "resume": "Grâce à PhoneBox, créez votre alternative au Stream Deck ou au Xeneon Edge avec une tablette ou un smartphone Android piloté par Linux, Windows ou macOS. Le post PhoneBox : transformer un vieux smartphone Android en dashboard tactile pour votre PC a été publié sur IT-Connect .",
+  "id": "09e0335b1336",
+  "source": "therecord",
+  "titre": "Port of Rotterdam investigating theft of employee data",
+  "lien": "https://therecord.media/rotterdam-port-cyberattack-data",
+  "date": "2026-12-03T17:45:00+00:00",
+  "resume": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
   "horizon": "H1",
-  "themes": [],
+  "themes": [
+   "H1"
+  ],
   "sous_themes": [],
-  "score": 48,
+  "score": 49,
   "criteres": {
-   "source": 33.8,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2345,11 +2323,83 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "huggingface",
-   "numerama"
+   "bleeping",
+   "thn"
   ],
   "iteration": 5,
-  "collecte": "2026-12-04T06:45:49.929748+00:00"
+  "collecte": "2026-12-04T06:45:58.024307+00:00"
+ },
+ {
+  "id": "5a0afbfd0e9e",
+  "source": "therecord",
+  "titre": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+  "lien": "https://therecord.media/france-cyberattack-bred-breach",
+  "date": "2026-12-03T16:15:00+00:00",
+  "resume": "French cooperative bank BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions following a cyberattack that exposed customers’ personal and banking information.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 49,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "numerama",
+   "zataz"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:58.024307+00:00"
+ },
+ {
+  "id": "56536f866570",
+  "source": "theverge",
+  "titre": "OpenAI slapped with a human rights complaint over its climate pollution",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+  "date": "2026-12-03T20:22:46+00:00",
+  "resume": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 31.5,
+   "criticite": 4,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "openai"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:59.119450+00:00"
  },
  {
   "id": "cfb1d41c246e",
@@ -2405,7 +2455,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2440,7 +2490,7 @@
   "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2476,7 +2526,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 32.8,
+   "source": 33.0,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -2535,38 +2585,6 @@
   "collecte": "2026-12-04T06:45:52.285105+00:00"
  },
  {
-  "id": "c7acddaa38f2",
-  "source": "theregister",
-  "titre": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat",
-  "lien": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
-  "date": "2026-12-03T16:33:38+00:00",
-  "resume": "Expert calms infosec's jets after a series of advisories and comments sent industry into panic mode",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 46,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "sans",
-   "theverge"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:54.841811+00:00"
- },
- {
   "id": "cc391c1fdce8",
   "source": "darkreading",
   "titre": "What We Missed: 1Password Breached Via GitHub Account",
@@ -2582,7 +2600,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 33.4,
+   "source": 32.7,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -2604,68 +2622,22 @@
   "collecte": "2026-12-04T06:45:57.833885+00:00"
  },
  {
-  "id": "02b1eb0d900d",
-  "source": "theverge",
-  "titre": "The head of Zocdoc is preparing for a world without websites",
-  "lien": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-  "date": "2026-12-03T15:28:29+00:00",
-  "resume": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation a…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 46,
-  "criteres": {
-   "source": 31.3,
-   "criticite": 8,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:59.119450+00:00"
- },
- {
-  "id": "fee89272a97d",
-  "source": "elastic",
-  "titre": "How Elastic’s SOC decided to let AI close 12% of cases on its own",
-  "lien": "https://www.elastic.co/security-labs/blog/ai-alert-triage-auto-close-soc-cases",
-  "date": "2026-12-03T10:17:36+00:00",
-  "resume": "The post breaks down our AI alert triage accuracy at every confidence level and includes the ES|QL query that produced it, ready to run against your own cases.",
-  "horizon": "H3",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:Automatisation & IA au SOC",
-   "H3:SOC & SIEM"
-  ],
+  "id": "c7acddaa38f2",
+  "source": "theregister",
+  "titre": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat",
+  "lien": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
+  "date": "2026-12-03T16:33:38+00:00",
+  "resume": "Expert calms infosec's jets after a series of advisories and comments sent industry into panic mode",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
   "score": 45,
   "criteres": {
-   "source": 30.8,
-   "criticite": 14,
-   "corroboration": 0,
+   "source": 31.4,
+   "criticite": 0,
+   "corroboration": 14,
    "bruit": 0,
-   "motifs": [
-    "soc",
-    "alert"
-   ]
+   "motifs": []
   },
   "retenu": true,
   "une": false,
@@ -2673,10 +2645,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 3,
+  "corrobore_par": [
+   "sans",
+   "theverge"
+  ],
   "iteration": 5,
-  "collecte": "2026-12-04T06:45:58.678317+00:00"
+  "collecte": "2026-12-04T06:45:54.841811+00:00"
  },
  {
   "id": "a94cd98de61e",
@@ -2753,6 +2728,112 @@
   "collecte": "2026-12-04T06:45:55.619859+00:00"
  },
  {
+  "id": "fee89272a97d",
+  "source": "elastic",
+  "titre": "How Elastic’s SOC decided to let AI close 12% of cases on its own",
+  "lien": "https://www.elastic.co/security-labs/blog/ai-alert-triage-auto-close-soc-cases",
+  "date": "2026-12-03T10:17:36+00:00",
+  "resume": "The post breaks down our AI alert triage accuracy at every confidence level and includes the ES|QL query that produced it, ready to run against your own cases.",
+  "horizon": "H3",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Automatisation & IA au SOC",
+   "H3:SOC & SIEM"
+  ],
+  "score": 44,
+  "criteres": {
+   "source": 30.2,
+   "criticite": 14,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "soc",
+    "alert"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:58.678317+00:00"
+ },
+ {
+  "id": "73294b65227c",
+  "source": "msft",
+  "titre": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+  "lien": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+  "date": "2026-12-03T02:34:26+00:00",
+  "resume": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices. ",
+  "horizon": "H3",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 28.8,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:36.295407+00:00"
+ },
+ {
+  "id": "6133c0663f33",
+  "source": "huggingface",
+  "titre": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "lien": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "date": "2026-12-03T05:01:31+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 43,
+  "criteres": {
+   "source": 29.5,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:36.894721+00:00"
+ },
+ {
   "id": "a59d3c4ed660",
   "source": "bleeping",
   "titre": "American Bar Association battles AI-powered cyberattack",
@@ -2787,24 +2868,20 @@
   "collecte": "2026-12-04T06:45:55.619859+00:00"
  },
  {
-  "id": "73294b65227c",
-  "source": "msft",
-  "titre": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
-  "lien": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
-  "date": "2026-12-03T02:34:26+00:00",
-  "resume": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices. ",
-  "horizon": "H3",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT"
-  ],
-  "score": 42,
+  "id": "f2ae2bf357cd",
+  "source": "bleeping",
+  "titre": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+  "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+  "date": "2026-12-03T07:25:58+00:00",
+  "resume": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 43,
   "criteres": {
-   "source": 28.1,
+   "source": 35.8,
    "criticite": 0,
-   "corroboration": 14,
+   "corroboration": 7,
    "bruit": 0,
    "motifs": []
   },
@@ -2814,13 +2891,48 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 2,
   "corrobore_par": [
-   "bleeping",
+   "darkreading"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:55.619859+00:00"
+ },
+ {
+  "id": "1e6e885918f8",
+  "source": "securityweek",
+  "titre": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+  "lien": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
+  "date": "2026-12-03T10:32:11+00:00",
+  "resume": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Phishing & fraude",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 36.2,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
    "thn"
   ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:36.295407+00:00"
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:55.844845+00:00"
  },
  {
   "id": "a52c4c0558e3",
@@ -2838,7 +2950,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2858,60 +2970,23 @@
   "collecte": "2026-12-04T06:45:50.174606+00:00"
  },
  {
-  "id": "09e0335b1336",
-  "source": "therecord",
-  "titre": "Port of Rotterdam investigating theft of employee data",
-  "lien": "https://therecord.media/rotterdam-port-cyberattack-data",
-  "date": "2026-12-03T17:45:00+00:00",
-  "resume": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
+  "id": "12eaf9e3bd5f",
+  "source": "numerama",
+  "titre": "Pourquoi Renault tourne le dos aux batteries sodium-ion au profit d’une chimie sans cobalt",
+  "lien": "https://www.numerama.com/vroom/2391463-pourquoi-renault-tourne-le-dos-aux-batteries-sodium-ion-au-profit-dune-chimie-sans-cobalt.html",
+  "date": "2026-12-03T17:20:00+00:00",
+  "resume": "Lors d’une visite de son centre de R&D de Lardy, Renault a détaillé ses travaux sur les futures batteries de ses voitures électriques. Le constructeur français ferme la porte au sodium-ion pour parier sur la chimie LNMO sans cobalt. Il nous a expliqué pourquoi.",
   "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
+  "themes": [],
   "sous_themes": [],
   "score": 42,
   "criteres": {
-   "source": 35.0,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "bleeping"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:58.024307+00:00"
- },
- {
-  "id": "56536f866570",
-  "source": "theverge",
-  "titre": "OpenAI slapped with a human rights complaint over its climate pollution",
-  "lien": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-  "date": "2026-12-03T20:22:46+00:00",
-  "resume": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 31.3,
-   "criticite": 4,
+   "source": 29.6,
+   "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "openai"
+    "français"
    ]
   },
   "retenu": false,
@@ -2922,10 +2997,10 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "securityweek"
+   "lemagit"
   ],
   "iteration": 5,
-  "collecte": "2026-12-04T06:45:59.119450+00:00"
+  "collecte": "2026-12-04T06:45:53.165239+00:00"
  },
  {
   "id": "fb1c80106c8d",
@@ -2942,7 +3017,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 33.8,
+   "source": 33.9,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2977,7 +3052,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2997,6 +3072,37 @@
   "collecte": "2026-12-04T06:45:54.450093+00:00"
  },
  {
+  "id": "a465ef6826de",
+  "source": "heise",
+  "titre": "Neue Schutzfunktionen für Pixel- und weitere Android-Smartphones",
+  "lien": "https://www.heise.de/news/Android-17-QPR2-Google-baut-Sicherheitsfunktionen-aus-11547868.html",
+  "date": "2026-12-03T13:05:00+00:00",
+  "resume": "Mit Android 17 QPR 2 erweitert Google die Sicherheitsfunktionen von Android und sortiert einige davon um.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "certfr"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:54.450093+00:00"
+ },
+ {
   "id": "40602031e4e8",
   "source": "heise",
   "titre": "Post-Quanten-Kryptografie: NSA und BSI drängen zum Umstieg",
@@ -3008,7 +3114,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3026,6 +3132,39 @@
   ],
   "iteration": 5,
   "collecte": "2026-12-04T06:45:54.450093+00:00"
+ },
+ {
+  "id": "48274ed06833",
+  "source": "msft",
+  "titre": "What’s new in Microsoft Security: December 2026",
+  "lien": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+  "date": "2026-12-03T17:00:00+00:00",
+  "resume": "This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams. ",
+  "horizon": "H3",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 28.8,
+   "criticite": 4,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "new"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "silicon"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:58.366017+00:00"
  },
  {
   "id": "e601b6267a33",
@@ -3072,9 +3211,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 39,
+  "score": 38,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3092,39 +3231,6 @@
   ],
   "iteration": 5,
   "collecte": "2026-12-04T06:45:54.841811+00:00"
- },
- {
-  "id": "48274ed06833",
-  "source": "msft",
-  "titre": "What’s new in Microsoft Security: December 2026",
-  "lien": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
-  "date": "2026-12-03T17:00:00+00:00",
-  "resume": "This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams. ",
-  "horizon": "H3",
-  "themes": [],
-  "sous_themes": [],
-  "score": 39,
-  "criteres": {
-   "source": 28.1,
-   "criticite": 4,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "new"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "silicon"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:58.366017+00:00"
  },
  {
   "id": "d3521159d532",
@@ -3191,6 +3297,68 @@
   "collecte": "2026-12-04T06:45:53.165239+00:00"
  },
  {
+  "id": "ede2662e35fe",
+  "source": "numerama",
+  "titre": "« Nous sommes à court de superlatifs » : El Niño 2026-2027 est officiellement le plus fort depuis le début des relevés modernes",
+  "lien": "https://www.numerama.com/sciences/2391299-nous-sommes-a-court-de-superlatifs-el-nino-2026-2027-est-officiellement-le-plus-fort-depuis-les-debuts-des-releves-modernes.html",
+  "date": "2026-12-03T15:06:15+00:00",
+  "resume": "L'Organisation météorologique mondiale (OMM) juge quasi certain que l'épisode El Niño en cours, le plus fort depuis 1950, dure au moins jusqu'en mars 2027. « Nous sommes à court de superlatifs », a déclaré la secrétaire générale de l'OMM, Celeste Saulo.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 37,
+  "criteres": {
+   "source": 29.6,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lemagit"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:53.165239+00:00"
+ },
+ {
+  "id": "ac2c1b88ddda",
+  "source": "numerama",
+  "titre": "La PS5 Slim est de retour en stock (et en pack) chez Cdiscount, sans invitation",
+  "lien": "https://www.numerama.com/tech/2391311-la-ps5-slim-est-de-retour-en-stock-et-en-pack-chez-cdiscount-sans-invitation.html",
+  "date": "2026-12-03T14:52:50+00:00",
+  "resume": "Cdiscount vend de nouveau des PS5, sans invitation ni marge de revendeur, mais seulement en pack.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 37,
+  "criteres": {
+   "source": 29.6,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "actuia"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:53.165239+00:00"
+ },
+ {
   "id": "b3a6df729dc4",
   "source": "numerama",
   "titre": "Voici les 11 meilleures applications de 2026 selon Apple (notre chouchou a gagné)",
@@ -3251,37 +3419,6 @@
   ],
   "iteration": 5,
   "collecte": "2026-12-04T06:45:53.165239+00:00"
- },
- {
-  "id": "6133c0663f33",
-  "source": "huggingface",
-  "titre": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-  "lien": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-  "date": "2026-12-03T05:01:31+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [],
-  "score": 36,
-  "criteres": {
-   "source": 29.2,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "darkreading"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:36.894721+00:00"
  },
  {
   "id": "be75355eb76a",
@@ -3394,7 +3531,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3427,7 +3564,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3460,7 +3597,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3493,7 +3630,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3526,7 +3663,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 35.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3557,7 +3694,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3586,7 +3723,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 35.2,
+   "source": 35.1,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3602,37 +3739,6 @@
   "corrobore_par": [],
   "iteration": 5,
   "collecte": "2026-12-04T06:45:50.818029+00:00"
- },
- {
-  "id": "12eaf9e3bd5f",
-  "source": "numerama",
-  "titre": "Pourquoi Renault tourne le dos aux batteries sodium-ion au profit d’une chimie sans cobalt",
-  "lien": "https://www.numerama.com/vroom/2391463-pourquoi-renault-tourne-le-dos-aux-batteries-sodium-ion-au-profit-dune-chimie-sans-cobalt.html",
-  "date": "2026-12-03T17:20:00+00:00",
-  "resume": "Lors d’une visite de son centre de R&D de Lardy, Renault a détaillé ses travaux sur les futures batteries de ses voitures électriques. Le constructeur français ferme la porte au sodium-ion pour parier sur la chimie LNMO sans cobalt. Il nous a expliqué pourquoi.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 35,
-  "criteres": {
-   "source": 29.6,
-   "criticite": 5,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "français"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:53.165239+00:00"
  },
  {
   "id": "9bc803a45d70",
@@ -3681,7 +3787,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 31.3,
+   "source": 31.5,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -3714,7 +3820,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 33.6,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3743,7 +3849,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3792,35 +3898,6 @@
   "collecte": "2026-12-04T06:45:51.721431+00:00"
  },
  {
-  "id": "a465ef6826de",
-  "source": "heise",
-  "titre": "Neue Schutzfunktionen für Pixel- und weitere Android-Smartphones",
-  "lien": "https://www.heise.de/news/Android-17-QPR2-Google-baut-Sicherheitsfunktionen-aus-11547868.html",
-  "date": "2026-12-03T13:05:00+00:00",
-  "resume": "Mit Android 17 QPR 2 erweitert Google die Sicherheitsfunktionen von Android und sortiert einige davon um.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 33,
-  "criteres": {
-   "source": 33.3,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:54.450093+00:00"
- },
- {
   "id": "fb4fb4aabc8c",
   "source": "heise",
   "titre": "Fritz: KI liefert 5000 Funde in FritzOS",
@@ -3832,7 +3909,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3863,7 +3940,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.3,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3912,6 +3989,49 @@
   "collecte": "2026-12-04T06:45:52.285105+00:00"
  },
  {
+  "id": "08f8e0d0135a",
+  "source": "thn",
+  "titre": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+  "lien": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+  "date": "2026-12-03T12:34:55+00:00",
+  "resume": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them…",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Phishing & fraude",
+   "H2:Régulation & éthique",
+   "H3:Durcissement & DevSecOps"
+  ],
+  "score": 32,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 12,
+   "corroboration": 20,
+   "bruit": -35,
+   "motifs": [
+    "hackers exploit"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "securityweek",
+   "theverge"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:55.757229+00:00"
+ },
+ {
   "id": "a12dcc9e294b",
   "source": "theregister",
   "titre": "Upgrading encryption is Y2K without a deadline – but even more painful",
@@ -3923,9 +4043,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3961,9 +4081,9 @@
    "H3:Automatisation & IA au SOC",
    "H3:Détection & threat hunting"
   ],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3996,9 +4116,9 @@
    "H1:Phishing & fraude",
    "H2:Sécurité de l'IA"
   ],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.9,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4076,64 +4196,6 @@
   "collecte": "2026-12-04T06:45:53.165239+00:00"
  },
  {
-  "id": "ede2662e35fe",
-  "source": "numerama",
-  "titre": "« Nous sommes à court de superlatifs » : El Niño 2026-2027 est officiellement le plus fort depuis le début des relevés modernes",
-  "lien": "https://www.numerama.com/sciences/2391299-nous-sommes-a-court-de-superlatifs-el-nino-2026-2027-est-officiellement-le-plus-fort-depuis-les-debuts-des-releves-modernes.html",
-  "date": "2026-12-03T15:06:15+00:00",
-  "resume": "L'Organisation météorologique mondiale (OMM) juge quasi certain que l'épisode El Niño en cours, le plus fort depuis 1950, dure au moins jusqu'en mars 2027. « Nous sommes à court de superlatifs », a déclaré la secrétaire générale de l'OMM, Celeste Saulo.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 30,
-  "criteres": {
-   "source": 29.6,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:53.165239+00:00"
- },
- {
-  "id": "ac2c1b88ddda",
-  "source": "numerama",
-  "titre": "La PS5 Slim est de retour en stock (et en pack) chez Cdiscount, sans invitation",
-  "lien": "https://www.numerama.com/tech/2391311-la-ps5-slim-est-de-retour-en-stock-et-en-pack-chez-cdiscount-sans-invitation.html",
-  "date": "2026-12-03T14:52:50+00:00",
-  "resume": "Cdiscount vend de nouveau des PS5, sans invitation ni marge de revendeur, mais seulement en pack.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 30,
-  "criteres": {
-   "source": 29.6,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:53.165239+00:00"
- },
- {
   "id": "d175d2d366f1",
   "source": "numerama",
   "titre": "Bientôt des films en kit ? Comment Marvel et Disney importent la pire tendance du jeu vidéo au cinéma",
@@ -4178,7 +4240,7 @@
   ],
   "score": 29,
   "criteres": {
-   "source": 29.2,
+   "source": 29.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4196,48 +4258,6 @@
   "collecte": "2026-12-04T06:45:59.036682+00:00"
  },
  {
-  "id": "08f8e0d0135a",
-  "source": "thn",
-  "titre": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-  "lien": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-  "date": "2026-12-03T12:34:55+00:00",
-  "resume": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them…",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Phishing & fraude",
-   "H2:Régulation & éthique",
-   "H3:Durcissement & DevSecOps"
-  ],
-  "score": 26,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 12,
-   "corroboration": 14,
-   "bruit": -35,
-   "motifs": [
-    "hackers exploit"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "securityweek",
-   "theverge"
-  ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:55.757229+00:00"
- },
- {
   "id": "ddec520e7194",
   "source": "sans",
   "titre": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
@@ -4249,7 +4269,7 @@
   "sous_themes": [],
   "score": 18,
   "criteres": {
-   "source": 32.8,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,
@@ -4320,7 +4340,7 @@
   ],
   "score": 11,
   "criteres": {
-   "source": 31.3,
+   "source": 31.5,
    "criticite": 8,
    "corroboration": 7,
    "bruit": -35,
@@ -4389,7 +4409,7 @@
   ],
   "score": 4,
   "criteres": {
-   "source": 32.8,
+   "source": 33.0,
    "criticite": 6,
    "corroboration": 0,
    "bruit": -35,
