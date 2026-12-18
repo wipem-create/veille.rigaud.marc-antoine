@@ -13,9 +13,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 85,
+  "score": 84,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 30,
    "corroboration": 20,
    "bruit": 0,
@@ -31,13 +31,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
    "certfr",
    "heise",
    "lebigdata",
-   "ncsc",
    "securityweek"
   ],
   "iteration": 6,
@@ -57,9 +56,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 72,
+  "score": 71,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 17,
    "corroboration": 20,
    "bruit": 0,
@@ -81,57 +80,13 @@
    "darkreading",
    "heise",
    "lemagit",
-   "ncsc",
    "securityweek",
+   "silicon",
    "therecord",
    "theregister"
   ],
   "iteration": 6,
   "collecte": "2026-12-05T14:03:47.527822+00:00"
- },
- {
-  "id": "ffcdcb70e7c3",
-  "source": "thn",
-  "titre": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-  "lien": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-  "date": "2026-12-05T17:28:53+00:00",
-  "resume": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps…",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs",
-   "H2:Usages & outils"
-  ],
-  "score": 69,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 14,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "critical",
-    "critical infrastructure"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "bleeping",
-   "darkreading",
-   "securityweek",
-   "theregister"
-  ],
-  "iteration": 7,
-  "collecte": "2026-12-06T14:13:33.861429+00:00"
  },
  {
   "id": "4e617fc66a21",
@@ -150,7 +105,7 @@
   ],
   "score": 68,
   "criteres": {
-   "source": 35.8,
+   "source": 35.7,
    "criticite": 18,
    "corroboration": 14,
    "bruit": 0,
@@ -174,6 +129,91 @@
   "collecte": "2026-12-06T14:13:33.719606+00:00"
  },
  {
+  "id": "ffcdcb70e7c3",
+  "source": "thn",
+  "titre": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+  "lien": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+  "date": "2026-12-05T17:28:53+00:00",
+  "resume": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps…",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs",
+   "H2:Usages & outils"
+  ],
+  "score": 68,
+  "criteres": {
+   "source": 34.4,
+   "criticite": 14,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "critical",
+    "critical infrastructure"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "bleeping",
+   "darkreading",
+   "securityweek",
+   "sekoia",
+   "theregister"
+  ],
+  "iteration": 7,
+  "collecte": "2026-12-06T14:13:33.861429+00:00"
+ },
+ {
+  "id": "351e78428f2b",
+  "source": "theverge",
+  "titre": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+  "date": "2026-12-05T19:52:40+00:00",
+  "resume": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 66,
+  "criteres": {
+   "source": 30.2,
+   "criticite": 22,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "security",
+    "release",
+    "openai"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "msft",
+   "thn"
+  ],
+  "iteration": 7,
+  "collecte": "2026-12-06T14:13:35.795203+00:00"
+ },
+ {
   "id": "a9ebef786f09",
   "source": "thn",
   "titre": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
@@ -188,9 +228,9 @@
    "H2:Marché & industrie",
    "H2:Modèles & recherche"
   ],
-  "score": 65,
+  "score": 64,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 10,
    "corroboration": 20,
    "bruit": 0,
@@ -200,7 +240,7 @@
    ]
   },
   "retenu": true,
-  "une": true,
+  "une": false,
   "flash": false,
   "signal": false,
   "signal_termes": [],
@@ -229,9 +269,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 62,
+  "score": 61,
   "criteres": {
-   "source": 27.5,
+   "source": 27.2,
    "criticite": 14,
    "corroboration": 20,
    "bruit": 0,
@@ -260,45 +300,6 @@
   "collecte": "2026-12-06T14:13:30.568012+00:00"
  },
  {
-  "id": "351e78428f2b",
-  "source": "theverge",
-  "titre": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-  "lien": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-  "date": "2026-12-05T19:52:40+00:00",
-  "resume": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 60,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 22,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "security",
-    "release",
-    "openai"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 7,
-  "collecte": "2026-12-06T14:13:35.795203+00:00"
- },
- {
   "id": "77d93dab5f6c",
   "source": "securityweek",
   "titre": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
@@ -312,7 +313,7 @@
   "sous_themes": [],
   "score": 56,
   "criteres": {
-   "source": 36.2,
+   "source": 35.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -324,9 +325,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
+   "darkreading",
    "ncsc",
    "therecord",
    "theverge"
@@ -344,9 +346,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 29.6,
+   "source": 29.4,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -360,9 +362,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "lemagit",
+   "lmi",
    "silicon",
    "theregister"
   ],
@@ -379,9 +382,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -418,9 +421,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 29.6,
+   "source": 29.4,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -458,9 +461,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 51,
+  "score": 50,
   "criteres": {
-   "source": 31.5,
+   "source": 30.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -482,39 +485,6 @@
   "collecte": "2026-12-06T14:13:35.795203+00:00"
  },
  {
-  "id": "6130ea7cddfc",
-  "source": "numerama",
-  "titre": "Les Anneaux de pouvoir saison 4 : à quoi s’attendre pour l’histoire de Sauron, Galadriel et toute la Terre du Milieu ?",
-  "lien": "https://www.numerama.com/pop-culture/2388213-les-anneaux-de-pouvoir-saison-4-a-quoi-sattendre-pour-lhistoire-de-sauron-galadriel-et-toute-la-terre-du-milieu.html",
-  "date": "2026-12-05T13:01:00+00:00",
-  "resume": "Le 24 novembre 2026, Prime Video a commandé une saison 4 des Anneaux de pouvoir, quelques heures avant la mise en ligne du final de la saison 3. Ce final se termine sur la reddition de Sauron, qui se livre lui-même au roi de Númenor.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 50,
-  "criteres": {
-   "source": 29.6,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "certfr",
-   "therecord",
-   "thn"
-  ],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:45.736908+00:00"
- },
- {
   "id": "e1a241b22360",
   "source": "numerama",
   "titre": "Prime Video : grosse livraison de films de Noël pour passer de très bonnes fêtes",
@@ -524,9 +494,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 50,
+  "score": 49,
   "criteres": {
-   "source": 29.6,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -538,9 +508,8 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 6,
   "corrobore_par": [
-   "certfr",
    "lebigdata",
    "lmi",
    "silicon",
@@ -560,9 +529,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 49,
+  "score": 48,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -599,7 +568,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 35.8,
+   "source": 35.7,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -633,9 +602,9 @@
   "sous_themes": [
    "H2:Usages & outils"
   ],
-  "score": 44,
+  "score": 43,
   "criteres": {
-   "source": 29.6,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -656,6 +625,38 @@
   "collecte": "2026-12-05T14:03:45.736908+00:00"
  },
  {
+  "id": "6130ea7cddfc",
+  "source": "numerama",
+  "titre": "Les Anneaux de pouvoir saison 4 : à quoi s’attendre pour l’histoire de Sauron, Galadriel et toute la Terre du Milieu ?",
+  "lien": "https://www.numerama.com/pop-culture/2388213-les-anneaux-de-pouvoir-saison-4-a-quoi-sattendre-pour-lhistoire-de-sauron-galadriel-et-toute-la-terre-du-milieu.html",
+  "date": "2026-12-05T13:01:00+00:00",
+  "resume": "Le 24 novembre 2026, Prime Video a commandé une saison 4 des Anneaux de pouvoir, quelques heures avant la mise en ligne du final de la saison 3. Ce final se termine sur la reddition de Sauron, qui se livre lui-même au roi de Númenor.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 43,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "therecord",
+   "thn"
+  ],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:45.736908+00:00"
+ },
+ {
   "id": "f5f50e32aff6",
   "source": "numerama",
   "titre": "Le jour où la Nasa a fourni une centaine de tampons à Sally Ride pour une semaine dans l’espace",
@@ -667,9 +668,9 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 44,
+  "score": 43,
   "criteres": {
-   "source": 29.6,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -705,7 +706,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 35.8,
+   "source": 35.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -725,6 +726,41 @@
   "collecte": "2026-12-06T14:13:33.719606+00:00"
  },
  {
+  "id": "2e6df4913a4a",
+  "source": "bleeping",
+  "titre": "GL.iNet admits using reverse shells on routers during breach response",
+  "lien": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+  "date": "2026-12-05T15:05:15+00:00",
+  "resume": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 35.7,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 7,
+  "collecte": "2026-12-06T14:13:33.719606+00:00"
+ },
+ {
   "id": "4d8ab301e1ec",
   "source": "thn",
   "titre": "The State of Cybersecurity in the Age of AI",
@@ -739,9 +775,9 @@
   "sous_themes": [
    "H2:Régulation & éthique"
   ],
-  "score": 42,
+  "score": 41,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -770,9 +806,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 42,
+  "score": 41,
   "criteres": {
-   "source": 29.6,
+   "source": 29.4,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -794,41 +830,6 @@
   "collecte": "2026-12-06T14:13:30.920382+00:00"
  },
  {
-  "id": "2e6df4913a4a",
-  "source": "bleeping",
-  "titre": "GL.iNet admits using reverse shells on routers during breach response",
-  "lien": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-  "date": "2026-12-05T15:05:15+00:00",
-  "resume": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 35.8,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 7,
-  "collecte": "2026-12-06T14:13:33.719606+00:00"
- },
- {
   "id": "742533e6b523",
   "source": "theverge",
   "titre": "Brooklyn art space faces backlash after hosting Palantir holiday party",
@@ -838,9 +839,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 38,
+  "score": 37,
   "criteres": {
-   "source": 31.5,
+   "source": 30.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -873,9 +874,9 @@
   "sous_themes": [
    "H2:Usages & outils"
   ],
-  "score": 37,
+  "score": 36,
   "criteres": {
-   "source": 29.6,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -895,6 +896,42 @@
   "collecte": "2026-12-06T14:13:30.920382+00:00"
  },
  {
+  "id": "961182973fe8",
+  "source": "zataz",
+  "titre": "Opération Lotus, anatomie d’une fausse fuite de données",
+  "lien": "https://www.zataz.com/operation-lotus-anatomie-dune-fausse-fuite-de-donnees/",
+  "date": "2026-12-05T12:28:06+00:00",
+  "resume": "Opération Lotus de ZATAZ révèle comment une fausse fuite de données passe des forums pirates aux alertes sur X.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 29.2,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "fuite"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:43.769202+00:00"
+ },
+ {
   "id": "fd5e825d9c43",
   "source": "itconnect",
   "titre": "Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause des vérifications réseau et OneDrive",
@@ -906,7 +943,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 33.9,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -924,29 +961,22 @@
   "collecte": "2026-12-05T14:03:43.342703+00:00"
  },
  {
-  "id": "961182973fe8",
+  "id": "1dbbc283ca4f",
   "source": "zataz",
-  "titre": "Opération Lotus, anatomie d’une fausse fuite de données",
-  "lien": "https://www.zataz.com/operation-lotus-anatomie-dune-fausse-fuite-de-donnees/",
-  "date": "2026-12-05T12:28:06+00:00",
-  "resume": "Opération Lotus de ZATAZ révèle comment une fausse fuite de données passe des forums pirates aux alertes sur X.",
+  "titre": "BrixHub, trois mises en examen pour des données volées",
+  "lien": "https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/",
+  "date": "2026-12-05T08:56:13+00:00",
+  "resume": "Affaire BrixHub : trois mises en examen. Les enquêtes de ZATAZ éclairent les usages des lookups et le risque de doxxing.",
   "horizon": "H1",
-  "themes": [
-   "H1",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 34,
+  "themes": [],
+  "sous_themes": [],
+  "score": 29,
   "criteres": {
-   "source": 28.4,
-   "criticite": 6,
+   "source": 29.2,
+   "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
-   "motifs": [
-    "fuite"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -969,9 +999,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.6,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1000,9 +1030,9 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.6,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1029,9 +1059,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.6,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1058,9 +1088,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.6,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1087,9 +1117,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.6,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1107,35 +1137,6 @@
   "collecte": "2026-12-06T14:13:30.920382+00:00"
  },
  {
-  "id": "1dbbc283ca4f",
-  "source": "zataz",
-  "titre": "BrixHub, trois mises en examen pour des données volées",
-  "lien": "https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/",
-  "date": "2026-12-05T08:56:13+00:00",
-  "resume": "Affaire BrixHub : trois mises en examen. Les enquêtes de ZATAZ éclairent les usages des lookups et le risque de doxxing.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 28,
-  "criteres": {
-   "source": 28.4,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:43.769202+00:00"
- },
- {
   "id": "0cd65fe4d048",
   "source": "numerama",
   "titre": "Peluche du loup mal-aimé, codes de triches de GTA 6, le recap Pop Culture de la semaine",
@@ -1149,9 +1150,9 @@
   "sous_themes": [
    "H3:Durcissement & DevSecOps"
   ],
-  "score": 20,
+  "score": 19,
   "criteres": {
-   "source": 29.6,
+   "source": 29.4,
    "criticite": 5,
    "corroboration": 20,
    "bruit": -35,
@@ -1184,9 +1185,42 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 9,
+  "score": 14,
   "criteres": {
-   "source": 29.6,
+   "source": 29.4,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": -35,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "darkreading",
+   "zataz"
+  ],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:45.736908+00:00"
+ },
+ {
+  "id": "747ecf71cedb",
+  "source": "numerama",
+  "titre": "GTA 6 : vous pouvez acheter la carte officielle de Leonida pour 12 €, ou l’imprimer vous-même pour moins cher",
+  "lien": "https://www.numerama.com/pop-culture/2392837-gta-6-vous-pouvez-acheter-la-carte-officielle-de-leonida-pour-12-e-ou-limprimer-vous-meme-pour-moins-cher.html",
+  "date": "2026-12-05T09:44:25+00:00",
+  "resume": "Rockstar Games commercialise enfin la carte physique de GTA 6. Affichée à seulement 0,99 € sur sa boutique officielle, elle revient toutefois à près de 13 € avec les frais de livraison. Heureusement, une autre solution existe pour celles et ceux qui veulent absolument afficher la carte de Leonida sur leur mur.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 8,
+  "criteres": {
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 14,
    "bruit": -35,
@@ -1200,7 +1234,7 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "bleeping",
+   "darkreading",
    "zataz"
   ],
   "iteration": 6,
@@ -1216,41 +1250,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 9,
+  "score": 1,
   "criteres": {
-   "source": 29.6,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": -35,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "actuia",
-   "securityweek"
-  ],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:45.736908+00:00"
- },
- {
-  "id": "747ecf71cedb",
-  "source": "numerama",
-  "titre": "GTA 6 : vous pouvez acheter la carte officielle de Leonida pour 12 €, ou l’imprimer vous-même pour moins cher",
-  "lien": "https://www.numerama.com/pop-culture/2392837-gta-6-vous-pouvez-acheter-la-carte-officielle-de-leonida-pour-12-e-ou-limprimer-vous-meme-pour-moins-cher.html",
-  "date": "2026-12-05T09:44:25+00:00",
-  "resume": "Rockstar Games commercialise enfin la carte physique de GTA 6. Affichée à seulement 0,99 € sur sa boutique officielle, elle revient toutefois à près de 13 € avec les frais de livraison. Heureusement, une autre solution existe pour celles et ceux qui veulent absolument afficher la carte de Leonida sur leur mur.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 2,
-  "criteres": {
-   "source": 29.6,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": -35,
@@ -1264,7 +1266,7 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "zataz"
+   "actuia"
   ],
   "iteration": 6,
   "collecte": "2026-12-05T14:03:45.736908+00:00"

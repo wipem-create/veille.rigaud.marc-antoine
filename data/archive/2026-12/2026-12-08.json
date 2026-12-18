@@ -13,9 +13,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 90,
+  "score": 89,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 35,
    "corroboration": 20,
    "bruit": 0,
@@ -32,14 +32,55 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "certfr",
    "lmi",
-   "sans"
+   "sans",
+   "theregister"
   ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:55.291250+00:00"
+ },
+ {
+  "id": "30ff7996d0ab",
+  "source": "bleeping",
+  "titre": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+  "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+  "date": "2026-12-08T19:03:53+00:00",
+  "resume": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 83,
+  "criteres": {
+   "source": 35.7,
+   "criticite": 27,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "zero day",
+    "exploited"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": true,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "mittr",
+   "theverge",
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:55.019471+00:00"
  },
  {
   "id": "de24d2d53712",
@@ -57,9 +98,9 @@
    "H2:Modèles & recherche",
    "H2:Sécurité de l'IA"
   ],
-  "score": 81,
+  "score": 80,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 26,
    "corroboration": 20,
    "bruit": 0,
@@ -86,45 +127,6 @@
   "collecte": "2026-12-09T18:43:55.291250+00:00"
  },
  {
-  "id": "30ff7996d0ab",
-  "source": "bleeping",
-  "titre": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-  "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-  "date": "2026-12-08T19:03:53+00:00",
-  "resume": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 77,
-  "criteres": {
-   "source": 35.8,
-   "criticite": 27,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "zero day",
-    "exploited"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "theverge",
-   "thn"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:55.019471+00:00"
- },
- {
   "id": "8f0dfa300b9f",
   "source": "darkreading",
   "titre": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
@@ -140,7 +142,7 @@
   ],
   "score": 75,
   "criteres": {
-   "source": 32.7,
+   "source": 33.1,
    "criticite": 35,
    "corroboration": 7,
    "bruit": 0,
@@ -181,9 +183,9 @@
    "H2:Modèles & recherche",
    "H2:Régulation & éthique"
   ],
-  "score": 69,
+  "score": 70,
   "criteres": {
-   "source": 33.4,
+   "source": 33.7,
    "criticite": 16,
    "corroboration": 20,
    "bruit": 0,
@@ -208,6 +210,45 @@
   "collecte": "2026-12-09T18:43:49.395018+00:00"
  },
  {
+  "id": "a906f9689bc3",
+  "source": "sekoia",
+  "titre": "What CISOs Must Ask Before Handing Work To AI Agents",
+  "lien": "https://www.sekoia.com/blog/what-cisos-should-ask-before-handing-work-to-ai-agents",
+  "date": "2026-12-08T10:25:00+00:00",
+  "resume": "In this interview with Georges Bossert, we unpack how AI is changing cyber attacks and why security teams need a new role in cyber operations.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 66,
+  "criteres": {
+   "source": 31.8,
+   "criticite": 20,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "attack",
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:51.845519+00:00"
+ },
+ {
   "id": "80923f31c34d",
   "source": "thn",
   "titre": "5 AI Attacks of 2026: What to Test on Your Website Now",
@@ -225,9 +266,9 @@
    "H2:Régulation & éthique",
    "H2:Usages & outils"
   ],
-  "score": 67,
+  "score": 66,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -251,28 +292,27 @@
   "collecte": "2026-12-09T18:43:55.291250+00:00"
  },
  {
-  "id": "a906f9689bc3",
-  "source": "sekoia",
-  "titre": "What CISOs Must Ask Before Handing Work To AI Agents",
-  "lien": "https://www.sekoia.com/blog/what-cisos-should-ask-before-handing-work-to-ai-agents",
-  "date": "2026-12-08T10:25:00+00:00",
-  "resume": "In this interview with Georges Bossert, we unpack how AI is changing cyber attacks and why security teams need a new role in cyber operations.",
-  "horizon": "H2",
+  "id": "cd8a61da30d1",
+  "source": "theregister",
+  "titre": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days",
+  "lien": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
+  "date": "2026-12-08T21:46:25+00:00",
+  "resume": "Record-setting year for Redmond's security flaws",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1"
   ],
   "sous_themes": [
-   "H2:Agents IA"
+   "H1:Vulnérabilités & correctifs"
   ],
-  "score": 64,
+  "score": 61,
   "criteres": {
-   "source": 30.2,
-   "criticite": 20,
+   "source": 31.5,
+   "criticite": 15,
    "corroboration": 14,
    "bruit": 0,
    "motifs": [
-    "attack",
-    "agent"
+    "zero-day"
    ]
   },
   "retenu": true,
@@ -283,52 +323,11 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "bleeping",
-   "thn"
+   "krebs",
+   "numerama"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:51.845519+00:00"
- },
- {
-  "id": "77002f4e177f",
-  "source": "theverge",
-  "titre": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-  "lien": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-  "date": "2026-12-08T20:23:37+00:00",
-  "resume": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 61,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 10,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "report",
-    "nvidia"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "lebigdata",
-   "lmi",
-   "numerama",
-   "therecord"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:59.216479+00:00"
+  "collecte": "2026-12-09T18:43:53.974892+00:00"
  },
  {
   "id": "9d5a0e4e4334",
@@ -347,7 +346,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 33.9,
+   "source": 33.8,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -371,27 +370,28 @@
   "collecte": "2026-12-09T18:43:47.047385+00:00"
  },
  {
-  "id": "cd8a61da30d1",
-  "source": "theregister",
-  "titre": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days",
-  "lien": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
-  "date": "2026-12-08T21:46:25+00:00",
-  "resume": "Record-setting year for Redmond's security flaws",
-  "horizon": "H1",
+  "id": "77002f4e177f",
+  "source": "theverge",
+  "titre": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+  "lien": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+  "date": "2026-12-08T20:23:37+00:00",
+  "resume": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro…",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H2:Marché & industrie"
   ],
   "score": 60,
   "criteres": {
-   "source": 31.4,
-   "criticite": 15,
-   "corroboration": 14,
+   "source": 30.2,
+   "criticite": 10,
+   "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "zero-day"
+    "report",
+    "nvidia"
    ]
   },
   "retenu": true,
@@ -400,13 +400,16 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 6,
   "corrobore_par": [
-   "krebs",
-   "numerama"
+   "lebigdata",
+   "lmi",
+   "numerama",
+   "therecord",
+   "theregister"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:53.974892+00:00"
+  "collecte": "2026-12-09T18:43:59.216479+00:00"
  },
  {
   "id": "548afd0d29be",
@@ -424,7 +427,7 @@
   ],
   "score": 57,
   "criteres": {
-   "source": 33.9,
+   "source": 33.8,
    "criticite": 23,
    "corroboration": 0,
    "bruit": 0,
@@ -443,42 +446,6 @@
   "corrobore_par": [],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:47.047385+00:00"
- },
- {
-  "id": "488c24deb1a5",
-  "source": "silicon",
-  "titre": "Présidentielle 2027 : Hexatrust et le Forum INCYBER veulent un Buy European Act",
-  "lien": "https://www.silicon.fr/business-1367/cyber-2027-hexatrust-et-le-forum-incyber-veulent-un-buy-230937",
-  "date": "2026-12-08T11:16:12+00:00",
-  "resume": "Hexatrust et le Forum INCYBER adressent un livre blanc de propositions aux candidats à la présidentielle de 2027. Plusieurs d'entre elles concernent la commande publique numérique de l'État. ",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 57,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 5,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "europe"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "bleeping",
-   "therecord",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:50.441979+00:00"
  },
  {
   "id": "53416bc2667d",
@@ -502,7 +469,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 35.8,
+   "source": 35.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -536,7 +503,7 @@
   "sous_themes": [],
   "score": 56,
   "criteres": {
-   "source": 35.8,
+   "source": 35.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -558,23 +525,22 @@
   "collecte": "2026-12-09T18:43:55.019471+00:00"
  },
  {
-  "id": "e1bafa88c5c0",
-  "source": "thn",
-  "titre": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-  "lien": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-  "date": "2026-12-08T12:50:20+00:00",
-  "resume": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a…",
+  "id": "4bedb2c0a669",
+  "source": "securityweek",
+  "titre": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+  "lien": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+  "date": "2026-12-08T16:29:40+00:00",
+  "resume": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. ",
   "horizon": "H1",
   "themes": [
-   "H3"
+   "H2"
   ],
   "sous_themes": [
-   "H3:Durcissement & DevSecOps",
-   "H3:Réponse à incident & forensic"
+   "H2:Agents IA"
   ],
-  "score": 55,
+  "score": 56,
   "criteres": {
-   "source": 34.9,
+   "source": 35.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -588,9 +554,157 @@
   "signal_confirme": null,
   "corroboration": 4,
   "corrobore_par": [
-   "certfr",
    "darkreading",
-   "securityweek"
+   "theverge",
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:55.400252+00:00"
+ },
+ {
+  "id": "75b002961d28",
+  "source": "itconnect",
+  "titre": "Firefox 162 : import des données d’Arc, anti-fingerprinting sur Android… Découvrez les nouveautés !",
+  "lien": "https://www.it-connect.fr/firefox-162-import-arc-nouveautes/",
+  "date": "2026-12-08T08:14:46+00:00",
+  "resume": "Firefox 162 importe les Spaces et favoris d'Arc à deux semaines de sa fermeture, et renforce l'anti-fingerprinting sur Android. Voici l'essentiel à savoir. Le post Firefox 162 : import des données d’Arc, anti-fingerprinting sur Android… Découvrez les nouveautés ! a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 33.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "securityweek",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.047385+00:00"
+ },
+ {
+  "id": "4e48ee6cb119",
+  "source": "itconnect",
+  "titre": "Installer Nextcloud avec Docker : le guide pas à pas pour auto-héberger son Cloud",
+  "lien": "https://www.it-connect.fr/tuto-installer-nextcloud-docker/",
+  "date": "2026-12-08T08:00:00+00:00",
+  "resume": "Ce tutoriel explique comment effectuer l'installation de Nextcloud avec Docker et Docker Compose pour auto-héberger cette solution collaborative open source. Le post Installer Nextcloud avec Docker : le guide pas à pas pour auto-héberger son Cloud a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 33.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "silicon",
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.047385+00:00"
+ },
+ {
+  "id": "a5d59d6eb4f2",
+  "source": "lemagit",
+  "titre": "IA et sécurité : des risques qui transcendent les frontières",
+  "lien": "https://www.lemagit.fr/actualites/366655778/IA-et-securite-des-risques-qui-transcendent-les-frontieres",
+  "date": "2026-12-08T13:46:00+00:00",
+  "resume": "L’Inesia structure l’analyse des risques de l’IA avancée pour la sécurité nationale. Les modèles de frontière accélèrent les attaques automatisées et révèlent des failles internes.",
+  "horizon": "H2",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Modèles & recherche"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 35.4,
+   "criticite": 12,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "sécurité"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "silicon"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:48.235506+00:00"
+ },
+ {
+  "id": "b33ed993a028",
+  "source": "thn",
+  "titre": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+  "lien": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+  "date": "2026-12-08T13:31:48+00:00",
+  "resume": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not…",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Sécurité de l'IA",
+   "H2:Usages & outils"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 34.4,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "securityweek",
+   "theregister"
   ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:55.291250+00:00"
@@ -605,9 +719,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -621,8 +735,8 @@
   "signal_confirme": null,
   "corroboration": 5,
   "corrobore_par": [
+   "certfr",
    "heise",
-   "securityweek",
    "silicon",
    "theregister"
   ],
@@ -645,9 +759,9 @@
    "H1:Phishing & fraude",
    "H3:Détection & threat hunting"
   ],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -670,41 +784,6 @@
   "collecte": "2026-12-09T18:43:55.291250+00:00"
  },
  {
-  "id": "4e48ee6cb119",
-  "source": "itconnect",
-  "titre": "Installer Nextcloud avec Docker : le guide pas à pas pour auto-héberger son Cloud",
-  "lien": "https://www.it-connect.fr/tuto-installer-nextcloud-docker/",
-  "date": "2026-12-08T08:00:00+00:00",
-  "resume": "Ce tutoriel explique comment effectuer l'installation de Nextcloud avec Docker et Docker Compose pour auto-héberger cette solution collaborative open source. Le post Installer Nextcloud avec Docker : le guide pas à pas pour auto-héberger son Cloud a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 33.9,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "silicon",
-   "thn"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.047385+00:00"
- },
- {
   "id": "7c3794d50599",
   "source": "thn",
   "titre": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
@@ -718,9 +797,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 54,
+  "score": 53,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -754,7 +833,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 32.7,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -766,10 +845,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
    "krebs",
+   "lmi",
    "securityweek",
    "thn"
   ],
@@ -792,7 +872,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 32.7,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -829,7 +909,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
@@ -850,44 +930,6 @@
   "collecte": "2026-12-09T18:43:57.889079+00:00"
  },
  {
-  "id": "a22fe1d41368",
-  "source": "theverge",
-  "titre": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-  "lien": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-  "date": "2026-12-08T21:31:00+00:00",
-  "resume": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 22,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "security",
-    "research",
-    "anthropic"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:59.216479+00:00"
- },
- {
   "id": "398995db1f04",
   "source": "lemagit",
   "titre": "AWS : « Nous revendiquons d’avoir l’offre de puces IA la plus adaptée à la demande »",
@@ -903,7 +945,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 35.1,
+   "source": 35.4,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -926,27 +968,68 @@
   "collecte": "2026-12-09T18:43:48.235506+00:00"
  },
  {
-  "id": "d05fd7cbacfc",
-  "source": "securityweek",
-  "titre": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-  "lien": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-  "date": "2026-12-08T18:58:50+00:00",
-  "resume": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. ",
+  "id": "d6b754806d08",
+  "source": "theregister",
+  "titre": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
+  "lien": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+  "date": "2026-12-08T16:46:00+00:00",
+  "resume": "Security biz insists customer data is safe, but questions remain over blanket license revocation",
   "horizon": "H1",
   "themes": [
-   "H1"
+   "H1",
+   "H2"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H1:Fuites & intrusions"
   ],
-  "score": 51,
+  "score": 52,
   "criteres": {
-   "source": 36.2,
-   "criticite": 15,
+   "source": 31.5,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:53.974892+00:00"
+ },
+ {
+  "id": "a22fe1d41368",
+  "source": "theverge",
+  "titre": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+  "date": "2026-12-08T21:31:00+00:00",
+  "resume": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 52,
+  "criteres": {
+   "source": 30.2,
+   "criticite": 22,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "zero-day"
+    "security",
+    "research",
+    "anthropic"
    ]
   },
   "retenu": true,
@@ -958,7 +1041,7 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:55.400252+00:00"
+  "collecte": "2026-12-09T18:43:59.216479+00:00"
  },
  {
   "id": "d64b673e9449",
@@ -972,9 +1055,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 50,
+  "score": 51,
   "criteres": {
-   "source": 33.4,
+   "source": 33.7,
    "criticite": 17,
    "corroboration": 0,
    "bruit": 0,
@@ -995,63 +1078,32 @@
   "collecte": "2026-12-09T18:43:49.395018+00:00"
  },
  {
-  "id": "fa2d9a0f4c20",
-  "source": "bleeping",
-  "titre": "Texas Workforce Commission down for days amid account hijack reports",
-  "lien": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-  "date": "2026-12-08T19:34:56+00:00",
-  "resume": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]",
+  "id": "39261c166e77",
+  "source": "silicon",
+  "titre": "IA et RGPD : la CNIL et l’ANSSI publient une V1 de PANAME",
+  "lien": "https://www.silicon.fr/data-ia-1372/fuites-de-donnees-des-ia-la-cnil-et-l-anssi-publient-paname-230970",
+  "date": "2026-12-08T15:28:22+00:00",
+  "resume": "La CNIL, Inria, le PEReN et l'ANSSI diffusent une. une V1 de la bibliothèque open source qui standardise les tests d'extraction de données personnelles, souvent requis pour sortir un modèle d'IA du champ du RGPD. ",
   "horizon": "H1",
   "themes": [
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H3:Durcissement & DevSecOps"
-  ],
-  "score": 50,
-  "criteres": {
-   "source": 35.8,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lmi",
-   "therecord"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:55.019471+00:00"
- },
- {
-  "id": "4bedb2c0a669",
-  "source": "securityweek",
-  "titre": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
-  "lien": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
-  "date": "2026-12-08T16:29:40+00:00",
-  "resume": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. ",
-  "horizon": "H1",
-  "themes": [
+   "H1",
    "H2"
   ],
   "sous_themes": [
-   "H2:Agents IA"
+   "H1:Réglementation & conformité",
+   "H1:Vulnérabilités & correctifs",
+   "H2:Modèles & recherche",
+   "H2:Usages & outils"
   ],
-  "score": 50,
+  "score": 51,
   "criteres": {
-   "source": 36.2,
-   "criticite": 0,
+   "source": 31.7,
+   "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "cnil"
+   ]
   },
   "retenu": true,
   "une": false,
@@ -1061,11 +1113,83 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "darkreading",
-   "theverge"
+   "actuia",
+   "lmi"
   ],
   "iteration": 9,
+  "collecte": "2026-12-09T18:43:50.441979+00:00"
+ },
+ {
+  "id": "d05fd7cbacfc",
+  "source": "securityweek",
+  "titre": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+  "lien": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+  "date": "2026-12-08T18:58:50+00:00",
+  "resume": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 51,
+  "criteres": {
+   "source": 35.6,
+   "criticite": 15,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "zero-day"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
   "collecte": "2026-12-09T18:43:55.400252+00:00"
+ },
+ {
+  "id": "ce154a6ecfab",
+  "source": "elastic",
+  "titre": "Machine learning threat detection in Elastic Security",
+  "lien": "https://www.elastic.co/security-labs/blog/machine-learning-threat-detection",
+  "date": "2026-12-08T09:59:15+00:00",
+  "resume": "Elastic Security has seven prebuilt integrations for machine learning threat detection, 60 detection rules behind them, and no training data for you to supply.",
+  "horizon": "H3",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Détection & threat hunting"
+  ],
+  "score": 50,
+  "criteres": {
+   "source": 31.9,
+   "criticite": 18,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "detection rules",
+    "detection"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:58.596212+00:00"
  },
  {
   "id": "6d7da560fc60",
@@ -1083,7 +1207,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1104,78 +1228,6 @@
   "collecte": "2026-12-09T18:43:47.248025+00:00"
  },
  {
-  "id": "b33ed993a028",
-  "source": "thn",
-  "titre": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-  "lien": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-  "date": "2026-12-08T13:31:48+00:00",
-  "resume": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not…",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Sécurité de l'IA",
-   "H2:Usages & outils"
-  ],
-  "score": 49,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "securityweek",
-   "theregister"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:55.291250+00:00"
- },
- {
-  "id": "75b002961d28",
-  "source": "itconnect",
-  "titre": "Firefox 162 : import des données d’Arc, anti-fingerprinting sur Android… Découvrez les nouveautés !",
-  "lien": "https://www.it-connect.fr/firefox-162-import-arc-nouveautes/",
-  "date": "2026-12-08T08:14:46+00:00",
-  "resume": "Firefox 162 importe les Spaces et favoris d'Arc à deux semaines de sa fermeture, et renforce l'anti-fingerprinting sur Android. Voici l'essentiel à savoir. Le post Firefox 162 : import des données d’Arc, anti-fingerprinting sur Android… Découvrez les nouveautés ! a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 48,
-  "criteres": {
-   "source": 33.9,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "securityweek",
-   "theregister"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.047385+00:00"
- },
- {
   "id": "e8a25fe3e7d8",
   "source": "zataz",
   "titre": "LG Energy Solution relance ses usines après une attaque",
@@ -1187,9 +1239,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 48,
+  "score": 49,
   "criteres": {
-   "source": 28.4,
+   "source": 29.2,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -1212,29 +1264,140 @@
   "collecte": "2026-12-09T18:43:47.854535+00:00"
  },
  {
-  "id": "ce154a6ecfab",
-  "source": "elastic",
-  "titre": "Machine learning threat detection in Elastic Security",
-  "lien": "https://www.elastic.co/security-labs/blog/machine-learning-threat-detection",
-  "date": "2026-12-08T09:59:15+00:00",
-  "resume": "Elastic Security has seven prebuilt integrations for machine learning threat detection, 60 detection rules behind them, and no training data for you to supply.",
-  "horizon": "H3",
+  "id": "bd0e6dfceb24",
+  "source": "zataz",
+  "titre": "Godfather Tech, la fraude bancaire sur Android",
+  "lien": "https://www.zataz.com/godfather-tech-la-fraude-bancaire-sur-android/",
+  "date": "2026-12-08T07:43:39+00:00",
+  "resume": "Godfather Tech, un kit Android qui imite 182 banques et 38 services crypto ou de paiement... et piégé par l'auteur !",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [
+   "H1:Phishing & fraude"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 29.2,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "krebs",
+   "securityweek",
+   "silicon"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.854535+00:00"
+ },
+ {
+  "id": "5f91d3ac7285",
+  "source": "lemagit",
+  "titre": "Cyberattaques : comment l’agentique affecte la réponse à incident",
+  "lien": "https://www.lemagit.fr/actualites/366655648/Cyberattaques-comment-lagentique-affecte-la-reponse-a-incident",
+  "date": "2026-12-08T13:13:00+00:00",
+  "resume": "Les frameworks offensifs agentiques sont là, durablement. Ils affectent le rythme des cyberattaques, mais pas uniquement : la réponse aux incidents n’est pas épargnée.",
+  "horizon": "H1",
   "themes": [
+   "H1",
    "H2",
    "H3"
   ],
   "sous_themes": [
-   "H3:Détection & threat hunting"
+   "H2:Agents IA",
+   "H3:Automatisation & IA au SOC",
+   "H3:Réponse à incident & forensic"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 35.4,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lmi",
+   "zataz"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:48.235506+00:00"
+ },
+ {
+  "id": "e1bafa88c5c0",
+  "source": "thn",
+  "titre": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+  "lien": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+  "date": "2026-12-08T12:50:20+00:00",
+  "resume": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a…",
+  "horizon": "H1",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Durcissement & DevSecOps",
+   "H3:Réponse à incident & forensic"
   ],
   "score": 48,
   "criteres": {
-   "source": 30.2,
+   "source": 34.4,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "certfr",
+   "darkreading"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:55.291250+00:00"
+ },
+ {
+  "id": "25cc10bb69f7",
+  "source": "zataz",
+  "titre": "Des identifiants Azure API Management dérobés",
+  "lien": "https://www.zataz.com/des-identifiants-azure-api-management-derobes/",
+  "date": "2026-12-08T09:15:09+00:00",
+  "resume": "Une faille exploitée dans Azure API Management a exposé des identifiants.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 29.2,
    "criticite": 18,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "detection rules",
-    "detection"
+    "exploité",
+    "dérobé"
    ]
   },
   "retenu": true,
@@ -1246,33 +1409,125 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:58.596212+00:00"
+  "collecte": "2026-12-09T18:43:47.854535+00:00"
  },
  {
-  "id": "a5d59d6eb4f2",
-  "source": "lemagit",
-  "titre": "IA et sécurité : des risques qui transcendent les frontières",
-  "lien": "https://www.lemagit.fr/actualites/366655778/IA-et-securite-des-risques-qui-transcendent-les-frontieres",
-  "date": "2026-12-08T13:46:00+00:00",
-  "resume": "L’Inesia structure l’analyse des risques de l’IA avancée pour la sécurité nationale. Les modèles de frontière accélèrent les attaques automatisées et révèlent des failles internes.",
-  "horizon": "H2",
+  "id": "54186877f3de",
+  "source": "heise",
+  "titre": "Viele Konzernteile betroffen: So massiv war der Cyberangriff auf Ionos",
+  "lien": "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html",
+  "date": "2026-12-08T14:10:00+00:00",
+  "resume": "Eine Pressemitteilung ließ bereits das Ausmaß der Attacke erahnen, Stück für Stück kommen neue Details ans Licht.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 47,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "algorithmwatch",
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:53.383019+00:00"
+ },
+ {
+  "id": "89fab7b675ff",
+  "source": "heise",
+  "titre": "Angriff auf Nestlé: Zwei Erpresserbanden reklamieren Datenklau",
+  "lien": "https://www.heise.de/news/Angriff-auf-Nestle-Zwei-Erpresserbanden-reklamieren-Datenklau-11553317.html",
+  "date": "2026-12-08T13:49:00+00:00",
+  "resume": "Die relativ neuen Gruppen Emperador und Cabal haben offenbar Zugangsdaten und weitere Informationen abgezogen; womöglich mit KI-Hilfe.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 47,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "darkreading"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:53.383019+00:00"
+ },
+ {
+  "id": "1e41b72bef75",
+  "source": "heise",
+  "titre": "Neue Befugnisse: BND rüstet für Cyberoperationen in der Ukraine",
+  "lien": "https://www.heise.de/news/Neue-Befugnisse-BND-ruestet-fuer-Cyberoperationen-in-der-Ukraine-11552728.html",
+  "date": "2026-12-08T09:36:00+00:00",
+  "resume": "Bald darf der BND selbst operativ tätig werden. Dafür plant der Auslandsgeheimdienst laut einem Bericht Einsätze mit ukrainischen Cyber- und Drohneneinheiten.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 47,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "algorithmwatch",
+   "therecord"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:53.383019+00:00"
+ },
+ {
+  "id": "ae07c20dc9a7",
+  "source": "darkreading",
+  "titre": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+  "lien": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+  "date": "2026-12-08T21:19:05+00:00",
+  "resume": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
+  "horizon": "H1",
   "themes": [
-   "H1",
-   "H2"
+   "H1"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H2:Modèles & recherche"
+   "H1:Menaces & APT"
   ],
   "score": 47,
   "criteres": {
-   "source": 35.1,
-   "criticite": 12,
-   "corroboration": 0,
+   "source": 33.1,
+   "criticite": 0,
+   "corroboration": 14,
    "bruit": 0,
-   "motifs": [
-    "sécurité"
-   ]
+   "motifs": []
   },
   "retenu": true,
   "une": false,
@@ -1280,10 +1535,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 3,
+  "corrobore_par": [
+   "msft",
+   "thn"
+  ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:48.235506+00:00"
+  "collecte": "2026-12-09T18:43:57.127261+00:00"
  },
  {
   "id": "8f0e3dd273bb",
@@ -1305,7 +1563,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 33.9,
+   "source": 33.8,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -1325,28 +1583,28 @@
   "collecte": "2026-12-09T18:43:47.047385+00:00"
  },
  {
-  "id": "25cc10bb69f7",
-  "source": "zataz",
-  "titre": "Des identifiants Azure API Management dérobés",
-  "lien": "https://www.zataz.com/des-identifiants-azure-api-management-derobes/",
-  "date": "2026-12-08T09:15:09+00:00",
-  "resume": "Une faille exploitée dans Azure API Management a exposé des identifiants.",
-  "horizon": "H1",
+  "id": "1ffb74df06ec",
+  "source": "lemagit",
+  "titre": "Crashstral : Mistral AI tient son premier modèle IA de simulation physique",
+  "lien": "https://www.lemagit.fr/actualites/366655759/Crashstral-Mistral-AI-tient-son-premier-modele-IA-de-simulation-physique",
+  "date": "2026-12-08T13:55:00+00:00",
+  "resume": "Aussi appelé Mistral Crash Dynamics, il permet à la startup de faire ses premiers pas dans le petit milieu de la simulation de crash test, cher aux fabricants automobiles. Stellantis et TCS la suivent dans ses expérimentations.",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
   ],
   "score": 46,
   "criteres": {
-   "source": 28.4,
-   "criticite": 18,
-   "corroboration": 0,
+   "source": 35.4,
+   "criticite": 4,
+   "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "exploité",
-    "dérobé"
+    "mistral"
    ]
   },
   "retenu": true,
@@ -1355,10 +1613,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 2,
+  "corrobore_par": [
+   "silicon"
+  ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.854535+00:00"
+  "collecte": "2026-12-09T18:43:48.235506+00:00"
  },
  {
   "id": "683e29f7d108",
@@ -1376,7 +1636,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1408,7 +1668,7 @@
   "sous_themes": [],
   "score": 46,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1446,7 +1706,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 35.8,
+   "source": 35.7,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -1482,7 +1742,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 35.1,
+   "source": 35.4,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -1503,84 +1763,6 @@
   "collecte": "2026-12-09T18:43:48.235506+00:00"
  },
  {
-  "id": "d6b754806d08",
-  "source": "theregister",
-  "titre": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
-  "lien": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
-  "date": "2026-12-08T16:46:00+00:00",
-  "resume": "Security biz insists customer data is safe, but questions remain over blanket license revocation",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 45,
-  "criteres": {
-   "source": 31.4,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:53.974892+00:00"
- },
- {
-  "id": "39261c166e77",
-  "source": "silicon",
-  "titre": "IA et RGPD : la CNIL et l’ANSSI publient une V1 de PANAME",
-  "lien": "https://www.silicon.fr/data-ia-1372/fuites-de-donnees-des-ia-la-cnil-et-l-anssi-publient-paname-230970",
-  "date": "2026-12-08T15:28:22+00:00",
-  "resume": "La CNIL, Inria, le PEReN et l'ANSSI diffusent une. une V1 de la bibliothèque open source qui standardise les tests d'extraction de données personnelles, souvent requis pour sortir un modèle d'IA du champ du RGPD. ",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Réglementation & conformité",
-   "H1:Vulnérabilités & correctifs",
-   "H2:Modèles & recherche",
-   "H2:Usages & outils"
-  ],
-  "score": 44,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 5,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "cnil"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lmi"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:50.441979+00:00"
- },
- {
   "id": "a48b4176cf57",
   "source": "theregister",
   "titre": "Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’",
@@ -1595,9 +1777,9 @@
    "H1:Fuites & intrusions",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 44,
+  "score": 45,
   "criteres": {
-   "source": 31.4,
+   "source": 31.5,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1605,7 +1787,7 @@
     "breach"
    ]
   },
-  "retenu": false,
+  "retenu": true,
   "une": false,
   "flash": false,
   "signal": false,
@@ -1634,9 +1816,9 @@
    "H1:Fuites & intrusions",
    "H2:Marché & industrie"
   ],
-  "score": 44,
+  "score": 45,
   "criteres": {
-   "source": 31.4,
+   "source": 31.5,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1644,7 +1826,7 @@
     "breach"
    ]
   },
-  "retenu": false,
+  "retenu": true,
   "une": false,
   "flash": false,
   "signal": false,
@@ -1658,26 +1840,24 @@
   "collecte": "2026-12-09T18:43:53.974892+00:00"
  },
  {
-  "id": "00007a991345",
-  "source": "bleeping",
-  "titre": "Microsoft releases Windows 10 KB5134642 extended security update",
-  "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-  "date": "2026-12-08T19:55:16+00:00",
-  "resume": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+  "id": "488c24deb1a5",
+  "source": "silicon",
+  "titre": "Présidentielle 2027 : Hexatrust et le Forum INCYBER veulent un Buy European Act",
+  "lien": "https://www.silicon.fr/business-1367/cyber-2027-hexatrust-et-le-forum-incyber-veulent-un-buy-230937",
+  "date": "2026-12-08T11:16:12+00:00",
+  "resume": "Hexatrust et le Forum INCYBER adressent un livre blanc de propositions aux candidats à la présidentielle de 2027. Plusieurs d'entre elles concernent la commande publique numérique de l'État. ",
   "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 43,
+  "themes": [],
+  "sous_themes": [],
+  "score": 44,
   "criteres": {
-   "source": 35.8,
-   "criticite": 0,
+   "source": 31.7,
+   "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "europe"
+   ]
   },
   "retenu": false,
   "une": false,
@@ -1687,10 +1867,10 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "itconnect"
+   "lemagit"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:55.019471+00:00"
+  "collecte": "2026-12-09T18:43:50.441979+00:00"
  },
  {
   "id": "0f5b27ca56df",
@@ -1702,9 +1882,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 43,
+  "score": 44,
   "criteres": {
-   "source": 29.5,
+   "source": 29.6,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1725,6 +1905,77 @@
   "collecte": "2026-12-09T18:43:58.979849+00:00"
  },
  {
+  "id": "00007a991345",
+  "source": "bleeping",
+  "titre": "Microsoft releases Windows 10 KB5134642 extended security update",
+  "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+  "date": "2026-12-08T19:55:16+00:00",
+  "resume": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 35.7,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "itconnect"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:55.019471+00:00"
+ },
+ {
+  "id": "fa2d9a0f4c20",
+  "source": "bleeping",
+  "titre": "Texas Workforce Commission down for days amid account hijack reports",
+  "lien": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+  "date": "2026-12-08T19:34:56+00:00",
+  "resume": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H3:Durcissement & DevSecOps"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 35.7,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "therecord"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:55.019471+00:00"
+ },
+ {
   "id": "51ccb73ac03d",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
@@ -1740,7 +1991,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1777,7 +2028,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1797,110 +2048,6 @@
   "collecte": "2026-12-09T18:43:47.248025+00:00"
  },
  {
-  "id": "bd0e6dfceb24",
-  "source": "zataz",
-  "titre": "Godfather Tech, la fraude bancaire sur Android",
-  "lien": "https://www.zataz.com/godfather-tech-la-fraude-bancaire-sur-android/",
-  "date": "2026-12-08T07:43:39+00:00",
-  "resume": "Godfather Tech, un kit Android qui imite 182 banques et 38 services crypto ou de paiement... et piégé par l'auteur !",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [
-   "H1:Phishing & fraude"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 28.4,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "securityweek",
-   "silicon"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.854535+00:00"
- },
- {
-  "id": "5f91d3ac7285",
-  "source": "lemagit",
-  "titre": "Cyberattaques : comment l’agentique affecte la réponse à incident",
-  "lien": "https://www.lemagit.fr/actualites/366655648/Cyberattaques-comment-lagentique-affecte-la-reponse-a-incident",
-  "date": "2026-12-08T13:13:00+00:00",
-  "resume": "Les frameworks offensifs agentiques sont là, durablement. Ils affectent le rythme des cyberattaques, mais pas uniquement : la réponse aux incidents n’est pas épargnée.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H3:Automatisation & IA au SOC",
-   "H3:Réponse à incident & forensic"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 35.1,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lmi"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:48.235506+00:00"
- },
- {
-  "id": "e71e6688c05e",
-  "source": "thn",
-  "titre": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-  "lien": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-  "date": "2026-12-08T10:49:13+00:00",
-  "resume": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are…",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 42,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "securityweek"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:55.291250+00:00"
- },
- {
   "id": "aa8731783ad4",
   "source": "msft",
   "titre": "ClickFix campaign targets crypto users with AI coding agent",
@@ -1916,9 +2063,9 @@
    "H2:Agents IA",
    "H3:Automatisation & IA au SOC"
   ],
-  "score": 41,
+  "score": 42,
   "criteres": {
-   "source": 28.8,
+   "source": 30.4,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -1952,9 +2099,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 40,
+  "score": 41,
   "criteres": {
-   "source": 28.4,
+   "source": 29.2,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -1975,117 +2122,28 @@
   "collecte": "2026-12-09T18:43:47.854535+00:00"
  },
  {
-  "id": "54186877f3de",
-  "source": "heise",
-  "titre": "Viele Konzernteile betroffen: So massiv war der Cyberangriff auf Ionos",
-  "lien": "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html",
-  "date": "2026-12-08T14:10:00+00:00",
-  "resume": "Eine Pressemitteilung ließ bereits das Ausmaß der Attacke erahnen, Stück für Stück kommen neue Details ans Licht.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 40,
-  "criteres": {
-   "source": 33.0,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:53.383019+00:00"
- },
- {
-  "id": "89fab7b675ff",
-  "source": "heise",
-  "titre": "Angriff auf Nestlé: Zwei Erpresserbanden reklamieren Datenklau",
-  "lien": "https://www.heise.de/news/Angriff-auf-Nestle-Zwei-Erpresserbanden-reklamieren-Datenklau-11553317.html",
-  "date": "2026-12-08T13:49:00+00:00",
-  "resume": "Die relativ neuen Gruppen Emperador und Cabal haben offenbar Zugangsdaten und weitere Informationen abgezogen; womöglich mit KI-Hilfe.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 40,
-  "criteres": {
-   "source": 33.0,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "bleeping"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:53.383019+00:00"
- },
- {
-  "id": "1e41b72bef75",
-  "source": "heise",
-  "titre": "Neue Befugnisse: BND rüstet für Cyberoperationen in der Ukraine",
-  "lien": "https://www.heise.de/news/Neue-Befugnisse-BND-ruestet-fuer-Cyberoperationen-in-der-Ukraine-11552728.html",
-  "date": "2026-12-08T09:36:00+00:00",
-  "resume": "Bald darf der BND selbst operativ tätig werden. Dafür plant der Auslandsgeheimdienst laut einem Bericht Einsätze mit ukrainischen Cyber- und Drohneneinheiten.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 40,
-  "criteres": {
-   "source": 33.0,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "therecord"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:53.383019+00:00"
- },
- {
-  "id": "759d9cbe66f6",
-  "source": "darkreading",
-  "titre": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
-  "lien": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-  "date": "2026-12-08T21:38:32+00:00",
-  "resume": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
+  "id": "4aed9e769ec9",
+  "source": "lmi",
+  "titre": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
+  "date": "2026-12-08T10:09:28+00:00",
+  "resume": "Dans ses prévisions pour 2027, Okta place la gestion des identités non humaines parmi les principaux défis des entreprises. Le spécialiste de la sécurité des identités anticipe également une multiplication des incidents liés aux correctifs, une exploitation accrue des failles des applications SaaS et de nouveaux…",
   "horizon": "H1",
   "themes": [
    "H1",
-   "H2"
+   "H2",
+   "H3"
   ],
   "sous_themes": [
    "H1:Vulnérabilités & correctifs",
-   "H2:Modèles & recherche"
+   "H2:Agents IA",
+   "H2:Régulation & éthique",
+   "H3:Automatisation & IA au SOC",
+   "H3:Réponse à incident & forensic"
   ],
-  "score": 40,
+  "score": 41,
   "criteres": {
-   "source": 32.7,
+   "source": 33.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2099,28 +2157,24 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "bleeping"
+   "silicon"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:57.127261+00:00"
+  "collecte": "2026-12-09T18:43:49.395018+00:00"
  },
  {
-  "id": "ae07c20dc9a7",
-  "source": "darkreading",
-  "titre": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
-  "lien": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-  "date": "2026-12-08T21:19:05+00:00",
-  "resume": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
+  "id": "e71e6688c05e",
+  "source": "thn",
+  "titre": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+  "lien": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+  "date": "2026-12-08T10:49:13+00:00",
+  "resume": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are…",
   "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT"
-  ],
-  "score": 40,
+  "themes": [],
+  "sous_themes": [],
+  "score": 41,
   "criteres": {
-   "source": 32.7,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2134,34 +2188,28 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "thn"
+   "securityweek"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:57.127261+00:00"
+  "collecte": "2026-12-09T18:43:55.291250+00:00"
  },
  {
-  "id": "cf3499ff50b4",
-  "source": "mittr",
-  "titre": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-  "lien": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-  "date": "2026-12-08T17:00:00+00:00",
-  "resume": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world.…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
+  "id": "60bd67b2b363",
+  "source": "heise",
+  "titre": "Angriff auf Hoster webgo: Kundendaten bei Cyberkriminellen gelandet",
+  "lien": "https://www.heise.de/news/Sicherheitsvorfall-bei-webgo-Cyberkriminelle-gelangen-an-Kundendaten-11552770.html",
+  "date": "2026-12-08T10:41:00+00:00",
+  "resume": "Unbefugte haben sich Anfang Dezember Zugang zu personenbezogenen Daten verschafft, Mail- und Hostingserver jedoch nicht übernommen. Betroffene sollten handeln.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 33.8,
-   "criticite": 6,
-   "corroboration": 0,
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 7,
    "bruit": 0,
-   "motifs": [
-    "unveil"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -2169,10 +2217,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 2,
+  "corrobore_par": [
+   "algorithmwatch"
+  ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:58.815660+00:00"
+  "collecte": "2026-12-09T18:43:53.383019+00:00"
  },
  {
   "id": "0165f6910ad7",
@@ -2186,7 +2236,7 @@
   "sous_themes": [],
   "score": 39,
   "criteres": {
-   "source": 33.9,
+   "source": 33.8,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -2206,42 +2256,6 @@
   "collecte": "2026-12-09T18:43:47.047385+00:00"
  },
  {
-  "id": "1ffb74df06ec",
-  "source": "lemagit",
-  "titre": "Crashstral : Mistral AI tient son premier modèle IA de simulation physique",
-  "lien": "https://www.lemagit.fr/actualites/366655759/Crashstral-Mistral-AI-tient-son-premier-modele-IA-de-simulation-physique",
-  "date": "2026-12-08T13:55:00+00:00",
-  "resume": "Aussi appelé Mistral Crash Dynamics, il permet à la startup de faire ses premiers pas dans le petit milieu de la simulation de crash test, cher aux fabricants automobiles. Stellantis et TCS la suivent dans ses expérimentations.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
-  ],
-  "score": 39,
-  "criteres": {
-   "source": 35.1,
-   "criticite": 4,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "mistral"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:48.235506+00:00"
- },
- {
   "id": "b86b0257b72d",
   "source": "silicon",
   "titre": "Nextcloud Hub va intégrer Tchap et Visio",
@@ -2253,7 +2267,7 @@
   "sous_themes": [],
   "score": 39,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2273,42 +2287,6 @@
   "collecte": "2026-12-09T18:43:50.441979+00:00"
  },
  {
-  "id": "1232272e200d",
-  "source": "theverge",
-  "titre": "Canva’s new AI agent can design across its entire platform",
-  "lien": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-  "date": "2026-12-08T17:26:06+00:00",
-  "resume": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Usages & outils"
-  ],
-  "score": 39,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 8,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:59.216479+00:00"
- },
- {
   "id": "c136c1960cf8",
   "source": "silicon",
   "titre": "Scénario AI 2027 : ce qui s’est vérifié jusque-là",
@@ -2322,7 +2300,7 @@
   "sous_themes": [],
   "score": 38,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2357,7 +2335,7 @@
   ],
   "score": 38,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2377,24 +2355,28 @@
   "collecte": "2026-12-09T18:43:50.441979+00:00"
  },
  {
-  "id": "72dce1772600",
-  "source": "theverge",
-  "titre": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-  "lien": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-  "date": "2026-12-08T17:31:25+00:00",
-  "resume": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]",
+  "id": "cf3499ff50b4",
+  "source": "mittr",
+  "titre": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+  "lien": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+  "date": "2026-12-08T17:00:00+00:00",
+  "resume": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world.…",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
-  "sous_themes": [],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
   "score": 38,
   "criteres": {
-   "source": 31.5,
-   "criticite": 0,
-   "corroboration": 7,
+   "source": 32.2,
+   "criticite": 6,
+   "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "unveil"
+   ]
   },
   "retenu": false,
   "une": false,
@@ -2402,10 +2384,44 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "darkreading"
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:58.815660+00:00"
+ },
+ {
+  "id": "1232272e200d",
+  "source": "theverge",
+  "titre": "Canva’s new AI agent can design across its entire platform",
+  "lien": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+  "date": "2026-12-08T17:26:06+00:00",
+  "resume": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
   ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Usages & outils"
+  ],
+  "score": 38,
+  "criteres": {
+   "source": 30.2,
+   "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:59.216479+00:00"
  },
@@ -2423,7 +2439,7 @@
   ],
   "score": 37,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -2454,7 +2470,7 @@
   "sous_themes": [],
   "score": 37,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -2474,6 +2490,74 @@
   "collecte": "2026-12-09T18:43:50.441979+00:00"
  },
  {
+  "id": "72dce1772600",
+  "source": "theverge",
+  "titre": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+  "lien": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+  "date": "2026-12-08T17:31:25+00:00",
+  "resume": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 37,
+  "criteres": {
+   "source": 30.2,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "darkreading"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:59.216479+00:00"
+ },
+ {
+  "id": "c9aca05c55d5",
+  "source": "zataz",
+  "titre": "Des domaines suspects imitent des sites éducatifs",
+  "lien": "https://www.zataz.com/des-domaines-suspects-imitent-des-sites-educatifs/",
+  "date": "2026-12-08T07:13:33+00:00",
+  "resume": "ZATAZ repère des domaines proches de sites éducatifs. Quels risques de phishing et comment vérifier un courriel ?",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Phishing & fraude"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 29.2,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "numerama"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.854535+00:00"
+ },
+ {
   "id": "c01e64ec884a",
   "source": "bleeping",
   "titre": "AGCO cyberattack disrupts manufacturing, delays customer orders",
@@ -2487,7 +2571,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 35.8,
+   "source": 35.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2520,7 +2604,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2553,7 +2637,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2586,7 +2670,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2619,7 +2703,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2637,70 +2721,6 @@
   "collecte": "2026-12-09T18:43:47.248025+00:00"
  },
  {
-  "id": "c9aca05c55d5",
-  "source": "zataz",
-  "titre": "Des domaines suspects imitent des sites éducatifs",
-  "lien": "https://www.zataz.com/des-domaines-suspects-imitent-des-sites-educatifs/",
-  "date": "2026-12-08T07:13:33+00:00",
-  "resume": "ZATAZ repère des domaines proches de sites éducatifs. Quels risques de phishing et comment vérifier un courriel ?",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Phishing & fraude"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 28.4,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "numerama"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.854535+00:00"
- },
- {
-  "id": "d2aab0c4b347",
-  "source": "therecord",
-  "titre": "UK unveils rules to ban children under 16 from social media starting in May",
-  "lien": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
-  "date": "2026-12-08T21:30:00+00:00",
-  "resume": "The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 35,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:57.399633+00:00"
- },
- {
   "id": "421adf76230f",
   "source": "theverge",
   "titre": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
@@ -2712,9 +2732,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 31.5,
+   "source": 30.2,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -2734,45 +2754,6 @@
   "collecte": "2026-12-09T18:43:59.216479+00:00"
  },
  {
-  "id": "4aed9e769ec9",
-  "source": "lmi",
-  "titre": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
-  "date": "2026-12-08T10:09:28+00:00",
-  "resume": "Dans ses prévisions pour 2027, Okta place la gestion des identités non humaines parmi les principaux défis des entreprises. Le spécialiste de la sécurité des identités anticipe également une multiplication des incidents liés aux correctifs, une exploitation accrue des failles des applications SaaS et de nouveaux…",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H2:Agents IA",
-   "H2:Régulation & éthique",
-   "H3:Automatisation & IA au SOC",
-   "H3:Réponse à incident & forensic"
-  ],
-  "score": 33,
-  "criteres": {
-   "source": 33.4,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:49.395018+00:00"
- },
- {
   "id": "e66c579edad4",
   "source": "heise",
   "titre": "Linux-Kernel 5.10 und 5.15: RIP",
@@ -2784,7 +2765,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2817,36 +2798,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 33.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:53.383019+00:00"
- },
- {
-  "id": "60bd67b2b363",
-  "source": "heise",
-  "titre": "Angriff auf Hoster webgo: Kundendaten bei Cyberkriminellen gelandet",
-  "lien": "https://www.heise.de/news/Sicherheitsvorfall-bei-webgo-Cyberkriminelle-gelangen-an-Kundendaten-11552770.html",
-  "date": "2026-12-08T10:41:00+00:00",
-  "resume": "Unbefugte haben sich Anfang Dezember Zugang zu personenbezogenen Daten verschafft, Mail- und Hostingserver jedoch nicht übernommen. Betroffene sollten handeln.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 33,
-  "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2879,7 +2831,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2897,6 +2849,70 @@
   "collecte": "2026-12-09T18:43:53.383019+00:00"
  },
  {
+  "id": "759d9cbe66f6",
+  "source": "darkreading",
+  "titre": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+  "lien": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+  "date": "2026-12-08T21:38:32+00:00",
+  "resume": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Modèles & recherche"
+  ],
+  "score": 33,
+  "criteres": {
+   "source": 33.1,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:57.127261+00:00"
+ },
+ {
+  "id": "d2aab0c4b347",
+  "source": "therecord",
+  "titre": "UK unveils rules to ban children under 16 from social media starting in May",
+  "lien": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
+  "date": "2026-12-08T21:30:00+00:00",
+  "resume": "The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 33.1,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:57.399633+00:00"
+ },
+ {
   "id": "6fec3db205ea",
   "source": "silicon",
   "titre": "Nathalie Brunet prend la direction du Clusif",
@@ -2908,7 +2924,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2926,35 +2942,6 @@
   "collecte": "2026-12-09T18:43:50.441979+00:00"
  },
  {
-  "id": "b56fcc5d3e5c",
-  "source": "theregister",
-  "titre": "Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic",
-  "lien": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371",
-  "date": "2026-12-08T18:46:00+00:00",
-  "resume": "Here's hoping you're in a kernel update-level holiday lull right about now",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 31,
-  "criteres": {
-   "source": 31.4,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:53.974892+00:00"
- },
- {
   "id": "4b10721637a8",
   "source": "sekoia",
   "titre": "MI6 Warns On AI Warfare: What It Means For Cyber Defense",
@@ -2968,9 +2955,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 30,
+  "score": 32,
   "criteres": {
-   "source": 30.2,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2988,6 +2975,35 @@
   "collecte": "2026-12-09T18:43:51.845519+00:00"
  },
  {
+  "id": "b56fcc5d3e5c",
+  "source": "theregister",
+  "titre": "Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic",
+  "lien": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371",
+  "date": "2026-12-08T18:46:00+00:00",
+  "resume": "Here's hoping you're in a kernel update-level holiday lull right about now",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 32,
+  "criteres": {
+   "source": 31.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:53.974892+00:00"
+ },
+ {
   "id": "7b67e495f780",
   "source": "huggingface",
   "titre": "SPECTER3: Embeddings for scientific search and patent retrieval",
@@ -2997,9 +3013,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 29,
+  "score": 30,
   "criteres": {
-   "source": 29.5,
+   "source": 29.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3033,9 +3049,9 @@
    "H1:Vulnérabilités & correctifs",
    "H2:Marché & industrie"
   ],
-  "score": 28,
+  "score": 29,
   "criteres": {
-   "source": 28.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3069,9 +3085,9 @@
    "H1:Vulnérabilités & correctifs",
    "H3:SOC & SIEM"
   ],
-  "score": 28,
+  "score": 29,
   "criteres": {
-   "source": 28.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3100,7 +3116,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 33.9,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
@@ -3129,7 +3145,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

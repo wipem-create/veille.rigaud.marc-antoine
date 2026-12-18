@@ -14,9 +14,9 @@
    "H1:Menaces & APT",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 90,
+  "score": 89,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 35,
    "corroboration": 20,
    "bruit": 0,
@@ -33,16 +33,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 9,
+  "corroboration": 6,
   "corrobore_par": [
-   "bleeping",
    "darkreading",
    "elastic",
    "heise",
-   "lemagit",
    "sekoia",
-   "silicon",
-   "theregister"
+   "silicon"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -63,9 +60,9 @@
    "H1:Vulnérabilités & correctifs",
    "H2:Agents IA"
   ],
-  "score": 70,
+  "score": 69,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 15,
    "corroboration": 20,
    "bruit": 0,
@@ -103,9 +100,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 63,
+  "score": 62,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -130,44 +127,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "f1b8d3045a6d",
-  "source": "thn",
-  "titre": "GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys",
-  "lien": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
-  "date": "2026-11-21T11:05:53+00:00",
-  "resume": "Une clé OpenPGP malveillante peut déclencher un bug mémoire critique dans GPGME (CVE-2026-129975), corrigé en 2.3.0.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 13,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "critical",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "darkreading"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "cec5cefa403c",
   "source": "krebs",
   "titre": "CTO of 'RansomwareHelp' Indicted for Wire Fraud",
@@ -182,9 +141,9 @@
    "H1:Phishing & fraude",
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 54,
+  "score": 53,
   "criteres": {
-   "source": 32.2,
+   "source": 31.2,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -222,7 +181,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 32.7,
+   "source": 33.1,
    "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
@@ -254,9 +213,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 51,
+  "score": 52,
   "criteres": {
-   "source": 31.4,
+   "source": 31.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -294,9 +253,9 @@
    "H2:Sécurité de l'IA",
    "H2:Usages & outils"
   ],
-  "score": 49,
+  "score": 48,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -313,6 +272,42 @@
    "lebigdata",
    "theverge"
   ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "f1b8d3045a6d",
+  "source": "thn",
+  "titre": "GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys",
+  "lien": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
+  "date": "2026-11-21T11:05:53+00:00",
+  "resume": "Une clé OpenPGP malveillante peut déclencher un bug mémoire critique dans GPGME (CVE-2026-129975), corrigé en 2.3.0.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 34.4,
+   "criticite": 13,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "critical",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
  }

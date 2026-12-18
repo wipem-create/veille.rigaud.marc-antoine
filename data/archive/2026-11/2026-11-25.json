@@ -13,11 +13,11 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 95,
+  "score": 88,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 40,
-   "corroboration": 20,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": [
     "exploit",
@@ -33,57 +33,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 3,
   "corrobore_par": [
-   "bleeping",
-   "certfr",
    "heise",
-   "itconnect",
-   "securityweek"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "ebca9d0f445f",
-  "source": "securityweek",
-  "titre": "Drupal Flaw Found by Anthropic Scanner Exploited in Attacks",
-  "lien": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/",
-  "date": "2026-11-25T08:01:06+00:00",
-  "resume": "La faille Drupal, découverte par un scanner IA, est ajoutée au catalogue KEV avec trois jours pour corriger.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H2:Marché & industrie",
-   "H2:Régulation & éthique"
-  ],
-  "score": 78,
-  "criteres": {
-   "source": 36.2,
-   "criticite": 22,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "exploited",
-    "kev"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "bleeping",
-   "certfr",
-   "itconnect",
-   "thn"
+   "itconnect"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -104,7 +57,7 @@
   ],
   "score": 76,
   "criteres": {
-   "source": 33.9,
+   "source": 33.8,
    "criticite": 28,
    "corroboration": 14,
    "bruit": 0,
@@ -129,47 +82,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "c63221e0086b",
-  "source": "bleeping",
-  "titre": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
-  "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
-  "date": "2026-11-25T10:10:20+00:00",
-  "resume": "L'équipe sécurité de Drupal confirme l'exploitation active d'une faille critique permettant de prendre le contrôle des sites non corrigés. Correctifs à appliquer sans tarder.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 76,
-  "criteres": {
-   "source": 35.8,
-   "criticite": 20,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "now exploit",
-    "critical"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "certfr",
-   "itconnect",
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "1d3163d5a49f",
   "source": "therecord",
   "titre": "Suspected ransomware attack disrupts cancer treatments, surgeries at Guadeloupe hospital",
@@ -183,9 +95,9 @@
   "sous_themes": [
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 74,
+  "score": 72,
   "criteres": {
-   "source": 34.9,
+   "source": 33.1,
    "criticite": 19,
    "corroboration": 20,
    "bruit": 0,
@@ -201,14 +113,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 4,
   "corrobore_par": [
    "certfr",
    "lemagit",
-   "lmi",
-   "securityweek",
-   "theregister",
-   "thn"
+   "lmi"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -229,7 +138,7 @@
   ],
   "score": 72,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 17,
    "corroboration": 20,
    "bruit": 0,
@@ -272,7 +181,7 @@
   ],
   "score": 68,
   "criteres": {
-   "source": 35.8,
+   "source": 35.7,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -315,7 +224,7 @@
   ],
   "score": 67,
   "criteres": {
-   "source": 36.2,
+   "source": 35.6,
    "criticite": 17,
    "corroboration": 14,
    "bruit": 0,
@@ -339,86 +248,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "a743c1eae359",
-  "source": "itconnect",
-  "titre": "Cyberattaque Commission européenne : les noms et adresses e-mail des utilisateurs d'EU Academy ont fuité",
-  "lien": "https://www.it-connect.fr/eu-academy-fuite-donnees-cyberattaque-commission-europeenne/",
-  "date": "2026-11-25T06:31:00+00:00",
-  "resume": "La Commission européenne confirme une cyberattaque assistée par l'IA contre EU Academy. Noms et e-mails des utilisateurs ont été dérobés.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Sécurité de l'IA"
-  ],
-  "score": 65,
-  "criteres": {
-   "source": 33.9,
-   "criticite": 11,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "dérobé",
-    "commission européenne"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "silicon",
-   "theregister"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "6f10a49edc41",
-  "source": "thn",
-  "titre": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-  "lien": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-  "date": "2026-11-25T09:06:59+00:00",
-  "resume": "Exécution de commandes sur six serveurs du registre Hex.pm (Elixir/Erlang) via une faille présente depuis 2016.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 64,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 22,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "hackers exploit",
-    "cvss 10"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "securityweek"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "e1a1bbe82550",
   "source": "bleeping",
   "titre": "Italy and Switzerland warn of autonomous AI-driven cyberattacks",
@@ -436,7 +265,7 @@
   ],
   "score": 64,
   "criteres": {
-   "source": 35.8,
+   "source": 35.7,
    "criticite": 14,
    "corroboration": 14,
    "bruit": 0,
@@ -460,12 +289,12 @@
   "collecte": "2026-11-27T14:45:41.877946+00:00"
  },
  {
-  "id": "27f87d70d1e7",
+  "id": "c63221e0086b",
   "source": "bleeping",
-  "titre": "CISA warns of critical unpatched flaw in Danfoss refrigeration controllers",
-  "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/",
-  "date": "2026-11-25T16:13:40+00:00",
-  "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning about a critical vulnerability in Danfoss AK-SM 8xxA Series controllers used by food retailers to manage commercial refrigeration, HVAC, and lighting systems. [...]",
+  "titre": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
+  "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
+  "date": "2026-11-25T10:10:20+00:00",
+  "resume": "L'équipe sécurité de Drupal confirme l'exploitation active d'une faille critique permettant de prendre le contrôle des sites non corrigés. Correctifs à appliquer sans tarder.",
   "horizon": "H1",
   "themes": [
    "H1"
@@ -473,13 +302,14 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 64,
+  "score": 63,
   "criteres": {
-   "source": 35.8,
-   "criticite": 8,
-   "corroboration": 20,
+   "source": 35.7,
+   "criticite": 20,
+   "corroboration": 7,
    "bruit": 0,
    "motifs": [
+    "now exploit",
     "critical"
    ]
   },
@@ -489,40 +319,37 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 2,
   "corrobore_par": [
-   "itconnect",
-   "numerama",
-   "securityweek",
-   "thn"
+   "securityweek"
   ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:41.877946+00:00"
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "8f18f9818833",
+  "id": "6f10a49edc41",
   "source": "thn",
-  "titre": "Credential Remediation Is Slow When You Don't Know What Will Break",
-  "lien": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-  "date": "2026-11-25T11:51:48+00:00",
-  "resume": "Selon GitGuardian, la plupart des secrets valides détectés en 2022 fonctionnaient encore début 2026 ; prioriser la révocation selon l'impact.",
-  "horizon": "H3",
+  "titre": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
+  "lien": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
+  "date": "2026-11-25T09:06:59+00:00",
+  "resume": "Exécution de commandes sur six serveurs du registre Hex.pm (Elixir/Erlang) via une faille présente depuis 2016.",
+  "horizon": "H1",
   "themes": [
-   "H3"
+   "H1"
   ],
   "sous_themes": [
-   "H3:Durcissement & DevSecOps",
-   "H3:Réponse à incident & forensic"
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
   ],
   "score": 63,
   "criteres": {
-   "source": 34.9,
-   "criticite": 14,
-   "corroboration": 14,
+   "source": 34.4,
+   "criticite": 22,
+   "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "remediation",
-    "secrets"
+    "hackers exploit",
+    "cvss 10"
    ]
   },
   "retenu": true,
@@ -531,10 +358,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 2,
   "corrobore_par": [
-   "securityweek",
-   "theverge"
+   "securityweek"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -561,7 +387,7 @@
   ],
   "score": 63,
   "criteres": {
-   "source": 35.1,
+   "source": 35.4,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -576,13 +402,51 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 4,
   "corrobore_par": [
    "bleeping",
-   "certfr",
-   "silicon",
    "theregister",
    "thn"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "8f18f9818833",
+  "source": "thn",
+  "titre": "Credential Remediation Is Slow When You Don't Know What Will Break",
+  "lien": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
+  "date": "2026-11-25T11:51:48+00:00",
+  "resume": "Selon GitGuardian, la plupart des secrets valides détectés en 2022 fonctionnaient encore début 2026 ; prioriser la révocation selon l'impact.",
+  "horizon": "H3",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Durcissement & DevSecOps",
+   "H3:Réponse à incident & forensic"
+  ],
+  "score": 62,
+  "criteres": {
+   "source": 34.4,
+   "criticite": 14,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "remediation",
+    "secrets"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "securityweek",
+   "theverge"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -601,9 +465,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 63,
+  "score": 62,
   "criteres": {
-   "source": 31.5,
+   "source": 30.2,
    "criticite": 18,
    "corroboration": 14,
    "bruit": 0,
@@ -628,49 +492,6 @@
   "collecte": "2026-11-27T14:45:44.690857+00:00"
  },
  {
-  "id": "afec099d4c59",
-  "source": "thn",
-  "titre": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
-  "lien": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
-  "date": "2026-11-25T06:50:19+00:00",
-  "resume": "Campagne utilisant des outils offensifs pilotés par IA contre des serveurs Check Point de 22 organisations (finance, énergie, gouvernement).",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H2:Sécurité de l'IA",
-   "H2:Usages & outils"
-  ],
-  "score": 61,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 6,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "énergie"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "bleeping",
-   "securityweek",
-   "therecord",
-   "theregister"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "357ebd5cdb86",
   "source": "darkreading",
   "titre": "What Chasing the Holy Grail of Hacking Was Like",
@@ -688,7 +509,7 @@
   ],
   "score": 61,
   "criteres": {
-   "source": 32.7,
+   "source": 33.1,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -731,7 +552,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -757,28 +578,29 @@
   "collecte": "2026-11-27T14:45:32.190203+00:00"
  },
  {
-  "id": "4f0d3e1550c9",
-  "source": "thn",
-  "titre": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-  "lien": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-  "date": "2026-11-25T12:48:54+00:00",
-  "resume": "Deux failles GeoServer récemment corrigées sont exploitées activement (CVE-2026-120705), chaînables en RCE sans authentification.",
+  "id": "a743c1eae359",
+  "source": "itconnect",
+  "titre": "Cyberattaque Commission européenne : les noms et adresses e-mail des utilisateurs d'EU Academy ont fuité",
+  "lien": "https://www.it-connect.fr/eu-academy-fuite-donnees-cyberattaque-commission-europeenne/",
+  "date": "2026-11-25T06:31:00+00:00",
+  "resume": "La Commission européenne confirme une cyberattaque assistée par l'IA contre EU Academy. Noms et e-mails des utilisateurs ont été dérobés.",
   "horizon": "H1",
   "themes": [
-   "H1"
+   "H1",
+   "H2"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H2:Sécurité de l'IA"
   ],
   "score": 59,
   "criteres": {
-   "source": 34.9,
-   "criticite": 17,
-   "corroboration": 7,
+   "source": 33.8,
+   "criticite": 11,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": [
-    "hackers exploit",
-    "cve-"
+    "dérobé",
+    "commission européenne"
    ]
   },
   "retenu": true,
@@ -787,9 +609,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 3,
   "corrobore_par": [
-   "securityweek"
+   "bleeping",
+   "theregister"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -808,9 +631,9 @@
   "sous_themes": [
    "H1:Réglementation & conformité"
   ],
-  "score": 58,
+  "score": 59,
   "criteres": {
-   "source": 33.4,
+   "source": 33.7,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -834,6 +657,83 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "4f0d3e1550c9",
+  "source": "thn",
+  "titre": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+  "lien": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
+  "date": "2026-11-25T12:48:54+00:00",
+  "resume": "Deux failles GeoServer récemment corrigées sont exploitées activement (CVE-2026-120705), chaînables en RCE sans authentification.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 58,
+  "criteres": {
+   "source": 34.4,
+   "criticite": 17,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "hackers exploit",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "securityweek"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "ebca9d0f445f",
+  "source": "securityweek",
+  "titre": "Drupal Flaw Found by Anthropic Scanner Exploited in Attacks",
+  "lien": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/",
+  "date": "2026-11-25T08:01:06+00:00",
+  "resume": "La faille Drupal, découverte par un scanner IA, est ajoutée au catalogue KEV avec trois jours pour corriger.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Marché & industrie",
+   "H2:Régulation & éthique"
+  ],
+  "score": 58,
+  "criteres": {
+   "source": 35.6,
+   "criticite": 22,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "exploited",
+    "kev"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "fd74dea2bcdf",
   "source": "theregister",
   "titre": "US Treasury financial crimes unit becomes latest fed breach victim",
@@ -847,9 +747,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 57,
+  "score": 58,
   "criteres": {
-   "source": 31.4,
+   "source": 31.5,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -873,25 +773,27 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "8130197bd950",
-  "source": "theverge",
-  "titre": "Nothing offers a full look at its AI earbuds and charging case",
-  "lien": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-  "date": "2026-11-25T16:00:59+00:00",
-  "resume": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize your conversations. Like the Ear 3, the Ear Note's microphone-equipped case comes with a \"Talk\"…",
-  "horizon": "H2",
+  "id": "27f87d70d1e7",
+  "source": "bleeping",
+  "titre": "CISA warns of critical unpatched flaw in Danfoss refrigeration controllers",
+  "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/",
+  "date": "2026-11-25T16:13:40+00:00",
+  "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning about a critical vulnerability in Danfoss AK-SM 8xxA Series controllers used by food retailers to manage commercial refrigeration, HVAC, and lighting systems. [...]",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1"
   ],
-  "sous_themes": [],
-  "score": 57,
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 58,
   "criteres": {
-   "source": 31.5,
-   "criticite": 6,
-   "corroboration": 20,
+   "source": 35.7,
+   "criticite": 8,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": [
-    "release"
+    "critical"
    ]
   },
   "retenu": true,
@@ -900,14 +802,54 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 3,
   "corrobore_par": [
-   "darkreading",
-   "sans",
-   "theregister"
+   "itconnect",
+   "thn"
   ],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.690857+00:00"
+  "collecte": "2026-11-27T14:45:41.877946+00:00"
+ },
+ {
+  "id": "e30540d8d653",
+  "source": "msft",
+  "titre": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
+  "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+  "date": "2026-11-25T18:09:06+00:00",
+  "resume": "The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation. ",
+  "horizon": "H2",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H2:Agents IA",
+   "H2:Régulation & éthique"
+  ],
+  "score": 57,
+  "criteres": {
+   "source": 30.4,
+   "criticite": 20,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "attack",
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "therecord"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.836765+00:00"
  },
  {
   "id": "c417043d070b",
@@ -923,7 +865,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 36.2,
+   "source": 35.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -956,7 +898,7 @@
   "sous_themes": [],
   "score": 56,
   "criteres": {
-   "source": 36.2,
+   "source": 35.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -968,13 +910,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 9,
+  "corroboration": 5,
   "corrobore_par": [
    "bleeping",
-   "darkreading",
-   "msft",
-   "numerama",
-   "sekoia",
    "theregister",
    "theverge",
    "thn"
@@ -999,7 +937,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 36.2,
+   "source": 35.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1025,31 +963,25 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "e30540d8d653",
-  "source": "msft",
-  "titre": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
-  "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-  "date": "2026-11-25T18:09:06+00:00",
-  "resume": "The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation. ",
+  "id": "8130197bd950",
+  "source": "theverge",
+  "titre": "Nothing offers a full look at its AI earbuds and charging case",
+  "lien": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
+  "date": "2026-11-25T16:00:59+00:00",
+  "resume": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize your conversations. Like the Ear 3, the Ear Note's microphone-equipped case comes with a \"Talk\"…",
   "horizon": "H2",
   "themes": [
-   "H1",
    "H2"
   ],
-  "sous_themes": [
-   "H1:Menaces & APT",
-   "H2:Agents IA",
-   "H2:Régulation & éthique"
-  ],
+  "sous_themes": [],
   "score": 56,
   "criteres": {
-   "source": 28.8,
-   "criticite": 20,
-   "corroboration": 7,
+   "source": 30.2,
+   "criticite": 6,
+   "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "attack",
-    "agent"
+    "release"
    ]
   },
   "retenu": true,
@@ -1058,12 +990,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 4,
   "corrobore_par": [
-   "therecord"
+   "darkreading",
+   "sans",
+   "theregister"
   ],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.836765+00:00"
+  "collecte": "2026-11-27T14:45:44.690857+00:00"
  },
  {
   "id": "e4132a54ccab",
@@ -1079,9 +1013,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1093,15 +1027,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 9,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
-   "darkreading",
    "lebigdata",
    "lmi",
-   "msft",
    "securityweek",
-   "sekoia",
    "theregister"
   ],
   "iteration": 1,
@@ -1122,9 +1053,9 @@
    "H1:Fuites & intrusions",
    "H1:Menaces & APT"
   ],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1148,60 +1079,28 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "aacf9922c99c",
-  "source": "therecord",
-  "titre": "FIFA says hackers accessed 'limited set of personal and business information'",
-  "lien": "https://therecord.media/fifa-data-breach-limited",
-  "date": "2026-11-25T20:40:00+00:00",
-  "resume": "La FIFA confirme un accès à un volume restreint de données personnelles et commerciales.",
+  "id": "8d03c4bf429a",
+  "source": "theregister",
+  "titre": "This could mess with Thanksgiving, says VMware as it drops third critical patch bundle in a week",
+  "lien": "https://www.theregister.com/virtualization/2026/11/25/this-could-mess-with-thanksgiving-says-vmware-as-it-drops-third-critical-patch-bundle-in-a-week/5312017",
+  "date": "2026-11-25T05:15:08+00:00",
+  "resume": "Four more critical vulns, including another unauthorized access flaw in vCenter",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
-  "sous_themes": [],
-  "score": 55,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "heise",
-   "itconnect",
-   "lmi",
-   "securityweek"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "8185d47c9074",
-  "source": "therecord",
-  "titre": "Australia passes tough legislation requiring big tech to preempt foreseeable harms",
-  "lien": "https://therecord.media/australia-passes-online-safety-legislation-preempt-harms",
-  "date": "2026-11-25T17:07:00+00:00",
-  "resume": "Nouvelle loi australienne imposant aux plateformes d'anticiper les préjudices prévisibles.",
-  "horizon": "H1",
-  "themes": [],
   "sous_themes": [
-   "H1:Réglementation & conformité"
+   "H1:Vulnérabilités & correctifs"
   ],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 34.9,
-   "criticite": 0,
-   "corroboration": 20,
+   "source": 31.5,
+   "criticite": 8,
+   "corroboration": 14,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "critical"
+   ]
   },
   "retenu": true,
   "une": false,
@@ -1209,14 +1108,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 3,
   "corrobore_par": [
-   "silicon",
-   "theregister",
+   "bleeping",
    "thn"
   ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
   "id": "f664df125bab",
@@ -1232,9 +1130,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1267,9 +1165,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 31.5,
+   "source": 30.2,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -1306,7 +1204,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 32.7,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1329,6 +1227,77 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "aacf9922c99c",
+  "source": "therecord",
+  "titre": "FIFA says hackers accessed 'limited set of personal and business information'",
+  "lien": "https://therecord.media/fifa-data-breach-limited",
+  "date": "2026-11-25T20:40:00+00:00",
+  "resume": "La FIFA confirme un accès à un volume restreint de données personnelles et commerciales.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 33.1,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "heise",
+   "itconnect",
+   "lmi",
+   "securityweek"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "8185d47c9074",
+  "source": "therecord",
+  "titre": "Australia passes tough legislation requiring big tech to preempt foreseeable harms",
+  "lien": "https://therecord.media/australia-passes-online-safety-legislation-preempt-harms",
+  "date": "2026-11-25T17:07:00+00:00",
+  "resume": "Nouvelle loi australienne imposant aux plateformes d'anticiper les préjudices prévisibles.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [
+   "H1:Réglementation & conformité"
+  ],
+  "score": 53,
+  "criteres": {
+   "source": 33.1,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "silicon",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "3c186483480c",
   "source": "heise",
   "titre": "Broadcom stopft viele Sicherheitslücken in mehreren VMware-Produkten",
@@ -1340,7 +1309,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1362,44 +1331,6 @@
   "collecte": "2026-11-27T14:45:39.067135+00:00"
  },
  {
-  "id": "8d03c4bf429a",
-  "source": "theregister",
-  "titre": "This could mess with Thanksgiving, says VMware as it drops third critical patch bundle in a week",
-  "lien": "https://www.theregister.com/virtualization/2026/11/25/this-could-mess-with-thanksgiving-says-vmware-as-it-drops-third-critical-patch-bundle-in-a-week/5312017",
-  "date": "2026-11-25T05:15:08+00:00",
-  "resume": "Four more critical vulns, including another unauthorized access flaw in vCenter",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 31.4,
-   "criticite": 8,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "critical"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
   "id": "90999d2b55da",
   "source": "silicon",
   "titre": "CrowdStrike casse sa tirelire pour Zscaler",
@@ -1411,7 +1342,7 @@
   "sous_themes": [],
   "score": 52,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1433,6 +1364,39 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "aee7067657ed",
+  "source": "msft",
+  "titre": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
+  "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
+  "date": "2026-11-25T17:15:00+00:00",
+  "resume": "We're honored to share that Microsoft has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security, for the second consecutive year. ",
+  "horizon": "H3",
+  "themes": [],
+  "sous_themes": [],
+  "score": 50,
+  "criteres": {
+   "source": 30.4,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "lemagit",
+   "mittr",
+   "sekoia"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.836765+00:00"
+ },
+ {
   "id": "25b96cb5563f",
   "source": "lemagit",
   "titre": "Gestion du risque lié aux tiers : fournisseurs et clients, impossibles à réconcilier ?",
@@ -1444,7 +1408,7 @@
   "sous_themes": [],
   "score": 49,
   "criteres": {
-   "source": 35.1,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1465,22 +1429,30 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "aee7067657ed",
-  "source": "msft",
-  "titre": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
-  "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
-  "date": "2026-11-25T17:15:00+00:00",
-  "resume": "We're honored to share that Microsoft has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security, for the second consecutive year. ",
-  "horizon": "H3",
-  "themes": [],
-  "sous_themes": [],
-  "score": 49,
+  "id": "90c63cf0b5ff",
+  "source": "lmi",
+  "titre": "Cyberattaque contre Ipsos : le groupe Qilin revendique un vol de données sensibles",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-contre-ipsos-le-groupe-qilin-revendique-un-vol-de-donnees-sensibles",
+  "date": "2026-11-25T07:00:00+00:00",
+  "resume": "Le ransomware Qilin revendique le vol de documents d'Ipsos ; le groupe reconnaît une intrusion dans un système interne.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 48,
   "criteres": {
-   "source": 28.8,
-   "criticite": 0,
-   "corroboration": 20,
+   "source": 33.7,
+   "criticite": 14,
+   "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "ransomware",
+    "vol de données"
+   ]
   },
   "retenu": true,
   "une": false,
@@ -1488,15 +1460,50 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "lemagit",
-   "mittr",
-   "sekoia",
-   "thn"
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "afec099d4c59",
+  "source": "thn",
+  "titre": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
+  "lien": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
+  "date": "2026-11-25T06:50:19+00:00",
+  "resume": "Campagne utilisant des outils offensifs pilotés par IA contre des serveurs Check Point de 22 organisations (finance, énergie, gouvernement).",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
   ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.836765+00:00"
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H2:Sécurité de l'IA",
+   "H2:Usages & outils"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 34.4,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "énergie"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "bleeping"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "ee7f6fcb499a",
@@ -1514,9 +1521,9 @@
    "H1:Phishing & fraude",
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 48,
+  "score": 47,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1538,20 +1545,18 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "a6dc5eeb9fae",
-  "source": "mittr",
-  "titre": "AI is straining America's open records systems",
-  "lien": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-  "date": "2026-11-25T10:00:00+00:00",
-  "resume": "Les demandes d'accès aux documents publics générées par IA saturent les administrations américaines.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
+  "id": "0d5efb3eaf04",
+  "source": "darkreading",
+  "titre": "Attackers Target .NET Developers With Poisoned Job Assessments",
+  "lien": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
+  "date": "2026-11-25T15:48:04+00:00",
+  "resume": "13 paquets NuGet malveillants diffusés via une fausse campagne de recrutement.",
+  "horizon": "H1",
+  "themes": [],
   "sous_themes": [],
-  "score": 48,
+  "score": 47,
   "criteres": {
-   "source": 33.8,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1565,8 +1570,8 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "darkreading",
-   "theregister"
+   "lmi",
+   "thn"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -1586,9 +1591,9 @@
    "H1:Fuites & intrusions",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 48,
+  "score": 47,
   "criteres": {
-   "source": 27.5,
+   "source": 27.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1610,55 +1615,20 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "90c63cf0b5ff",
-  "source": "lmi",
-  "titre": "Cyberattaque contre Ipsos : le groupe Qilin revendique un vol de données sensibles",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-contre-ipsos-le-groupe-qilin-revendique-un-vol-de-donnees-sensibles",
-  "date": "2026-11-25T07:00:00+00:00",
-  "resume": "Le ransomware Qilin revendique le vol de documents d'Ipsos ; le groupe reconnaît une intrusion dans un système interne.",
+  "id": "531d1fe57e7e",
+  "source": "silicon",
+  "titre": "Microsoft lance un « Code Red » après la panne majeure de Microsoft 365",
+  "lien": "https://www.silicon.fr/cybersecurite-1371/microsoft-lance-un-code-red-apres-la-panne-majeure-de-microsoft-365-230670",
+  "date": "2026-11-25T14:22:29+00:00",
+  "resume": "Après une panne d'environ 24 h d'Outlook, Teams et Exchange Online, Microsoft mobilise ses équipes au niveau d'alerte maximal.",
   "horizon": "H1",
   "themes": [
-   "H1"
+   "H3"
   ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Rançongiciels & extorsion"
-  ],
-  "score": 47,
-  "criteres": {
-   "source": 33.4,
-   "criticite": 14,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "ransomware",
-    "vol de données"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "0d5efb3eaf04",
-  "source": "darkreading",
-  "titre": "Attackers Target .NET Developers With Poisoned Job Assessments",
-  "lien": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
-  "date": "2026-11-25T15:48:04+00:00",
-  "resume": "13 paquets NuGet malveillants diffusés via une fausse campagne de recrutement.",
-  "horizon": "H1",
-  "themes": [],
   "sous_themes": [],
-  "score": 47,
+  "score": 46,
   "criteres": {
-   "source": 32.7,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1672,8 +1642,42 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "lmi",
+   "bleeping",
    "thn"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "a6dc5eeb9fae",
+  "source": "mittr",
+  "titre": "AI is straining America's open records systems",
+  "lien": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+  "date": "2026-11-25T10:00:00+00:00",
+  "resume": "Les demandes d'accès aux documents publics générées par IA saturent les administrations américaines.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 46,
+  "criteres": {
+   "source": 32.2,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "theregister"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -1695,9 +1699,9 @@
    "H1:Menaces & APT",
    "H2:Usages & outils"
   ],
-  "score": 47,
+  "score": 45,
   "criteres": {
-   "source": 34.9,
+   "source": 33.1,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -1719,40 +1723,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "531d1fe57e7e",
-  "source": "silicon",
-  "titre": "Microsoft lance un « Code Red » après la panne majeure de Microsoft 365",
-  "lien": "https://www.silicon.fr/cybersecurite-1371/microsoft-lance-un-code-red-apres-la-panne-majeure-de-microsoft-365-230670",
-  "date": "2026-11-25T14:22:29+00:00",
-  "resume": "Après une panne d'environ 24 h d'Outlook, Teams et Exchange Online, Microsoft mobilise ses équipes au niveau d'alerte maximal.",
-  "horizon": "H1",
-  "themes": [
-   "H3"
-  ],
-  "sous_themes": [],
-  "score": 46,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "thn"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "e8e23ac8a26f",
   "source": "silicon",
   "titre": "Dépendances cyber : la souveraineté s'invite dans les stratégies, pas encore dans les outils",
@@ -1764,7 +1734,7 @@
   "sous_themes": [],
   "score": 44,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -1801,7 +1771,7 @@
   ],
   "score": 44,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -1823,6 +1793,39 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "40c7f06aacf1",
+  "source": "theregister",
+  "titre": "The security of US water systems is even leakier than we thought",
+  "lien": "https://www.theregister.com/security/2026/11/25/the-security-of-us-water-systems-is-even-leakier-than-we-thought/5312243",
+  "date": "2026-11-25T19:40:17+00:00",
+  "resume": "And intruders don't always need to exploit bugs to break in",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 44,
+  "criteres": {
+   "source": 31.5,
+   "criticite": 12,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "exploit"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
   "id": "f9ed0111d38b",
   "source": "securityweek",
   "titre": "Two Newly Disclosed GeoServer Vulnerabilities Under Attack",
@@ -1838,7 +1841,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 36.2,
+   "source": 35.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1871,7 +1874,7 @@
   "sous_themes": [],
   "score": 43,
   "criteres": {
-   "source": 36.2,
+   "source": 35.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1891,74 +1894,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "4216af160cae",
-  "source": "therecord",
-  "titre": "Florida ransomware recovery CEO indicted for allegedly paying hacker ransoms",
-  "lien": "https://therecord.media/ransomware-doj-indictment-recovery",
-  "date": "2026-11-25T17:30:00+00:00",
-  "resume": "Le PDG d'une société de récupération ransomware inculpé pour avoir menti et payé des rançons.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Rançongiciels & extorsion"
-  ],
-  "score": 43,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 8,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "ransomware"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "40c7f06aacf1",
-  "source": "theregister",
-  "titre": "The security of US water systems is even leakier than we thought",
-  "lien": "https://www.theregister.com/security/2026/11/25/the-security-of-us-water-systems-is-even-leakier-than-we-thought/5312243",
-  "date": "2026-11-25T19:40:17+00:00",
-  "resume": "And intruders don't always need to exploit bugs to break in",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 43,
-  "criteres": {
-   "source": 31.4,
-   "criticite": 12,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "exploit"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
   "id": "065d0388e858",
   "source": "bleeping",
   "titre": "Hackers reportedly breached CIA intelligence analysis system",
@@ -1975,7 +1910,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 35.8,
+   "source": 35.7,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1995,6 +1930,43 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "b9a49d835e76",
+  "source": "zataz",
+  "titre": "CHU de Bordeaux et SIG Sauer ciblés par ScarlettGroup",
+  "lien": "https://www.zataz.com/chu-de-bordeaux-et-sig-sauer-cibles-par-scarlettgroup/",
+  "date": "2026-11-25T07:40:26+00:00",
+  "resume": "Le CHU de Bordeaux reconnaît une intrusion ; le groupe ScarlettGroup menace de divulguer des données et revendique aussi SIG Sauer.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 29.2,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "chu"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lmi"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "56e07b1c3fba",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans les produits Mozilla (25 novembre 2026)",
@@ -2010,7 +1982,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2045,7 +2017,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 35.8,
+   "source": 35.7,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2065,43 +2037,6 @@
   "collecte": "2026-11-27T14:45:41.877946+00:00"
  },
  {
-  "id": "b9a49d835e76",
-  "source": "zataz",
-  "titre": "CHU de Bordeaux et SIG Sauer ciblés par ScarlettGroup",
-  "lien": "https://www.zataz.com/chu-de-bordeaux-et-sig-sauer-cibles-par-scarlettgroup/",
-  "date": "2026-11-25T07:40:26+00:00",
-  "resume": "Le CHU de Bordeaux reconnaît une intrusion ; le groupe ScarlettGroup menace de divulguer des données et revendique aussi SIG Sauer.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 41,
-  "criteres": {
-   "source": 28.4,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "chu"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lmi"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "20efd459c261",
   "source": "lmi",
   "titre": "Cyberattaques dopées à l'IA : IBM appelle les entreprises à anticiper les défaillances",
@@ -2117,9 +2052,9 @@
    "H1:Vulnérabilités & correctifs",
    "H2:Régulation & éthique"
   ],
-  "score": 40,
+  "score": 41,
   "criteres": {
-   "source": 33.4,
+   "source": 33.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2139,6 +2074,41 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "4216af160cae",
+  "source": "therecord",
+  "titre": "Florida ransomware recovery CEO indicted for allegedly paying hacker ransoms",
+  "lien": "https://therecord.media/ransomware-doj-indictment-recovery",
+  "date": "2026-11-25T17:30:00+00:00",
+  "resume": "Le PDG d'une société de récupération ransomware inculpé pour avoir menti et payé des rançons.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 33.1,
+   "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "ransomware"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "4d0dd1735029",
   "source": "darkreading",
   "titre": "It's a Bot World. We're Just Living in It",
@@ -2154,7 +2124,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 32.7,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2183,9 +2153,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 38,
+  "score": 39,
   "criteres": {
-   "source": 31.4,
+   "source": 31.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2218,9 +2188,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 37,
+  "score": 38,
   "criteres": {
-   "source": 29.5,
+   "source": 29.6,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -2253,9 +2223,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 37,
+  "score": 38,
   "criteres": {
-   "source": 29.5,
+   "source": 29.6,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -2288,9 +2258,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 37,
+  "score": 38,
   "criteres": {
-   "source": 31.4,
+   "source": 31.5,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2321,46 +2291,11 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 35.8,
+   "source": 35.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
    "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "90c954854d30",
-  "source": "silicon",
-  "titre": "Comment Jensen Huang a repris les clés de Nvidia",
-  "lien": "https://www.silicon.fr/business-1367/comment-jensen-huang-a-repris-les-cles-de-nvidia-230664",
-  "date": "2026-11-25T13:04:56+00:00",
-  "resume": "Retour de Jensen Huang à la tête de Nvidia onze jours après sa démission.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 36,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 4,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "nvidia"
-   ]
   },
   "retenu": false,
   "une": false,
@@ -2387,9 +2322,9 @@
   "sous_themes": [
    "H1:Phishing & fraude"
   ],
-  "score": 35,
+  "score": 36,
   "criteres": {
-   "source": 28.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2405,6 +2340,41 @@
   "corrobore_par": [
    "lebigdata"
   ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "90c954854d30",
+  "source": "silicon",
+  "titre": "Comment Jensen Huang a repris les clés de Nvidia",
+  "lien": "https://www.silicon.fr/business-1367/comment-jensen-huang-a-repris-les-cles-de-nvidia-230664",
+  "date": "2026-11-25T13:04:56+00:00",
+  "resume": "Retour de Jensen Huang à la tête de Nvidia onze jours après sa démission.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 31.7,
+   "criticite": 4,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "nvidia"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
  },
@@ -2427,7 +2397,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.1,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2460,7 +2430,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2493,7 +2463,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2526,7 +2496,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2559,7 +2529,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2592,7 +2562,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2625,7 +2595,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2658,7 +2628,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.1,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2687,7 +2657,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 35.1,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2705,72 +2675,6 @@
   "collecte": "2026-11-27T14:45:33.035912+00:00"
  },
  {
-  "id": "448612e0e704",
-  "source": "lebigdata",
-  "titre": "TikTok en panne : des milliers d’utilisateurs face à un écran vide, que s’est-il passé ?",
-  "lien": "https://www.lebigdata.fr/tiktok-en-panne-des-milliers-dutilisateurs-face-a-un-ecran-vide-que-sest-il-passe",
-  "date": "2026-11-25T04:03:37+00:00",
-  "resume": "Non, votre connexion Internet ne vous a pas joué des tours. TikTok a connu une ... [...] Cet article TikTok en panne : des milliers d’utilisateurs face à un écran vide, que s’est-il passé ? a été publié sur LEBIGDATA.FR .",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [],
-  "score": 35,
-  "criteres": {
-   "source": 27.5,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "zataz"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:36.911689+00:00"
- },
- {
-  "id": "d7abb2d2dcb6",
-  "source": "theverge",
-  "titre": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-  "lien": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-  "date": "2026-11-25T21:51:26+00:00",
-  "resume": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 4,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "google"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.690857+00:00"
- },
- {
   "id": "6703cf24d2ce",
   "source": "itconnect",
   "titre": "Panne Microsoft 365 : des e-mails jamais remis, Microsoft promet des changements",
@@ -2782,7 +2686,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 33.9,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2816,7 +2720,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 33.9,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2845,7 +2749,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 33.9,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2863,6 +2767,72 @@
   "collecte": "2026-11-27T14:45:32.032328+00:00"
  },
  {
+  "id": "448612e0e704",
+  "source": "lebigdata",
+  "titre": "TikTok en panne : des milliers d’utilisateurs face à un écran vide, que s’est-il passé ?",
+  "lien": "https://www.lebigdata.fr/tiktok-en-panne-des-milliers-dutilisateurs-face-a-un-ecran-vide-que-sest-il-passe",
+  "date": "2026-11-25T04:03:37+00:00",
+  "resume": "Non, votre connexion Internet ne vous a pas joué des tours. TikTok a connu une ... [...] Cet article TikTok en panne : des milliers d’utilisateurs face à un écran vide, que s’est-il passé ? a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 34,
+  "criteres": {
+   "source": 27.2,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "zataz"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:36.911689+00:00"
+ },
+ {
+  "id": "d7abb2d2dcb6",
+  "source": "theverge",
+  "titre": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
+  "lien": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+  "date": "2026-11-25T21:51:26+00:00",
+  "resume": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 30.2,
+   "criticite": 4,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "google"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.690857+00:00"
+ },
+ {
   "id": "1329b259f6e7",
   "source": "heise",
   "titre": "EU-Kommission will Quantenindustrie pushen und Krypto-Umstieg erzwingen",
@@ -2874,7 +2844,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2903,7 +2873,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2934,7 +2904,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.7,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2967,7 +2937,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 32.2,
+   "source": 31.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2998,7 +2968,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3016,37 +2986,6 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
-  "id": "c9329332fadc",
-  "source": "theverge",
-  "titre": "Android’s DIY widgets are a bit of vibe-coding fun",
-  "lien": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-  "date": "2026-11-25T21:43:14+00:00",
-  "resume": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 31,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.690857+00:00"
- },
- {
   "id": "f30cab37fe70",
   "source": "huggingface",
   "titre": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
@@ -3060,9 +2999,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 29,
+  "score": 30,
   "criteres": {
-   "source": 29.5,
+   "source": 29.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3080,6 +3019,37 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "c9329332fadc",
+  "source": "theverge",
+  "titre": "Android’s DIY widgets are a bit of vibe-coding fun",
+  "lien": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+  "date": "2026-11-25T21:43:14+00:00",
+  "resume": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 30,
+  "criteres": {
+   "source": 30.2,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.690857+00:00"
+ },
+ {
   "id": "c09bc6bff242",
   "source": "zataz",
   "titre": "Skimming en Alsace, des cartes bancaires piégées à la pompe",
@@ -3093,9 +3063,9 @@
   "sous_themes": [
    "H1:Phishing & fraude"
   ],
-  "score": 28,
+  "score": 29,
   "criteres": {
-   "source": 28.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3124,7 +3094,7 @@
   "sous_themes": [],
   "score": 12,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": -35,
@@ -3158,7 +3128,7 @@
   "sous_themes": [],
   "score": 12,
   "criteres": {
-   "source": 32.7,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 14,
    "bruit": -35,
@@ -3190,7 +3160,7 @@
   "sous_themes": [],
   "score": 11,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": -35,
@@ -3222,9 +3192,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 10,
+  "score": 11,
   "criteres": {
-   "source": 33.4,
+   "source": 33.7,
    "criticite": 12,
    "corroboration": 0,
    "bruit": -35,
@@ -3259,7 +3229,7 @@
   ],
   "score": 8,
   "criteres": {
-   "source": 33.9,
+   "source": 33.8,
    "criticite": 9,
    "corroboration": 0,
    "bruit": -35,
@@ -3291,7 +3261,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 33.9,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
@@ -3320,7 +3290,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 27.5,
+   "source": 27.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

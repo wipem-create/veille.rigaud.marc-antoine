@@ -13,9 +13,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 90,
+  "score": 89,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 35,
    "corroboration": 20,
    "bruit": 0,
@@ -32,12 +32,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 4,
   "corrobore_par": [
-   "bleeping",
-   "certfr",
-   "lmi",
-   "ncsc",
+   "huggingface",
    "securityweek",
    "theverge"
   ],
@@ -59,11 +56,11 @@
    "H1:Fuites & intrusions",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 87,
+  "score": 81,
   "criteres": {
-   "source": 35.8,
+   "source": 35.7,
    "criticite": 31,
-   "corroboration": 20,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": [
     "exploited",
@@ -78,108 +75,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 3,
   "corrobore_par": [
    "certfr",
-   "darkreading",
-   "lmi",
-   "ncsc",
-   "securityweek",
    "thn"
   ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:55.019471+00:00"
- },
- {
-  "id": "988efb4bbbb2",
-  "source": "lmi",
-  "titre": "Microsoft .NET : l'Anssi alerte sur une faille critique déjà exploitée",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee",
-  "date": "2026-12-09T17:38:45+00:00",
-  "resume": "Baptisée NemesIIS, une vulnérabilité critique dans Microsoft .NET Framework permet l'exécution de code à distance sans authentification sur les serveurs Windows exécutant ASP.NET. L'Anssi indique avoir constaté des tentatives d'exploitation, alors que Microsoft a publié ses correctifs le 8 décembre. Les…",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 78,
-  "criteres": {
-   "source": 33.4,
-   "criticite": 25,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "exploité",
-    "critique",
-    "anssi"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "bleeping",
-   "certfr",
-   "ncsc",
-   "silicon",
-   "thn"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:49.395018+00:00"
- },
- {
-  "id": "4fb344c9d5be",
-  "source": "thn",
-  "titre": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-  "lien": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-  "date": "2026-12-09T06:42:54+00:00",
-  "resume": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's…",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H3:Journalisation & supervision"
-  ],
-  "score": 78,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 23,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "9.8",
-    "critical",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 7,
-  "corrobore_par": [
-   "bleeping",
-   "certfr",
-   "darkreading",
-   "lmi",
-   "ncsc",
-   "securityweek"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:55.291250+00:00"
  },
  {
   "id": "39e60f3ba321",
@@ -199,7 +101,7 @@
   ],
   "score": 78,
   "criteres": {
-   "source": 36.2,
+   "source": 35.6,
    "criticite": 22,
    "corroboration": 20,
    "bruit": 0,
@@ -225,6 +127,46 @@
   "collecte": "2026-12-09T18:43:55.400252+00:00"
  },
  {
+  "id": "0009062399cc",
+  "source": "securityweek",
+  "titre": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+  "lien": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+  "date": "2026-12-09T11:30:21+00:00",
+  "resume": "The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 76,
+  "criteres": {
+   "source": 35.6,
+   "criticite": 20,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "exploited",
+    "critical"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "itconnect",
+   "sans",
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:55.400252+00:00"
+ },
+ {
   "id": "b5c491ec201d",
   "source": "krebs",
   "titre": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
@@ -238,9 +180,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 75,
+  "score": 74,
   "criteres": {
-   "source": 32.2,
+   "source": 31.2,
    "criticite": 23,
    "corroboration": 20,
    "bruit": 0,
@@ -255,15 +197,58 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
    "darkreading",
+   "lmi",
    "theregister",
    "thn"
   ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:57.272936+00:00"
+ },
+ {
+  "id": "988efb4bbbb2",
+  "source": "lmi",
+  "titre": "Microsoft .NET : l'Anssi alerte sur une faille critique déjà exploitée",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee",
+  "date": "2026-12-09T17:38:45+00:00",
+  "resume": "Baptisée NemesIIS, une vulnérabilité critique dans Microsoft .NET Framework permet l'exécution de code à distance sans authentification sur les serveurs Windows exécutant ASP.NET. L'Anssi indique avoir constaté des tentatives d'exploitation, alors que Microsoft a publié ses correctifs le 8 décembre. Les…",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 73,
+  "criteres": {
+   "source": 33.7,
+   "criticite": 25,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "exploité",
+    "critique",
+    "anssi"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "actuia",
+   "silicon"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:49.395018+00:00"
  },
  {
   "id": "7d58435f8390",
@@ -279,9 +264,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 73,
+  "score": 72,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 18,
    "corroboration": 20,
    "bruit": 0,
@@ -307,28 +292,71 @@
   "collecte": "2026-12-09T18:43:55.291250+00:00"
  },
  {
-  "id": "be9f8a39f502",
-  "source": "securityweek",
-  "titre": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
-  "lien": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
-  "date": "2026-12-09T11:41:47+00:00",
-  "resume": "Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. ",
+  "id": "4fb344c9d5be",
+  "source": "thn",
+  "titre": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+  "lien": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+  "date": "2026-12-09T06:42:54+00:00",
+  "resume": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's…",
   "horizon": "H1",
   "themes": [
-   "H1"
+   "H1",
+   "H3"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H1:Vulnérabilités & correctifs",
+   "H3:Journalisation & supervision"
   ],
-  "score": 73,
+  "score": 71,
   "criteres": {
-   "source": 36.2,
+   "source": 34.4,
+   "criticite": 23,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "9.8",
+    "critical",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "certfr"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:55.291250+00:00"
+ },
+ {
+  "id": "5db21f7be71d",
+  "source": "actuia",
+  "titre": "L'agent de Meta arrive sur les sites marchands français sans toujours se signaler",
+  "lien": "https://www.actuia.com/actualite/lagent-de-meta-arrive-sur-les-sites-marchands-francais-sans-toujours-se-signaler/",
+  "date": "2026-12-09T12:45:00+00:00",
+  "resume": "Meta a ouvert Muse, son agent d'IA, aux majeurs de l'Union européenne le 7 décembre 2026, en citant dix partenaires français, dont Carrefour, Fnac, Cdiscount et leboncoin, et un paiement par Link (Stripe) ou PayPal après accord de l'utilisateur. Sur les sites que protège DataDome, son trafic venu de navigateurs…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 69,
+  "criteres": {
+   "source": 31.9,
    "criticite": 17,
    "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "exploited",
-    "cve-"
+    "agent",
+    "meta",
+    "français"
    ]
   },
   "retenu": true,
@@ -339,13 +367,13 @@
   "signal_confirme": null,
   "corroboration": 5,
   "corrobore_par": [
-   "bleeping",
-   "certfr",
-   "ncsc",
-   "thn"
+   "lmi",
+   "numerama",
+   "silicon",
+   "theverge"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:55.400252+00:00"
+  "collecte": "2026-12-09T18:43:51.053851+00:00"
  },
  {
   "id": "b9bf77074551",
@@ -363,9 +391,9 @@
    "H2:Marché & industrie",
    "H2:Modèles & recherche"
   ],
-  "score": 71,
+  "score": 69,
   "criteres": {
-   "source": 34.9,
+   "source": 33.1,
    "criticite": 16,
    "corroboration": 20,
    "bruit": 0,
@@ -380,57 +408,17 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "darkreading",
-   "lebigdata"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:57.399633+00:00"
- },
- {
-  "id": "33c03f35032a",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non authentifié d'exécuter du code arbitraire à distance sur un serveur Windows exécutant ASP.NET. Selon le chercheur Kevin Beaumont (cf....",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 70,
-  "criteres": {
-   "source": 35.3,
-   "criticite": 15,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "kev",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
   "corroboration": 7,
   "corrobore_par": [
    "bleeping",
+   "darkreading",
+   "lebigdata",
    "lmi",
-   "ncsc",
-   "numerama",
-   "securityweek",
+   "theregister",
    "thn"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
+  "collecte": "2026-12-09T18:43:57.399633+00:00"
  },
  {
   "id": "4291e013fa27",
@@ -448,7 +436,7 @@
   ],
   "score": 68,
   "criteres": {
-   "source": 35.8,
+   "source": 35.7,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -472,29 +460,65 @@
   "collecte": "2026-12-09T18:43:55.019471+00:00"
  },
  {
-  "id": "5106422af773",
-  "source": "lebigdata",
-  "titre": "Gemini Minis : Google dévoile des agents IA avec leur propre adresse e-mail et Drive",
-  "lien": "https://www.lebigdata.fr/gemini-minis-google-devoile-des-agents-ia-avec-leur-propre-adresse-e-mail-et-drive",
-  "date": "2026-12-09T15:49:50+00:00",
-  "resume": "Ce 9 décembre 2026, Google présente Gemini Minis, de petits agents IA spécialisés dans les ... [...] Cet article Gemini Minis : Google dévoile des agents IA avec leur propre adresse e-mail et Drive a été publié sur LEBIGDATA.FR .",
+  "id": "be9f8a39f502",
+  "source": "securityweek",
+  "titre": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+  "lien": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+  "date": "2026-12-09T11:41:47+00:00",
+  "resume": "Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 67,
+  "criteres": {
+   "source": 35.6,
+   "criticite": 17,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "exploited",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "huggingface",
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:55.400252+00:00"
+ },
+ {
+  "id": "f8dd197dc16e",
+  "source": "lemagit",
+  "titre": "IA chez Air France : dix euros par euro investi",
+  "lien": "https://www.lemagit.fr/dessin/IA-chez-Air-France-dix-euros-par-euro-investi",
+  "date": "2026-12-09T04:51:00+00:00",
+  "resume": "Parmi la centaine de cas d’usage de l’IA chez Air France, cinquante rapporteraient dix euros par euro investi. Mais pour obtenir un tel ROI, il faut suivre les coûts d’exécution et construire les projets avec les équipes, afin de susciter l’adoption, avertit la DG de la compagnie aérienne, Anne Rigail, qui anticipe…",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
+  "sous_themes": [],
   "score": 66,
   "criteres": {
-   "source": 27.5,
-   "criticite": 18,
+   "source": 35.4,
+   "criticite": 11,
    "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "agent",
-    "présente",
-    "google"
+    "rapport",
+    "france"
    ]
   },
   "retenu": true,
@@ -505,54 +529,12 @@
   "signal_confirme": null,
   "corroboration": 4,
   "corrobore_par": [
-   "itconnect",
-   "securityweek",
-   "theverge"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:51.681457+00:00"
- },
- {
-  "id": "c1aeb29fb54e",
-  "source": "ncsc",
-  "titre": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
-  "lien": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
-  "date": "2026-12-09T12:00:00+00:00",
-  "resume": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 66,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 13,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "critical",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "bleeping",
-   "certfr",
    "lmi",
-   "securityweek",
-   "thn"
+   "numerama",
+   "silicon"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:52.258501+00:00"
+  "collecte": "2026-12-09T18:43:48.235506+00:00"
  },
  {
   "id": "acf28d501655",
@@ -568,9 +550,9 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 66,
+  "score": 65,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 11,
    "corroboration": 20,
    "bruit": 0,
@@ -610,9 +592,9 @@
    "H2:Marché & industrie",
    "H2:Modèles & recherche"
   ],
-  "score": 65,
+  "score": 64,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 16,
    "corroboration": 14,
    "bruit": 0,
@@ -622,7 +604,7 @@
    ]
   },
   "retenu": true,
-  "une": true,
+  "une": false,
   "flash": false,
   "signal": false,
   "signal_termes": [],
@@ -636,28 +618,27 @@
   "collecte": "2026-12-09T18:43:55.291250+00:00"
  },
  {
-  "id": "82c5717416a9",
-  "source": "itconnect",
-  "titre": "Google lance Nano Banana 3 pour éditer vos images IA : calques, SVG, fonds transparents…",
-  "lien": "https://www.it-connect.fr/nano-banana-3-google-modele-image/",
-  "date": "2026-12-09T08:28:38+00:00",
-  "resume": "Nano Banana 3 est disponible dans Gemini : le modèle d'images de Google peut retoucher un seul objet, séparer une image en calques et exporter en SVG. Le post Google lance Nano Banana 3 pour éditer vos images IA : calques, SVG, fonds transparents… a été publié sur IT-Connect .",
-  "horizon": "H2",
+  "id": "04a6ddea67d8",
+  "source": "sans",
+  "titre": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+  "lien": "https://isc.sans.edu/diary/rss/33594",
+  "date": "2026-12-09T18:12:08+00:00",
+  "resume": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)? Everything in this diary assumes one thing about your setup. Your site sits behind a WAF, and the origin server only accepts requests that come through it. By origin, I mean the server that…",
+  "horizon": "H3",
   "themes": [
-   "H2"
+   "H3"
   ],
   "sous_themes": [
-   "H2:Modèles & recherche"
+   "H3:Détection & threat hunting"
   ],
-  "score": 64,
+  "score": 63,
   "criteres": {
-   "source": 33.9,
+   "source": 32.8,
    "criticite": 10,
    "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "lance",
-    "google"
+    "threat hunting"
    ]
   },
   "retenu": true,
@@ -666,132 +647,16 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 6,
   "corrobore_par": [
-   "lebigdata",
-   "securityweek",
-   "theverge"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.047385+00:00"
- },
- {
-  "id": "5db21f7be71d",
-  "source": "actuia",
-  "titre": "L'agent de Meta arrive sur les sites marchands français sans toujours se signaler",
-  "lien": "https://www.actuia.com/actualite/lagent-de-meta-arrive-sur-les-sites-marchands-francais-sans-toujours-se-signaler/",
-  "date": "2026-12-09T12:45:00+00:00",
-  "resume": "Meta a ouvert Muse, son agent d'IA, aux majeurs de l'Union européenne le 7 décembre 2026, en citant dix partenaires français, dont Carrefour, Fnac, Cdiscount et leboncoin, et un paiement par Link (Stripe) ou PayPal après accord de l'utilisateur. Sur les sites que protège DataDome, son trafic venu de navigateurs…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 63,
-  "criteres": {
-   "source": 32.2,
-   "criticite": 17,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "agent",
-    "meta",
-    "français"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
+   "bleeping",
+   "certfr",
+   "darkreading",
    "lmi",
-   "numerama"
+   "thn"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:51.053851+00:00"
- },
- {
-  "id": "0009062399cc",
-  "source": "securityweek",
-  "titre": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
-  "lien": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
-  "date": "2026-12-09T11:30:21+00:00",
-  "resume": "The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 63,
-  "criteres": {
-   "source": 36.2,
-   "criticite": 20,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "exploited",
-    "critical"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "itconnect"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:55.400252+00:00"
- },
- {
-  "id": "12b52cc1861f",
-  "source": "theverge",
-  "titre": "Google is rolling out its Gemini AI agent for work",
-  "lien": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-  "date": "2026-12-09T02:28:57+00:00",
-  "resume": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 63,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 12,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "agent",
-    "google"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "itconnect",
-   "lebigdata",
-   "securityweek"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:59.216479+00:00"
+  "collecte": "2026-12-09T18:43:57.889079+00:00"
  },
  {
   "id": "4fdc16af9ae6",
@@ -809,7 +674,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 36.2,
+   "source": 35.6,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -834,27 +699,28 @@
   "collecte": "2026-12-09T18:43:55.400252+00:00"
  },
  {
-  "id": "17d77ede3252",
-  "source": "bleeping",
-  "titre": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-  "lien": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-  "date": "2026-12-09T15:52:58+00:00",
-  "resume": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
-  "horizon": "H1",
+  "id": "12b52cc1861f",
+  "source": "theverge",
+  "titre": "Google is rolling out its Gemini AI agent for work",
+  "lien": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+  "date": "2026-12-09T02:28:57+00:00",
+  "resume": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in…",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H2:Agents IA"
   ],
-  "score": 61,
+  "score": 62,
   "criteres": {
-   "source": 35.8,
-   "criticite": 5,
+   "source": 30.2,
+   "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "cve-"
+    "agent",
+    "google"
    ]
   },
   "retenu": true,
@@ -865,13 +731,52 @@
   "signal_confirme": null,
   "corroboration": 5,
   "corrobore_par": [
-   "certfr",
-   "lmi",
-   "ncsc",
+   "itconnect",
+   "lebigdata",
+   "lemagit",
    "thn"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:55.019471+00:00"
+  "collecte": "2026-12-09T18:43:59.216479+00:00"
+ },
+ {
+  "id": "3c9423fbed34",
+  "source": "darkreading",
+  "titre": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+  "date": "2026-12-09T16:58:35+00:00",
+  "resume": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Sécurité de l'IA"
+  ],
+  "score": 60,
+  "criteres": {
+   "source": 33.1,
+   "criticite": 20,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "attack",
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:57.127261+00:00"
  },
  {
   "id": "d507c14f7695",
@@ -889,7 +794,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 32.7,
+   "source": 33.1,
    "criticite": 20,
    "corroboration": 7,
    "bruit": 0,
@@ -929,7 +834,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 32.7,
+   "source": 33.1,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -943,9 +848,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
+   "elastic",
    "securityweek",
    "theregister",
    "thn"
@@ -954,23 +860,27 @@
   "collecte": "2026-12-09T18:43:57.127261+00:00"
  },
  {
-  "id": "74dc9b3bc15d",
-  "source": "lmi",
-  "titre": "Bruxelles donne six mois à AWS et Azure pour se conformer au DMA",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bruxelles-donne-six-mois-a-aws-et-azure-pour-se-conformer-au-dma",
-  "date": "2026-12-09T07:44:36+00:00",
-  "resume": "La Commission européenne impose à Amazon et Microsoft de se conformer au Digital Markets Act sous six mois. L’objectif est de faciliter la migration des entreprises vers d'autres fournisseurs cloud.",
+  "id": "5b3629e894ff",
+  "source": "therecord",
+  "titre": "Japanese opposition party discloses data breach affecting hundreds of members",
+  "lien": "https://therecord.media/japan-cyberattack-political-party",
+  "date": "2026-12-09T13:45:00+00:00",
+  "resume": "Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.",
   "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 58,
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 59,
   "criteres": {
-   "source": 33.4,
-   "criticite": 5,
+   "source": 33.1,
+   "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "commission européenne"
+    "breach"
    ]
   },
   "retenu": true,
@@ -979,38 +889,40 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 4,
   "corrobore_par": [
-   "bleeping",
-   "numerama",
-   "silicon",
-   "therecord"
+   "sans",
+   "securityweek",
+   "theregister"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:49.395018+00:00"
+  "collecte": "2026-12-09T18:43:57.399633+00:00"
  },
  {
-  "id": "04a6ddea67d8",
-  "source": "sans",
-  "titre": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
-  "lien": "https://isc.sans.edu/diary/rss/33594",
-  "date": "2026-12-09T18:12:08+00:00",
-  "resume": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)? Everything in this diary assumes one thing about your setup. Your site sits behind a WAF, and the origin server only accepts requests that come through it. By origin, I mean the server that…",
-  "horizon": "H3",
+  "id": "8749d11020aa",
+  "source": "silicon",
+  "titre": "Moins de Mistral, plus de DeepSeek… OpenRouter, un mini-baromètre des usages de l’IA",
+  "lien": "https://www.silicon.fr/data-ia-1372/openrouter-usages-ia-230999",
+  "date": "2026-12-09T17:40:17+00:00",
+  "resume": "Les statistiques d'OpenRouter ouvrent une petite fenêtre sur les dynamiques de choix des LLM et l'agentisation des usages. ",
+  "horizon": "H2",
   "themes": [
-   "H3"
+   "H2"
   ],
   "sous_themes": [
-   "H3:Détection & threat hunting"
+   "H2:Agents IA",
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
   ],
-  "score": 57,
+  "score": 58,
   "criteres": {
-   "source": 33.0,
-   "criticite": 10,
+   "source": 31.7,
+   "criticite": 12,
    "corroboration": 14,
    "bruit": 0,
    "motifs": [
-    "threat hunting"
+    "agent",
+    "mistral"
    ]
   },
   "retenu": true,
@@ -1021,11 +933,161 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "bleeping",
-   "darkreading"
+   "actuia",
+   "numerama"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:57.889079+00:00"
+  "collecte": "2026-12-09T18:43:50.441979+00:00"
+ },
+ {
+  "id": "7c3c353830dc",
+  "source": "bleeping",
+  "titre": "Emperador ransomware uses new SystemKiller tool to disable security",
+  "lien": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+  "date": "2026-12-09T11:00:00+00:00",
+  "resume": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 58,
+  "criteres": {
+   "source": 35.7,
+   "criticite": 8,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "ransomware"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "heise"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:55.019471+00:00"
+ },
+ {
+  "id": "5223f94bd88b",
+  "source": "darkreading",
+  "titre": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+  "lien": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+  "date": "2026-12-09T22:52:05+00:00",
+  "resume": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 58,
+  "criteres": {
+   "source": 33.1,
+   "criticite": 25,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "under active",
+    "critical",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.308789+00:00"
+ },
+ {
+  "id": "33c03f35032a",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non authentifié d'exécuter du code arbitraire à distance sur un serveur Windows exécutant ASP.NET. Selon le chercheur Kevin Beaumont (cf....",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 57,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 15,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "kev",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "numerama"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "299d2eafe62a",
+  "source": "actuia",
+  "titre": "Deezer défend l'étiquetage de la musique IA avec un sondage Ipsos et ses propres données",
+  "lien": "https://www.actuia.com/actualite/deezer-defend-letiquetage-de-la-musique-ia-avec-un-sondage-ipsos-et-ses-propres-donnees/",
+  "date": "2026-12-09T14:05:00+00:00",
+  "resume": "D'après le volet français de la deuxième enquête Ipsos pour Deezer, paru le 17 novembre et diffusé en France le 8 décembre, 88 % des Français veulent un signalement systématique de la musique entièrement générée par IA ; en 2025, 80 % des répondants des huit pays le demandaient déjà. Les 57 % de nouveaux abonnés qui…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 57,
+  "criteres": {
+   "source": 31.9,
+   "criticite": 5,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "français"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "numerama",
+   "silicon",
+   "theverge"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:51.053851+00:00"
  },
  {
   "id": "943835f8273c",
@@ -1043,7 +1105,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 32.2,
+   "source": 31.9,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -1069,50 +1131,6 @@
   "collecte": "2026-12-09T18:43:51.053851+00:00"
  },
  {
-  "id": "750f7a662f39",
-  "source": "lebigdata",
-  "titre": "DoorDash ouvre ses commandes à l’agent IA d’Instinct",
-  "lien": "https://www.lebigdata.fr/doordash-instinct-ia-commerce-agentique",
-  "date": "2026-12-09T10:47:22+00:00",
-  "resume": "DoorDash a connecté sa plateforme à l’agent IA d’Instinct. Vos clients composent ainsi un panier ... [...] Cet article DoorDash ouvre ses commandes à l’agent IA d’Instinct a été publié sur LEBIGDATA.FR .",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Usages & outils"
-  ],
-  "score": 56,
-  "criteres": {
-   "source": 27.5,
-   "criticite": 8,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 8,
-  "corrobore_par": [
-   "bleeping",
-   "heise",
-   "securityweek",
-   "therecord",
-   "theregister",
-   "theverge",
-   "zataz"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:51.681457+00:00"
- },
- {
   "id": "47c5d245f053",
   "source": "bleeping",
   "titre": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
@@ -1126,7 +1144,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 35.8,
+   "source": 35.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1138,15 +1156,53 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 8,
+  "corroboration": 9,
   "corrobore_par": [
    "certfr",
    "darkreading",
+   "heise",
    "lebigdata",
    "sans",
    "therecord",
    "thn",
    "zataz"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:55.019471+00:00"
+ },
+ {
+  "id": "040577b5602e",
+  "source": "bleeping",
+  "titre": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+  "lien": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+  "date": "2026-12-09T08:25:38+00:00",
+  "resume": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 35.7,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "certfr",
+   "therecord",
+   "theregister"
   ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:55.019471+00:00"
@@ -1168,7 +1224,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 36.2,
+   "source": 35.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1207,7 +1263,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 36.2,
+   "source": 35.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1219,16 +1275,126 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 8,
   "corrobore_par": [
    "bleeping",
    "certfr",
+   "darkreading",
    "heise",
    "theregister",
+   "theverge",
    "thn"
   ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:55.400252+00:00"
+ },
+ {
+  "id": "f9395c3a4e88",
+  "source": "theverge",
+  "titre": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+  "lien": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+  "date": "2026-12-09T18:20:18+00:00",
+  "resume": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum…",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 56,
+  "criteres": {
+   "source": 30.2,
+   "criticite": 12,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "security"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "numerama",
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:59.216479+00:00"
+ },
+ {
+  "id": "cd89414f9154",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Mozilla (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "lmi",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "8c83bd5c8a51",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Adobe (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Adobe. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "heise",
+   "securityweek",
+   "theverge"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
  },
  {
   "id": "93cddf3c6f4e",
@@ -1246,7 +1412,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1268,6 +1434,88 @@
   "collecte": "2026-12-09T18:43:47.248025+00:00"
  },
  {
+  "id": "750f7a662f39",
+  "source": "lebigdata",
+  "titre": "DoorDash ouvre ses commandes à l’agent IA d’Instinct",
+  "lien": "https://www.lebigdata.fr/doordash-instinct-ia-commerce-agentique",
+  "date": "2026-12-09T10:47:22+00:00",
+  "resume": "DoorDash a connecté sa plateforme à l’agent IA d’Instinct. Vos clients composent ainsi un panier ... [...] Cet article DoorDash ouvre ses commandes à l’agent IA d’Instinct a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Usages & outils"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 27.2,
+   "criticite": 8,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 8,
+  "corrobore_par": [
+   "bleeping",
+   "heise",
+   "securityweek",
+   "therecord",
+   "theregister",
+   "theverge",
+   "zataz"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:51.681457+00:00"
+ },
+ {
+  "id": "17d77ede3252",
+  "source": "bleeping",
+  "titre": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+  "lien": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+  "date": "2026-12-09T15:52:58+00:00",
+  "resume": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 35.7,
+   "criticite": 5,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:55.019471+00:00"
+ },
+ {
   "id": "6b8d177c3cc9",
   "source": "thn",
   "titre": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
@@ -1281,9 +1529,9 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1295,12 +1543,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 4,
   "corrobore_par": [
    "darkreading",
    "itconnect",
-   "sekoia",
-   "silicon",
    "therecord"
   ],
   "iteration": 9,
@@ -1320,9 +1566,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1345,65 +1591,29 @@
   "collecte": "2026-12-09T18:43:55.291250+00:00"
  },
  {
-  "id": "076b61168af5",
-  "source": "thn",
-  "titre": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-  "lien": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-  "date": "2026-12-09T07:04:21+00:00",
-  "resume": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker…",
-  "horizon": "H1",
+  "id": "a8c3ab9f1dc5",
+  "source": "huggingface",
+  "titre": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+  "lien": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+  "date": "2026-12-09T19:14:53+00:00",
+  "resume": "",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
   ],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 34.9,
-   "criticite": 0,
+   "source": 29.6,
+   "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "bleeping",
-   "certfr",
-   "lmi",
-   "ncsc"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:55.291250+00:00"
- },
- {
-  "id": "acb15926888f",
-  "source": "therecord",
-  "titre": "International Bank of Commerce says hackers stole customer data before extortion threat",
-  "lien": "https://therecord.media/texas-bank-cyberattack-ransomware",
-  "date": "2026-12-09T17:30:00+00:00",
-  "resume": "The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Rançongiciels & extorsion",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "nvidia"
+   ]
   },
   "retenu": true,
   "une": false,
@@ -1413,35 +1623,36 @@
   "signal_confirme": null,
   "corroboration": 4,
   "corrobore_par": [
-   "bleeping",
-   "silicon",
-   "zataz"
+   "numerama",
+   "securityweek",
+   "thn"
   ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:57.399633+00:00"
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.599530+00:00"
  },
  {
-  "id": "5b3629e894ff",
-  "source": "therecord",
-  "titre": "Japanese opposition party discloses data breach affecting hundreds of members",
-  "lien": "https://therecord.media/japan-cyberattack-political-party",
-  "date": "2026-12-09T13:45:00+00:00",
-  "resume": "Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.",
-  "horizon": "H1",
+  "id": "76b2943b2f33",
+  "source": "lemagit",
+  "titre": "Qwen 4-35B-A3B : Alibaba a son champion de l’inférence IA locale",
+  "lien": "https://www.lemagit.fr/actualites/366655792/Qwen-4-35B-A3B-Alibaba-a-son-champion-de-linference-IA-locale",
+  "date": "2026-12-09T09:40:00+00:00",
+  "resume": "OpenAI, Google et Anthropic se font la course à « la frontière », comme ils le disent. L’équipe Qwen d’Alibaba, elle, entend également prouver qu’un modèle local comme Qwen 4-35B-A3B peut répondre à la plupart des besoins depuis une station de travail, voire un PC gaming vieillissant.",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions"
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
   ],
-  "score": 55,
+  "score": 53,
   "criteres": {
-   "source": 34.9,
-   "criticite": 6,
+   "source": 35.4,
+   "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
    "motifs": [
-    "breach"
+    "openai"
    ]
   },
   "retenu": true,
@@ -1452,29 +1663,33 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "sans",
-   "securityweek"
+   "huggingface",
+   "thn"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:57.399633+00:00"
+  "collecte": "2026-12-09T18:43:48.235506+00:00"
  },
  {
-  "id": "0de35d9bab60",
-  "source": "itconnect",
-  "titre": "Windows 10 – KB5134642 : voici la mise à jour de sécurité de décembre 2026",
-  "lien": "https://www.it-connect.fr/windows-10-kb5134642-mise-a-jour-esu/",
-  "date": "2026-12-09T06:13:08+00:00",
-  "resume": "KB5134642 pour Windows 10 : Secure Boot et impression corrigés, PowerShell durcit les sessions JEA. Voici l'essentiel de la mise à jour ESU de décembre 2026. Le post Windows 10 – KB5134642 : voici la mise à jour de sécurité de décembre 2026 a été publié sur IT-Connect .",
+  "id": "6c50953971d5",
+  "source": "lmi",
+  "titre": "Meta perd son bras de fer judiciaire contre l'Europe sur la publicité ciblée",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-perd-son-bras-de-fer-judiciaire-contre-l-europe-sur-la-publicite-ciblee",
+  "date": "2026-12-09T14:33:38+00:00",
+  "resume": "Le Tribunal de l'Union européenne a rejeté le recours de Meta contre l'encadrement de la publicité ciblée. Le groupe ne peut pas s'appuyer sur ses intérêts commerciaux pour exploiter les données personnelles des utilisateurs sans leur consentement.",
   "horizon": "H1",
-  "themes": [],
+  "themes": [
+   "H1"
+  ],
   "sous_themes": [],
-  "score": 54,
+  "score": 53,
   "criteres": {
-   "source": 33.9,
-   "criticite": 0,
-   "corroboration": 20,
+   "source": 33.7,
+   "criticite": 5,
+   "corroboration": 14,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "europe"
+   ]
   },
   "retenu": true,
   "une": false,
@@ -1482,14 +1697,47 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 3,
   "corrobore_par": [
-   "bleeping",
-   "certfr",
-   "heise"
+   "actuia",
+   "silicon"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.047385+00:00"
+  "collecte": "2026-12-09T18:43:49.395018+00:00"
+ },
+ {
+  "id": "74dc9b3bc15d",
+  "source": "lmi",
+  "titre": "Bruxelles donne six mois à AWS et Azure pour se conformer au DMA",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bruxelles-donne-six-mois-a-aws-et-azure-pour-se-conformer-au-dma",
+  "date": "2026-12-09T07:44:36+00:00",
+  "resume": "La Commission européenne impose à Amazon et Microsoft de se conformer au Digital Markets Act sous six mois. L’objectif est de faciliter la migration des entreprises vers d'autres fournisseurs cloud.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 33.7,
+   "criticite": 5,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "commission européenne"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "numerama",
+   "silicon"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:49.395018+00:00"
  },
  {
   "id": "5b1c8a216ca4",
@@ -1503,9 +1751,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 54,
+  "score": 53,
   "criteres": {
-   "source": 27.5,
+   "source": 27.2,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -1529,81 +1777,6 @@
   "collecte": "2026-12-09T18:43:51.681457+00:00"
  },
  {
-  "id": "76b2943b2f33",
-  "source": "lemagit",
-  "titre": "Qwen 4-35B-A3B : Alibaba a son champion de l’inférence IA locale",
-  "lien": "https://www.lemagit.fr/actualites/366655792/Qwen-4-35B-A3B-Alibaba-a-son-champion-de-linference-IA-locale",
-  "date": "2026-12-09T09:40:00+00:00",
-  "resume": "OpenAI, Google et Anthropic se font la course à « la frontière », comme ils le disent. L’équipe Qwen d’Alibaba, elle, entend également prouver qu’un modèle local comme Qwen 4-35B-A3B peut répondre à la plupart des besoins depuis une station de travail, voire un PC gaming vieillissant.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 35.1,
-   "criticite": 4,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "openai"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "huggingface",
-   "thn"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:48.235506+00:00"
- },
- {
-  "id": "f8dd197dc16e",
-  "source": "lemagit",
-  "titre": "IA chez Air France : dix euros par euro investi",
-  "lien": "https://www.lemagit.fr/dessin/IA-chez-Air-France-dix-euros-par-euro-investi",
-  "date": "2026-12-09T04:51:00+00:00",
-  "resume": "Parmi la centaine de cas d’usage de l’IA chez Air France, cinquante rapporteraient dix euros par euro investi. Mais pour obtenir un tel ROI, il faut suivre les coûts d’exécution et construire les projets avec les équipes, afin de susciter l’adoption, avertit la DG de la compagnie aérienne, Anne Rigail, qui anticipe…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 53,
-  "criteres": {
-   "source": 35.1,
-   "criticite": 11,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "rapport",
-    "france"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "numerama"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:48.235506+00:00"
- },
- {
   "id": "491f68ca53f5",
   "source": "heise",
   "titre": "Patchday: Adobe stopft 116 Sicherheitslücken in ColdFusion, Acrobat & Co.",
@@ -1619,7 +1792,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1631,152 +1804,118 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 4,
   "corrobore_par": [
-   "bleeping",
    "certfr",
-   "itconnect",
    "securityweek",
-   "thn"
+   "theverge"
   ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:53.383019+00:00"
  },
  {
-  "id": "3c9423fbed34",
-  "source": "darkreading",
-  "titre": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
-  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
-  "date": "2026-12-09T16:58:35+00:00",
-  "resume": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Sécurité de l'IA"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 32.7,
-   "criticite": 20,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "attack",
-    "agent"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:57.127261+00:00"
- },
- {
-  "id": "8749d11020aa",
-  "source": "silicon",
-  "titre": "Moins de Mistral, plus de DeepSeek… OpenRouter, un mini-baromètre des usages de l’IA",
-  "lien": "https://www.silicon.fr/data-ia-1372/openrouter-usages-ia-230999",
-  "date": "2026-12-09T17:40:17+00:00",
-  "resume": "Les statistiques d'OpenRouter ouvrent une petite fenêtre sur les dynamiques de choix des LLM et l'agentisation des usages. ",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
-  ],
-  "score": 51,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 12,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "agent",
-    "mistral"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "numerama"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:50.441979+00:00"
- },
- {
-  "id": "299d2eafe62a",
-  "source": "actuia",
-  "titre": "Deezer défend l'étiquetage de la musique IA avec un sondage Ipsos et ses propres données",
-  "lien": "https://www.actuia.com/actualite/deezer-defend-letiquetage-de-la-musique-ia-avec-un-sondage-ipsos-et-ses-propres-donnees/",
-  "date": "2026-12-09T14:05:00+00:00",
-  "resume": "D'après le volet français de la deuxième enquête Ipsos pour Deezer, paru le 17 novembre et diffusé en France le 8 décembre, 88 % des Français veulent un signalement systématique de la musique entièrement générée par IA ; en 2025, 80 % des répondants des huit pays le demandaient déjà. Les 57 % de nouveaux abonnés qui…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 51,
-  "criteres": {
-   "source": 32.2,
-   "criticite": 5,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "français"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "numerama",
-   "theverge"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:51.053851+00:00"
- },
- {
-  "id": "7c3c353830dc",
-  "source": "bleeping",
-  "titre": "Emperador ransomware uses new SystemKiller tool to disable security",
-  "lien": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-  "date": "2026-12-09T11:00:00+00:00",
-  "resume": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+  "id": "acb15926888f",
+  "source": "therecord",
+  "titre": "International Bank of Commerce says hackers stole customer data before extortion threat",
+  "lien": "https://therecord.media/texas-bank-cyberattack-ransomware",
+  "date": "2026-12-09T17:30:00+00:00",
+  "resume": "The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
   "sous_themes": [
-   "H1:Rançongiciels & extorsion"
+   "H1:Rançongiciels & extorsion",
+   "H1:Vulnérabilités & correctifs"
   ],
-  "score": 51,
+  "score": 53,
   "criteres": {
-   "source": 35.8,
-   "criticite": 8,
+   "source": 33.1,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 7,
+  "corrobore_par": [
+   "bleeping",
+   "darkreading",
+   "silicon",
+   "theverge",
+   "thn",
+   "zataz"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:57.399633+00:00"
+ },
+ {
+  "id": "2f3ca17c84c1",
+  "source": "darkreading",
+  "titre": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+  "date": "2026-12-09T21:14:07+00:00",
+  "resume": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Sécurité de l'IA"
+  ],
+  "score": 53,
+  "criteres": {
+   "source": 33.1,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "securityweek",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.308789+00:00"
+ },
+ {
+  "id": "5106422af773",
+  "source": "lebigdata",
+  "titre": "Gemini Minis : Google dévoile des agents IA avec leur propre adresse e-mail et Drive",
+  "lien": "https://www.lebigdata.fr/gemini-minis-google-devoile-des-agents-ia-avec-leur-propre-adresse-e-mail-et-drive",
+  "date": "2026-12-09T15:49:50+00:00",
+  "resume": "Ce 9 décembre 2026, Google présente Gemini Minis, de petits agents IA spécialisés dans les ... [...] Cet article Gemini Minis : Google dévoile des agents IA avec leur propre adresse e-mail et Drive a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 52,
+  "criteres": {
+   "source": 27.2,
+   "criticite": 18,
    "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "ransomware"
+    "agent",
+    "présente",
+    "google"
    ]
   },
   "retenu": true,
@@ -1787,67 +1926,35 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "heise"
+   "theverge"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:55.019471+00:00"
+  "collecte": "2026-12-09T18:43:51.681457+00:00"
  },
  {
-  "id": "3253a1ead721",
-  "source": "theverge",
-  "titre": "New York governor says she made ‘over 500’ reforms with the help of AI",
-  "lien": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-  "date": "2026-12-09T11:21:14+00:00",
-  "resume": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516…",
+  "id": "82c5717416a9",
+  "source": "itconnect",
+  "titre": "Google lance Nano Banana 3 pour éditer vos images IA : calques, SVG, fonds transparents…",
+  "lien": "https://www.it-connect.fr/nano-banana-3-google-modele-image/",
+  "date": "2026-12-09T08:28:38+00:00",
+  "resume": "Nano Banana 3 est disponible dans Gemini : le modèle d'images de Google peut retoucher un seul objet, séparer une image en calques et exporter en SVG. Le post Google lance Nano Banana 3 pour éditer vos images IA : calques, SVG, fonds transparents… a été publié sur IT-Connect .",
   "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 51,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "lebigdata",
-   "lmi",
-   "numerama"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:59.216479+00:00"
- },
- {
-  "id": "95a1ce446309",
-  "source": "numerama",
-  "titre": "Quel iPad choisir en 2026 ? Le meilleur choix entre l’iPad Air, Pro, 11 et Mini",
-  "lien": "https://www.numerama.com/tech/723969-quel-ipad-choisir.html",
-  "date": "2026-12-09T10:21:13+00:00",
-  "resume": "Entre la hausse des prix de juin et l'arrivée d'un iPad mini passé à l'OLED, la gamme d'Apple a beaucoup bougé en 2026. Numerama a comparé l'iPad A16, les iPad Air M3 et M4, l'iPad Pro M5 et le nouvel iPad mini A20 Pro pour identifier les modèles qui valent réellement leur prix aujourd'hui.",
-  "horizon": "H1",
   "themes": [
    "H2"
   ],
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 50,
+  "score": 51,
   "criteres": {
-   "source": 29.6,
-   "criticite": 0,
-   "corroboration": 20,
+   "source": 33.8,
+   "criticite": 10,
+   "corroboration": 7,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "lance",
+    "google"
+   ]
   },
   "retenu": true,
   "une": false,
@@ -1855,14 +1962,88 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 2,
   "corrobore_par": [
-   "lebigdata",
-   "lmi",
-   "silicon"
+   "theverge"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:52.078011+00:00"
+  "collecte": "2026-12-09T18:43:47.047385+00:00"
+ },
+ {
+  "id": "7f78bfd47cf0",
+  "source": "huggingface",
+  "titre": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+  "lien": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "date": "2026-12-09T17:04:49+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 51,
+  "criteres": {
+   "source": 29.6,
+   "criticite": 14,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "agent",
+    "report"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:58.979849+00:00"
+ },
+ {
+  "id": "f761f83bcb24",
+  "source": "huggingface",
+  "titre": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+  "lien": "https://huggingface.co/blog/recall-eval",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 51,
+  "criteres": {
+   "source": 29.6,
+   "criticite": 14,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "agent",
+    "introducing"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lebigdata"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:58.979849+00:00"
  },
  {
   "id": "328089e1dbe1",
@@ -1882,7 +2063,7 @@
   ],
   "score": 50,
   "criteres": {
-   "source": 36.2,
+   "source": 35.6,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1918,7 +2099,7 @@
   ],
   "score": 50,
   "criteres": {
-   "source": 36.2,
+   "source": 35.6,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1939,100 +2120,24 @@
   "collecte": "2026-12-09T18:43:55.400252+00:00"
  },
  {
-  "id": "1fdfec296818",
-  "source": "mittr",
-  "titre": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-  "lien": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-  "date": "2026-12-09T14:54:05+00:00",
-  "resume": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
-  ],
-  "score": 50,
-  "criteres": {
-   "source": 33.8,
-   "criticite": 16,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "release",
-    "report",
-    "openai"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:58.815660+00:00"
- },
- {
-  "id": "f761f83bcb24",
-  "source": "huggingface",
-  "titre": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-  "lien": "https://huggingface.co/blog/recall-eval",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 50,
-  "criteres": {
-   "source": 29.5,
-   "criticite": 14,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "agent",
-    "introducing"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lebigdata"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:58.979849+00:00"
- },
- {
-  "id": "f9395c3a4e88",
+  "id": "3253a1ead721",
   "source": "theverge",
-  "titre": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-  "lien": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-  "date": "2026-12-09T18:20:18+00:00",
-  "resume": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum…",
+  "titre": "New York governor says she made ‘over 500’ reforms with the help of AI",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+  "date": "2026-12-09T11:21:14+00:00",
+  "resume": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516…",
   "horizon": "H2",
-  "themes": [],
+  "themes": [
+   "H2"
+  ],
   "sous_themes": [],
   "score": 50,
   "criteres": {
-   "source": 31.5,
-   "criticite": 12,
-   "corroboration": 7,
+   "source": 30.2,
+   "criticite": 0,
+   "corroboration": 20,
    "bruit": 0,
-   "motifs": [
-    "security"
-   ]
+   "motifs": []
   },
   "retenu": true,
   "une": false,
@@ -2040,20 +2145,22 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 4,
   "corrobore_par": [
+   "lebigdata",
+   "lmi",
    "numerama"
   ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:59.216479+00:00"
  },
  {
-  "id": "cd89414f9154",
+  "id": "da641f36a801",
   "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Mozilla (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/",
+  "titre": "Multiples vulnérabilités dans GitLab (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1695/",
   "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "resume": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
   "horizon": "H1",
   "themes": [
    "H1"
@@ -2063,7 +2170,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2077,29 +2184,137 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "lmi",
-   "theregister"
+   "theregister",
+   "thn"
   ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:47.248025+00:00"
  },
  {
-  "id": "8c83bd5c8a51",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Adobe (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Adobe. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "id": "a55d89bee25b",
+  "source": "numerama",
+  "titre": "Tesla Holiday Update 2026 : FSD v15, Grok sur les vieilles Model 3 et Model Y et l’écran arrière enfin éteignable",
+  "lien": "https://www.numerama.com/vroom/2396747-tesla-holiday-update-2026-fsd-v15-grok-sur-les-vieilles-model-3-et-model-y-et-lecran-arriere-enfin-eteignable.html",
+  "date": "2026-12-09T16:35:37+00:00",
+  "resume": "La fameuse grande mise à jour de Noël « Holiday Update » va bientôt débarquer dans les Tesla. Voici toutes les améliorations à retrouver à bord.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "lmi",
+   "silicon",
+   "theregister"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:52.078011+00:00"
+ },
+ {
+  "id": "95a1ce446309",
+  "source": "numerama",
+  "titre": "Quel iPad choisir en 2026 ? Le meilleur choix entre l’iPad Air, Pro, 11 et Mini",
+  "lien": "https://www.numerama.com/tech/723969-quel-ipad-choisir.html",
+  "date": "2026-12-09T10:21:13+00:00",
+  "resume": "Entre la hausse des prix de juin et l'arrivée d'un iPad mini passé à l'OLED, la gamme d'Apple a beaucoup bougé en 2026. Numerama a comparé l'iPad A16, les iPad Air M3 et M4, l'iPad Pro M5 et le nouvel iPad mini A20 Pro pour identifier les modèles qui valent réellement leur prix aujourd'hui.",
   "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "lebigdata",
+   "lmi",
+   "silicon"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:52.078011+00:00"
+ },
+ {
+  "id": "995eb68655cb",
+  "source": "elastic",
+  "titre": "When the web shell never lands: Detecting NemesIIS and iis2bleed",
+  "lien": "https://www.elastic.co/security-labs/threat-command/nemesiis-iis2bleed-detection",
+  "date": "2026-12-09T20:08:01+00:00",
+  "resume": "Two new ES|QL rules catch NemesIIS and iis2bleed exploit attempts in IIS access and error logs. IIS does not log the Range header that iis2bleed hides in, so we show you how to turn that on first.",
+  "horizon": "H3",
   "themes": [
    "H1"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H3:Détection & threat hunting"
   ],
   "score": 49,
   "criteres": {
-   "source": 35.3,
+   "source": 31.9,
+   "criticite": 10,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "log",
+    "new"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "theregister"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.157668+00:00"
+ },
+ {
+  "id": "0de35d9bab60",
+  "source": "itconnect",
+  "titre": "Windows 10 – KB5134642 : voici la mise à jour de sécurité de décembre 2026",
+  "lien": "https://www.it-connect.fr/windows-10-kb5134642-mise-a-jour-esu/",
+  "date": "2026-12-09T06:13:08+00:00",
+  "resume": "KB5134642 pour Windows 10 : Secure Boot et impression corrigés, PowerShell durcit les sessions JEA. Voici l'essentiel de la mise à jour ESU de décembre 2026. Le post Windows 10 – KB5134642 : voici la mise à jour de sécurité de décembre 2026 a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 48,
+  "criteres": {
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2113,11 +2328,11 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "heise",
-   "securityweek"
+   "bleeping",
+   "elastic"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
+  "collecte": "2026-12-09T18:43:47.047385+00:00"
  },
  {
   "id": "1f40d9e53e9c",
@@ -2129,9 +2344,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 49,
+  "score": 48,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2165,9 +2380,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 49,
+  "score": 48,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2188,6 +2403,44 @@
   "collecte": "2026-12-09T18:43:55.291250+00:00"
  },
  {
+  "id": "1fdfec296818",
+  "source": "mittr",
+  "titre": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+  "lien": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+  "date": "2026-12-09T14:54:05+00:00",
+  "resume": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 48,
+  "criteres": {
+   "source": 32.2,
+   "criticite": 16,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "release",
+    "report",
+    "openai"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:58.815660+00:00"
+ },
+ {
   "id": "22e7bd806937",
   "source": "lebigdata",
   "titre": "Deepfakes : YouTube peut désormais retrouver les vidéos qui usurpent votre visage",
@@ -2201,9 +2454,9 @@
   "sous_themes": [
    "H1:Phishing & fraude"
   ],
-  "score": 48,
+  "score": 47,
   "criteres": {
-   "source": 27.5,
+   "source": 27.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -2238,9 +2491,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 47,
+  "score": 46,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -2260,38 +2513,6 @@
   "collecte": "2026-12-09T18:43:55.291250+00:00"
  },
  {
-  "id": "2fcdd6d980d4",
-  "source": "silicon",
-  "titre": "Google va installer un ordinateur quantique au MIT",
-  "lien": "https://www.silicon.fr/business-1367/google-va-installer-un-ordinateur-quantique-au-mit-231000",
-  "date": "2026-12-09T15:24:52+00:00",
-  "resume": "Un ordinateur quantique de Google sera installe dans le futur Quantum Systems Laboratory (QSL) sur le campus du MIT à Cambridge, dans le Massachusetts. ",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 46,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "sekoia",
-   "thn"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:50.441979+00:00"
- },
- {
   "id": "b3aa8bd0ad16",
   "source": "itconnect",
   "titre": "Connecteur Microsoft 365 de Claude : Anthropic assouplit les règles le 9 décembre 2026",
@@ -2308,7 +2529,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 33.9,
+   "source": 33.8,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
@@ -2330,41 +2551,6 @@
   "collecte": "2026-12-09T18:43:47.047385+00:00"
  },
  {
-  "id": "6c50953971d5",
-  "source": "lmi",
-  "titre": "Meta perd son bras de fer judiciaire contre l'Europe sur la publicité ciblée",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-perd-son-bras-de-fer-judiciaire-contre-l-europe-sur-la-publicite-ciblee",
-  "date": "2026-12-09T14:33:38+00:00",
-  "resume": "Le Tribunal de l'Union européenne a rejeté le recours de Meta contre l'encadrement de la publicité ciblée. Le groupe ne peut pas s'appuyer sur ses intérêts commerciaux pour exploiter les données personnelles des utilisateurs sans leur consentement.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 45,
-  "criteres": {
-   "source": 33.4,
-   "criticite": 5,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "europe"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "actuia"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:49.395018+00:00"
- },
- {
   "id": "beefbf042019",
   "source": "sans",
   "titre": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
@@ -2380,7 +2566,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -2411,7 +2597,7 @@
   "sous_themes": [],
   "score": 44,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -2433,22 +2619,18 @@
   "collecte": "2026-12-09T18:43:50.441979+00:00"
  },
  {
-  "id": "a55d89bee25b",
+  "id": "6ec1866aebc2",
   "source": "numerama",
-  "titre": "Tesla Holiday Update 2026 : FSD v15, Grok sur les vieilles Model 3 et Model Y et l’écran arrière enfin éteignable",
-  "lien": "https://www.numerama.com/vroom/2396747-tesla-holiday-update-2026-fsd-v15-grok-sur-les-vieilles-model-3-et-model-y-et-lecran-arriere-enfin-eteignable.html",
-  "date": "2026-12-09T16:35:37+00:00",
-  "resume": "La fameuse grande mise à jour de Noël « Holiday Update » va bientôt débarquer dans les Tesla. Voici toutes les améliorations à retrouver à bord.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 44,
+  "titre": "Télescope Roman : téléchargez gratuitement les 7 fonds d’écran de la Nasa pour iPhone et Android",
+  "lien": "https://www.numerama.com/sciences/2396627-telescope-roman-telechargez-gratuitement-les-7-fonds-decran-de-la-nasa-pour-iphone-et-android.html",
+  "date": "2026-12-09T16:18:04+00:00",
+  "resume": "La Nasa a mis à disposition 7 nouveaux fonds d'écran gratuits pour smartphone. Ils vous permettent d'admirer les premières images de son télescope spatial Roman, directement dans votre écran de téléphone.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 43,
   "criteres": {
-   "source": 29.6,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2462,64 +2644,31 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "silicon",
+   "lmi",
    "theregister"
   ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:52.078011+00:00"
  },
  {
-  "id": "4fc942284191",
+  "id": "c8b7d5bf771c",
   "source": "numerama",
-  "titre": "36 secondes pour recharger sa voiture électrique : un fabricant chinois annonce l’impossible et c’est sûrement vrai",
-  "lien": "https://www.numerama.com/vroom/2396475-36-secondes-pour-recharger-sa-voiture-electrique-un-fabricant-chinois-annonce-limpossible-et-cest-surement-vrai.html",
-  "date": "2026-12-09T13:27:35+00:00",
-  "resume": "Le fabricant chinois Eve Energy affirme avoir mis au point une batterie de course « 100C », capable en théorie de faire le plein en 36 secondes. Aucun de ces chiffres n'a été vérifié de façon indépendante.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 43,
-  "criteres": {
-   "source": 29.6,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "energy"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "silicon"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:52.078011+00:00"
- },
- {
-  "id": "040577b5602e",
-  "source": "bleeping",
-  "titre": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-  "lien": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-  "date": "2026-12-09T08:25:38+00:00",
-  "resume": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+  "titre": "6 idées de cadeaux de Noël que ChatGPT ne vous proposera pas",
+  "lien": "https://www.numerama.com/tech/2394927-6-idees-de-cadeaux-de-noel-que-chatgpt-ne-vous-proposera-pas.html",
+  "date": "2026-12-09T15:20:00+00:00",
+  "resume": "Si vous comptez sur un LLM pour trouver le cadeau de votre cousin, préparez-vous à lui offrir des AirPods. Chez Numerama, on vous donne nos meilleures idées pour vous aider à créer la surprise le soir de Noël.",
   "horizon": "H1",
   "themes": [
-   "H1"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H2:Modèles & recherche"
   ],
   "score": 43,
   "criteres": {
-   "source": 35.8,
+   "source": 29.4,
    "criticite": 0,
-   "corroboration": 7,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": []
   },
@@ -2529,36 +2678,37 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 3,
   "corrobore_par": [
-   "therecord"
+   "actuia",
+   "lemagit"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:55.019471+00:00"
+  "collecte": "2026-12-09T18:43:52.078011+00:00"
  },
  {
-  "id": "7f78bfd47cf0",
-  "source": "huggingface",
-  "titre": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-  "lien": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-  "date": "2026-12-09T17:04:49+00:00",
-  "resume": "",
-  "horizon": "H2",
+  "id": "c1aeb29fb54e",
+  "source": "ncsc",
+  "titre": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+  "lien": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+  "date": "2026-12-09T12:00:00+00:00",
+  "resume": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1"
   ],
   "sous_themes": [
-   "H2:Agents IA"
+   "H1:Vulnérabilités & correctifs"
   ],
   "score": 43,
   "criteres": {
-   "source": 29.5,
-   "criticite": 14,
+   "source": 29.8,
+   "criticite": 13,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "agent",
-    "report"
+    "critical",
+    "cve-"
    ]
   },
   "retenu": false,
@@ -2570,40 +2720,7 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:58.979849+00:00"
- },
- {
-  "id": "257f37730a6f",
-  "source": "theverge",
-  "titre": "The transition to post-quantum cryptography is urgent but confusing",
-  "lien": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-  "date": "2026-12-09T17:34:17+00:00",
-  "resume": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 43,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 12,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "security"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:59.216479+00:00"
+  "collecte": "2026-12-09T18:43:52.258501+00:00"
  },
  {
   "id": "5f78f7cd5b0e",
@@ -2621,7 +2738,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2656,7 +2773,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2689,7 +2806,7 @@
   "sous_themes": [],
   "score": 42,
   "criteres": {
-   "source": 35.1,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2709,6 +2826,105 @@
   "collecte": "2026-12-09T18:43:48.235506+00:00"
  },
  {
+  "id": "4fc942284191",
+  "source": "numerama",
+  "titre": "36 secondes pour recharger sa voiture électrique : un fabricant chinois annonce l’impossible et c’est sûrement vrai",
+  "lien": "https://www.numerama.com/vroom/2396475-36-secondes-pour-recharger-sa-voiture-electrique-un-fabricant-chinois-annonce-limpossible-et-cest-surement-vrai.html",
+  "date": "2026-12-09T13:27:35+00:00",
+  "resume": "Le fabricant chinois Eve Energy affirme avoir mis au point une batterie de course « 100C », capable en théorie de faire le plein en 36 secondes. Aucun de ces chiffres n'a été vérifié de façon indépendante.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 42,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "energy"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "silicon"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:52.078011+00:00"
+ },
+ {
+  "id": "257f37730a6f",
+  "source": "theverge",
+  "titre": "The transition to post-quantum cryptography is urgent but confusing",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+  "date": "2026-12-09T17:34:17+00:00",
+  "resume": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 42,
+  "criteres": {
+   "source": 30.2,
+   "criticite": 12,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "security"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:59.216479+00:00"
+ },
+ {
+  "id": "6f0c7f95dab6",
+  "source": "itconnect",
+  "titre": "Explorateur de Windows : 3 alternatives open source à découvrir",
+  "lien": "https://www.it-connect.fr/3-alternatives-explorateur-fichiers-windows/",
+  "date": "2026-12-09T17:05:35+00:00",
+  "resume": "Files, Arke ou rustyfiles ? Découvrez ces trois explorateurs de fichiers open source pour Windows et leurs fonctions phares, au-delà de leur vitesse. Le post Explorateur de Windows : 3 alternatives open source à découvrir a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 33.8,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.047385+00:00"
+ },
+ {
   "id": "04e3b12f61fc",
   "source": "itconnect",
   "titre": "BunkerWeb en production : protéger un serveur Nextcloud avec un WAF open source",
@@ -2722,7 +2938,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 33.9,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2742,6 +2958,72 @@
   "collecte": "2026-12-09T18:43:47.047385+00:00"
  },
  {
+  "id": "7bd40b323b7d",
+  "source": "itconnect",
+  "titre": "Windows 11 KB5135566 : voici l’essentiel à savoir sur la mise à jour de décembre 2026",
+  "lien": "https://www.it-connect.fr/windows-11-kb5135566-kb5135564-nouveautes-correctifs/",
+  "date": "2026-12-09T05:58:10+00:00",
+  "resume": "KB5135566 : nouvelle recherche, PowerShell durci pour JEA, builds à cinq chiffres... Voici l'essentiel de la mise à jour Windows 11 de décembre 2026. Le post Windows 11 KB5135566 : voici l’essentiel à savoir sur la mise à jour de décembre 2026 a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 41,
+  "criteres": {
+   "source": 33.8,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "elastic"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.047385+00:00"
+ },
+ {
+  "id": "076b61168af5",
+  "source": "thn",
+  "titre": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+  "lien": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+  "date": "2026-12-09T07:04:21+00:00",
+  "resume": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 34.4,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "bleeping"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:55.291250+00:00"
+ },
+ {
   "id": "cdd625a1cd15",
   "source": "silicon",
   "titre": "IBM et AWS montent une équipe commune pour déployer des agents IA",
@@ -2757,7 +3039,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -2788,9 +3070,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 40,
+  "score": 39,
   "criteres": {
-   "source": 27.5,
+   "source": 27.2,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -2810,79 +3092,12 @@
   "collecte": "2026-12-09T18:43:51.681457+00:00"
  },
  {
-  "id": "e0ce4a38413a",
-  "source": "numerama",
-  "titre": "Le code d’attaque est déjà public : Microsoft alerte sur NemesIIS, une faille critique qui menace les serveurs Windows",
-  "lien": "https://www.numerama.com/cyberguerre/2396603-le-code-dattaque-est-deja-public-microsoft-alerte-sur-nemesiis-une-faille-critique-qui-menace-les-serveurs-windows.html",
-  "date": "2026-12-09T14:35:06+00:00",
-  "resume": "Microsoft a publié un correctif pour cette faille, qui ne demande aucun identifiant et menace les serveurs pas encore mis à jour.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 38,
-  "criteres": {
-   "source": 29.6,
-   "criticite": 8,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "critique"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:52.078011+00:00"
- },
- {
-  "id": "e6134f5d206e",
-  "source": "silicon",
-  "titre": "26 % des organisations veulent externaliser plus",
-  "lien": "https://www.silicon.fr/business-1367/whitelane-research-26-des-organisations-veulent-externaliser-230986",
-  "date": "2026-12-09T12:27:25+00:00",
-  "resume": "En France, 26 % des organisations prévoient d'augmenter leurs dépenses auprès de prestataires IT d'ici deux ans, selon Whitelane Research. La réduction des coûts est un moteur majeur de ce recours accru. ",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 37,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 5,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "france"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:50.441979+00:00"
- },
- {
-  "id": "c8b7d5bf771c",
-  "source": "numerama",
-  "titre": "6 idées de cadeaux de Noël que ChatGPT ne vous proposera pas",
-  "lien": "https://www.numerama.com/tech/2394927-6-idees-de-cadeaux-de-noel-que-chatgpt-ne-vous-proposera-pas.html",
-  "date": "2026-12-09T15:20:00+00:00",
-  "resume": "Si vous comptez sur un LLM pour trouver le cadeau de votre cousin, préparez-vous à lui offrir des AirPods. Chez Numerama, on vous donne nos meilleures idées pour vous aider à créer la surprise le soir de Noël.",
+  "id": "a23a68f47655",
+  "source": "theregister",
+  "titre": "AI may have become dangerously radioactive, Microsoft president warns",
+  "lien": "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457",
+  "date": "2026-12-09T01:55:55+00:00",
+  "resume": "Calls for government to take over research and cloudy rivals to vet users",
   "horizon": "H1",
   "themes": [
    "H2"
@@ -2890,9 +3105,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 37,
+  "score": 39,
   "criteres": {
-   "source": 29.6,
+   "source": 31.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2906,72 +3121,10 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "actuia"
+   "krebs"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:52.078011+00:00"
- },
- {
-  "id": "bb35ee32171c",
-  "source": "numerama",
-  "titre": "Le secret se dissipe : l’énigmatique avion spatial chinois Shenlong a été épié soute ouverte",
-  "lien": "https://www.numerama.com/sciences/2396605-le-secret-se-dissipe-lenigmatique-avion-spatial-chinois-shenlong-a-ete-epie-soute-ouverte.html",
-  "date": "2026-12-09T14:28:26+00:00",
-  "resume": "L'entreprise américaine Vantor a publié les premières images de l'intérieur de la soute de Shenlong, l'avion spatial secret chinois, prises en orbite fin novembre par ses satellites. Elles servent aussi à lancer Space Sentry, son nouveau logiciel de surveillance des engins en orbite.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 37,
-  "criteres": {
-   "source": 29.6,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "silicon"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:52.078011+00:00"
- },
- {
-  "id": "017fcc0aa57e",
-  "source": "numerama",
-  "titre": "Remplacé par l’iMac M6, l’iMac M4 passe sous les 1 400 € sur Amazon",
-  "lien": "https://www.numerama.com/tech/2396357-remplace-par-limac-m6-limac-m4-passe-sous-les-1-400-e-sur-amazon.html",
-  "date": "2026-12-09T13:28:03+00:00",
-  "resume": "[Deal du jour] Un mois après l'arrivée de l'iMac M6 en magasin, la génération précédente baisse de prix. Amazon propose l'iMac M4 de 24 pouces à 1 399,99 € au lieu de 1 679 €.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 37,
-  "criteres": {
-   "source": 29.6,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "securityweek"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:52.078011+00:00"
+  "collecte": "2026-12-09T18:43:53.974892+00:00"
  },
  {
   "id": "41df720e191c",
@@ -2987,9 +3140,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 37,
+  "score": 38,
   "criteres": {
-   "source": 31.4,
+   "source": 31.5,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -3009,27 +3162,23 @@
   "collecte": "2026-12-09T18:43:53.974892+00:00"
  },
  {
-  "id": "453222b8621c",
-  "source": "numerama",
-  "titre": "Près d’un million d’études mises en ligne sans relecture en un an : la science croule sous les prépublications",
-  "lien": "https://www.numerama.com/tech/2396625-pres-dun-million-detudes-mises-en-ligne-sans-relecture-en-un-an-la-science-croule-sous-les-prepublications.html",
-  "date": "2026-12-09T17:45:00+00:00",
-  "resume": "Plus de 900 000 études devraient avoir été mises en ligne sans relecture par les pairs en 2026, selon une analyse de la revue Nature. C'est deux fois plus qu'en 2022. Portée en partie par l'IA générative, cette vague de prépublications met à rude épreuve un système de vérification déjà à bout de souffle.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 36,
+  "id": "e6134f5d206e",
+  "source": "silicon",
+  "titre": "26 % des organisations veulent externaliser plus",
+  "lien": "https://www.silicon.fr/business-1367/whitelane-research-26-des-organisations-veulent-externaliser-230986",
+  "date": "2026-12-09T12:27:25+00:00",
+  "resume": "En France, 26 % des organisations prévoient d'augmenter leurs dépenses auprès de prestataires IT d'ici deux ans, selon Whitelane Research. La réduction des coûts est un moteur majeur de ce recours accru. ",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 37,
   "criteres": {
-   "source": 29.6,
-   "criticite": 6,
+   "source": 31.7,
+   "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "étude"
+    "france"
    ]
   },
   "retenu": false,
@@ -3040,6 +3189,73 @@
   "signal_confirme": null,
   "corroboration": 1,
   "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:50.441979+00:00"
+ },
+ {
+  "id": "e0ce4a38413a",
+  "source": "numerama",
+  "titre": "Le code d’attaque est déjà public : Microsoft alerte sur NemesIIS, une faille critique qui menace les serveurs Windows",
+  "lien": "https://www.numerama.com/cyberguerre/2396603-le-code-dattaque-est-deja-public-microsoft-alerte-sur-nemesiis-une-faille-critique-qui-menace-les-serveurs-windows.html",
+  "date": "2026-12-09T14:35:06+00:00",
+  "resume": "Microsoft a publié un correctif pour cette faille, qui ne demande aucun identifiant et menace les serveurs pas encore mis à jour.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 37,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "critique"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:52.078011+00:00"
+ },
+ {
+  "id": "bb35ee32171c",
+  "source": "numerama",
+  "titre": "Le secret se dissipe : l’énigmatique avion spatial chinois Shenlong a été épié soute ouverte",
+  "lien": "https://www.numerama.com/sciences/2396605-le-secret-se-dissipe-lenigmatique-avion-spatial-chinois-shenlong-a-ete-epie-soute-ouverte.html",
+  "date": "2026-12-09T14:28:26+00:00",
+  "resume": "L'entreprise américaine Vantor a publié les premières images de l'intérieur de la soute de Shenlong, l'avion spatial secret chinois, prises en orbite fin novembre par ses satellites. Elles servent aussi à lancer Space Sentry, son nouveau logiciel de surveillance des engins en orbite.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 36,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "silicon"
+  ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:52.078011+00:00"
  },
@@ -3059,7 +3275,7 @@
   ],
   "score": 36,
   "criteres": {
-   "source": 35.8,
+   "source": 35.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3088,7 +3304,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 35.8,
+   "source": 35.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3121,7 +3337,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3154,7 +3370,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3187,7 +3403,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3220,7 +3436,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3253,7 +3469,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3286,7 +3502,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3319,40 +3535,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
-  "id": "da641f36a801",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans GitLab (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1695/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3385,7 +3568,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3418,7 +3601,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3451,7 +3634,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3484,7 +3667,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3517,7 +3700,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3550,7 +3733,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3583,7 +3766,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3616,7 +3799,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3649,7 +3832,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.1,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3678,7 +3861,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 35.1,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3696,6 +3879,107 @@
   "collecte": "2026-12-09T18:43:48.235506+00:00"
  },
  {
+  "id": "453222b8621c",
+  "source": "numerama",
+  "titre": "Près d’un million d’études mises en ligne sans relecture en un an : la science croule sous les prépublications",
+  "lien": "https://www.numerama.com/tech/2396625-pres-dun-million-detudes-mises-en-ligne-sans-relecture-en-un-an-la-science-croule-sous-les-prepublications.html",
+  "date": "2026-12-09T17:45:00+00:00",
+  "resume": "Plus de 900 000 études devraient avoir été mises en ligne sans relecture par les pairs en 2026, selon une analyse de la revue Nature. C'est deux fois plus qu'en 2022. Portée en partie par l'IA générative, cette vague de prépublications met à rude épreuve un système de vérification déjà à bout de souffle.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "étude"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:52.078011+00:00"
+ },
+ {
+  "id": "1d1b87c1c69a",
+  "source": "itconnect",
+  "titre": "NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise de contrôle à distance",
+  "lien": "https://www.it-connect.fr/nemesiis-iis2bleed-failles-iis-cve-2026-142748/",
+  "date": "2026-12-09T16:00:00+00:00",
+  "resume": "NemesIIS et iis2bleed : deux failles d'IIS peuvent mener à une exécution de code à distance sans authentification. Voici comment protéger vos serveurs. Le post NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise de contrôle à distance a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 33.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.047385+00:00"
+ },
+ {
+  "id": "cb08b46de8e1",
+  "source": "itconnect",
+  "titre": "Thunderbird 162 : les boîtes partagées Microsoft 365 via Microsoft Graph sont prises en charge",
+  "lien": "https://www.it-connect.fr/thunderbird-162-boites-partagees-microsoft-365/",
+  "date": "2026-12-09T08:07:35+00:00",
+  "resume": "Thunderbird 162 ouvre l'accès aux boîtes aux lettres partagées Microsoft 365 via Graph et corrige 121 failles de sécurité. Voici l'essentiel à retenir. Le post Thunderbird 162 : les boîtes partagées Microsoft 365 via Microsoft Graph sont prises en charge a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 33.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.047385+00:00"
+ },
+ {
   "id": "b4cc35987cd5",
   "source": "lebigdata",
   "titre": "L’anonymat en ligne ? RIP, discrètement assassiné en 2026",
@@ -3705,9 +3989,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 27.5,
+   "source": 27.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3736,9 +4020,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 27.5,
+   "source": 27.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3767,9 +4051,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 29.6,
+   "source": 29.4,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -3803,9 +4087,9 @@
   "sous_themes": [
    "H2:Régulation & éthique"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3823,163 +4107,6 @@
   "collecte": "2026-12-09T18:43:55.291250+00:00"
  },
  {
-  "id": "6f0c7f95dab6",
-  "source": "itconnect",
-  "titre": "Explorateur de Windows : 3 alternatives open source à découvrir",
-  "lien": "https://www.it-connect.fr/3-alternatives-explorateur-fichiers-windows/",
-  "date": "2026-12-09T17:05:35+00:00",
-  "resume": "Files, Arke ou rustyfiles ? Découvrez ces trois explorateurs de fichiers open source pour Windows et leurs fonctions phares, au-delà de leur vitesse. Le post Explorateur de Windows : 3 alternatives open source à découvrir a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 33.9,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.047385+00:00"
- },
- {
-  "id": "1d1b87c1c69a",
-  "source": "itconnect",
-  "titre": "NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise de contrôle à distance",
-  "lien": "https://www.it-connect.fr/nemesiis-iis2bleed-failles-iis-cve-2026-142748/",
-  "date": "2026-12-09T16:00:00+00:00",
-  "resume": "NemesIIS et iis2bleed : deux failles d'IIS peuvent mener à une exécution de code à distance sans authentification. Voici comment protéger vos serveurs. Le post NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise de contrôle à distance a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 33.9,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.047385+00:00"
- },
- {
-  "id": "cb08b46de8e1",
-  "source": "itconnect",
-  "titre": "Thunderbird 162 : les boîtes partagées Microsoft 365 via Microsoft Graph sont prises en charge",
-  "lien": "https://www.it-connect.fr/thunderbird-162-boites-partagees-microsoft-365/",
-  "date": "2026-12-09T08:07:35+00:00",
-  "resume": "Thunderbird 162 ouvre l'accès aux boîtes aux lettres partagées Microsoft 365 via Graph et corrige 121 failles de sécurité. Voici l'essentiel à retenir. Le post Thunderbird 162 : les boîtes partagées Microsoft 365 via Microsoft Graph sont prises en charge a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 33.9,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.047385+00:00"
- },
- {
-  "id": "7bd40b323b7d",
-  "source": "itconnect",
-  "titre": "Windows 11 KB5135566 : voici l’essentiel à savoir sur la mise à jour de décembre 2026",
-  "lien": "https://www.it-connect.fr/windows-11-kb5135566-kb5135564-nouveautes-correctifs/",
-  "date": "2026-12-09T05:58:10+00:00",
-  "resume": "KB5135566 : nouvelle recherche, PowerShell durci pour JEA, builds à cinq chiffres... Voici l'essentiel de la mise à jour Windows 11 de décembre 2026. Le post Windows 11 KB5135566 : voici l’essentiel à savoir sur la mise à jour de décembre 2026 a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 34,
-  "criteres": {
-   "source": 33.9,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.047385+00:00"
- },
- {
-  "id": "4217e938901a",
-  "source": "mittr",
-  "titre": "Fraud prevention as a catalyst for growth",
-  "lien": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-  "date": "2026-12-09T14:22:13+00:00",
-  "resume": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to…",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 33.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:58.815660+00:00"
- },
- {
   "id": "30d59fd440c4",
   "source": "heise",
   "titre": "Datenschutzvorfall bei Parteitag der Grünen",
@@ -3991,7 +4118,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4024,7 +4151,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4053,7 +4180,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4082,7 +4209,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4115,7 +4242,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4148,7 +4275,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4181,7 +4308,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4197,6 +4324,35 @@
   "corrobore_par": [],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:53.383019+00:00"
+ },
+ {
+  "id": "2fcdd6d980d4",
+  "source": "silicon",
+  "titre": "Google va installer un ordinateur quantique au MIT",
+  "lien": "https://www.silicon.fr/business-1367/google-va-installer-un-ordinateur-quantique-au-mit-231000",
+  "date": "2026-12-09T15:24:52+00:00",
+  "resume": "Un ordinateur quantique de Google sera installe dans le futur Quantum Systems Laboratory (QSL) sur le campus du MIT à Cambridge, dans le Massachusetts. ",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 32,
+  "criteres": {
+   "source": 31.7,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:50.441979+00:00"
  },
  {
   "id": "e8e02f650ca6",
@@ -4215,7 +4371,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4244,7 +4400,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.9,
+   "source": 31.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4262,43 +4418,6 @@
   "collecte": "2026-12-09T18:43:50.441979+00:00"
  },
  {
-  "id": "672327c60752",
-  "source": "lebigdata",
-  "titre": "Chopper : un transformer pour la détection de fraude",
-  "lien": "https://www.lebigdata.fr/detection-fraude-chopper-transformer",
-  "date": "2026-12-09T15:04:00+00:00",
-  "resume": "Mollie et NVIDIA publient un article technique sur Chopper, un transformer de 6,2 M de paramètres pour la détection de fraude à la carte. Sur un mois de test, il améliore de 27,2 % le rappel à 1 % de faux positifs. Cet article Chopper : un transformer pour la détection de fraude a été publié sur LEBIGDATA.FR .",
-  "horizon": "H2",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H3:Détection & threat hunting"
-  ],
-  "score": 32,
-  "criteres": {
-   "source": 27.5,
-   "criticite": 4,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "nvidia"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:51.681457+00:00"
- },
- {
   "id": "dba60a850817",
   "source": "theregister",
   "titre": "Microsoft issues a hotpatch for a hotpatch on the same day",
@@ -4312,9 +4431,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 31,
+  "score": 32,
   "criteres": {
-   "source": 31.4,
+   "source": 31.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4343,9 +4462,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 31,
+  "score": 32,
   "criteres": {
-   "source": 31.4,
+   "source": 31.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4374,9 +4493,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 31,
+  "score": 32,
   "criteres": {
-   "source": 31.4,
+   "source": 31.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4394,22 +4513,20 @@
   "collecte": "2026-12-09T18:43:53.974892+00:00"
  },
  {
-  "id": "a23a68f47655",
-  "source": "theregister",
-  "titre": "AI may have become dangerously radioactive, Microsoft president warns",
-  "lien": "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457",
-  "date": "2026-12-09T01:55:55+00:00",
-  "resume": "Calls for government to take over research and cloudy rivals to vet users",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
+  "id": "4217e938901a",
+  "source": "mittr",
+  "titre": "Fraud prevention as a catalyst for growth",
+  "lien": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+  "date": "2026-12-09T14:22:13+00:00",
+  "resume": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to…",
+  "horizon": "H2",
+  "themes": [],
   "sous_themes": [
-   "H2:Modèles & recherche"
+   "H2:Usages & outils"
   ],
-  "score": 31,
+  "score": 32,
   "criteres": {
-   "source": 31.4,
+   "source": 32.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4424,7 +4541,44 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:53.974892+00:00"
+  "collecte": "2026-12-09T18:43:58.815660+00:00"
+ },
+ {
+  "id": "672327c60752",
+  "source": "lebigdata",
+  "titre": "Chopper : un transformer pour la détection de fraude",
+  "lien": "https://www.lebigdata.fr/detection-fraude-chopper-transformer",
+  "date": "2026-12-09T15:04:00+00:00",
+  "resume": "Mollie et NVIDIA publient un article technique sur Chopper, un transformer de 6,2 M de paramètres pour la détection de fraude à la carte. Sur un mois de test, il améliore de 27,2 % le rappel à 1 % de faux positifs. Cet article Chopper : un transformer pour la détection de fraude a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H3:Détection & threat hunting"
+  ],
+  "score": 31,
+  "criteres": {
+   "source": 27.2,
+   "criticite": 4,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "nvidia"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:51.681457+00:00"
  },
  {
   "id": "ce65bb9b03b1",
@@ -4436,38 +4590,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.6,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:52.078011+00:00"
- },
- {
-  "id": "6ec1866aebc2",
-  "source": "numerama",
-  "titre": "Télescope Roman : téléchargez gratuitement les 7 fonds d’écran de la Nasa pour iPhone et Android",
-  "lien": "https://www.numerama.com/sciences/2396627-telescope-roman-telechargez-gratuitement-les-7-fonds-decran-de-la-nasa-pour-iphone-et-android.html",
-  "date": "2026-12-09T16:18:04+00:00",
-  "resume": "La Nasa a mis à disposition 7 nouveaux fonds d'écran gratuits pour smartphone. Ils vous permettent d'admirer les premières images de son télescope spatial Roman, directement dans votre écran de téléphone.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 30,
-  "criteres": {
-   "source": 29.6,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4494,9 +4619,38 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.6,
+   "source": 29.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:52.078011+00:00"
+ },
+ {
+  "id": "017fcc0aa57e",
+  "source": "numerama",
+  "titre": "Remplacé par l’iMac M6, l’iMac M4 passe sous les 1 400 € sur Amazon",
+  "lien": "https://www.numerama.com/tech/2396357-remplace-par-limac-m6-limac-m4-passe-sous-les-1-400-e-sur-amazon.html",
+  "date": "2026-12-09T13:28:03+00:00",
+  "resume": "[Deal du jour] Un mois après l'arrivée de l'iMac M6 en magasin, la génération précédente baisse de prix. Amazon propose l'iMac M4 de 24 pouces à 1 399,99 € au lieu de 1 679 €.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 29,
+  "criteres": {
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4523,9 +4677,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.6,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4552,9 +4706,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.6,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4583,9 +4737,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 28,
+  "score": 27,
   "criteres": {
-   "source": 27.5,
+   "source": 27.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4614,11 +4768,11 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 14,
+  "score": 18,
   "criteres": {
-   "source": 34.9,
+   "source": 33.1,
    "criticite": 0,
-   "corroboration": 14,
+   "corroboration": 20,
    "bruit": -35,
    "motifs": []
   },
@@ -4628,9 +4782,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 5,
   "corrobore_par": [
+   "lmi",
    "securityweek",
+   "theregister",
    "thn"
   ],
   "iteration": 9,
@@ -4650,11 +4806,11 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 5,
+  "score": 12,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 0,
-   "corroboration": 7,
+   "corroboration": 14,
    "bruit": -35,
    "motifs": []
   },
@@ -4664,9 +4820,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 3,
   "corrobore_par": [
-   "sans"
+   "sans",
+   "thn"
   ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:53.383019+00:00"
@@ -4683,7 +4840,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 27.5,
+   "source": 27.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": -35,
@@ -4714,7 +4871,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 29.6,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
@@ -4743,7 +4900,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

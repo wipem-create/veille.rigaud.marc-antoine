@@ -1,45 +1,5 @@
 [
  {
-  "id": "1a7dccccfdec",
-  "source": "thn",
-  "titre": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning",
-  "lien": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
-  "date": "2026-11-23T12:41:04+00:00",
-  "resume": "CVE-2026-84869 (CVSS 9.9) dans ScreenConnect exploitée pour cibler les postes de techniciens MSP.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 77,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 35,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "hackers exploit",
-    "cvss 9",
-    "critical",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "darkreading"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "08c6523d8eb7",
   "source": "thn",
   "titre": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
@@ -53,9 +13,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 77,
+  "score": 76,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 35,
    "corroboration": 7,
    "bruit": 0,
@@ -97,9 +57,9 @@
    "H3:Détection & threat hunting",
    "H3:Réponse à incident & forensic"
   ],
-  "score": 74,
+  "score": 76,
   "criteres": {
-   "source": 30.2,
+   "source": 31.9,
    "criticite": 30,
    "corroboration": 14,
    "bruit": 0,
@@ -145,7 +105,7 @@
   ],
   "score": 73,
   "criteres": {
-   "source": 32.7,
+   "source": 33.1,
    "criticite": 20,
    "corroboration": 20,
    "bruit": 0,
@@ -161,11 +121,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 5,
   "corrobore_par": [
-   "bleeping",
    "lemagit",
-   "numerama",
    "silicon",
    "theregister",
    "thn"
@@ -174,68 +132,29 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "2ad6fe19dce3",
-  "source": "theregister",
-  "titre": "Critical Cisco remote code execution bug under attack",
-  "lien": "https://www.theregister.com/security/2026/11/23/critical-cisco-remote-code-execution-bug-under-attack/5311722",
-  "date": "2026-11-23T17:56:56+00:00",
-  "resume": "CISA, F6 sound the alarm after PoC exploit made public",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 71,
-  "criteres": {
-   "source": 31.4,
-   "criticite": 20,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "exploit",
-    "critical"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "bleeping",
-   "certfr",
-   "lemagit",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "63ca593d0a95",
+  "id": "1a7dccccfdec",
   "source": "thn",
-  "titre": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
-  "lien": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
-  "date": "2026-11-23T12:28:09+00:00",
-  "resume": "SSRF critique CVE-2026-134624 découverte lors de l'enquête sur la violation de Mail Assure et SpamExperts.",
+  "titre": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning",
+  "lien": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
+  "date": "2026-11-23T12:41:04+00:00",
+  "resume": "CVE-2026-84869 (CVSS 9.9) dans ScreenConnect exploitée pour cibler les postes de techniciens MSP.",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 68,
+  "score": 69,
   "criteres": {
-   "source": 34.9,
-   "criticite": 19,
-   "corroboration": 14,
+   "source": 34.4,
+   "criticite": 35,
+   "corroboration": 0,
    "bruit": 0,
    "motifs": [
+    "hackers exploit",
+    "cvss 9",
     "critical",
-    "breach",
     "cve-"
    ]
   },
@@ -245,11 +164,8 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "certfr",
-   "securityweek"
-  ],
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
  },
@@ -273,7 +189,7 @@
   ],
   "score": 68,
   "criteres": {
-   "source": 32.7,
+   "source": 33.1,
    "criticite": 15,
    "corroboration": 20,
    "bruit": 0,
@@ -314,7 +230,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 35.8,
+   "source": 35.7,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -339,70 +255,30 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "767eaa89e7b0",
-  "source": "elastic",
-  "titre": "Thinking fast about prompt injection: New System 1 models in Elastic",
-  "lien": "https://www.elastic.co/security-labs/blog/prompt-injection-detection-ai-agents",
-  "date": "2026-11-23T08:00:15+00:00",
-  "resume": "Quatre petits modèles notent le trafic GenAI à l'indexation pour repérer les injections de prompt avant escalade vers un LLM.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche",
-   "H2:Sécurité de l'IA"
-  ],
-  "score": 62,
-  "criteres": {
-   "source": 30.2,
-   "criticite": 12,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "injection"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "bleeping",
-   "heise",
-   "securityweek",
-   "silicon",
-   "thn"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "2ab3977e7a06",
+  "id": "63ca593d0a95",
   "source": "thn",
-  "titre": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access",
-  "lien": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html",
-  "date": "2026-11-23T17:45:15+00:00",
-  "resume": "Le groupe Webworm utiliserait un SoftEther VPN modifié se faisant passer pour un outil de supervision.",
-  "horizon": "H3",
+  "titre": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
+  "lien": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
+  "date": "2026-11-23T12:28:09+00:00",
+  "resume": "SSRF critique CVE-2026-134624 découverte lors de l'enquête sur la violation de Mail Assure et SpamExperts.",
+  "horizon": "H1",
   "themes": [
-   "H3"
+   "H1"
   ],
   "sous_themes": [
-   "H3:Détection & threat hunting",
-   "H3:Journalisation & supervision"
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
   ],
-  "score": 61,
+  "score": 60,
   "criteres": {
-   "source": 34.9,
-   "criticite": 6,
-   "corroboration": 20,
+   "source": 34.4,
+   "criticite": 19,
+   "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "evade"
+    "critical",
+    "breach",
+    "cve-"
    ]
   },
   "retenu": true,
@@ -411,12 +287,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 2,
   "corrobore_par": [
-   "darkreading",
-   "securityweek",
-   "therecord",
-   "theregister"
+   "certfr"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -436,9 +309,9 @@
    "H1:Menaces & APT",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 61,
+  "score": 60,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 12,
    "corroboration": 14,
    "bruit": 0,
@@ -475,9 +348,9 @@
    "H1:Fuites & intrusions",
    "H1:Phishing & fraude"
   ],
-  "score": 59,
+  "score": 60,
   "criteres": {
-   "source": 33.4,
+   "source": 33.7,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -516,7 +389,7 @@
   ],
   "score": 58,
   "criteres": {
-   "source": 32.2,
+   "source": 31.9,
    "criticite": 19,
    "corroboration": 7,
    "bruit": 0,
@@ -540,31 +413,28 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "2b69983178be",
-  "source": "actuia",
-  "titre": "Les agents d'OpenAI surveillent mieux les entraînements qu'ils ne codent",
-  "lien": "https://www.actuia.com/actualite/les-agents-dopenai-surveillent-mieux-les-entrainements-quils-ne-codent/",
-  "date": "2026-11-23T15:30:00+00:00",
-  "resume": "Second bilan d'OpenAI sur l'usage d'agents de code en recherche : autonomie très variable selon la tâche.",
+  "id": "767eaa89e7b0",
+  "source": "elastic",
+  "titre": "Thinking fast about prompt injection: New System 1 models in Elastic",
+  "lien": "https://www.elastic.co/security-labs/blog/prompt-injection-detection-ai-agents",
+  "date": "2026-11-23T08:00:15+00:00",
+  "resume": "Quatre petits modèles notent le trafic GenAI à l'indexation pour repérer les injections de prompt avant escalade vers un LLM.",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
   "sous_themes": [
-   "H2:Agents IA",
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
+   "H2:Modèles & recherche",
+   "H2:Sécurité de l'IA"
   ],
-  "score": 57,
+  "score": 58,
   "criteres": {
-   "source": 32.2,
-   "criticite": 18,
-   "corroboration": 7,
+   "source": 31.9,
+   "criticite": 12,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": [
-    "agent",
-    "recherche",
-    "openai"
+    "injection"
    ]
   },
   "retenu": true,
@@ -573,9 +443,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 3,
   "corrobore_par": [
-   "darkreading"
+   "silicon",
+   "thn"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -595,9 +466,9 @@
    "H1:Fuites & intrusions",
    "H1:Menaces & APT"
   ],
-  "score": 57,
+  "score": 58,
   "criteres": {
-   "source": 31.4,
+   "source": 31.5,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -621,28 +492,31 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "d3eee9148f71",
-  "source": "thn",
-  "titre": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions",
-  "lien": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html",
-  "date": "2026-11-23T13:22:20+00:00",
-  "resume": "Faille critique CVE-2026-134814 dans la bibliothèque binary-parser (< 2.3.1) permettant l'injection de code JavaScript.",
-  "horizon": "H1",
+  "id": "2b69983178be",
+  "source": "actuia",
+  "titre": "Les agents d'OpenAI surveillent mieux les entraînements qu'ils ne codent",
+  "lien": "https://www.actuia.com/actualite/les-agents-dopenai-surveillent-mieux-les-entrainements-quils-ne-codent/",
+  "date": "2026-11-23T15:30:00+00:00",
+  "resume": "Second bilan d'OpenAI sur l'usage d'agents de code en recherche : autonomie très variable selon la tâche.",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H2:Agents IA",
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
   ],
-  "score": 55,
+  "score": 57,
   "criteres": {
-   "source": 34.9,
-   "criticite": 13,
+   "source": 31.9,
+   "criticite": 18,
    "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "critical",
-    "cve-"
+    "agent",
+    "recherche",
+    "openai"
    ]
   },
   "retenu": true,
@@ -653,7 +527,7 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "actuia"
+   "darkreading"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -674,7 +548,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -712,9 +586,9 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 53,
+  "score": 54,
   "criteres": {
-   "source": 28.4,
+   "source": 29.2,
    "criticite": 11,
    "corroboration": 14,
    "bruit": 0,
@@ -738,6 +612,86 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "d3eee9148f71",
+  "source": "thn",
+  "titre": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions",
+  "lien": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html",
+  "date": "2026-11-23T13:22:20+00:00",
+  "resume": "Faille critique CVE-2026-134814 dans la bibliothèque binary-parser (< 2.3.1) permettant l'injection de code JavaScript.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 34.4,
+   "criticite": 13,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "critical",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "actuia"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "2b38b97acd88",
+  "source": "elastic",
+  "titre": "Press play on Elastic Security 9.6, banger after banger",
+  "lien": "https://www.elastic.co/security-labs/blog/elastic-security-9-6-release-highlights",
+  "date": "2026-11-23T12:34:52+00:00",
+  "resume": "AlertZero (agents IA de triage d'alertes soumis à approbation), protection ransomware Linux et analyse mémoire YARA.",
+  "horizon": "H3",
+  "themes": [
+   "H1",
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion",
+   "H2:Agents IA",
+   "H3:Automatisation & IA au SOC",
+   "H3:Détection & threat hunting"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 31.9,
+   "criticite": 22,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "yara",
+    "alert",
+    "9.6"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "ccfdc9ea16cd",
   "source": "theregister",
   "titre": "Google claims last week’s critical VMware bug was under attack in September",
@@ -751,9 +705,9 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 53,
+  "score": 54,
   "criteres": {
-   "source": 31.4,
+   "source": 31.5,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -792,7 +746,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 32.2,
+   "source": 31.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -814,34 +768,33 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "2b38b97acd88",
+  "id": "cba4feb91c25",
   "source": "elastic",
-  "titre": "Press play on Elastic Security 9.6, banger after banger",
-  "lien": "https://www.elastic.co/security-labs/blog/elastic-security-9-6-release-highlights",
-  "date": "2026-11-23T12:34:52+00:00",
-  "resume": "AlertZero (agents IA de triage d'alertes soumis à approbation), protection ransomware Linux et analyse mémoire YARA.",
-  "horizon": "H3",
+  "titre": "Elastic ships 143 detection rules for AI agents and LLM platforms",
+  "lien": "https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp",
+  "date": "2026-11-23T10:50:41+00:00",
+  "resume": "143 règles de détection couvrant agents de code, serveurs MCP malveillants et vol de clés API d'IA.",
+  "horizon": "H2",
   "themes": [
-   "H1",
    "H2",
    "H3"
   ],
   "sous_themes": [
-   "H1:Rançongiciels & extorsion",
    "H2:Agents IA",
+   "H2:Modèles & recherche",
+   "H2:Usages & outils",
    "H3:Automatisation & IA au SOC",
    "H3:Détection & threat hunting"
   ],
   "score": 52,
   "criteres": {
-   "source": 30.2,
-   "criticite": 22,
+   "source": 31.9,
+   "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "yara",
-    "alert",
-    "9.6"
+    "vol de",
+    "agent"
    ]
   },
   "retenu": true,
@@ -870,9 +823,9 @@
    "H1:Phishing & fraude",
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 51,
+  "score": 52,
   "criteres": {
-   "source": 31.4,
+   "source": 31.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -894,33 +847,26 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "cba4feb91c25",
-  "source": "elastic",
-  "titre": "Elastic ships 143 detection rules for AI agents and LLM platforms",
-  "lien": "https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp",
-  "date": "2026-11-23T10:50:41+00:00",
-  "resume": "143 règles de détection couvrant agents de code, serveurs MCP malveillants et vol de clés API d'IA.",
-  "horizon": "H2",
+  "id": "2ad6fe19dce3",
+  "source": "theregister",
+  "titre": "Critical Cisco remote code execution bug under attack",
+  "lien": "https://www.theregister.com/security/2026/11/23/critical-cisco-remote-code-execution-bug-under-attack/5311722",
+  "date": "2026-11-23T17:56:56+00:00",
+  "resume": "CISA, F6 sound the alarm after PoC exploit made public",
+  "horizon": "H1",
   "themes": [
-   "H2",
-   "H3"
+   "H1"
   ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Modèles & recherche",
-   "H2:Usages & outils",
-   "H3:Automatisation & IA au SOC",
-   "H3:Détection & threat hunting"
-  ],
-  "score": 50,
+  "sous_themes": [],
+  "score": 52,
   "criteres": {
-   "source": 30.2,
+   "source": 31.5,
    "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "vol de",
-    "agent"
+    "exploit",
+    "critical"
    ]
   },
   "retenu": true,
@@ -931,8 +877,8 @@
   "signal_confirme": null,
   "corroboration": 1,
   "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
   "id": "f1d63006030b",
@@ -950,9 +896,9 @@
    "H1:Phishing & fraude",
    "H2:Sécurité de l'IA"
   ],
-  "score": 49,
+  "score": 48,
   "criteres": {
-   "source": 34.9,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -988,7 +934,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 32.7,
+   "source": 33.1,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -1010,6 +956,44 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "2ab3977e7a06",
+  "source": "thn",
+  "titre": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access",
+  "lien": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html",
+  "date": "2026-11-23T17:45:15+00:00",
+  "resume": "Le groupe Webworm utiliserait un SoftEther VPN modifié se faisant passer pour un outil de supervision.",
+  "horizon": "H3",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Détection & threat hunting",
+   "H3:Journalisation & supervision"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 34.4,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "evade"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "darkreading"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "a748873dccaf",
   "source": "darkreading",
   "titre": "US Cyber Director Pick Signals Shift Toward Expertise",
@@ -1021,7 +1005,7 @@
   "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 32.7,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1057,9 +1041,9 @@
    "H1:Fuites & intrusions",
    "H3:Durcissement & DevSecOps"
   ],
-  "score": 45,
+  "score": 46,
   "criteres": {
-   "source": 31.4,
+   "source": 31.5,
    "criticite": 14,
    "corroboration": 0,
    "bruit": 0,
@@ -1080,6 +1064,43 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
+  "id": "2faa98dfd7df",
+  "source": "zataz",
+  "titre": "Cleverbridge confirme un vol de données bancaires",
+  "lien": "https://www.zataz.com/cleverbridge-confirme-un-vol-de-donnees-bancaires/",
+  "date": "2026-11-23T10:51:12+00:00",
+  "resume": "La plateforme de paiement Cleverbridge reconnaît le vol de numéros de cartes, dates d'expiration et CVV.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 29.2,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "vol de données"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "theregister"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "f2ea8af31204",
   "source": "actuia",
   "titre": "La résolution mondiale sur l'IA à l'école vise d'abord les éditeurs",
@@ -1095,7 +1116,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 32.2,
+   "source": 31.9,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -1130,7 +1151,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 32.2,
+   "source": 31.9,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -1165,7 +1186,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1185,43 +1206,6 @@
   "collecte": "2026-11-27T14:45:32.190203+00:00"
  },
  {
-  "id": "2faa98dfd7df",
-  "source": "zataz",
-  "titre": "Cleverbridge confirme un vol de données bancaires",
-  "lien": "https://www.zataz.com/cleverbridge-confirme-un-vol-de-donnees-bancaires/",
-  "date": "2026-11-23T10:51:12+00:00",
-  "resume": "La plateforme de paiement Cleverbridge reconnaît le vol de numéros de cartes, dates d'expiration et CVV.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 41,
-  "criteres": {
-   "source": 28.4,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "vol de données"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "theregister"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "e778e18d90f3",
   "source": "darkreading",
   "titre": "Industrial Serial Gateways Broadcast That They're Insecure",
@@ -1233,7 +1217,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 32.7,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1253,79 +1237,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "e0d53a6ae8b8",
-  "source": "actuia",
-  "titre": "AMD mise jusqu'à 2,9 milliards de dollars sur les puces à modèle unique",
-  "lien": "https://www.actuia.com/actualite/amd-mise-jusqua-29-milliards-de-dollars-sur-les-puces-a-modele-unique/",
-  "date": "2026-11-23T07:35:50+00:00",
-  "resume": "AMD rachète Taalas, qui grave les poids d'un modèle d'IA directement dans le silicium, pour jusqu'à 2,9 Md$.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
-  ],
-  "score": 38,
-  "criteres": {
-   "source": 32.2,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "milliard"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "bd0756bfa731",
-  "source": "mittr",
-  "titre": "A legendary philosopher isn't buying Anthropic's consciousness argument",
-  "lien": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-  "date": "2026-11-23T17:36:08+00:00",
-  "resume": "Thomas Nagel rejette l'idée d'une conscience des modèles d'IA.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche",
-   "H2:Régulation & éthique"
-  ],
-  "score": 38,
-  "criteres": {
-   "source": 33.8,
-   "criticite": 4,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "anthropic"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "a38cfb39bbdb",
   "source": "theregister",
   "titre": "Bluetooth brakes are broken as researchers find anyone can control them",
@@ -1341,9 +1252,9 @@
    "H1:Vulnérabilités & correctifs",
    "H2:Modèles & recherche"
   ],
-  "score": 38,
+  "score": 39,
   "criteres": {
-   "source": 31.4,
+   "source": 31.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1375,9 +1286,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 38,
+  "score": 39,
   "criteres": {
-   "source": 31.4,
+   "source": 31.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1397,6 +1308,42 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
+  "id": "e0d53a6ae8b8",
+  "source": "actuia",
+  "titre": "AMD mise jusqu'à 2,9 milliards de dollars sur les puces à modèle unique",
+  "lien": "https://www.actuia.com/actualite/amd-mise-jusqua-29-milliards-de-dollars-sur-les-puces-a-modele-unique/",
+  "date": "2026-11-23T07:35:50+00:00",
+  "resume": "AMD rachète Taalas, qui grave les poids d'un modèle d'IA directement dans le silicium, pour jusqu'à 2,9 Md$.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 38,
+  "criteres": {
+   "source": 31.9,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "milliard"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "d9fba9acb3ea",
   "source": "huggingface",
   "titre": "How to build and maintain an agentic evaluation",
@@ -1410,9 +1357,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 37,
+  "score": 38,
   "criteres": {
-   "source": 29.5,
+   "source": 29.6,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -1443,9 +1390,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 37,
+  "score": 38,
   "criteres": {
-   "source": 31.4,
+   "source": 31.5,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1480,7 +1427,7 @@
   ],
   "score": 36,
   "criteres": {
-   "source": 32.2,
+   "source": 31.9,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -1512,6 +1459,43 @@
   ],
   "sous_themes": [
    "H2:Marché & industrie"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 31.9,
+   "criticite": 4,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "anthropic"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "bd0756bfa731",
+  "source": "mittr",
+  "titre": "A legendary philosopher isn't buying Anthropic's consciousness argument",
+  "lien": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
+  "date": "2026-11-23T17:36:08+00:00",
+  "resume": "Thomas Nagel rejette l'idée d'une conscience des modèles d'IA.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche",
+   "H2:Régulation & éthique"
   ],
   "score": 36,
   "criteres": {
@@ -1551,7 +1535,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1584,7 +1568,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1617,7 +1601,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1650,7 +1634,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1683,7 +1667,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1716,7 +1700,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1749,7 +1733,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1782,7 +1766,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1816,9 +1800,9 @@
    "H2:Modèles & recherche",
    "H2:Sécurité de l'IA"
   ],
-  "score": 33,
+  "score": 34,
   "criteres": {
-   "source": 28.4,
+   "source": 29.2,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -1853,7 +1837,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 32.2,
+   "source": 31.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1880,9 +1864,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 31,
+  "score": 32,
   "criteres": {
-   "source": 31.4,
+   "source": 31.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1909,9 +1893,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 31,
+  "score": 32,
   "criteres": {
-   "source": 31.4,
+   "source": 31.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1929,44 +1913,6 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "43faf558c917",
-  "source": "thn",
-  "titre": "Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
-  "lien": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
-  "date": "2026-11-23T15:10:48+00:00",
-  "resume": "Récapitulatif hebdomadaire des incidents et failles marquants.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 29,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 15,
-   "corroboration": 14,
-   "bruit": -35,
-   "motifs": [
-    "0-day"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "sans"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "2575bbc783c0",
   "source": "zataz",
   "titre": "Courtiers en or piratés, dix personnes mises en examen",
@@ -1980,9 +1926,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 28,
+  "score": 29,
   "criteres": {
-   "source": 28.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2013,9 +1959,9 @@
   "sous_themes": [
    "H2:Usages & outils"
   ],
-  "score": 28,
+  "score": 29,
   "criteres": {
-   "source": 28.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2044,9 +1990,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 28,
+  "score": 29,
   "criteres": {
-   "source": 28.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2078,9 +2024,9 @@
    "H1:Phishing & fraude",
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 28,
+  "score": 29,
   "criteres": {
-   "source": 28.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2098,6 +2044,44 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "43faf558c917",
+  "source": "thn",
+  "titre": "Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
+  "lien": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
+  "date": "2026-11-23T15:10:48+00:00",
+  "resume": "Récapitulatif hebdomadaire des incidents et failles marquants.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 28,
+  "criteres": {
+   "source": 34.4,
+   "criticite": 15,
+   "corroboration": 14,
+   "bruit": -35,
+   "motifs": [
+    "0-day"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "sans"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "fa72f1f33ff3",
   "source": "algorithmwatch",
   "titre": "Statement zum Innenausschuss: AlgorithmWatch warnt vor Fiasko bei KI-Migrationsverwaltungsgesetz",
@@ -2109,7 +2093,7 @@
   "sous_themes": [],
   "score": 25,
   "criteres": {
-   "source": 25.0,
+   "source": 24.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2138,7 +2122,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
