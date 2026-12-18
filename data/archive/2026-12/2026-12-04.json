@@ -13,9 +13,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 83,
+  "score": 82,
   "criteres": {
-   "source": 35.6,
+   "source": 35.4,
    "criticite": 27,
    "corroboration": 20,
    "bruit": 0,
@@ -60,7 +60,7 @@
   ],
   "score": 81,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -100,9 +100,9 @@
   "sous_themes": [
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 78,
+  "score": 77,
   "criteres": {
-   "source": 35.6,
+   "source": 35.4,
    "criticite": 22,
    "corroboration": 20,
    "bruit": 0,
@@ -144,7 +144,7 @@
   ],
   "score": 76,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 22,
    "corroboration": 20,
    "bruit": 0,
@@ -184,7 +184,7 @@
   ],
   "score": 76,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 20,
    "corroboration": 20,
    "bruit": 0,
@@ -229,9 +229,9 @@
    "H2:Agents IA",
    "H2:Régulation & éthique"
   ],
-  "score": 73,
+  "score": 72,
   "criteres": {
-   "source": 35.6,
+   "source": 35.4,
    "criticite": 17,
    "corroboration": 20,
    "bruit": 0,
@@ -271,7 +271,7 @@
   ],
   "score": 70,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 22,
    "corroboration": 14,
    "bruit": 0,
@@ -336,46 +336,6 @@
   "collecte": "2026-12-05T14:03:48.074190+00:00"
  },
  {
-  "id": "33a65f0c298e",
-  "source": "securityweek",
-  "titre": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
-  "lien": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-  "date": "2026-12-04T08:54:17+00:00",
-  "resume": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. ",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Marché & industrie"
-  ],
-  "score": 69,
-  "criteres": {
-   "source": 35.6,
-   "criticite": 26,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "security",
-    "agent",
-    "acqui"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "silicon"
-  ],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:47.562188+00:00"
- },
- {
   "id": "5bcaa10617ab",
   "source": "bleeping",
   "titre": "OpenEMR healthcare software bugs exploited for credential theft",
@@ -391,7 +351,7 @@
   ],
   "score": 68,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -431,7 +391,7 @@
   ],
   "score": 68,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -455,6 +415,85 @@
   "collecte": "2026-12-05T14:03:47.270545+00:00"
  },
  {
+  "id": "33a65f0c298e",
+  "source": "securityweek",
+  "titre": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+  "lien": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+  "date": "2026-12-04T08:54:17+00:00",
+  "resume": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Marché & industrie"
+  ],
+  "score": 68,
+  "criteres": {
+   "source": 35.4,
+   "criticite": 26,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "security",
+    "agent",
+    "acqui"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "silicon"
+  ],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:47.562188+00:00"
+ },
+ {
+  "id": "eaab62c276ed",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Microsoft Azure (04 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
+  "date": "2026-12-04T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Microsoft Azure. Elle permet à un attaquant de provoquer une élévation de privilèges. Microsoft indique que la vulnérabilité CVE-2026-139934 est activement exploitée.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 67,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 17,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "exploité",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "securityweek"
+  ],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:43.352346+00:00"
+ },
+ {
   "id": "df6b8f12e94c",
   "source": "securityweek",
   "titre": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
@@ -472,9 +511,9 @@
    "H2:Régulation & éthique",
    "H2:Sécurité de l'IA"
   ],
-  "score": 68,
+  "score": 67,
   "criteres": {
-   "source": 35.6,
+   "source": 35.4,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -516,9 +555,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 67,
+  "score": 66,
   "criteres": {
-   "source": 33.8,
+   "source": 33.0,
    "criticite": 13,
    "corroboration": 20,
    "bruit": 0,
@@ -543,45 +582,6 @@
   "collecte": "2026-12-05T14:03:43.342703+00:00"
  },
  {
-  "id": "eaab62c276ed",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Microsoft Azure (04 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
-  "date": "2026-12-04T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Microsoft Azure. Elle permet à un attaquant de provoquer une élévation de privilèges. Microsoft indique que la vulnérabilité CVE-2026-139934 est activement exploitée.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 66,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 17,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "exploité",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "securityweek"
-  ],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:43.352346+00:00"
- },
- {
   "id": "4934715a0857",
   "source": "lemagit",
   "titre": "Chiffrement vs IA : l’annonce d’Anthropic qui fait pschitt",
@@ -598,7 +598,7 @@
   ],
   "score": 65,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 10,
    "corroboration": 20,
    "bruit": 0,
@@ -641,7 +641,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -687,7 +687,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -771,7 +771,7 @@
   ],
   "score": 61,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -807,7 +807,7 @@
   "sous_themes": [],
   "score": 60,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -829,45 +829,6 @@
   ],
   "iteration": 6,
   "collecte": "2026-12-05T14:03:43.835764+00:00"
- },
- {
-  "id": "20e84130bd13",
-  "source": "elastic",
-  "titre": "Four AWS containment workflows that run on one analyst approval",
-  "lien": "https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval",
-  "date": "2026-12-04T15:30:00+00:00",
-  "resume": "AWS remediation runs from the alert, with no Lambda in between. Elastic Workflows signs its own AWS API calls, deactivates IAM keys, quarantines EC2 interfaces, restarts CloudTrail or blocks public S3, then checks AWS to confirm the change.",
-  "horizon": "H3",
-  "themes": [
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:Réponse à incident & forensic"
-  ],
-  "score": 60,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 14,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "remediation",
-    "alert"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "thn"
-  ],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:48.377847+00:00"
  },
  {
   "id": "91bf94858c8f",
@@ -968,7 +929,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -992,6 +953,45 @@
   "collecte": "2026-12-05T14:03:47.527822+00:00"
  },
  {
+  "id": "20e84130bd13",
+  "source": "elastic",
+  "titre": "Four AWS containment workflows that run on one analyst approval",
+  "lien": "https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval",
+  "date": "2026-12-04T15:30:00+00:00",
+  "resume": "AWS remediation runs from the alert, with no Lambda in between. Elastic Workflows signs its own AWS API calls, deactivates IAM keys, quarantines EC2 interfaces, restarts CloudTrail or blocks public S3, then checks AWS to confirm the change.",
+  "horizon": "H3",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Réponse à incident & forensic"
+  ],
+  "score": 59,
+  "criteres": {
+   "source": 31.0,
+   "criticite": 14,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "remediation",
+    "alert"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "thn"
+  ],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:48.377847+00:00"
+ },
+ {
   "id": "fe172595fa12",
   "source": "lemagit",
   "titre": "Au Royaume-Uni, certaines organisations n’auront plus le droit de céder aux rançongiciels",
@@ -1007,7 +1007,7 @@
   ],
   "score": 58,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 16,
    "corroboration": 7,
    "bruit": 0,
@@ -1043,7 +1043,7 @@
   "sous_themes": [],
   "score": 58,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -1067,6 +1067,43 @@
   "collecte": "2026-12-05T14:03:45.133433+00:00"
  },
  {
+  "id": "865f591a03d8",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Shibboleth Identity Provider (04 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/",
+  "date": "2026-12-04T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Shibboleth Identity Provider. Elles permettent à un attaquant de provoquer une falsification de requêtes côté serveur (SSRF).",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "lebigdata",
+   "thn"
+  ],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:43.352346+00:00"
+ },
+ {
   "id": "4946af99df57",
   "source": "actuia",
   "titre": "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin",
@@ -1082,7 +1119,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 31.9,
+   "source": 31.6,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -1120,7 +1157,7 @@
   "sous_themes": [],
   "score": 56,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1160,7 +1197,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -1181,89 +1218,6 @@
   ],
   "iteration": 6,
   "collecte": "2026-12-05T14:03:47.270545+00:00"
- },
- {
-  "id": "f7fba4926b6c",
-  "source": "securityweek",
-  "titre": "DoorDash User Information Compromised in AI-Assisted Attack",
-  "lien": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
-  "date": "2026-12-04T11:50:11+00:00",
-  "resume": "The attackers accessed names, email addresses, phone numbers, and delivery locations. ",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H2:Sécurité de l'IA",
-   "H2:Usages & outils"
-  ],
-  "score": 56,
-  "criteres": {
-   "source": 35.6,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 9,
-  "corrobore_par": [
-   "bleeping",
-   "heise",
-   "lebigdata",
-   "therecord",
-   "theregister",
-   "theverge",
-   "thn",
-   "zataz"
-  ],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:47.562188+00:00"
- },
- {
-  "id": "5e188d0b1226",
-  "source": "securityweek",
-  "titre": "Acquia Data Breach Puts Customer Credentials at Risk",
-  "lien": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-  "date": "2026-12-04T11:34:01+00:00",
-  "resume": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 56,
-  "criteres": {
-   "source": 35.6,
-   "criticite": 6,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "thn"
-  ],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:47.562188+00:00"
  },
  {
   "id": "1ebdbac1ef71",
@@ -1312,22 +1266,25 @@
   "collecte": "2026-12-05T14:03:48.626911+00:00"
  },
  {
-  "id": "865f591a03d8",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Shibboleth Identity Provider (04 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/",
-  "date": "2026-12-04T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Shibboleth Identity Provider. Elles permettent à un attaquant de provoquer une falsification de requêtes côté serveur (SSRF).",
+  "id": "f7fba4926b6c",
+  "source": "securityweek",
+  "titre": "DoorDash User Information Compromised in AI-Assisted Attack",
+  "lien": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+  "date": "2026-12-04T11:50:11+00:00",
+  "resume": "The attackers accessed names, email addresses, phone numbers, and delivery locations. ",
   "horizon": "H1",
   "themes": [
-   "H1"
+   "H1",
+   "H2"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H1:Fuites & intrusions",
+   "H2:Sécurité de l'IA",
+   "H2:Usages & outils"
   ],
   "score": 55,
   "criteres": {
-   "source": 34.8,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1339,14 +1296,57 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 9,
   "corrobore_par": [
    "bleeping",
+   "heise",
    "lebigdata",
+   "therecord",
+   "theregister",
+   "theverge",
+   "thn",
+   "zataz"
+  ],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:47.562188+00:00"
+ },
+ {
+  "id": "5e188d0b1226",
+  "source": "securityweek",
+  "titre": "Acquia Data Breach Puts Customer Credentials at Risk",
+  "lien": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+  "date": "2026-12-04T11:34:01+00:00",
+  "resume": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 35.4,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
    "thn"
   ],
   "iteration": 6,
-  "collecte": "2026-12-05T14:03:43.352346+00:00"
+  "collecte": "2026-12-05T14:03:47.562188+00:00"
  },
  {
   "id": "46a12109ecec",
@@ -1364,7 +1364,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -1387,74 +1387,6 @@
   "collecte": "2026-12-05T14:03:47.700891+00:00"
  },
  {
-  "id": "5f53ee8ec6f1",
-  "source": "itconnect",
-  "titre": "Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027",
-  "lien": "https://www.it-connect.fr/chrome-certificats-tls-autorites-certification-p-256/",
-  "date": "2026-12-04T15:04:38+00:00",
-  "resume": "Dès le 15 mars 2027, Chrome ne fera plus confiance aux certificats TLS émis par une autorité de certification en P-256. Voici comment vérifier vos sites. Le post Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027 a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 54,
-  "criteres": {
-   "source": 33.8,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "bleeping",
-   "lmi",
-   "securityweek",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:43.342703+00:00"
- },
- {
-  "id": "a2efd192f3f3",
-  "source": "itconnect",
-  "titre": "Docker Desktop : l’hyperviseur maison Docker VMM passe en version finale sur Windows, Linux et Mac",
-  "lien": "https://www.it-connect.fr/docker-vmm-hyperviseur-docker-desktop/",
-  "date": "2026-12-04T12:34:07+00:00",
-  "resume": "Docker VMM, l'hyperviseur maison de Docker Desktop, passe en version finale avec la 4.101 sur Mac, Windows et Linux. Voici ce qu'il faut savoir. Le post Docker Desktop : l’hyperviseur maison Docker VMM passe en version finale sur Windows, Linux et Mac a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 54,
-  "criteres": {
-   "source": 33.8,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "certfr",
-   "thn"
-  ],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:43.342703+00:00"
- },
- {
   "id": "7256c58b2bec",
   "source": "thn",
   "titre": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
@@ -1470,7 +1402,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1507,7 +1439,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1531,6 +1463,186 @@
   "collecte": "2026-12-05T14:03:47.527822+00:00"
  },
  {
+  "id": "0f34e0eb927a",
+  "source": "therecord",
+  "titre": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+  "lien": "https://therecord.media/artificial-intelligence-doj-regulation",
+  "date": "2026-12-04T17:30:00+00:00",
+  "resume": "The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI development or deployment.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 54,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "securityweek",
+   "theverge"
+  ],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:47.805886+00:00"
+ },
+ {
+  "id": "c554c186bdcd",
+  "source": "therecord",
+  "titre": "DoorDash says AI tools used to steal user data",
+  "lien": "https://therecord.media/doordash-data-breach-used-ai-tools",
+  "date": "2026-12-04T16:47:00+00:00",
+  "resume": "DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to “full” bank account details, payment card information or passwords.",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 8,
+  "corrobore_par": [
+   "bleeping",
+   "heise",
+   "lebigdata",
+   "securityweek",
+   "theregister",
+   "theverge",
+   "zataz"
+  ],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:47.805886+00:00"
+ },
+ {
+  "id": "d3be07e51215",
+  "source": "therecord",
+  "titre": "Polish public health institute restricts IT access after cyber incident",
+  "lien": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+  "date": "2026-12-04T14:13:00+00:00",
+  "resume": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "heise",
+   "lmi",
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:47.805886+00:00"
+ },
+ {
+  "id": "5f53ee8ec6f1",
+  "source": "itconnect",
+  "titre": "Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027",
+  "lien": "https://www.it-connect.fr/chrome-certificats-tls-autorites-certification-p-256/",
+  "date": "2026-12-04T15:04:38+00:00",
+  "resume": "Dès le 15 mars 2027, Chrome ne fera plus confiance aux certificats TLS émis par une autorité de certification en P-256. Voici comment vérifier vos sites. Le post Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027 a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "bleeping",
+   "lmi",
+   "securityweek",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:43.342703+00:00"
+ },
+ {
+  "id": "a2efd192f3f3",
+  "source": "itconnect",
+  "titre": "Docker Desktop : l’hyperviseur maison Docker VMM passe en version finale sur Windows, Linux et Mac",
+  "lien": "https://www.it-connect.fr/docker-vmm-hyperviseur-docker-desktop/",
+  "date": "2026-12-04T12:34:07+00:00",
+  "resume": "Docker VMM, l'hyperviseur maison de Docker Desktop, passe en version finale avec la 4.101 sur Mac, Windows et Linux. Voici ce qu'il faut savoir. Le post Docker Desktop : l’hyperviseur maison Docker VMM passe en version finale sur Windows, Linux et Mac a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "certfr",
+   "thn"
+  ],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:43.342703+00:00"
+ },
+ {
   "id": "f23fbc76e95f",
   "source": "lmi",
   "titre": "IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique",
@@ -1547,7 +1659,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -1605,118 +1717,6 @@
   "collecte": "2026-12-05T14:03:46.376287+00:00"
  },
  {
-  "id": "0f34e0eb927a",
-  "source": "therecord",
-  "titre": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
-  "lien": "https://therecord.media/artificial-intelligence-doj-regulation",
-  "date": "2026-12-04T17:30:00+00:00",
-  "resume": "The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI development or deployment.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 53,
-  "criteres": {
-   "source": 33.1,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "securityweek",
-   "theverge"
-  ],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:47.805886+00:00"
- },
- {
-  "id": "c554c186bdcd",
-  "source": "therecord",
-  "titre": "DoorDash says AI tools used to steal user data",
-  "lien": "https://therecord.media/doordash-data-breach-used-ai-tools",
-  "date": "2026-12-04T16:47:00+00:00",
-  "resume": "DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to “full” bank account details, payment card information or passwords.",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 33.1,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 8,
-  "corrobore_par": [
-   "bleeping",
-   "heise",
-   "lebigdata",
-   "securityweek",
-   "theregister",
-   "theverge",
-   "zataz"
-  ],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:47.805886+00:00"
- },
- {
-  "id": "d3be07e51215",
-  "source": "therecord",
-  "titre": "Polish public health institute restricts IT access after cyber incident",
-  "lien": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
-  "date": "2026-12-04T14:13:00+00:00",
-  "resume": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 33.1,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "heise",
-   "lmi",
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:47.805886+00:00"
- },
- {
   "id": "7e50664b8cb6",
   "source": "darkreading",
   "titre": "How Frontier Models Change Everything & Nothing About Cybersecurity",
@@ -1732,7 +1732,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1773,7 +1773,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1942,81 +1942,6 @@
   "collecte": "2026-12-05T14:03:45.622373+00:00"
  },
  {
-  "id": "d890e14c8f08",
-  "source": "bleeping",
-  "titre": "G.SKILL website hacked to distribute malware in software downloads",
-  "lien": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-  "date": "2026-12-04T21:56:42+00:00",
-  "resume": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Menaces & APT"
-  ],
-  "score": 50,
-  "criteres": {
-   "source": 35.7,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "heise",
-   "itconnect"
-  ],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:47.270545+00:00"
- },
- {
-  "id": "69eb6907492e",
-  "source": "securityweek",
-  "titre": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
-  "lien": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
-  "date": "2026-12-04T13:18:36+00:00",
-  "resume": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. ",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche",
-   "H2:Sécurité de l'IA"
-  ],
-  "score": 50,
-  "criteres": {
-   "source": 35.6,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "thn"
-  ],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:47.562188+00:00"
- },
- {
   "id": "4540edbffe25",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans Synacor Zimbra Collaboration (04 décembre 2026)",
@@ -2030,9 +1955,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 49,
+  "score": 50,
   "criteres": {
-   "source": 34.8,
+   "source": 35.5,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2053,6 +1978,43 @@
   "collecte": "2026-12-05T14:03:43.352346+00:00"
  },
  {
+  "id": "d890e14c8f08",
+  "source": "bleeping",
+  "titre": "G.SKILL website hacked to distribute malware in software downloads",
+  "lien": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+  "date": "2026-12-04T21:56:42+00:00",
+  "resume": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Menaces & APT"
+  ],
+  "score": 50,
+  "criteres": {
+   "source": 36.0,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "heise",
+   "itconnect"
+  ],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:47.270545+00:00"
+ },
+ {
   "id": "c8c1885ff00e",
   "source": "zataz",
   "titre": "Chiffrement post-quantique : pourquoi accélérer ?",
@@ -2064,7 +2026,7 @@
   "sous_themes": [],
   "score": 49,
   "criteres": {
-   "source": 29.2,
+   "source": 28.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -2098,7 +2060,7 @@
   "sous_themes": [],
   "score": 49,
   "criteres": {
-   "source": 29.2,
+   "source": 28.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -2138,7 +2100,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 29.2,
+   "source": 28.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -2174,7 +2136,7 @@
   "sous_themes": [],
   "score": 49,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -2253,7 +2215,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -2273,6 +2235,44 @@
   ],
   "iteration": 6,
   "collecte": "2026-12-05T14:03:47.527822+00:00"
+ },
+ {
+  "id": "69eb6907492e",
+  "source": "securityweek",
+  "titre": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+  "lien": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+  "date": "2026-12-04T13:18:36+00:00",
+  "resume": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. ",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche",
+   "H2:Sécurité de l'IA"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 35.4,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "thn"
+  ],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:47.562188+00:00"
  },
  {
   "id": "b61c96bf8a15",
@@ -2326,7 +2326,7 @@
   "sous_themes": [],
   "score": 48,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2396,7 +2396,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -2434,7 +2434,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -2533,7 +2533,7 @@
   "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2637,7 +2637,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -2690,40 +2690,6 @@
   "collecte": "2026-12-04T06:45:59.036682+00:00"
  },
  {
-  "id": "0f9f93b0b4c0",
-  "source": "zataz",
-  "titre": "Cyber actualités ZATAZ de la semaine",
-  "lien": "https://www.zataz.com/cyber-actualites-zataz-de-la-semaine/",
-  "date": "2026-12-04T15:55:37+00:00",
-  "resume": "Actus de la semaine : De la BRED au Comité Champagne, en passant par un CHU, plusieurs cyberattaques ont exposé des données bancaires, médicales ou professionnelles.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 43,
-  "criteres": {
-   "source": 29.2,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "numerama",
-   "therecord"
-  ],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:43.769202+00:00"
- },
- {
   "id": "889436236ebb",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (04 décembre 2026)",
@@ -2737,9 +2703,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 42,
+  "score": 43,
   "criteres": {
-   "source": 34.8,
+   "source": 35.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2772,9 +2738,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 42,
+  "score": 43,
   "criteres": {
-   "source": 34.8,
+   "source": 35.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2807,9 +2773,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 42,
+  "score": 43,
   "criteres": {
-   "source": 34.8,
+   "source": 35.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2829,20 +2795,22 @@
   "collecte": "2026-12-05T14:03:43.352346+00:00"
  },
  {
-  "id": "f9950965dd13",
-  "source": "itconnect",
-  "titre": "Proxmox Datacenter Manager 1.2 : dossiers, actions groupées, consoles… Découvrez les nouveautés !",
-  "lien": "https://www.it-connect.fr/proxmox-datacenter-manager-1-2-nouveautes/",
-  "date": "2026-12-04T05:54:21+00:00",
-  "resume": "Disponible depuis le 2 décembre 2026, Proxmox Datacenter Manager (PDM) 1.2 range les serveurs distants en dossiers et délègue les accès par dossier. Le post Proxmox Datacenter Manager 1.2 : dossiers, actions groupées, consoles… Découvrez les nouveautés ! a été publié sur IT-Connect .",
+  "id": "0f9f93b0b4c0",
+  "source": "zataz",
+  "titre": "Cyber actualités ZATAZ de la semaine",
+  "lien": "https://www.zataz.com/cyber-actualites-zataz-de-la-semaine/",
+  "date": "2026-12-04T15:55:37+00:00",
+  "resume": "Actus de la semaine : De la BRED au Comité Champagne, en passant par un CHU, plusieurs cyberattaques ont exposé des données bancaires, médicales ou professionnelles.",
   "horizon": "H1",
-  "themes": [],
+  "themes": [
+   "H1"
+  ],
   "sous_themes": [],
-  "score": 41,
+  "score": 43,
   "criteres": {
-   "source": 33.8,
+   "source": 28.8,
    "criticite": 0,
-   "corroboration": 7,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": []
   },
@@ -2852,12 +2820,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 3,
   "corrobore_par": [
-   "lmi"
+   "numerama",
+   "therecord"
   ],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:49.929748+00:00"
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:43.769202+00:00"
  },
  {
   "id": "b7703fbcdd5e",
@@ -2873,7 +2842,7 @@
   "sous_themes": [],
   "score": 41,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 9,
    "corroboration": 0,
    "bruit": 0,
@@ -2912,7 +2881,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2930,6 +2899,103 @@
   ],
   "iteration": 6,
   "collecte": "2026-12-05T14:03:47.527822+00:00"
+ },
+ {
+  "id": "fbe141229c86",
+  "source": "therecord",
+  "titre": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+  "lien": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+  "date": "2026-12-04T21:00:00+00:00",
+  "resume": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 41,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "bleeping"
+  ],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:47.805886+00:00"
+ },
+ {
+  "id": "89796b5e1de9",
+  "source": "therecord",
+  "titre": "Texas investigating cyberattack on state environmental agency",
+  "lien": "https://therecord.media/texas-cyberattack-environmental-outage",
+  "date": "2026-12-04T15:00:00+00:00",
+  "resume": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 41,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "bleeping"
+  ],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:47.805886+00:00"
+ },
+ {
+  "id": "f9950965dd13",
+  "source": "itconnect",
+  "titre": "Proxmox Datacenter Manager 1.2 : dossiers, actions groupées, consoles… Découvrez les nouveautés !",
+  "lien": "https://www.it-connect.fr/proxmox-datacenter-manager-1-2-nouveautes/",
+  "date": "2026-12-04T05:54:21+00:00",
+  "resume": "Disponible depuis le 2 décembre 2026, Proxmox Datacenter Manager (PDM) 1.2 range les serveurs distants en dossiers et délègue les accès par dossier. Le post Proxmox Datacenter Manager 1.2 : dossiers, actions groupées, consoles… Découvrez les nouveautés ! a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lmi"
+  ],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:49.929748+00:00"
  },
  {
   "id": "88250ede6390",
@@ -2983,7 +3049,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -3016,7 +3082,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -3051,7 +3117,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -3106,72 +3172,6 @@
   "collecte": "2026-12-05T14:03:46.376287+00:00"
  },
  {
-  "id": "fbe141229c86",
-  "source": "therecord",
-  "titre": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
-  "lien": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
-  "date": "2026-12-04T21:00:00+00:00",
-  "resume": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 40,
-  "criteres": {
-   "source": 33.1,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "bleeping"
-  ],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:47.805886+00:00"
- },
- {
-  "id": "89796b5e1de9",
-  "source": "therecord",
-  "titre": "Texas investigating cyberattack on state environmental agency",
-  "lien": "https://therecord.media/texas-cyberattack-environmental-outage",
-  "date": "2026-12-04T15:00:00+00:00",
-  "resume": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 40,
-  "criteres": {
-   "source": 33.1,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "bleeping"
-  ],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:47.805886+00:00"
- },
- {
   "id": "d0d464788db4",
   "source": "silicon",
   "titre": "Le coût caché des langues dans les déploiements internationaux d’IA",
@@ -3187,7 +3187,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3418,7 +3418,7 @@
   "sous_themes": [],
   "score": 37,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -3436,6 +3436,204 @@
   "corrobore_par": [],
   "iteration": 6,
   "collecte": "2026-12-05T14:03:45.133433+00:00"
+ },
+ {
+  "id": "a860ecedf1cd",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
+  "date": "2026-12-04T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:43.352346+00:00"
+ },
+ {
+  "id": "d4e4ab010a05",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Xen (04 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1671/",
+  "date": "2026-12-04T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:43.352346+00:00"
+ },
+ {
+  "id": "f71be35d94b1",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans MongoDB PHP Driver (04 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670/",
+  "date": "2026-12-04T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans MongoDB PHP Driver. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:43.352346+00:00"
+ },
+ {
+  "id": "e186b23cb51b",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits IBM (04 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/",
+  "date": "2026-12-04T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:43.352346+00:00"
+ },
+ {
+  "id": "a12c9f969644",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans le noyau Linux de Red Hat (04 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677/",
+  "date": "2026-12-04T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:43.352346+00:00"
+ },
+ {
+  "id": "b3382dc2502a",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans SPIP (04 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1672/",
+  "date": "2026-12-04T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans SPIP. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:43.352346+00:00"
  },
  {
   "id": "371fc7fc82b6",
@@ -3492,7 +3690,7 @@
   ],
   "score": 36,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3543,204 +3741,6 @@
   "collecte": "2026-12-07T16:43:22.228817+00:00"
  },
  {
-  "id": "a860ecedf1cd",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
-  "date": "2026-12-04T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:43.352346+00:00"
- },
- {
-  "id": "d4e4ab010a05",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Xen (04 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1671/",
-  "date": "2026-12-04T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:43.352346+00:00"
- },
- {
-  "id": "f71be35d94b1",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans MongoDB PHP Driver (04 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670/",
-  "date": "2026-12-04T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans MongoDB PHP Driver. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:43.352346+00:00"
- },
- {
-  "id": "e186b23cb51b",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits IBM (04 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/",
-  "date": "2026-12-04T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:43.352346+00:00"
- },
- {
-  "id": "a12c9f969644",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans le noyau Linux de Red Hat (04 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677/",
-  "date": "2026-12-04T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:43.352346+00:00"
- },
- {
-  "id": "b3382dc2502a",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans SPIP (04 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1672/",
-  "date": "2026-12-04T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans SPIP. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:43.352346+00:00"
- },
- {
   "id": "57c97b2c1163",
   "source": "zataz",
   "titre": "Fuite de données : le champagne piraté avant Noël ?",
@@ -3756,7 +3756,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 29.2,
+   "source": 28.8,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -3789,7 +3789,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3820,7 +3820,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3838,68 +3838,6 @@
   "collecte": "2026-12-05T14:03:43.835764+00:00"
  },
  {
-  "id": "d2b2b950a8ee",
-  "source": "itconnect",
-  "titre": "PeerTube 9.0 : la plateforme vidéo open source peut désormais s’appuyer sur plusieurs serveurs",
-  "lien": "https://www.it-connect.fr/peertube-9-0-multi-noeuds-nouveautes/",
-  "date": "2026-12-04T06:29:00+00:00",
-  "resume": "PeerTube 9.0 est disponible : la plateforme vidéo libre de Framasoft peut désormais répartir une partie de sa charge sur plusieurs nœuds. Le post PeerTube 9.0 : la plateforme vidéo open source peut désormais s’appuyer sur plusieurs serveurs a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 33.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 5,
-  "collecte": "2026-12-04T06:45:49.929748+00:00"
- },
- {
-  "id": "75e1d6c213c6",
-  "source": "itconnect",
-  "titre": "Arke : l’alternative open source à l’Explorateur de Windows",
-  "lien": "https://www.it-connect.fr/arke-alternative-explorateur-fichiers-windows/",
-  "date": "2026-12-04T15:00:00+00:00",
-  "resume": "Arke, explorateur de fichiers gratuit et open source pour Windows 10 et 11, promet de ne jamais se figer. Voici les fonctionnalités qu'il propose. Le post Arke : l’alternative open source à l’Explorateur de Windows a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 33.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 6,
-  "collecte": "2026-12-05T14:03:43.342703+00:00"
- },
- {
   "id": "9f1801d1787c",
   "source": "lmi",
   "titre": "La NSA et les géants de la tech alertent sur l'avenir du chiffrement Internet",
@@ -3914,7 +3852,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3945,7 +3883,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4056,6 +3994,37 @@
   "collecte": "2026-12-05T14:03:45.736908+00:00"
  },
  {
+  "id": "d2b2b950a8ee",
+  "source": "itconnect",
+  "titre": "PeerTube 9.0 : la plateforme vidéo open source peut désormais s’appuyer sur plusieurs serveurs",
+  "lien": "https://www.it-connect.fr/peertube-9-0-multi-noeuds-nouveautes/",
+  "date": "2026-12-04T06:29:00+00:00",
+  "resume": "PeerTube 9.0 est disponible : la plateforme vidéo libre de Framasoft peut désormais répartir une partie de sa charge sur plusieurs nœuds. Le post PeerTube 9.0 : la plateforme vidéo open source peut désormais s’appuyer sur plusieurs serveurs a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 33,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 5,
+  "collecte": "2026-12-04T06:45:49.929748+00:00"
+ },
+ {
   "id": "535df07fbfad",
   "source": "heise",
   "titre": "Bankenverband warnt: KI macht Betrüger schneller",
@@ -4083,6 +4052,37 @@
   "corrobore_par": [],
   "iteration": 5,
   "collecte": "2026-12-04T06:45:54.450093+00:00"
+ },
+ {
+  "id": "75e1d6c213c6",
+  "source": "itconnect",
+  "titre": "Arke : l’alternative open source à l’Explorateur de Windows",
+  "lien": "https://www.it-connect.fr/arke-alternative-explorateur-fichiers-windows/",
+  "date": "2026-12-04T15:00:00+00:00",
+  "resume": "Arke, explorateur de fichiers gratuit et open source pour Windows 10 et 11, promet de ne jamais se figer. Voici les fonctionnalités qu'il propose. Le post Arke : l’alternative open source à l’Explorateur de Windows a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 33,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 6,
+  "collecte": "2026-12-05T14:03:43.342703+00:00"
  },
  {
   "id": "7e10293e808c",
@@ -4154,7 +4154,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4183,7 +4183,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4427,7 +4427,7 @@
   ],
   "score": 21,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,

@@ -16,7 +16,7 @@
   ],
   "score": 89,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 35,
    "corroboration": 20,
    "bruit": 0,
@@ -44,6 +44,48 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
+  "id": "02dc248f8d71",
+  "source": "lmi",
+  "titre": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee",
+  "date": "2026-12-17T16:11:48+00:00",
+  "resume": "L'Agence nationale de la sécurité des systèmes d'information (Anssi) a publié, ce 17 décembre, une alerte concernant les pare-feu Cisco Secure Firewall ASA et FTD. Elle recommande aux entreprises d'installer les dernières versions logicielles disponibles, les correctifs de septembre ne couvrant pas l'ensemble des…",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 79,
+  "criteres": {
+   "source": 33.6,
+   "criticite": 25,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "exploité",
+    "critique",
+    "anssi"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "actuia",
+   "certfr",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:51.244799+00:00"
+ },
+ {
   "id": "b71983731598",
   "source": "itconnect",
   "titre": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
@@ -57,9 +99,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 79,
+  "score": 78,
   "criteres": {
-   "source": 33.8,
+   "source": 33.0,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -86,48 +128,6 @@
   "collecte": "2026-12-18T10:57:49.208456+00:00"
  },
  {
-  "id": "02dc248f8d71",
-  "source": "lmi",
-  "titre": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee",
-  "date": "2026-12-17T16:11:48+00:00",
-  "resume": "L'Agence nationale de la sécurité des systèmes d'information (Anssi) a publié, ce 17 décembre, une alerte concernant les pare-feu Cisco Secure Firewall ASA et FTD. Elle recommande aux entreprises d'installer les dernières versions logicielles disponibles, les correctifs de septembre ne couvrant pas l'ensemble des…",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 79,
-  "criteres": {
-   "source": 33.7,
-   "criticite": 25,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "exploité",
-    "critique",
-    "anssi"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "actuia",
-   "certfr",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:51.244799+00:00"
- },
- {
   "id": "d73babe7e74c",
   "source": "thn",
   "titre": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
@@ -143,7 +143,7 @@
   ],
   "score": 74,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 20,
    "corroboration": 20,
    "bruit": 0,
@@ -158,8 +158,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
+   "bleeping",
    "heise",
    "securityweek",
    "theregister"
@@ -182,9 +183,9 @@
    "H1:Fuites & intrusions",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 74,
+  "score": 73,
   "criteres": {
-   "source": 35.6,
+   "source": 35.4,
    "criticite": 18,
    "corroboration": 20,
    "bruit": 0,
@@ -222,9 +223,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 73,
+  "score": 72,
   "criteres": {
-   "source": 35.6,
+   "source": 35.4,
    "criticite": 17,
    "corroboration": 20,
    "bruit": 0,
@@ -268,7 +269,7 @@
   ],
   "score": 70,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 14,
    "corroboration": 20,
    "bruit": 0,
@@ -309,7 +310,7 @@
   ],
   "score": 68,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 20,
    "corroboration": 14,
    "bruit": 0,
@@ -333,6 +334,45 @@
   "collecte": "2026-12-18T10:57:51.244799+00:00"
  },
  {
+  "id": "45ae0c01728b",
+  "source": "thn",
+  "titre": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+  "lien": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+  "date": "2026-12-17T07:14:15+00:00",
+  "resume": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 68,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 20,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "actively exploit",
+    "critical"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "securityweek",
+   "theregister"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:56.900715+00:00"
+ },
+ {
   "id": "6531b65f6233",
   "source": "thn",
   "titre": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
@@ -351,7 +391,7 @@
   ],
   "score": 67,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 26,
    "corroboration": 7,
    "bruit": 0,
@@ -375,6 +415,43 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
+  "id": "b5198e4a9f62",
+  "source": "thn",
+  "titre": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+  "lien": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+  "date": "2026-12-17T13:51:19+00:00",
+  "resume": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 66,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 12,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "exploit"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "lebigdata",
+   "therecord",
+   "theregister"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:56.900715+00:00"
+ },
+ {
   "id": "6db59294041c",
   "source": "therecord",
   "titre": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
@@ -386,9 +463,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 65,
+  "score": 66,
   "criteres": {
-   "source": 33.1,
+   "source": 34.5,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -449,45 +526,6 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
-  "id": "5bb1923fc2f1",
-  "source": "bleeping",
-  "titre": "PHP fixes two critical RCE flaws in Apache mod_php",
-  "lien": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-  "date": "2026-12-17T16:38:25+00:00",
-  "resume": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 64,
-  "criteres": {
-   "source": 35.7,
-   "criticite": 8,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "critical"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "actuia",
-   "lmi",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:56.533302+00:00"
- },
- {
   "id": "0fed8c6af635",
   "source": "thn",
   "titre": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
@@ -503,7 +541,7 @@
   ],
   "score": 64,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 10,
    "corroboration": 20,
    "bruit": 0,
@@ -530,87 +568,6 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
-  "id": "f7f8705b4db8",
-  "source": "itconnect",
-  "titre": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
-  "lien": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
-  "date": "2026-12-17T08:15:00+00:00",
-  "resume": "Un skill peut-il voler vos identifiants ou exécuter du code sur votre poste ? Testez SkillSpector, le scanner open source de NVIDIA pour agents IA. Le post SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer a été publié sur IT-Connect .",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Marché & industrie",
-   "H2:Usages & outils"
-  ],
-  "score": 62,
-  "criteres": {
-   "source": 33.8,
-   "criticite": 28,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "sécurité",
-    "agent",
-    "nvidia",
-    "open source"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.208456+00:00"
- },
- {
-  "id": "1f46fffee930",
-  "source": "lmi",
-  "titre": "PHP corrige cinq failles critiques dans ses versions 8.2 à 8.6",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6",
-  "date": "2026-12-17T16:53:48+00:00",
-  "resume": "L'équipe de développement de PHP a publié ce 17 décembre les correctifs de sécurité annoncés la veille. Parmi les vulnérabilités corrigées, plusieurs peuvent conduire à l'exécution de code à distance ou à des injections SQL. Les environnements Apache, le compilateur JIT et le pilote natif MySQL sont notamment…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 62,
-  "criteres": {
-   "source": 33.7,
-   "criticite": 8,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "critique"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "actuia",
-   "bleeping",
-   "silicon",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:51.244799+00:00"
- },
- {
   "id": "cc9614dad75a",
   "source": "bleeping",
   "titre": "Redis suffers security breach exposing customer database backups",
@@ -626,7 +583,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -666,7 +623,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 12,
    "corroboration": 14,
    "bruit": 0,
@@ -689,45 +646,6 @@
   "collecte": "2026-12-18T10:57:56.533302+00:00"
  },
  {
-  "id": "4d0cd0443abf",
-  "source": "thn",
-  "titre": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-  "lien": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-  "date": "2026-12-17T14:55:00+00:00",
-  "resume": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 62,
-  "criteres": {
-   "source": 34.4,
-   "criticite": 8,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "critical"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "actuia",
-   "bleeping",
-   "lmi"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:56.900715+00:00"
- },
- {
   "id": "87c0c7baebb2",
   "source": "thn",
   "titre": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
@@ -743,7 +661,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -768,28 +686,32 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
-  "id": "45ae0c01728b",
-  "source": "thn",
-  "titre": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-  "lien": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-  "date": "2026-12-17T07:14:15+00:00",
-  "resume": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the…",
-  "horizon": "H1",
+  "id": "f7f8705b4db8",
+  "source": "itconnect",
+  "titre": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
+  "lien": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
+  "date": "2026-12-17T08:15:00+00:00",
+  "resume": "Un skill peut-il voler vos identifiants ou exécuter du code sur votre poste ? Testez SkillSpector, le scanner open source de NVIDIA pour agents IA. Le post SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer a été publié sur IT-Connect .",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H2:Agents IA",
+   "H2:Marché & industrie",
+   "H2:Usages & outils"
   ],
   "score": 61,
   "criteres": {
-   "source": 34.4,
-   "criticite": 20,
-   "corroboration": 7,
+   "source": 33.0,
+   "criticite": 28,
+   "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "actively exploit",
-    "critical"
+    "sécurité",
+    "agent",
+    "nvidia",
+    "open source"
    ]
   },
   "retenu": true,
@@ -798,12 +720,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "theregister"
-  ],
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:56.900715+00:00"
+  "collecte": "2026-12-18T10:57:49.208456+00:00"
  },
  {
   "id": "3b911e8df756",
@@ -820,9 +740,9 @@
    "H1:Menaces & APT",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 60,
+  "score": 61,
   "criteres": {
-   "source": 34.8,
+   "source": 35.5,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -874,52 +794,17 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 7,
   "corrobore_par": [
    "certfr",
    "heise",
    "itconnect",
    "lmi",
+   "therecord",
    "thn"
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
-  "id": "b5198e4a9f62",
-  "source": "thn",
-  "titre": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-  "lien": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-  "date": "2026-12-17T13:51:19+00:00",
-  "resume": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 60,
-  "criteres": {
-   "source": 34.4,
-   "criticite": 12,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "exploit"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "therecord",
-   "theregister"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
   "id": "1c48e6aa7be4",
@@ -943,7 +828,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -967,27 +852,30 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
-  "id": "7bc2c2ebc48b",
-  "source": "itconnect",
-  "titre": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
-  "lien": "https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/",
-  "date": "2026-12-17T08:10:28+00:00",
-  "resume": "Oracle24Shell (CVE-2026-127507) permet d'exécuter des commandes sur un serveur Oracle Database sans identifiant. Elle a 24 ans : voici comment s'en protéger. Le post Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database a été publié sur IT-Connect .",
-  "horizon": "H1",
+  "id": "fed34cce4e3b",
+  "source": "lemagit",
+  "titre": "Gemini Titanium : un modèle de cybersécurité frontière sous accès restreint",
+  "lien": "https://www.lemagit.fr/actualites/366655831/Gemini-Titanium-un-modele-de-cybersecurite-frontiere-sous-acces-restreint",
+  "date": "2026-12-17T12:39:00+00:00",
+  "resume": "Google DeepMind lance Gemini Titanium, modèle frontière de cybersécurité réservé à des partenaires approuvés. Avec Wiz, les progrès annoncés sont nets en test d’intrusion autonome.",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H1",
+   "H2"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H1:Fuites & intrusions",
+   "H2:Modèles & recherche"
   ],
   "score": 59,
   "criteres": {
-   "source": 33.8,
-   "criticite": 5,
-   "corroboration": 20,
+   "source": 34.9,
+   "criticite": 10,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": [
-    "cve-"
+    "lance",
+    "google"
    ]
   },
   "retenu": true,
@@ -996,16 +884,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 3,
   "corrobore_par": [
-   "certfr",
    "heise",
-   "lmi",
-   "theregister",
-   "thn"
+   "securityweek"
   ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.208456+00:00"
+  "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
   "id": "1d7c75352d70",
@@ -1026,7 +911,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 24,
    "corroboration": 0,
    "bruit": 0,
@@ -1064,7 +949,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 25,
    "corroboration": 0,
    "bruit": 0,
@@ -1102,7 +987,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 11,
    "corroboration": 14,
    "bruit": 0,
@@ -1124,6 +1009,165 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:56.900715+00:00"
+ },
+ {
+  "id": "7bc2c2ebc48b",
+  "source": "itconnect",
+  "titre": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
+  "lien": "https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/",
+  "date": "2026-12-17T08:10:28+00:00",
+  "resume": "Oracle24Shell (CVE-2026-127507) permet d'exécuter des commandes sur un serveur Oracle Database sans identifiant. Elle a 24 ans : voici comment s'en protéger. Le post Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 58,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 5,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 7,
+  "corrobore_par": [
+   "certfr",
+   "heise",
+   "lmi",
+   "therecord",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.208456+00:00"
+ },
+ {
+  "id": "84e3ff6b2c62",
+  "source": "heise",
+  "titre": "Gemini Titanium: Googles neue Cyber-KI findet 140 unbekannte Chromium-Lücken",
+  "lien": "https://www.heise.de/news/Gemini-Titanium-Googles-neue-Cyber-KI-findet-140-unbekannte-Chromium-Luecken-11564194.html",
+  "date": "2026-12-17T11:07:00+00:00",
+  "resume": "Titanium wurde laut Google als erstes Gemini-Modell gezielt auf das Reverse Engineering von Schadsoftware und Sicherheitstests von KI-Systemen trainiert.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 57,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 4,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "google"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "lemagit",
+   "msft",
+   "securityweek"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:54.957008+00:00"
+ },
+ {
+  "id": "1f46fffee930",
+  "source": "lmi",
+  "titre": "PHP corrige cinq failles critiques dans ses versions 8.2 à 8.6",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6",
+  "date": "2026-12-17T16:53:48+00:00",
+  "resume": "L'équipe de développement de PHP a publié ce 17 décembre les correctifs de sécurité annoncés la veille. Parmi les vulnérabilités corrigées, plusieurs peuvent conduire à l'exécution de code à distance ou à des injections SQL. Les environnements Apache, le compilateur JIT et le pilote natif MySQL sont notamment…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 33.6,
+   "criticite": 8,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "critique"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "silicon",
+   "theregister"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:51.244799+00:00"
+ },
+ {
+  "id": "462d076d6697",
+  "source": "silicon",
+  "titre": "En 2026, les contributions IA auront divisé l’open source",
+  "lien": "https://www.silicon.fr/open-source-1375/open-source-contributions-ia-231203",
+  "date": "2026-12-17T11:06:55+00:00",
+  "resume": "Les politiques respectives de Go, Python, Rust et Zig à l'égard des contributions IA illustrent la variété des postures qu'ont adoptées les projets open source. ",
+  "horizon": "H2",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 31.8,
+   "criticite": 4,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "open source"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "heise",
+   "itconnect",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
   "id": "04502d766d84",
@@ -1155,12 +1199,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 8,
   "corrobore_par": [
    "actuia",
+   "darkreading",
    "itconnect",
    "lebigdata",
    "lemagit",
+   "numerama",
    "theverge"
   ],
   "iteration": 10,
@@ -1183,7 +1229,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1220,7 +1266,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1243,66 +1289,25 @@
   "collecte": "2026-12-18T10:57:56.533302+00:00"
  },
  {
-  "id": "b3e290823818",
-  "source": "securityweek",
-  "titre": "Redis Development Systems Hacked, Customer Data Exposed",
-  "lien": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-  "date": "2026-12-17T14:41:17+00:00",
-  "resume": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. ",
+  "id": "14845b9d3b8c",
+  "source": "thn",
+  "titre": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+  "lien": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+  "date": "2026-12-17T19:48:21+00:00",
+  "resume": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday…",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
+  "sous_themes": [],
   "score": 56,
   "criteres": {
-   "source": 35.6,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "bleeping",
-   "certfr",
-   "darkreading",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:56.946168+00:00"
- },
- {
-  "id": "dbaf52933ebb",
-  "source": "securityweek",
-  "titre": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-  "lien": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-  "date": "2026-12-17T10:54:33+00:00",
-  "resume": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 56,
-  "criteres": {
-   "source": 35.6,
-   "criticite": 6,
+   "source": 34.5,
+   "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
    "motifs": [
-    "breach"
+    "critical"
    ]
   },
   "retenu": true,
@@ -1313,11 +1318,50 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "darkreading",
+   "certfr",
+   "securityweek"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:56.900715+00:00"
+ },
+ {
+  "id": "029a1afbb339",
+  "source": "thn",
+  "titre": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+  "lien": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+  "date": "2026-12-17T18:55:47+00:00",
+  "resume": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little…",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 8,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "critical"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "securityweek",
    "theverge"
   ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:56.946168+00:00"
+  "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
   "id": "e304c5d07437",
@@ -1377,7 +1421,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
@@ -1399,6 +1443,121 @@
   "collecte": "2026-12-18T10:57:56.533302+00:00"
  },
  {
+  "id": "b3e290823818",
+  "source": "securityweek",
+  "titre": "Redis Development Systems Hacked, Customer Data Exposed",
+  "lien": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+  "date": "2026-12-17T14:41:17+00:00",
+  "resume": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 35.4,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "bleeping",
+   "certfr",
+   "darkreading",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:56.946168+00:00"
+ },
+ {
+  "id": "dbaf52933ebb",
+  "source": "securityweek",
+  "titre": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+  "lien": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+  "date": "2026-12-17T10:54:33+00:00",
+  "resume": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 35.4,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "theverge"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:56.946168+00:00"
+ },
+ {
+  "id": "3b0f55cfc740",
+  "source": "lmi",
+  "titre": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
+  "date": "2026-12-17T13:15:00+00:00",
+  "resume": "Avec Agentic VOC, I-Tracing développe un service de qualification des vulnérabilités reposant sur des agents IA. L'objectif est d'identifier les systèmes potentiellement exposés dès la divulgation d'une faille, sans attendre la mise à jour des scanners. Encore en développement, la solution doit être proposée à ses…",
+  "horizon": "H2",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Agents IA"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 33.6,
+   "criticite": 20,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "vulnérab",
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:51.244799+00:00"
+ },
+ {
   "id": "fbaba815be81",
   "source": "securityweek",
   "titre": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
@@ -1412,9 +1571,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 35.6,
+   "source": 35.4,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -1448,9 +1607,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 54,
+  "score": 53,
   "criteres": {
-   "source": 33.8,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1462,54 +1621,17 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 7,
   "corrobore_par": [
    "actuia",
    "lebigdata",
    "lemagit",
+   "numerama",
    "theregister",
    "theverge"
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:49.208456+00:00"
- },
- {
-  "id": "3b0f55cfc740",
-  "source": "lmi",
-  "titre": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
-  "date": "2026-12-17T13:15:00+00:00",
-  "resume": "Avec Agentic VOC, I-Tracing développe un service de qualification des vulnérabilités reposant sur des agents IA. L'objectif est d'identifier les systèmes potentiellement exposés dès la divulgation d'une faille, sans attendre la mise à jour des scanners. Encore en développement, la solution doit être proposée à ses…",
-  "horizon": "H2",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H2:Agents IA"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 33.7,
-   "criticite": 20,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "vulnérab",
-    "agent"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:51.244799+00:00"
  },
  {
   "id": "40b0348de6aa",
@@ -1565,7 +1687,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -1586,46 +1708,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:57.308789+00:00"
- },
- {
-  "id": "fed34cce4e3b",
-  "source": "lemagit",
-  "titre": "Gemini Titanium : un modèle de cybersécurité frontière sous accès restreint",
-  "lien": "https://www.lemagit.fr/actualites/366655831/Gemini-Titanium-un-modele-de-cybersecurite-frontiere-sous-acces-restreint",
-  "date": "2026-12-17T12:39:00+00:00",
-  "resume": "Google DeepMind lance Gemini Titanium, modèle frontière de cybersécurité réservé à des partenaires approuvés. Avec Wiz, les progrès annoncés sont nets en test d’intrusion autonome.",
-  "horizon": "H2",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H2:Modèles & recherche"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 35.4,
-   "criticite": 10,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "lance",
-    "google"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "heise"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
   "id": "9c474c2857f3",
@@ -1703,86 +1785,6 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
-  "id": "6469734cd67a",
-  "source": "elastic",
-  "titre": "Agentic telemetry is evolving; are your security detections keeping up?",
-  "lien": "https://www.elastic.co/security-labs/threat-command/agentic-telemetry-security-detections",
-  "date": "2026-12-17T16:39:46+00:00",
-  "resume": "Agentic telemetry grows faster than most SOCs notice, as AI vendors keep adding agent, MCP, and guardrail fields. Inventory those datasets by capability, close collection gaps, and strengthen the security detections you already enable.",
-  "horizon": "H3",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Modèles & recherche",
-   "H3:Automatisation & IA au SOC",
-   "H3:Détection & threat hunting",
-   "H3:SOC & SIEM"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 20,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "soc",
-    "agent",
-    "detection"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.157668+00:00"
- },
- {
-  "id": "84e3ff6b2c62",
-  "source": "heise",
-  "titre": "Gemini Titanium: Googles neue Cyber-KI findet 140 unbekannte Chromium-Lücken",
-  "lien": "https://www.heise.de/news/Gemini-Titanium-Googles-neue-Cyber-KI-findet-140-unbekannte-Chromium-Luecken-11564194.html",
-  "date": "2026-12-17T11:07:00+00:00",
-  "resume": "Titanium wurde laut Google als erstes Gemini-Modell gezielt auf das Reverse Engineering von Schadsoftware und Sicherheitstests von KI-Systemen trainiert.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 51,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 4,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "google"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lemagit",
-   "msft"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:54.957008+00:00"
- },
- {
   "id": "aecaab977406",
   "source": "bleeping",
   "titre": "NemesIIS exploitation: From reconnaissance to ransomware",
@@ -1800,7 +1802,7 @@
   ],
   "score": 51,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -1822,31 +1824,34 @@
   "collecte": "2026-12-18T10:57:56.533302+00:00"
  },
  {
-  "id": "19e60caf0f17",
-  "source": "lmi",
-  "titre": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
-  "date": "2026-12-17T07:00:00+00:00",
-  "resume": "Une société informatique basée à Moscou aurait détourné plusieurs outils d'IA générative pour recruter des ressortissants étrangers destinés à combattre en Ukraine. Les investigations d'Anthropic, d'OpenAI et de Meta révèlent une infrastructure numérique associant automatisation du recrutement, désinformation et…",
-  "horizon": "H2",
+  "id": "6469734cd67a",
+  "source": "elastic",
+  "titre": "Agentic telemetry is evolving; are your security detections keeping up?",
+  "lien": "https://www.elastic.co/security-labs/threat-command/agentic-telemetry-security-detections",
+  "date": "2026-12-17T16:39:46+00:00",
+  "resume": "Agentic telemetry grows faster than most SOCs notice, as AI vendors keep adding agent, MCP, and guardrail fields. Inventory those datasets by capability, close collection gaps, and strengthen the security detections you already enable.",
+  "horizon": "H3",
   "themes": [
-   "H1",
-   "H2"
+   "H2",
+   "H3"
   ],
   "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Régulation & éthique",
-   "H2:Usages & outils"
+   "H2:Agents IA",
+   "H2:Modèles & recherche",
+   "H3:Automatisation & IA au SOC",
+   "H3:Détection & threat hunting",
+   "H3:SOC & SIEM"
   ],
-  "score": 50,
+  "score": 51,
   "criteres": {
-   "source": 33.7,
-   "criticite": 16,
+   "source": 31.0,
+   "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "exploit",
-    "anthropic"
+    "soc",
+    "agent",
+    "detection"
    ]
   },
   "retenu": true,
@@ -1858,46 +1863,7 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:51.244799+00:00"
- },
- {
-  "id": "462d076d6697",
-  "source": "silicon",
-  "titre": "En 2026, les contributions IA auront divisé l’open source",
-  "lien": "https://www.silicon.fr/open-source-1375/open-source-contributions-ia-231203",
-  "date": "2026-12-17T11:06:55+00:00",
-  "resume": "Les politiques respectives de Go, Python, Rust et Zig à l'égard des contributions IA illustrent la variété des postures qu'ont adoptées les projets open source. ",
-  "horizon": "H2",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 50,
-  "criteres": {
-   "source": 31.7,
-   "criticite": 4,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "open source"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "itconnect",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:52.577464+00:00"
+  "collecte": "2026-12-18T10:57:58.157668+00:00"
  },
  {
   "id": "2fb4d3eed256",
@@ -1914,9 +1880,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 49,
+  "score": 50,
   "criteres": {
-   "source": 34.8,
+   "source": 35.5,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1937,28 +1903,66 @@
   "collecte": "2026-12-18T10:57:49.357874+00:00"
  },
  {
-  "id": "029a1afbb339",
-  "source": "thn",
-  "titre": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-  "lien": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-  "date": "2026-12-17T18:55:47+00:00",
-  "resume": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little…",
-  "horizon": "H1",
+  "id": "19e60caf0f17",
+  "source": "lmi",
+  "titre": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
+  "date": "2026-12-17T07:00:00+00:00",
+  "resume": "Une société informatique basée à Moscou aurait détourné plusieurs outils d'IA générative pour recruter des ressortissants étrangers destinés à combattre en Ukraine. Les investigations d'Anthropic, d'OpenAI et de Meta révèlent une infrastructure numérique associant automatisation du recrutement, désinformation et…",
+  "horizon": "H2",
   "themes": [
    "H1",
    "H2"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H2:Marché & industrie",
+   "H2:Régulation & éthique",
+   "H2:Usages & outils"
+  ],
+  "score": 50,
+  "criteres": {
+   "source": 33.6,
+   "criticite": 16,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "exploit",
+    "anthropic"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:51.244799+00:00"
+ },
+ {
+  "id": "89b0b0b5e751",
+  "source": "bleeping",
+  "titre": "Booking.com warns of third-party breach exposing ID verification data",
+  "lien": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+  "date": "2026-12-17T20:19:23+00:00",
+  "resume": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
   ],
   "score": 49,
   "criteres": {
-   "source": 34.4,
-   "criticite": 8,
+   "source": 36.0,
+   "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "critical"
+    "breach"
    ]
   },
   "retenu": true,
@@ -1969,10 +1973,42 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "theverge"
+   "zataz"
   ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:56.900715+00:00"
+  "collecte": "2026-12-18T10:57:56.533302+00:00"
+ },
+ {
+  "id": "ac6d39478d35",
+  "source": "heise",
+  "titre": "Datenlecks bei Flaconi, Douglas, Hostelworld und weiteren",
+  "lien": "https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html",
+  "date": "2026-12-17T21:47:00+00:00",
+  "resume": "Mehrere Firmen melden Datenlecks: Flaconi beim Dienstleister Yotpo, Douglas in seiner Kundendatenplattform, Hostelworld durch eine Sicherheitslücke.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 47,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lebigdata",
+   "theregister"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:54.957008+00:00"
  },
  {
   "id": "8ea404b9f8a2",
@@ -1990,7 +2026,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 11,
    "corroboration": 0,
    "bruit": 0,
@@ -2043,6 +2079,42 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
+  "id": "acd5402b4217",
+  "source": "theregister",
+  "titre": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
+  "lien": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
+  "date": "2026-12-17T11:43:00+00:00",
+  "resume": "Wimbledon also hit as e-commerce outfit urges customers to rotate API keys",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 46,
+  "criteres": {
+   "source": 31.5,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "heise",
+   "lebigdata"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
   "id": "1cb976040192",
   "source": "darkreading",
   "titre": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
@@ -2058,7 +2130,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -2096,7 +2168,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
@@ -2165,7 +2237,7 @@
   "sous_themes": [],
   "score": 44,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -2187,12 +2259,12 @@
   "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
-  "id": "b9953ba71a89",
-  "source": "securityweek",
-  "titre": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-  "lien": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-  "date": "2026-12-17T18:35:51+00:00",
-  "resume": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. ",
+  "id": "5bb1923fc2f1",
+  "source": "bleeping",
+  "titre": "PHP fixes two critical RCE flaws in Apache mod_php",
+  "lien": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+  "date": "2026-12-17T16:38:25+00:00",
+  "resume": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
   "horizon": "H1",
   "themes": [
    "H1"
@@ -2202,7 +2274,7 @@
   ],
   "score": 44,
   "criteres": {
-   "source": 35.6,
+   "source": 36.0,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -2219,25 +2291,31 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:56.946168+00:00"
+  "collecte": "2026-12-18T10:57:56.533302+00:00"
  },
  {
-  "id": "881597f5210d",
+  "id": "b9953ba71a89",
   "source": "securityweek",
-  "titre": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-  "lien": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-  "date": "2026-12-17T05:31:30+00:00",
-  "resume": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. ",
+  "titre": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+  "lien": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+  "date": "2026-12-17T18:35:51+00:00",
+  "resume": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. ",
   "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
   "score": 43,
   "criteres": {
-   "source": 35.6,
-   "criticite": 0,
-   "corroboration": 7,
+   "source": 35.4,
+   "criticite": 8,
+   "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "critical"
+   ]
   },
   "retenu": false,
   "une": false,
@@ -2245,10 +2323,8 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:56.946168+00:00"
  },
@@ -2270,7 +2346,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -2290,55 +2366,22 @@
   "collecte": "2026-12-18T10:57:51.244799+00:00"
  },
  {
-  "id": "89b0b0b5e751",
-  "source": "bleeping",
-  "titre": "Booking.com warns of third-party breach exposing ID verification data",
-  "lien": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-  "date": "2026-12-17T20:19:23+00:00",
-  "resume": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+  "id": "4d0cd0443abf",
+  "source": "thn",
+  "titre": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+  "lien": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+  "date": "2026-12-17T14:55:00+00:00",
+  "resume": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker…",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions"
+   "H1:Vulnérabilités & correctifs"
   ],
   "score": 42,
   "criteres": {
-   "source": 35.7,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:56.533302+00:00"
- },
- {
-  "id": "14845b9d3b8c",
-  "source": "thn",
-  "titre": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-  "lien": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-  "date": "2026-12-17T19:48:21+00:00",
-  "resume": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 42,
-  "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -2358,6 +2401,37 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
+  "id": "881597f5210d",
+  "source": "securityweek",
+  "titre": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+  "lien": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+  "date": "2026-12-17T05:31:30+00:00",
+  "resume": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. ",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 42,
+  "criteres": {
+   "source": 35.4,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:56.946168+00:00"
+ },
+ {
   "id": "7425fb090fed",
   "source": "actuia",
   "titre": "Voltalis simule sur la plateforme de NVIDIA des centres d'IA qui ralentissent quand le réseau sature",
@@ -2374,7 +2448,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 31.9,
+   "source": 31.6,
    "criticite": 9,
    "corroboration": 0,
    "bruit": 0,
@@ -2430,6 +2504,37 @@
   "collecte": "2026-12-18T10:57:54.957008+00:00"
  },
  {
+  "id": "56b36037bc3c",
+  "source": "therecord",
+  "titre": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
+  "lien": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
+  "date": "2026-12-17T14:59:00+00:00",
+  "resume": "The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 41,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "theverge"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.570295+00:00"
+ },
+ {
   "id": "2605b0ee13f6",
   "source": "theverge",
   "titre": "Congress found a guy they’re madder at than Jensen Huang",
@@ -2467,37 +2572,6 @@
   "collecte": "2026-12-18T10:57:58.646170+00:00"
  },
  {
-  "id": "ac6d39478d35",
-  "source": "heise",
-  "titre": "Datenlecks bei Flaconi, Douglas, Hostelworld und weiteren",
-  "lien": "https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html",
-  "date": "2026-12-17T21:47:00+00:00",
-  "resume": "Mehrere Firmen melden Datenlecks: Flaconi beim Dienstleister Yotpo, Douglas in seiner Kundendatenplattform, Hostelworld durch eine Sicherheitslücke.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 40,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "theregister"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:54.957008+00:00"
- },
- {
   "id": "aa9400863950",
   "source": "darkreading",
   "titre": "UAE, Saudi Institutions Targeted by Hackers for Hire",
@@ -2511,7 +2585,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2531,22 +2605,26 @@
   "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
-  "id": "56b36037bc3c",
+  "id": "65772ba91d36",
   "source": "therecord",
-  "titre": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
-  "lien": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
-  "date": "2026-12-17T14:59:00+00:00",
-  "resume": "The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year.",
+  "titre": "Canada’s Alberta province says citizen data stolen during cyberattack",
+  "lien": "https://therecord.media/canada-alberta-cyberattack-data",
+  "date": "2026-12-17T17:45:00+00:00",
+  "resume": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
   "horizon": "H1",
-  "themes": [],
+  "themes": [
+   "H1"
+  ],
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 33.1,
-   "criticite": 0,
-   "corroboration": 7,
+   "source": 34.5,
+   "criticite": 6,
+   "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "stolen"
+   ]
   },
   "retenu": false,
   "une": false,
@@ -2554,10 +2632,8 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "theverge"
-  ],
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:57.570295+00:00"
  },
@@ -2591,74 +2667,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
-  "id": "acd5402b4217",
-  "source": "theregister",
-  "titre": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
-  "lien": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
-  "date": "2026-12-17T11:43:00+00:00",
-  "resume": "Wimbledon also hit as e-commerce outfit urges customers to rotate API keys",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 39,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "heise"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
-  "id": "65772ba91d36",
-  "source": "therecord",
-  "titre": "Canada’s Alberta province says citizen data stolen during cyberattack",
-  "lien": "https://therecord.media/canada-alberta-cyberattack-data",
-  "date": "2026-12-17T17:45:00+00:00",
-  "resume": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 39,
-  "criteres": {
-   "source": 33.1,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "stolen"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.570295+00:00"
  },
  {
   "id": "e86d6dc25e21",
@@ -2743,7 +2751,7 @@
   "sous_themes": [],
   "score": 37,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -2763,6 +2771,169 @@
   "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
+  "id": "50d7bcc810ce",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Drupal (17 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
+  "date": "2026-12-17T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
+ },
+ {
+  "id": "20be6ffa6224",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Keycloak (17 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
+  "date": "2026-12-17T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Keycloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
+ },
+ {
+  "id": "33319566d6f7",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
+  "date": "2026-12-17T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer un déni de service à distance et un contournement de la politique de sécurité.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
+ },
+ {
+  "id": "e0e330c33dbd",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans PHP (17 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
+  "date": "2026-12-17T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans PHP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
+ },
+ {
+  "id": "b05a36cb999f",
+  "source": "numerama",
+  "titre": "Sony détaille les tests de torture de la PS5 en laboratoire : fumée de cigarette, poussière et décharges électriques dans les ports USB au programme",
+  "lien": "https://www.numerama.com/tech/2403651-sony-detaille-les-tests-de-torture-de-la-ps5-en-laboratoire-fumee-de-cigarette-poussiere-et-decharges-electriques-dans-les-ports-usb-au-programme.html",
+  "date": "2026-12-17T17:40:00+00:00",
+  "resume": "Vous ne le savez peut-être pas, mais la PS5 a suivi un véritable stage commando avant d'arriver dans votre salon. Poussière, fumée de cigarette, chutes, décharges électriques : Sony a ouvert les portes de son centre de tests japonais pour tout montrer, ou presque.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 36,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lebigdata"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:53.739471+00:00"
+ },
+ {
   "id": "5b303bca2088",
   "source": "bleeping",
   "titre": "Microsoft: Users may need to reinstall Windows to fix update failures",
@@ -2774,7 +2945,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2808,7 +2979,7 @@
   ],
   "score": 36,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2824,138 +2995,6 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:56.533302+00:00"
- },
- {
-  "id": "50d7bcc810ce",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Drupal (17 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
-  "date": "2026-12-17T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
- },
- {
-  "id": "20be6ffa6224",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Keycloak (17 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
-  "date": "2026-12-17T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Keycloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
- },
- {
-  "id": "33319566d6f7",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
-  "date": "2026-12-17T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer un déni de service à distance et un contournement de la politique de sécurité.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
- },
- {
-  "id": "e0e330c33dbd",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans PHP (17 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
-  "date": "2026-12-17T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans PHP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
  },
  {
   "id": "6ae376c2047f",
@@ -2974,7 +3013,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 29.2,
+   "source": 28.8,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -3009,7 +3048,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 29.2,
+   "source": 28.8,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -3049,7 +3088,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3078,7 +3117,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3107,7 +3146,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3138,7 +3177,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3171,7 +3210,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3205,7 +3244,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3343,6 +3382,35 @@
   "collecte": "2026-12-18T10:57:54.957008+00:00"
  },
  {
+  "id": "d113405c7ac9",
+  "source": "darkreading",
+  "titre": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+  "lien": "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean",
+  "date": "2026-12-17T22:55:02+00:00",
+  "resume": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:58.618965+00:00"
+ },
+ {
   "id": "5184153487fd",
   "source": "silicon",
   "titre": "Comment l’INRAE a engagé sa migration de VMware vers Proxmox",
@@ -3354,7 +3422,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3385,7 +3453,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3418,7 +3486,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3698,7 +3766,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.2,
+   "source": 28.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3731,7 +3799,7 @@
   ],
   "score": 29,
   "criteres": {
-   "source": 29.2,
+   "source": 28.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3747,35 +3815,6 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:49.983220+00:00"
- },
- {
-  "id": "b05a36cb999f",
-  "source": "numerama",
-  "titre": "Sony détaille les tests de torture de la PS5 en laboratoire : fumée de cigarette, poussière et décharges électriques dans les ports USB au programme",
-  "lien": "https://www.numerama.com/tech/2403651-sony-detaille-les-tests-de-torture-de-la-ps5-en-laboratoire-fumee-de-cigarette-poussiere-et-decharges-electriques-dans-les-ports-usb-au-programme.html",
-  "date": "2026-12-17T17:40:00+00:00",
-  "resume": "Vous ne le savez peut-être pas, mais la PS5 a suivi un véritable stage commando avant d'arriver dans votre salon. Poussière, fumée de cigarette, chutes, décharges électriques : Sony a ouvert les portes de son centre de tests japonais pour tout montrer, ou presque.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 29,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:53.739471+00:00"
  },
  {
   "id": "49970e1a0881",

@@ -15,7 +15,7 @@
   ],
   "score": 89,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 35,
    "corroboration": 20,
    "bruit": 0,
@@ -58,7 +58,7 @@
   ],
   "score": 81,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 31,
    "corroboration": 14,
    "bruit": 0,
@@ -99,9 +99,9 @@
    "H1:Menaces & APT",
    "H3:Détection & threat hunting"
   ],
-  "score": 78,
+  "score": 77,
   "criteres": {
-   "source": 35.6,
+   "source": 35.4,
    "criticite": 22,
    "corroboration": 20,
    "bruit": 0,
@@ -140,9 +140,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 76,
+  "score": 75,
   "criteres": {
-   "source": 35.6,
+   "source": 35.4,
    "criticite": 20,
    "corroboration": 20,
    "bruit": 0,
@@ -226,7 +226,7 @@
   ],
   "score": 73,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 25,
    "corroboration": 14,
    "bruit": 0,
@@ -266,7 +266,7 @@
   ],
   "score": 72,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 18,
    "corroboration": 20,
    "bruit": 0,
@@ -309,7 +309,7 @@
   ],
   "score": 71,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 23,
    "corroboration": 14,
    "bruit": 0,
@@ -334,48 +334,6 @@
   "collecte": "2026-12-09T18:43:55.291250+00:00"
  },
  {
-  "id": "5db21f7be71d",
-  "source": "actuia",
-  "titre": "L'agent de Meta arrive sur les sites marchands français sans toujours se signaler",
-  "lien": "https://www.actuia.com/actualite/lagent-de-meta-arrive-sur-les-sites-marchands-francais-sans-toujours-se-signaler/",
-  "date": "2026-12-09T12:45:00+00:00",
-  "resume": "Meta a ouvert Muse, son agent d'IA, aux majeurs de l'Union européenne le 7 décembre 2026, en citant dix partenaires français, dont Carrefour, Fnac, Cdiscount et leboncoin, et un paiement par Link (Stripe) ou PayPal après accord de l'utilisateur. Sur les sites que protège DataDome, son trafic venu de navigateurs…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 69,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 17,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "agent",
-    "meta",
-    "français"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "lmi",
-   "numerama",
-   "silicon",
-   "theverge"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:51.053851+00:00"
- },
- {
   "id": "b9bf77074551",
   "source": "therecord",
   "titre": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
@@ -391,9 +349,9 @@
    "H2:Marché & industrie",
    "H2:Modèles & recherche"
   ],
-  "score": 69,
+  "score": 70,
   "criteres": {
-   "source": 33.1,
+   "source": 34.5,
    "criticite": 16,
    "corroboration": 20,
    "bruit": 0,
@@ -421,6 +379,48 @@
   "collecte": "2026-12-09T18:43:57.399633+00:00"
  },
  {
+  "id": "5db21f7be71d",
+  "source": "actuia",
+  "titre": "L'agent de Meta arrive sur les sites marchands français sans toujours se signaler",
+  "lien": "https://www.actuia.com/actualite/lagent-de-meta-arrive-sur-les-sites-marchands-francais-sans-toujours-se-signaler/",
+  "date": "2026-12-09T12:45:00+00:00",
+  "resume": "Meta a ouvert Muse, son agent d'IA, aux majeurs de l'Union européenne le 7 décembre 2026, en citant dix partenaires français, dont Carrefour, Fnac, Cdiscount et leboncoin, et un paiement par Link (Stripe) ou PayPal après accord de l'utilisateur. Sur les sites que protège DataDome, son trafic venu de navigateurs…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 69,
+  "criteres": {
+   "source": 31.6,
+   "criticite": 17,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "agent",
+    "meta",
+    "français"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "lmi",
+   "numerama",
+   "silicon",
+   "theverge"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:51.053851+00:00"
+ },
+ {
   "id": "4291e013fa27",
   "source": "bleeping",
   "titre": "Ivanti warns of max-severity ITSM remote code execution flaw",
@@ -436,7 +436,7 @@
   ],
   "score": 68,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -460,45 +460,6 @@
   "collecte": "2026-12-09T18:43:55.019471+00:00"
  },
  {
-  "id": "be9f8a39f502",
-  "source": "securityweek",
-  "titre": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
-  "lien": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
-  "date": "2026-12-09T11:41:47+00:00",
-  "resume": "Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 67,
-  "criteres": {
-   "source": 35.6,
-   "criticite": 17,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "exploited",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "huggingface",
-   "thn"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:55.400252+00:00"
- },
- {
   "id": "f8dd197dc16e",
   "source": "lemagit",
   "titre": "IA chez Air France : dix euros par euro investi",
@@ -512,7 +473,7 @@
   "sous_themes": [],
   "score": 66,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 11,
    "corroboration": 20,
    "bruit": 0,
@@ -537,6 +498,45 @@
   "collecte": "2026-12-09T18:43:48.235506+00:00"
  },
  {
+  "id": "be9f8a39f502",
+  "source": "securityweek",
+  "titre": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+  "lien": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+  "date": "2026-12-09T11:41:47+00:00",
+  "resume": "Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 66,
+  "criteres": {
+   "source": 35.4,
+   "criticite": 17,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "exploited",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "huggingface",
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:55.400252+00:00"
+ },
+ {
   "id": "acf28d501655",
   "source": "thn",
   "titre": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
@@ -552,7 +552,7 @@
   ],
   "score": 65,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 11,
    "corroboration": 20,
    "bruit": 0,
@@ -594,7 +594,7 @@
   ],
   "score": 64,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 16,
    "corroboration": 14,
    "bruit": 0,
@@ -659,46 +659,6 @@
   "collecte": "2026-12-09T18:43:57.889079+00:00"
  },
  {
-  "id": "4fdc16af9ae6",
-  "source": "securityweek",
-  "titre": "Australia Post Data Breach Impacts 5.3 Million People",
-  "lien": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
-  "date": "2026-12-09T13:59:31+00:00",
-  "resume": "The hackers accessed personal, contact, and employment information, but no banking or credit card details. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 62,
-  "criteres": {
-   "source": 35.6,
-   "criticite": 6,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "bleeping",
-   "sans",
-   "therecord",
-   "theregister"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:55.400252+00:00"
- },
- {
   "id": "12b52cc1861f",
   "source": "theverge",
   "titre": "Google is rolling out its Gemini AI agent for work",
@@ -740,6 +700,46 @@
   "collecte": "2026-12-09T18:43:59.216479+00:00"
  },
  {
+  "id": "4fdc16af9ae6",
+  "source": "securityweek",
+  "titre": "Australia Post Data Breach Impacts 5.3 Million People",
+  "lien": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+  "date": "2026-12-09T13:59:31+00:00",
+  "resume": "The hackers accessed personal, contact, and employment information, but no banking or credit card details. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 61,
+  "criteres": {
+   "source": 35.4,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "bleeping",
+   "sans",
+   "therecord",
+   "theregister"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:55.400252+00:00"
+ },
+ {
   "id": "3c9423fbed34",
   "source": "darkreading",
   "titre": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
@@ -756,7 +756,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 20,
    "corroboration": 7,
    "bruit": 0,
@@ -794,7 +794,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 20,
    "corroboration": 7,
    "bruit": 0,
@@ -817,6 +817,45 @@
   "collecte": "2026-12-09T18:43:57.127261+00:00"
  },
  {
+  "id": "5b3629e894ff",
+  "source": "therecord",
+  "titre": "Japanese opposition party discloses data breach affecting hundreds of members",
+  "lien": "https://therecord.media/japan-cyberattack-political-party",
+  "date": "2026-12-09T13:45:00+00:00",
+  "resume": "Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 60,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "sans",
+   "securityweek",
+   "theregister"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:57.399633+00:00"
+ },
+ {
   "id": "854baf8898a1",
   "source": "darkreading",
   "titre": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
@@ -834,7 +873,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -860,27 +899,28 @@
   "collecte": "2026-12-09T18:43:57.127261+00:00"
  },
  {
-  "id": "5b3629e894ff",
-  "source": "therecord",
-  "titre": "Japanese opposition party discloses data breach affecting hundreds of members",
-  "lien": "https://therecord.media/japan-cyberattack-political-party",
-  "date": "2026-12-09T13:45:00+00:00",
-  "resume": "Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.",
+  "id": "33c03f35032a",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non authentifié d'exécuter du code arbitraire à distance sur un serveur Windows exécutant ASP.NET. Selon le chercheur Kevin Beaumont (cf....",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions"
+   "H1:Vulnérabilités & correctifs"
   ],
-  "score": 59,
+  "score": 58,
   "criteres": {
-   "source": 33.1,
-   "criticite": 6,
-   "corroboration": 20,
+   "source": 35.5,
+   "criticite": 15,
+   "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "breach"
+    "kev",
+    "cve-"
    ]
   },
   "retenu": true,
@@ -889,14 +929,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 2,
   "corrobore_par": [
-   "sans",
-   "securityweek",
-   "theregister"
+   "numerama"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:57.399633+00:00"
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
  },
  {
   "id": "8749d11020aa",
@@ -916,7 +954,7 @@
   ],
   "score": 58,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 12,
    "corroboration": 14,
    "bruit": 0,
@@ -955,7 +993,7 @@
   ],
   "score": 58,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -993,7 +1031,7 @@
   ],
   "score": 58,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 25,
    "corroboration": 0,
    "bruit": 0,
@@ -1015,44 +1053,6 @@
   "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
-  "id": "33c03f35032a",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non authentifié d'exécuter du code arbitraire à distance sur un serveur Windows exécutant ASP.NET. Selon le chercheur Kevin Beaumont (cf....",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 57,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 15,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "kev",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "numerama"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
   "id": "299d2eafe62a",
   "source": "actuia",
   "titre": "Deezer défend l'étiquetage de la musique IA avec un sondage Ipsos et ses propres données",
@@ -1066,7 +1066,7 @@
   "sous_themes": [],
   "score": 57,
   "criteres": {
-   "source": 31.9,
+   "source": 31.6,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -1090,6 +1090,117 @@
   "collecte": "2026-12-09T18:43:51.053851+00:00"
  },
  {
+  "id": "cd89414f9154",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Mozilla (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "lmi",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "8c83bd5c8a51",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Adobe (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Adobe. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "heise",
+   "securityweek",
+   "theverge"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "93cddf3c6f4e",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection SQL (SQLi).",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
   "id": "943835f8273c",
   "source": "actuia",
   "titre": "ChatGPTforce branche le CRM Salesforce sur la régie publicitaire d'OpenAI",
@@ -1105,7 +1216,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 31.9,
+   "source": 31.6,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -1144,7 +1255,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1186,7 +1297,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1206,87 +1317,6 @@
   ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:55.019471+00:00"
- },
- {
-  "id": "14732a9a6388",
-  "source": "securityweek",
-  "titre": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
-  "lien": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
-  "date": "2026-12-09T12:41:11+00:00",
-  "resume": "The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline. ",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H2:Sécurité de l'IA"
-  ],
-  "score": 56,
-  "criteres": {
-   "source": 35.6,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "darkreading",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:55.400252+00:00"
- },
- {
-  "id": "85d2122cfe1f",
-  "source": "securityweek",
-  "titre": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
-  "lien": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
-  "date": "2026-12-09T09:11:10+00:00",
-  "resume": "Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories. ",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H2:Marché & industrie"
-  ],
-  "score": 56,
-  "criteres": {
-   "source": 35.6,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 8,
-  "corrobore_par": [
-   "bleeping",
-   "certfr",
-   "darkreading",
-   "heise",
-   "theregister",
-   "theverge",
-   "thn"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:55.400252+00:00"
  },
  {
   "id": "f9395c3a4e88",
@@ -1321,117 +1351,6 @@
   ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:59.216479+00:00"
- },
- {
-  "id": "cd89414f9154",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Mozilla (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "lmi",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
-  "id": "8c83bd5c8a51",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Adobe (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Adobe. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "heise",
-   "securityweek",
-   "theverge"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
-  "id": "93cddf3c6f4e",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection SQL (SQLi).",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
  },
  {
   "id": "750f7a662f39",
@@ -1493,7 +1412,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -1516,6 +1435,87 @@
   "collecte": "2026-12-09T18:43:55.019471+00:00"
  },
  {
+  "id": "14732a9a6388",
+  "source": "securityweek",
+  "titre": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+  "lien": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
+  "date": "2026-12-09T12:41:11+00:00",
+  "resume": "The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline. ",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Sécurité de l'IA"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 35.4,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:55.400252+00:00"
+ },
+ {
+  "id": "85d2122cfe1f",
+  "source": "securityweek",
+  "titre": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+  "lien": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+  "date": "2026-12-09T09:11:10+00:00",
+  "resume": "Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories. ",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Marché & industrie"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 35.4,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 8,
+  "corrobore_par": [
+   "bleeping",
+   "certfr",
+   "darkreading",
+   "heise",
+   "theregister",
+   "theverge",
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:55.400252+00:00"
+ },
+ {
   "id": "6b8d177c3cc9",
   "source": "thn",
   "titre": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
@@ -1531,7 +1531,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1568,7 +1568,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1589,6 +1589,47 @@
   ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:55.291250+00:00"
+ },
+ {
+  "id": "acb15926888f",
+  "source": "therecord",
+  "titre": "International Bank of Commerce says hackers stole customer data before extortion threat",
+  "lien": "https://therecord.media/texas-bank-cyberattack-ransomware",
+  "date": "2026-12-09T17:30:00+00:00",
+  "resume": "The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 7,
+  "corrobore_par": [
+   "bleeping",
+   "darkreading",
+   "silicon",
+   "theverge",
+   "thn",
+   "zataz"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:57.399633+00:00"
  },
  {
   "id": "a8c3ab9f1dc5",
@@ -1647,7 +1688,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -1683,7 +1724,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -1717,7 +1758,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -1814,47 +1855,6 @@
   "collecte": "2026-12-09T18:43:53.383019+00:00"
  },
  {
-  "id": "acb15926888f",
-  "source": "therecord",
-  "titre": "International Bank of Commerce says hackers stole customer data before extortion threat",
-  "lien": "https://therecord.media/texas-bank-cyberattack-ransomware",
-  "date": "2026-12-09T17:30:00+00:00",
-  "resume": "The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Rançongiciels & extorsion",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 33.1,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 7,
-  "corrobore_par": [
-   "bleeping",
-   "darkreading",
-   "silicon",
-   "theverge",
-   "thn",
-   "zataz"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:57.399633+00:00"
- },
- {
   "id": "2f3ca17c84c1",
   "source": "darkreading",
   "titre": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
@@ -1871,7 +1871,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1930,44 +1930,6 @@
   ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:51.681457+00:00"
- },
- {
-  "id": "82c5717416a9",
-  "source": "itconnect",
-  "titre": "Google lance Nano Banana 3 pour éditer vos images IA : calques, SVG, fonds transparents…",
-  "lien": "https://www.it-connect.fr/nano-banana-3-google-modele-image/",
-  "date": "2026-12-09T08:28:38+00:00",
-  "resume": "Nano Banana 3 est disponible dans Gemini : le modèle d'images de Google peut retoucher un seul objet, séparer une image en calques et exporter en SVG. Le post Google lance Nano Banana 3 pour éditer vos images IA : calques, SVG, fonds transparents… a été publié sur IT-Connect .",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 51,
-  "criteres": {
-   "source": 33.8,
-   "criticite": 10,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "lance",
-    "google"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "theverge"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.047385+00:00"
  },
  {
   "id": "7f78bfd47cf0",
@@ -2046,28 +2008,29 @@
   "collecte": "2026-12-09T18:43:58.979849+00:00"
  },
  {
-  "id": "328089e1dbe1",
-  "source": "securityweek",
-  "titre": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
-  "lien": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
-  "date": "2026-12-09T13:39:14+00:00",
-  "resume": "Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched. ",
-  "horizon": "H1",
+  "id": "82c5717416a9",
+  "source": "itconnect",
+  "titre": "Google lance Nano Banana 3 pour éditer vos images IA : calques, SVG, fonds transparents…",
+  "lien": "https://www.it-connect.fr/nano-banana-3-google-modele-image/",
+  "date": "2026-12-09T08:28:38+00:00",
+  "resume": "Nano Banana 3 est disponible dans Gemini : le modèle d'images de Google peut retoucher un seul objet, séparer une image en calques et exporter en SVG. Le post Google lance Nano Banana 3 pour éditer vos images IA : calques, SVG, fonds transparents… a été publié sur IT-Connect .",
+  "horizon": "H2",
   "themes": [
-   "H1",
-   "H3"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H3:SOC & SIEM"
+   "H2:Modèles & recherche"
   ],
   "score": 50,
   "criteres": {
-   "source": 35.6,
-   "criticite": 0,
-   "corroboration": 14,
+   "source": 33.0,
+   "criticite": 10,
+   "corroboration": 7,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "lance",
+    "google"
+   ]
   },
   "retenu": true,
   "une": false,
@@ -2075,31 +2038,30 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 2,
   "corrobore_par": [
-   "certfr",
-   "thn"
+   "theverge"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:55.400252+00:00"
+  "collecte": "2026-12-09T18:43:47.047385+00:00"
  },
  {
-  "id": "2ef01013969e",
-  "source": "securityweek",
-  "titre": "Cyberattacks Hit Several Munich Re Group Companies",
-  "lien": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
-  "date": "2026-12-09T10:54:02+00:00",
-  "resume": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. ",
+  "id": "da641f36a801",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans GitLab (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1695/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions"
+   "H1:Vulnérabilités & correctifs"
   ],
   "score": 50,
   "criteres": {
-   "source": 35.6,
+   "source": 35.5,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2113,11 +2075,11 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "darkreading",
+   "theregister",
    "thn"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:55.400252+00:00"
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
  },
  {
   "id": "3253a1ead721",
@@ -2153,42 +2115,6 @@
   ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:59.216479+00:00"
- },
- {
-  "id": "da641f36a801",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans GitLab (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1695/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 49,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "theregister",
-   "thn"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
  },
  {
   "id": "a55d89bee25b",
@@ -2265,56 +2191,24 @@
   "collecte": "2026-12-09T18:43:52.078011+00:00"
  },
  {
-  "id": "995eb68655cb",
-  "source": "elastic",
-  "titre": "When the web shell never lands: Detecting NemesIIS and iis2bleed",
-  "lien": "https://www.elastic.co/security-labs/threat-command/nemesiis-iis2bleed-detection",
-  "date": "2026-12-09T20:08:01+00:00",
-  "resume": "Two new ES|QL rules catch NemesIIS and iis2bleed exploit attempts in IIS access and error logs. IIS does not log the Range header that iis2bleed hides in, so we show you how to turn that on first.",
-  "horizon": "H3",
+  "id": "328089e1dbe1",
+  "source": "securityweek",
+  "titre": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+  "lien": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
+  "date": "2026-12-09T13:39:14+00:00",
+  "resume": "Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched. ",
+  "horizon": "H1",
   "themes": [
-   "H1"
+   "H1",
+   "H3"
   ],
   "sous_themes": [
-   "H3:Détection & threat hunting"
+   "H1:Vulnérabilités & correctifs",
+   "H3:SOC & SIEM"
   ],
   "score": 49,
   "criteres": {
-   "source": 31.9,
-   "criticite": 10,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "log",
-    "new"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "theregister"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.157668+00:00"
- },
- {
-  "id": "0de35d9bab60",
-  "source": "itconnect",
-  "titre": "Windows 10 – KB5134642 : voici la mise à jour de sécurité de décembre 2026",
-  "lien": "https://www.it-connect.fr/windows-10-kb5134642-mise-a-jour-esu/",
-  "date": "2026-12-09T06:13:08+00:00",
-  "resume": "KB5134642 pour Windows 10 : Secure Boot et impression corrigés, PowerShell durcit les sessions JEA. Voici l'essentiel de la mise à jour ESU de décembre 2026. Le post Windows 10 – KB5134642 : voici la mise à jour de sécurité de décembre 2026 a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 48,
-  "criteres": {
-   "source": 33.8,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2328,11 +2222,47 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "bleeping",
-   "elastic"
+   "certfr",
+   "thn"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.047385+00:00"
+  "collecte": "2026-12-09T18:43:55.400252+00:00"
+ },
+ {
+  "id": "2ef01013969e",
+  "source": "securityweek",
+  "titre": "Cyberattacks Hit Several Munich Re Group Companies",
+  "lien": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+  "date": "2026-12-09T10:54:02+00:00",
+  "resume": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 35.4,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:55.400252+00:00"
  },
  {
   "id": "1f40d9e53e9c",
@@ -2346,7 +2276,7 @@
   "sous_themes": [],
   "score": 48,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2382,7 +2312,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2441,6 +2371,76 @@
   "collecte": "2026-12-09T18:43:58.815660+00:00"
  },
  {
+  "id": "995eb68655cb",
+  "source": "elastic",
+  "titre": "When the web shell never lands: Detecting NemesIIS and iis2bleed",
+  "lien": "https://www.elastic.co/security-labs/threat-command/nemesiis-iis2bleed-detection",
+  "date": "2026-12-09T20:08:01+00:00",
+  "resume": "Two new ES|QL rules catch NemesIIS and iis2bleed exploit attempts in IIS access and error logs. IIS does not log the Range header that iis2bleed hides in, so we show you how to turn that on first.",
+  "horizon": "H3",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H3:Détection & threat hunting"
+  ],
+  "score": 48,
+  "criteres": {
+   "source": 31.0,
+   "criticite": 10,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "log",
+    "new"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "theregister"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.157668+00:00"
+ },
+ {
+  "id": "0de35d9bab60",
+  "source": "itconnect",
+  "titre": "Windows 10 – KB5134642 : voici la mise à jour de sécurité de décembre 2026",
+  "lien": "https://www.it-connect.fr/windows-10-kb5134642-mise-a-jour-esu/",
+  "date": "2026-12-09T06:13:08+00:00",
+  "resume": "KB5134642 pour Windows 10 : Secure Boot et impression corrigés, PowerShell durcit les sessions JEA. Voici l'essentiel de la mise à jour ESU de décembre 2026. Le post Windows 10 – KB5134642 : voici la mise à jour de sécurité de décembre 2026 a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 47,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "elastic"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.047385+00:00"
+ },
+ {
   "id": "22e7bd806937",
   "source": "lebigdata",
   "titre": "Deepfakes : YouTube peut désormais retrouver les vidéos qui usurpent votre visage",
@@ -2493,7 +2493,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -2511,44 +2511,6 @@
   "corrobore_par": [],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:55.291250+00:00"
- },
- {
-  "id": "b3aa8bd0ad16",
-  "source": "itconnect",
-  "titre": "Connecteur Microsoft 365 de Claude : Anthropic assouplit les règles le 9 décembre 2026",
-  "lien": "https://www.it-connect.fr/claude-connecteur-microsoft-365-outils-ecriture/",
-  "date": "2026-12-09T15:29:00+00:00",
-  "resume": "Le 9 décembre 2026, Anthropic assouplit les outils d'écriture du connecteur Microsoft 365 de Claude (e-mails, agenda, Teams). Voici comment garder la main. Le post Connecteur Microsoft 365 de Claude : Anthropic assouplit les règles le 9 décembre 2026 a été publié sur IT-Connect .",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Usages & outils"
-  ],
-  "score": 45,
-  "criteres": {
-   "source": 33.8,
-   "criticite": 4,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "microsoft"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lebigdata"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.047385+00:00"
  },
  {
   "id": "beefbf042019",
@@ -2586,6 +2548,44 @@
   "collecte": "2026-12-09T18:43:57.889079+00:00"
  },
  {
+  "id": "b3aa8bd0ad16",
+  "source": "itconnect",
+  "titre": "Connecteur Microsoft 365 de Claude : Anthropic assouplit les règles le 9 décembre 2026",
+  "lien": "https://www.it-connect.fr/claude-connecteur-microsoft-365-outils-ecriture/",
+  "date": "2026-12-09T15:29:00+00:00",
+  "resume": "Le 9 décembre 2026, Anthropic assouplit les outils d'écriture du connecteur Microsoft 365 de Claude (e-mails, agenda, Teams). Voici comment garder la main. Le post Connecteur Microsoft 365 de Claude : Anthropic assouplit les règles le 9 décembre 2026 a été publié sur IT-Connect .",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Usages & outils"
+  ],
+  "score": 44,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 4,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "microsoft"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lebigdata"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.047385+00:00"
+ },
+ {
   "id": "15c642928629",
   "source": "silicon",
   "titre": "France 2030 : 75 millions € pour OVHcloud, CloudTemple et Scaleway",
@@ -2597,7 +2597,7 @@
   "sous_themes": [],
   "score": 44,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -2617,6 +2617,76 @@
   ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:50.441979+00:00"
+ },
+ {
+  "id": "5f78f7cd5b0e",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Microsoft Edge (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1697/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "itconnect"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "da7c347bd9c1",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Google Pixel (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1692/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Google Pixel. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "heise"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
  },
  {
   "id": "6ec1866aebc2",
@@ -2723,76 +2793,6 @@
   "collecte": "2026-12-09T18:43:52.258501+00:00"
  },
  {
-  "id": "5f78f7cd5b0e",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Microsoft Edge (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1697/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "itconnect"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
-  "id": "da7c347bd9c1",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Google Pixel (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1692/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Google Pixel. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "heise"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
   "id": "246acb31bb06",
   "source": "lemagit",
   "titre": "Pour évaluer les ROI de l’IA, Renault multiplie le coût du token par 10",
@@ -2806,7 +2806,7 @@
   "sous_themes": [],
   "score": 42,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2892,6 +2892,41 @@
   "collecte": "2026-12-09T18:43:59.216479+00:00"
  },
  {
+  "id": "076b61168af5",
+  "source": "thn",
+  "titre": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+  "lien": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+  "date": "2026-12-09T07:04:21+00:00",
+  "resume": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "bleeping"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:55.291250+00:00"
+ },
+ {
   "id": "6f0c7f95dab6",
   "source": "itconnect",
   "titre": "Explorateur de Windows : 3 alternatives open source à découvrir",
@@ -2903,9 +2938,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 41,
+  "score": 40,
   "criteres": {
-   "source": 33.8,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2936,9 +2971,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 41,
+  "score": 40,
   "criteres": {
-   "source": 33.8,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2967,9 +3002,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 41,
+  "score": 40,
   "criteres": {
-   "source": 33.8,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2989,41 +3024,6 @@
   "collecte": "2026-12-09T18:43:47.047385+00:00"
  },
  {
-  "id": "076b61168af5",
-  "source": "thn",
-  "titre": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-  "lien": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-  "date": "2026-12-09T07:04:21+00:00",
-  "resume": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 41,
-  "criteres": {
-   "source": 34.4,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "bleeping"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:55.291250+00:00"
- },
- {
   "id": "cdd625a1cd15",
   "source": "silicon",
   "titre": "IBM et AWS montent une équipe commune pour déployer des agents IA",
@@ -3039,7 +3039,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -3173,7 +3173,7 @@
   "sous_themes": [],
   "score": 37,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -3229,6 +3229,501 @@
   "collecte": "2026-12-09T18:43:52.078011+00:00"
  },
  {
+  "id": "17285e94648e",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Azure. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "ea7195c7fa0e",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "639c6bd59faf",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Google Chrome (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1696/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "0b298d0ee314",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans les produits Belden (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans les produits Belden. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "933c855dc711",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Node.js (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Node.js. Elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "ebcb15880bf5",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Curl (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Curl. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "c6062bb7b395",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Laravel (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1708/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "b43e353b5fd6",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits F5 (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. F5 indique que les vulnérabilités...",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "995ce584cbe5",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Microsoft Office (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "684a636d2b9f",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Microsoft .Net (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft .Net. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "36b0afaa67c2",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Mattermost (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1694/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Mattermost. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un problème de sécurité non spécifié par l'éditeur.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "a7cc523ee211",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Microsoft Office (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Office. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "fdf66b1f3773",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1700/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "5ed5e58b4ae8",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et un contournement de la politique de sécurité.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "8c4be7d87ea6",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
+  "date": "2026-12-09T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
   "id": "bb35ee32171c",
   "source": "numerama",
   "titre": "Le secret se dissipe : l’énigmatique avion spatial chinois Shenlong a été épié soute ouverte",
@@ -3275,7 +3770,7 @@
   ],
   "score": 36,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3304,7 +3799,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3322,501 +3817,6 @@
   "collecte": "2026-12-09T18:43:55.019471+00:00"
  },
  {
-  "id": "17285e94648e",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Azure. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
-  "id": "ea7195c7fa0e",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
-  "id": "639c6bd59faf",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Google Chrome (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1696/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
-  "id": "0b298d0ee314",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans les produits Belden (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans les produits Belden. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
-  "id": "933c855dc711",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Node.js (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Node.js. Elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
-  "id": "ebcb15880bf5",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Curl (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Curl. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
-  "id": "c6062bb7b395",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Laravel (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1708/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
-  "id": "b43e353b5fd6",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits F5 (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. F5 indique que les vulnérabilités...",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
-  "id": "995ce584cbe5",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Microsoft Office (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
-  "id": "684a636d2b9f",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Microsoft .Net (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft .Net. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
-  "id": "36b0afaa67c2",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Mattermost (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1694/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Mattermost. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un problème de sécurité non spécifié par l'éditeur.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
-  "id": "a7cc523ee211",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Microsoft Office (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Office. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
-  "id": "fdf66b1f3773",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1700/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
-  "id": "5ed5e58b4ae8",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et un contournement de la politique de sécurité.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
-  "id": "8c4be7d87ea6",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
-  "date": "2026-12-09T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
   "id": "1e802c4cbcbe",
   "source": "lemagit",
   "titre": "Microsoft : un patch tuesday de décembre colossal",
@@ -3832,7 +3832,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3861,7 +3861,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3912,72 +3912,6 @@
   "corrobore_par": [],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:52.078011+00:00"
- },
- {
-  "id": "1d1b87c1c69a",
-  "source": "itconnect",
-  "titre": "NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise de contrôle à distance",
-  "lien": "https://www.it-connect.fr/nemesiis-iis2bleed-failles-iis-cve-2026-142748/",
-  "date": "2026-12-09T16:00:00+00:00",
-  "resume": "NemesIIS et iis2bleed : deux failles d'IIS peuvent mener à une exécution de code à distance sans authentification. Voici comment protéger vos serveurs. Le post NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise de contrôle à distance a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 33.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.047385+00:00"
- },
- {
-  "id": "cb08b46de8e1",
-  "source": "itconnect",
-  "titre": "Thunderbird 162 : les boîtes partagées Microsoft 365 via Microsoft Graph sont prises en charge",
-  "lien": "https://www.it-connect.fr/thunderbird-162-boites-partagees-microsoft-365/",
-  "date": "2026-12-09T08:07:35+00:00",
-  "resume": "Thunderbird 162 ouvre l'accès aux boîtes aux lettres partagées Microsoft 365 via Graph et corrige 121 failles de sécurité. Voici l'essentiel à retenir. Le post Thunderbird 162 : les boîtes partagées Microsoft 365 via Microsoft Graph sont prises en charge a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 33.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.047385+00:00"
  },
  {
   "id": "b4cc35987cd5",
@@ -4089,7 +4023,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4105,6 +4039,72 @@
   "corrobore_par": [],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:55.291250+00:00"
+ },
+ {
+  "id": "1d1b87c1c69a",
+  "source": "itconnect",
+  "titre": "NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise de contrôle à distance",
+  "lien": "https://www.it-connect.fr/nemesiis-iis2bleed-failles-iis-cve-2026-142748/",
+  "date": "2026-12-09T16:00:00+00:00",
+  "resume": "NemesIIS et iis2bleed : deux failles d'IIS peuvent mener à une exécution de code à distance sans authentification. Voici comment protéger vos serveurs. Le post NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise de contrôle à distance a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 33,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.047385+00:00"
+ },
+ {
+  "id": "cb08b46de8e1",
+  "source": "itconnect",
+  "titre": "Thunderbird 162 : les boîtes partagées Microsoft 365 via Microsoft Graph sont prises en charge",
+  "lien": "https://www.it-connect.fr/thunderbird-162-boites-partagees-microsoft-365/",
+  "date": "2026-12-09T08:07:35+00:00",
+  "resume": "Thunderbird 162 ouvre l'accès aux boîtes aux lettres partagées Microsoft 365 via Graph et corrige 121 failles de sécurité. Voici l'essentiel à retenir. Le post Thunderbird 162 : les boîtes partagées Microsoft 365 via Microsoft Graph sont prises en charge a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 33,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.047385+00:00"
  },
  {
   "id": "30d59fd440c4",
@@ -4337,7 +4337,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4371,7 +4371,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4400,7 +4400,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4768,9 +4768,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 18,
+  "score": 19,
   "criteres": {
-   "source": 33.1,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,

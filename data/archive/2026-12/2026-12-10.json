@@ -14,9 +14,9 @@
    "H1:Fuites & intrusions",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 72,
+  "score": 73,
   "criteres": {
-   "source": 34.8,
+   "source": 35.5,
    "criticite": 17,
    "corroboration": 20,
    "bruit": 0,
@@ -58,7 +58,7 @@
   ],
   "score": 70,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 16,
    "corroboration": 20,
    "bruit": 0,
@@ -123,6 +123,85 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
+  "id": "17e9ee806916",
+  "source": "elastic",
+  "titre": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild",
+  "lien": "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis",
+  "date": "2026-12-10T20:00:00+00:00",
+  "resume": "Following widespread NemesIIS (CVE-2026-142748) exploitation attempts, Elastic Security Labs examines observed post-exploitation activity and shares practical hunting queries, indicators of compromise, and guidance for ASP.NET machine-key recovery.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 62,
+  "criteres": {
+   "source": 31.0,
+   "criticite": 17,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "in the wild",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "securityweek"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.157668+00:00"
+ },
+ {
+  "id": "b9784f58708c",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+  "date": "2026-12-10T00:00:00+00:00",
+  "resume": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*. Elle se trouve dans le moteur anti-pourriels (*Anti-...",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 61,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 5,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
+ },
+ {
   "id": "1546fe4cbb34",
   "source": "darkreading",
   "titre": "Emperador Ransomware Attack Spills From One Company to Another",
@@ -139,7 +218,7 @@
   ],
   "score": 61,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -166,45 +245,6 @@
   "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
-  "id": "b9784f58708c",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
-  "date": "2026-12-10T00:00:00+00:00",
-  "resume": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*. Elle se trouve dans le moteur anti-pourriels (*Anti-...",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 60,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 5,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
- },
- {
   "id": "cdfb738e8974",
   "source": "lmi",
   "titre": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
@@ -220,7 +260,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -265,7 +305,7 @@
   ],
   "score": 57,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 11,
    "corroboration": 14,
    "bruit": 0,
@@ -289,83 +329,6 @@
   "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
-  "id": "17e9ee806916",
-  "source": "elastic",
-  "titre": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild",
-  "lien": "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis",
-  "date": "2026-12-10T20:00:00+00:00",
-  "resume": "Following widespread NemesIIS (CVE-2026-142748) exploitation attempts, Elastic Security Labs examines observed post-exploitation activity and shares practical hunting queries, indicators of compromise, and guidance for ASP.NET machine-key recovery.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 56,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 17,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "in the wild",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "darkreading"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.157668+00:00"
- },
- {
-  "id": "89b548582411",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
-  "date": "2026-12-10T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "actuia",
-   "bleeping",
-   "lmi",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
- },
- {
   "id": "512294c08511",
   "source": "darkreading",
   "titre": "Researchers Trick Offensive AI Agents Into Playing Video Games",
@@ -385,7 +348,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -420,7 +383,7 @@
   "sous_themes": [],
   "score": 52,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -456,7 +419,7 @@
   "sous_themes": [],
   "score": 52,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -491,7 +454,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -552,42 +515,6 @@
   "collecte": "2026-12-18T10:57:53.689773+00:00"
  },
  {
-  "id": "9619d63aea37",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
-  "date": "2026-12-10T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. Palo Alto Networks...",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 49,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
- },
- {
   "id": "48c30579491b",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)",
@@ -601,9 +528,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 49,
+  "score": 50,
   "criteres": {
-   "source": 34.8,
+   "source": 35.5,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -624,6 +551,42 @@
   "collecte": "2026-12-18T10:57:49.357874+00:00"
  },
  {
+  "id": "89b548582411",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
+  "date": "2026-12-10T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 50,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
+ },
+ {
   "id": "8331f08cff82",
   "source": "darkreading",
   "titre": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
@@ -637,7 +600,7 @@
   "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -673,7 +636,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -768,28 +731,26 @@
   "collecte": "2026-12-18T10:57:58.038688+00:00"
  },
  {
-  "id": "3b49a988bea0",
-  "source": "elastic",
-  "titre": "PHANTOMPULSE revisited: a new resolver and persistent PowerShell",
-  "lien": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell",
-  "date": "2026-12-10T10:48:14+00:00",
-  "resume": "PHANTOMPULSE follow-up examines changes to blockchain C2 discovery, persistent PowerShell sessions, and a loader carrying an encrypted implant.",
-  "horizon": "H3",
+  "id": "9619d63aea37",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
+  "date": "2026-12-10T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. Palo Alto Networks...",
+  "horizon": "H1",
   "themes": [
    "H1"
   ],
   "sous_themes": [
-   "H1:Menaces & APT"
+   "H1:Vulnérabilités & correctifs"
   ],
   "score": 43,
   "criteres": {
-   "source": 31.9,
-   "criticite": 4,
+   "source": 35.5,
+   "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
-   "motifs": [
-    "new"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -799,10 +760,10 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "itconnect"
+   "thn"
   ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.157668+00:00"
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
  },
  {
   "id": "7a1a1b4f15f6",
@@ -855,7 +816,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -876,6 +837,43 @@
   "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
+  "id": "3b49a988bea0",
+  "source": "elastic",
+  "titre": "PHANTOMPULSE revisited: a new resolver and persistent PowerShell",
+  "lien": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell",
+  "date": "2026-12-10T10:48:14+00:00",
+  "resume": "PHANTOMPULSE follow-up examines changes to blockchain C2 discovery, persistent PowerShell sessions, and a loader carrying an encrypted implant.",
+  "horizon": "H3",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 31.0,
+   "criticite": 4,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "new"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "itconnect"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.157668+00:00"
+ },
+ {
   "id": "31b9b99bd2ec",
   "source": "silicon",
   "titre": "Résilience numérique : premier label IRN pour la Caisse des Dépôts",
@@ -887,7 +885,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -907,6 +905,39 @@
   "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
+  "id": "da4c720bad69",
+  "source": "darkreading",
+  "titre": "Who Knew DNA Could Secure Data Storage?",
+  "lien": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
+  "date": "2026-12-10T20:38:29+00:00",
+  "resume": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "securityweek"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.308789+00:00"
+ },
+ {
   "id": "dfcce46cb204",
   "source": "silicon",
   "titre": "Shadow IA : un utilisateur sur deux opère encore hors cadre",
@@ -922,7 +953,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -957,7 +988,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -990,9 +1021,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 36,
   "criteres": {
-   "source": 34.8,
+   "source": 35.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1023,9 +1054,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 36,
   "criteres": {
-   "source": 34.8,
+   "source": 35.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1056,9 +1087,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 36,
   "criteres": {
-   "source": 34.8,
+   "source": 35.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1089,9 +1120,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 36,
   "criteres": {
-   "source": 34.8,
+   "source": 35.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1122,9 +1153,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 36,
   "criteres": {
-   "source": 34.8,
+   "source": 35.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1142,37 +1173,6 @@
   "collecte": "2026-12-18T10:57:49.357874+00:00"
  },
  {
-  "id": "da4c720bad69",
-  "source": "darkreading",
-  "titre": "Who Knew DNA Could Secure Data Storage?",
-  "lien": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
-  "date": "2026-12-10T20:38:29+00:00",
-  "resume": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 33,
-  "criteres": {
-   "source": 33.1,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.308789+00:00"
- },
- {
   "id": "c65d3de75645",
   "source": "silicon",
   "titre": "Deeptech : l’ENS-PSL et Mines Paris-PSL créent le hub iMinEns",
@@ -1186,7 +1186,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,

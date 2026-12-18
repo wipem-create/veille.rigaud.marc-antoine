@@ -16,7 +16,7 @@
   ],
   "score": 70,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 29,
    "corroboration": 7,
    "bruit": 0,
@@ -59,7 +59,7 @@
   ],
   "score": 67,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 13,
    "corroboration": 20,
    "bruit": 0,
@@ -140,7 +140,7 @@
   ],
   "score": 61,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -218,7 +218,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -232,11 +232,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 7,
   "corrobore_par": [
    "actuia",
    "itconnect",
    "lebigdata",
+   "numerama",
    "theregister",
    "theverge"
   ],
@@ -259,7 +260,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -299,7 +300,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 9,
    "corroboration": 14,
    "bruit": 0,
@@ -338,7 +339,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -377,7 +378,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -415,7 +416,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -452,7 +453,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -498,8 +499,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
+   "lebigdata",
    "lmi",
    "numerama",
    "thn"
@@ -596,7 +598,7 @@
   ],
   "score": 51,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -617,6 +619,42 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:52.577464+00:00"
+ },
+ {
+  "id": "e4df7c70f289",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans GitLab (15 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+  "date": "2026-12-15T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 50,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "theregister",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
  },
  {
   "id": "cbf4e37a6277",
@@ -657,42 +695,6 @@
   "collecte": "2026-12-18T10:57:58.599530+00:00"
  },
  {
-  "id": "e4df7c70f289",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans GitLab (15 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
-  "date": "2026-12-15T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 49,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "theregister",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
- },
- {
   "id": "e62a0f132902",
   "source": "actuia",
   "titre": "Les banques qui ont introduit Anthropic en Bourse lancent leur suivi du titre à l'achat",
@@ -708,7 +710,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 31.9,
+   "source": 31.6,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -747,7 +749,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 13,
    "corroboration": 0,
    "bruit": 0,
@@ -779,7 +781,7 @@
   "sous_themes": [],
   "score": 48,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -848,7 +850,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -957,7 +959,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -992,7 +994,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 29.2,
+   "source": 28.8,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1030,7 +1032,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 29.2,
+   "source": 28.8,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1067,7 +1069,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1102,7 +1104,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1139,7 +1141,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1174,7 +1176,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1207,7 +1209,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1238,7 +1240,7 @@
   "sous_themes": [],
   "score": 39,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -1256,6 +1258,37 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:51.244799+00:00"
+ },
+ {
+  "id": "8445fcf5d0e1",
+  "source": "theregister",
+  "titre": "Data-grabbing grinches target Sainsbury's Christmas food orders",
+  "lien": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
+  "date": "2026-12-15T14:51:57+00:00",
+  "resume": "Customer details may have been exposed, but you'll still get your turkey, says supermarket",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 39,
+  "criteres": {
+   "source": 31.5,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "therecord"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
   "id": "966a65caada7",
@@ -1308,7 +1341,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1341,7 +1374,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1374,7 +1407,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1405,7 +1438,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1468,35 +1501,6 @@
    "H2:Modèles & recherche",
    "H2:Sécurité de l'IA"
   ],
-  "score": 32,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
-  "id": "8445fcf5d0e1",
-  "source": "theregister",
-  "titre": "Data-grabbing grinches target Sainsbury's Christmas food orders",
-  "lien": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
-  "date": "2026-12-15T14:51:57+00:00",
-  "resume": "Customer details may have been exposed, but you'll still get your turkey, says supermarket",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
   "score": 32,
   "criteres": {
    "source": 31.5,
@@ -1590,7 +1594,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.2,
+   "source": 28.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,

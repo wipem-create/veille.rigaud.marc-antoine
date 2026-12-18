@@ -17,9 +17,9 @@
    "H2:Régulation & éthique",
    "H2:Sécurité de l'IA"
   ],
-  "score": 83,
+  "score": 82,
   "criteres": {
-   "source": 35.6,
+   "source": 35.4,
    "criticite": 27,
    "corroboration": 20,
    "bruit": 0,
@@ -61,9 +61,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 81,
+  "score": 80,
   "criteres": {
-   "source": 35.6,
+   "source": 35.4,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -104,7 +104,7 @@
   ],
   "score": 79,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -145,7 +145,7 @@
   ],
   "score": 76,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 22,
    "corroboration": 20,
    "bruit": 0,
@@ -189,7 +189,7 @@
   ],
   "score": 70,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 27,
    "corroboration": 7,
    "bruit": 0,
@@ -212,6 +212,84 @@
   "collecte": "2026-11-27T14:45:41.877946+00:00"
  },
  {
+  "id": "4bfcf5a03b81",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Drupal (26 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1623/",
+  "date": "2026-11-26T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité. Drupal indique que la vulnérabilité CVE-2026-136716 est activement exploitée.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 60,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 17,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "exploité",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "itconnect"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "b5ee3d4cf261",
+  "source": "lmi",
+  "titre": "Cyberattaque : la FIFA confirme le vol de données personnelles et professionnelles",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-la-fifa-confirme-le-vol-de-donnees-personnelles-et-professionnelles",
+  "date": "2026-11-26T13:46:15+00:00",
+  "resume": "La Fédération internationale de football (FIFA) a été victime d'une cyberattaque ayant permis à des pirates d'accéder à des informations personnelles et professionnelles. l'organisation assure que les documents liés à son projet controversé de cession d'une partie de ses activités commerciales n'ont pas été touchés.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 60,
+  "criteres": {
+   "source": 33.6,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "vol de données"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "heise",
+   "itconnect",
+   "securityweek",
+   "therecord"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:34.108628+00:00"
+ },
+ {
   "id": "ecbc7a930c32",
   "source": "itconnect",
   "titre": "La FIFA confirme une cyberattaque : le Handsome Boy Hacking Club revendique le vol de données",
@@ -225,9 +303,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 60,
+  "score": 59,
   "criteres": {
-   "source": 33.8,
+   "source": 33.0,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -254,123 +332,6 @@
   "collecte": "2026-11-27T14:45:32.032328+00:00"
  },
  {
-  "id": "b5ee3d4cf261",
-  "source": "lmi",
-  "titre": "Cyberattaque : la FIFA confirme le vol de données personnelles et professionnelles",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-la-fifa-confirme-le-vol-de-donnees-personnelles-et-professionnelles",
-  "date": "2026-11-26T13:46:15+00:00",
-  "resume": "La Fédération internationale de football (FIFA) a été victime d'une cyberattaque ayant permis à des pirates d'accéder à des informations personnelles et professionnelles. l'organisation assure que les documents liés à son projet controversé de cession d'une partie de ses activités commerciales n'ont pas été touchés.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 60,
-  "criteres": {
-   "source": 33.7,
-   "criticite": 6,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "vol de données"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "heise",
-   "itconnect",
-   "securityweek",
-   "therecord"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:34.108628+00:00"
- },
- {
-  "id": "8f1b8ece031e",
-  "source": "bleeping",
-  "titre": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-  "lien": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-  "date": "2026-11-26T21:06:22+00:00",
-  "resume": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 60,
-  "criteres": {
-   "source": 35.7,
-   "criticite": 4,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "openai"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "lebigdata",
-   "numerama",
-   "securityweek"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:41.877946+00:00"
- },
- {
-  "id": "4bfcf5a03b81",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Drupal (26 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1623/",
-  "date": "2026-11-26T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité. Drupal indique que la vulnérabilité CVE-2026-136716 est activement exploitée.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 59,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 17,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "exploité",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "itconnect"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
   "id": "dceb582edd36",
   "source": "lmi",
   "titre": "Artex : les cyberattaquants intensifient l'utilisation d'agents IA offensifs",
@@ -391,7 +352,7 @@
   ],
   "score": 58,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 24,
    "corroboration": 0,
    "bruit": 0,
@@ -452,6 +413,39 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
+  "id": "1504babfceb3",
+  "source": "lemagit",
+  "titre": "Avec Zscaler, CrowdStrike se transforme en colosse",
+  "lien": "https://www.lemagit.fr/tribune/Avec-Zscaler-CrowdStrike-se-transforme-en-colosse",
+  "date": "2026-11-26T13:22:00+00:00",
+  "resume": "L’acquisition vient tout juste d’être annoncée, mais les analystes d’Omdia estiment que les points positifs sont plus nombreux que les éventuelles difficultés.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 55,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "silicon",
+   "theregister"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:33.035912+00:00"
+ },
+ {
   "id": "dd195e7256d0",
   "source": "securityweek",
   "titre": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
@@ -465,9 +459,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 56,
+  "score": 55,
   "criteres": {
-   "source": 35.6,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -493,39 +487,6 @@
   "collecte": "2026-11-27T14:45:42.441940+00:00"
  },
  {
-  "id": "1504babfceb3",
-  "source": "lemagit",
-  "titre": "Avec Zscaler, CrowdStrike se transforme en colosse",
-  "lien": "https://www.lemagit.fr/tribune/Avec-Zscaler-CrowdStrike-se-transforme-en-colosse",
-  "date": "2026-11-26T13:22:00+00:00",
-  "resume": "L’acquisition vient tout juste d’être annoncée, mais les analystes d’Omdia estiment que les points positifs sont plus nombreux que les éventuelles difficultés.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 55,
-  "criteres": {
-   "source": 35.4,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "darkreading",
-   "silicon",
-   "theregister"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:33.035912+00:00"
- },
- {
   "id": "a47770a53d46",
   "source": "thn",
   "titre": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
@@ -542,7 +503,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -565,81 +526,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "5c5cb06e0356",
-  "source": "itconnect",
-  "titre": "Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les États-Unis",
-  "lien": "https://www.it-connect.fr/navires-pirates-iran-fortigate/",
-  "date": "2026-11-26T16:14:00+00:00",
-  "resume": "Pétroliers, méthanier : jusqu'à 50 navires auraient subi une cyberattaque via des pare-feu FortiGate non patchés. Washington soupçonne l'Iran. Le post Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les États-Unis a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 33.8,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "lebigdata",
-   "numerama",
-   "securityweek",
-   "silicon",
-   "zataz"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.032328+00:00"
- },
- {
-  "id": "1cfcf26f6e5a",
-  "source": "itconnect",
-  "titre": "Signature NTLM : les mises à jour de novembre 2026 perturbent l’authentification sur Windows",
-  "lien": "https://www.it-connect.fr/windows-novembre-2026-echec-authentification-ntlm-proxy-sso/",
-  "date": "2026-11-26T05:17:49+00:00",
-  "resume": "Depuis les mises à jour Windows de novembre 2026, l'authentification NTLM peut échouer dans certains cas, notamment avec les proxys et certains SSO. Le post Signature NTLM : les mises à jour de novembre 2026 perturbent l’authentification sur Windows a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 54,
-  "criteres": {
-   "source": 33.8,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "certfr",
-   "heise",
-   "lemagit",
-   "numerama",
-   "theregister"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.032328+00:00"
- },
- {
   "id": "cd5b01d2b4b4",
   "source": "lmi",
   "titre": "De faux tests de recrutement ciblent les développeurs .NET via NuGet",
@@ -655,7 +541,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -677,6 +563,44 @@
   "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
+  "id": "8f1b8ece031e",
+  "source": "bleeping",
+  "titre": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
+  "lien": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
+  "date": "2026-11-26T21:06:22+00:00",
+  "resume": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 36.0,
+   "criticite": 4,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "openai"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lebigdata",
+   "securityweek"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:41.877946+00:00"
+ },
+ {
   "id": "c2432cbd2f95",
   "source": "thn",
   "titre": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
@@ -690,7 +614,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -727,7 +651,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -750,6 +674,81 @@
   "collecte": "2026-11-27T14:45:42.317291+00:00"
  },
  {
+  "id": "5c5cb06e0356",
+  "source": "itconnect",
+  "titre": "Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les États-Unis",
+  "lien": "https://www.it-connect.fr/navires-pirates-iran-fortigate/",
+  "date": "2026-11-26T16:14:00+00:00",
+  "resume": "Pétroliers, méthanier : jusqu'à 50 navires auraient subi une cyberattaque via des pare-feu FortiGate non patchés. Washington soupçonne l'Iran. Le post Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les États-Unis a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 53,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "lebigdata",
+   "numerama",
+   "securityweek",
+   "silicon",
+   "zataz"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.032328+00:00"
+ },
+ {
+  "id": "1cfcf26f6e5a",
+  "source": "itconnect",
+  "titre": "Signature NTLM : les mises à jour de novembre 2026 perturbent l’authentification sur Windows",
+  "lien": "https://www.it-connect.fr/windows-novembre-2026-echec-authentification-ntlm-proxy-sso/",
+  "date": "2026-11-26T05:17:49+00:00",
+  "resume": "Depuis les mises à jour Windows de novembre 2026, l'authentification NTLM peut échouer dans certains cas, notamment avec les proxys et certains SSO. Le post Signature NTLM : les mises à jour de novembre 2026 perturbent l’authentification sur Windows a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "certfr",
+   "heise",
+   "lemagit",
+   "numerama",
+   "theregister"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.032328+00:00"
+ },
+ {
   "id": "a2a7759f5208",
   "source": "lemagit",
   "titre": "IA sur site : Microsoft Azure s’associe à Dell",
@@ -765,7 +764,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -905,7 +904,7 @@
   "sous_themes": [],
   "score": 52,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -976,7 +975,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 33.1,
+   "source": 33.0,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -1012,9 +1011,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 51,
+  "score": 50,
   "criteres": {
-   "source": 33.8,
+   "source": 33.0,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -1050,9 +1049,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 49,
+  "score": 50,
   "criteres": {
-   "source": 34.8,
+   "source": 35.5,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1073,44 +1072,6 @@
   "collecte": "2026-11-27T14:45:32.190203+00:00"
  },
  {
-  "id": "8abd31101229",
-  "source": "securityweek",
-  "titre": "1Password Breach Exposes Customer Data, Internal Source Code",
-  "lien": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
-  "date": "2026-11-26T08:32:10+00:00",
-  "resume": "A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 49,
-  "criteres": {
-   "source": 35.6,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:42.441940+00:00"
- },
- {
   "id": "16b86adf49a4",
   "source": "thn",
   "titre": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
@@ -1126,7 +1087,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1164,7 +1125,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 13,
    "corroboration": 0,
    "bruit": 0,
@@ -1201,7 +1162,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 34.4,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1220,6 +1181,44 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:42.317291+00:00"
+ },
+ {
+  "id": "8abd31101229",
+  "source": "securityweek",
+  "titre": "1Password Breach Exposes Customer Data, Internal Source Code",
+  "lien": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
+  "date": "2026-11-26T08:32:10+00:00",
+  "resume": "A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 48,
+  "criteres": {
+   "source": 35.4,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:42.441940+00:00"
  },
  {
   "id": "1b19f1a5b604",
@@ -1315,7 +1314,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1346,7 +1345,7 @@
   "sous_themes": [],
   "score": 42,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1400,6 +1399,39 @@
   "collecte": "2026-11-27T14:45:44.590005+00:00"
  },
  {
+  "id": "02b9563d2517",
+  "source": "therecord",
+  "titre": "UK’s long-awaited National Cyber Action Plan delayed until December",
+  "lien": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
+  "date": "2026-11-26T00:00:00+00:00",
+  "resume": "Officials, who had planned to publish the document in mid-November, now aim to unveil the strategy for defending the wider economy against state-backed and criminal hackers on December 9.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 41,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "darkreading"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.324469+00:00"
+ },
+ {
   "id": "e09bd2e60dbe",
   "source": "itconnect",
   "titre": "AdGuard Home passe en version 1.0 : découvrez la nouvelle interface !",
@@ -1409,9 +1441,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 41,
+  "score": 40,
   "criteres": {
-   "source": 33.8,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1446,7 +1478,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 35.4,
+   "source": 34.9,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -1567,39 +1599,6 @@
   "collecte": "2026-11-27T14:45:39.067135+00:00"
  },
  {
-  "id": "02b9563d2517",
-  "source": "therecord",
-  "titre": "UK’s long-awaited National Cyber Action Plan delayed until December",
-  "lien": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
-  "date": "2026-11-26T00:00:00+00:00",
-  "resume": "Officials, who had planned to publish the document in mid-November, now aim to unveil the strategy for defending the wider economy against state-backed and criminal hackers on December 9.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 40,
-  "criteres": {
-   "source": 33.1,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "darkreading"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.324469+00:00"
- },
- {
   "id": "dde8ea433cc1",
   "source": "lmi",
   "titre": "Les lunettes Meta dans le viseur de la justice néerlandaise",
@@ -1611,7 +1610,7 @@
   "sous_themes": [],
   "score": 39,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -1708,7 +1707,7 @@
   ],
   "score": 38,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1761,6 +1760,171 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
+  "id": "3f80f4237ce5",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Tenable (26 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1625/",
+  "date": "2026-11-26T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Tenable. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une injection SQL (SQLi) et un contournement de la politique de sécurité.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "df71bdb3e4ca",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits NetApp (26 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1626/",
+  "date": "2026-11-26T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits NetApp. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "f30285bb266a",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Mattermost Server (26 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1627/",
+  "date": "2026-11-26T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "f202339cc1f2",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans GitLab (26 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1624/",
+  "date": "2026-11-26T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "ba1a6e951d88",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Veeam (26 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1629/",
+  "date": "2026-11-26T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Veeam. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance. L'éditeur fournit également une mesure de contournement provisoire.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
   "id": "6c23964717ce",
   "source": "actuia",
   "titre": "OpenAI revendique une limite de vitesse pour le calcul qui fait tourner l'IA",
@@ -1776,7 +1940,7 @@
   ],
   "score": 36,
   "criteres": {
-   "source": 31.9,
+   "source": 31.6,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -1794,39 +1958,6 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:36.175315+00:00"
- },
- {
-  "id": "cb23e74ee6c7",
-  "source": "securityweek",
-  "titre": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
-  "lien": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/",
-  "date": "2026-11-26T09:12:26+00:00",
-  "resume": "Drupal warns that its previous installer patch left some websites vulnerable to takeover, with attackers already exploiting the gap. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 36,
-  "criteres": {
-   "source": 35.6,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:42.441940+00:00"
  },
  {
   "id": "7d45c1d0940a",
@@ -1862,12 +1993,12 @@
   "collecte": "2026-11-27T14:45:44.690857+00:00"
  },
  {
-  "id": "3f80f4237ce5",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Tenable (26 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1625/",
-  "date": "2026-11-26T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Tenable. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une injection SQL (SQLi) et un contournement de la politique de sécurité.",
+  "id": "cb23e74ee6c7",
+  "source": "securityweek",
+  "titre": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
+  "lien": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/",
+  "date": "2026-11-26T09:12:26+00:00",
+  "resume": "Drupal warns that its previous installer patch left some websites vulnerable to takeover, with attackers already exploiting the gap. ",
   "horizon": "H1",
   "themes": [
    "H1"
@@ -1877,7 +2008,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.8,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1892,172 +2023,7 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "df71bdb3e4ca",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits NetApp (26 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1626/",
-  "date": "2026-11-26T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits NetApp. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "f30285bb266a",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Mattermost Server (26 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1627/",
-  "date": "2026-11-26T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "f202339cc1f2",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans GitLab (26 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1624/",
-  "date": "2026-11-26T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "ba1a6e951d88",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Veeam (26 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1629/",
-  "date": "2026-11-26T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Veeam. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance. L'éditeur fournit également une mesure de contournement provisoire.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "0ebbcaf4f771",
-  "source": "itconnect",
-  "titre": "Cyberattaque 1Password : devez-vous vous inquiéter pour vos mots de passe ?",
-  "lien": "https://www.it-connect.fr/cyberattaque-1password-novembre-2026/",
-  "date": "2026-11-26T05:51:00+00:00",
-  "resume": "1Password confirme une cyberattaque : des données clients volées sur des serveurs suite à la compromission du compte GitHub d'un salarié. Le post Cyberattaque 1Password : devez-vous vous inquiéter pour vos mots de passe ? a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 33.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.032328+00:00"
+  "collecte": "2026-11-27T14:45:42.441940+00:00"
  },
  {
   "id": "fc783a698f25",
@@ -2073,7 +2039,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2106,7 +2072,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 33.7,
+   "source": 33.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2122,6 +2088,39 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:34.108628+00:00"
+ },
+ {
+  "id": "0ebbcaf4f771",
+  "source": "itconnect",
+  "titre": "Cyberattaque 1Password : devez-vous vous inquiéter pour vos mots de passe ?",
+  "lien": "https://www.it-connect.fr/cyberattaque-1password-novembre-2026/",
+  "date": "2026-11-26T05:51:00+00:00",
+  "resume": "1Password confirme une cyberattaque : des données clients volées sur des serveurs suite à la compromission du compte GitHub d'un salarié. Le post Cyberattaque 1Password : devez-vous vous inquiéter pour vos mots de passe ? a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 33,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.032328+00:00"
  },
  {
   "id": "a4dd7057cc94",
@@ -2166,7 +2165,7 @@
   "sous_themes": [],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2203,7 +2202,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.7,
+   "source": 31.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2236,7 +2235,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 31.9,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2337,7 +2336,7 @@
   ],
   "score": 21,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,
@@ -2373,7 +2372,7 @@
   "sous_themes": [],
   "score": 8,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": -35,
@@ -2404,7 +2403,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 33.8,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
