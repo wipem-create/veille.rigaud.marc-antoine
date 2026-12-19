@@ -15,9 +15,9 @@
    "H1:Vulnérabilités & correctifs",
    "H3:Durcissement & DevSecOps"
   ],
-  "score": 65,
+  "score": 64,
   "criteres": {
-   "source": 33.0,
+   "source": 32.4,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -26,7 +26,7 @@
    ]
   },
   "retenu": true,
-  "une": true,
+  "une": false,
   "flash": false,
   "signal": false,
   "signal_termes": [],
@@ -98,7 +98,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 36.0,
+   "source": 35.8,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -134,9 +134,9 @@
   "sous_themes": [
    "H3:Détection & threat hunting"
   ],
-  "score": 56,
+  "score": 54,
   "criteres": {
-   "source": 32.8,
+   "source": 30.6,
    "criticite": 16,
    "corroboration": 7,
    "bruit": 0,
@@ -174,7 +174,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -208,9 +208,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 47,
+  "score": 45,
   "criteres": {
-   "source": 32.8,
+   "source": 30.6,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -231,6 +231,41 @@
   "collecte": "2026-11-30T16:39:17.773930+00:00"
  },
  {
+  "id": "c32552d5607f",
+  "source": "bleeping",
+  "titre": "Webz.io launches self-service dark web APIs with free monthly credits",
+  "lien": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+  "date": "2026-11-29T14:20:29+00:00",
+  "resume": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 35.8,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:16.221733+00:00"
+ },
+ {
   "id": "2815cf69aad9",
   "source": "sans",
   "titre": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
@@ -244,9 +279,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 44,
+  "score": 42,
   "criteres": {
-   "source": 32.8,
+   "source": 30.6,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
@@ -268,41 +303,6 @@
   "collecte": "2026-11-30T16:39:17.773930+00:00"
  },
  {
-  "id": "c32552d5607f",
-  "source": "bleeping",
-  "titre": "Webz.io launches self-service dark web APIs with free monthly credits",
-  "lien": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-  "date": "2026-11-29T14:20:29+00:00",
-  "resume": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 36.0,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:16.221733+00:00"
- },
- {
   "id": "e81be04dac9b",
   "source": "msft",
   "titre": "Defending against ARTEX with Microsoft Perception",
@@ -316,9 +316,9 @@
   "sous_themes": [
    "H3:Détection & threat hunting"
   ],
-  "score": 36,
+  "score": 37,
   "criteres": {
-   "source": 30.4,
+   "source": 31.0,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,

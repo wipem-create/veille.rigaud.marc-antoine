@@ -57,9 +57,9 @@
    "H3:Détection & threat hunting",
    "H3:Réponse à incident & forensic"
   ],
-  "score": 75,
+  "score": 76,
   "criteres": {
-   "source": 31.0,
+   "source": 31.9,
    "criticite": 30,
    "corroboration": 14,
    "bruit": 0,
@@ -105,7 +105,7 @@
   ],
   "score": 73,
   "criteres": {
-   "source": 33.0,
+   "source": 33.1,
    "criticite": 20,
    "corroboration": 20,
    "bruit": 0,
@@ -189,7 +189,7 @@
   ],
   "score": 68,
   "criteres": {
-   "source": 33.0,
+   "source": 33.1,
    "criticite": 15,
    "corroboration": 20,
    "bruit": 0,
@@ -230,7 +230,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 36.0,
+   "source": 35.8,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -374,6 +374,45 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "767eaa89e7b0",
+  "source": "elastic",
+  "titre": "Thinking fast about prompt injection: New System 1 models in Elastic",
+  "lien": "https://www.elastic.co/security-labs/blog/prompt-injection-detection-ai-agents",
+  "date": "2026-11-23T08:00:15+00:00",
+  "resume": "Quatre petits modèles notent le trafic GenAI à l'indexation pour repérer les injections de prompt avant escalade vers un LLM.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche",
+   "H2:Sécurité de l'IA"
+  ],
+  "score": 58,
+  "criteres": {
+   "source": 31.9,
+   "criticite": 12,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "injection"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "silicon",
+   "thn"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "46a2f9e8ab88",
   "source": "actuia",
   "titre": "Les prix de près d'un marchand sur deux échappent aux robots d'IA",
@@ -387,9 +426,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 58,
+  "score": 57,
   "criteres": {
-   "source": 31.6,
+   "source": 30.8,
    "criticite": 19,
    "corroboration": 7,
    "bruit": 0,
@@ -427,9 +466,9 @@
    "H1:Fuites & intrusions",
    "H1:Menaces & APT"
   ],
-  "score": 58,
+  "score": 57,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -468,9 +507,9 @@
    "H2:Marché & industrie",
    "H2:Modèles & recherche"
   ],
-  "score": 57,
+  "score": 56,
   "criteres": {
-   "source": 31.6,
+   "source": 30.8,
    "criticite": 18,
    "corroboration": 7,
    "bruit": 0,
@@ -494,45 +533,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "767eaa89e7b0",
-  "source": "elastic",
-  "titre": "Thinking fast about prompt injection: New System 1 models in Elastic",
-  "lien": "https://www.elastic.co/security-labs/blog/prompt-injection-detection-ai-agents",
-  "date": "2026-11-23T08:00:15+00:00",
-  "resume": "Quatre petits modèles notent le trafic GenAI à l'indexation pour repérer les injections de prompt avant escalade vers un LLM.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche",
-   "H2:Sécurité de l'IA"
-  ],
-  "score": 57,
-  "criteres": {
-   "source": 31.0,
-   "criticite": 12,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "injection"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "silicon",
-   "thn"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "2cdd023b46c5",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans les produits Palo Alto Networks (23 novembre 2026)",
@@ -546,9 +546,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 56,
+  "score": 55,
   "criteres": {
-   "source": 35.5,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -587,7 +587,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 28.8,
+   "source": 28.9,
    "criticite": 11,
    "corroboration": 14,
    "bruit": 0,
@@ -649,6 +649,48 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "2b38b97acd88",
+  "source": "elastic",
+  "titre": "Press play on Elastic Security 9.6, banger after banger",
+  "lien": "https://www.elastic.co/security-labs/blog/elastic-security-9-6-release-highlights",
+  "date": "2026-11-23T12:34:52+00:00",
+  "resume": "AlertZero (agents IA de triage d'alertes soumis à approbation), protection ransomware Linux et analyse mémoire YARA.",
+  "horizon": "H3",
+  "themes": [
+   "H1",
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion",
+   "H2:Agents IA",
+   "H3:Automatisation & IA au SOC",
+   "H3:Détection & threat hunting"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 31.9,
+   "criticite": 22,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "yara",
+    "alert",
+    "9.6"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "ccfdc9ea16cd",
   "source": "theregister",
   "titre": "Google claims last week’s critical VMware bug was under attack in September",
@@ -662,9 +704,9 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 54,
+  "score": 53,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -687,34 +729,33 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "2b38b97acd88",
+  "id": "cba4feb91c25",
   "source": "elastic",
-  "titre": "Press play on Elastic Security 9.6, banger after banger",
-  "lien": "https://www.elastic.co/security-labs/blog/elastic-security-9-6-release-highlights",
-  "date": "2026-11-23T12:34:52+00:00",
-  "resume": "AlertZero (agents IA de triage d'alertes soumis à approbation), protection ransomware Linux et analyse mémoire YARA.",
-  "horizon": "H3",
+  "titre": "Elastic ships 143 detection rules for AI agents and LLM platforms",
+  "lien": "https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp",
+  "date": "2026-11-23T10:50:41+00:00",
+  "resume": "143 règles de détection couvrant agents de code, serveurs MCP malveillants et vol de clés API d'IA.",
+  "horizon": "H2",
   "themes": [
-   "H1",
    "H2",
    "H3"
   ],
   "sous_themes": [
-   "H1:Rançongiciels & extorsion",
    "H2:Agents IA",
+   "H2:Modèles & recherche",
+   "H2:Usages & outils",
    "H3:Automatisation & IA au SOC",
    "H3:Détection & threat hunting"
   ],
-  "score": 53,
+  "score": 52,
   "criteres": {
-   "source": 31.0,
-   "criticite": 22,
+   "source": 31.9,
+   "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "yara",
-    "alert",
-    "9.6"
+    "vol de",
+    "agent"
    ]
   },
   "retenu": true,
@@ -743,9 +784,9 @@
    "H2:Modèles & recherche",
    "H2:Sécurité de l'IA"
   ],
-  "score": 52,
+  "score": 51,
   "criteres": {
-   "source": 31.6,
+   "source": 30.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -781,9 +822,9 @@
    "H1:Phishing & fraude",
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 52,
+  "score": 51,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -816,9 +857,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 52,
+  "score": 51,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
@@ -837,47 +878,6 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "cba4feb91c25",
-  "source": "elastic",
-  "titre": "Elastic ships 143 detection rules for AI agents and LLM platforms",
-  "lien": "https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp",
-  "date": "2026-11-23T10:50:41+00:00",
-  "resume": "143 règles de détection couvrant agents de code, serveurs MCP malveillants et vol de clés API d'IA.",
-  "horizon": "H2",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Modèles & recherche",
-   "H2:Usages & outils",
-   "H3:Automatisation & IA au SOC",
-   "H3:Détection & threat hunting"
-  ],
-  "score": 51,
-  "criteres": {
-   "source": 31.0,
-   "criticite": 20,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "vol de",
-    "agent"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "f1d63006030b",
@@ -933,7 +933,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 33.0,
+   "source": 33.1,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -1004,7 +1004,7 @@
   "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 33.0,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1040,9 +1040,9 @@
    "H1:Fuites & intrusions",
    "H3:Durcissement & DevSecOps"
   ],
-  "score": 46,
+  "score": 45,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 14,
    "corroboration": 0,
    "bruit": 0,
@@ -1063,41 +1063,6 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "06bfc2478693",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Microsoft Edge (23 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1603/",
-  "date": "2026-11-23T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 43,
-  "criteres": {
-   "source": 35.5,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "huggingface"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
   "id": "2faa98dfd7df",
   "source": "zataz",
   "titre": "Cleverbridge confirme un vol de données bancaires",
@@ -1113,7 +1078,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 28.8,
+   "source": 28.9,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1135,6 +1100,41 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "06bfc2478693",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Microsoft Edge (23 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1603/",
+  "date": "2026-11-23T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 34.7,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "huggingface"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
   "id": "f2ea8af31204",
   "source": "actuia",
   "titre": "La résolution mondiale sur l'IA à l'école vise d'abord les éditeurs",
@@ -1148,9 +1148,9 @@
   "sous_themes": [
    "H2:Régulation & éthique"
   ],
-  "score": 42,
+  "score": 41,
   "criteres": {
-   "source": 31.6,
+   "source": 30.8,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -1183,9 +1183,9 @@
   "sous_themes": [
    "H2:Régulation & éthique"
   ],
-  "score": 42,
+  "score": 41,
   "criteres": {
-   "source": 31.6,
+   "source": 30.8,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -1216,7 +1216,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 33.0,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1251,9 +1251,9 @@
    "H1:Vulnérabilités & correctifs",
    "H2:Modèles & recherche"
   ],
-  "score": 39,
+  "score": 38,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1285,9 +1285,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 39,
+  "score": 38,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1321,9 +1321,9 @@
    "H2:Marché & industrie",
    "H2:Modèles & recherche"
   ],
-  "score": 38,
+  "score": 37,
   "criteres": {
-   "source": 31.6,
+   "source": 30.8,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1356,9 +1356,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 38,
+  "score": 37,
   "criteres": {
-   "source": 29.6,
+   "source": 28.8,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -1389,9 +1389,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 38,
+  "score": 37,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1409,76 +1409,6 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "c44d222e325a",
-  "source": "actuia",
-  "titre": "Nvidia rappelle Jensen Huang à sa tête onze jours après sa démission",
-  "lien": "https://www.actuia.com/actualite/nvidia-rappelle-jensen-huang-a-sa-tete-onze-jours-apres-sa-demission/",
-  "date": "2026-11-23T17:50:26+00:00",
-  "resume": "Le conseil de Nvidia vote le retour de Jensen Huang à la direction générale ; une enquête interne se poursuit.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 36,
-  "criteres": {
-   "source": 31.6,
-   "criticite": 4,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "nvidia"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "b423867a4c69",
-  "source": "actuia",
-  "titre": "L'action Anthropic frôle son prix d'introduction à sa deuxième séance",
-  "lien": "https://www.actuia.com/actualite/laction-anthropic-frole-son-prix-dintroduction-a-sa-deuxieme-seance/",
-  "date": "2026-11-23T09:30:00+00:00",
-  "resume": "Après une première séance euphorique, l'action Anthropic recule vers son prix d'introduction dans un marché tech en repli.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 36,
-  "criteres": {
-   "source": 31.6,
-   "criticite": 4,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "anthropic"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "bd0756bfa731",
@@ -1518,6 +1448,76 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "c44d222e325a",
+  "source": "actuia",
+  "titre": "Nvidia rappelle Jensen Huang à sa tête onze jours après sa démission",
+  "lien": "https://www.actuia.com/actualite/nvidia-rappelle-jensen-huang-a-sa-tete-onze-jours-apres-sa-demission/",
+  "date": "2026-11-23T17:50:26+00:00",
+  "resume": "Le conseil de Nvidia vote le retour de Jensen Huang à la direction générale ; une enquête interne se poursuit.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 30.8,
+   "criticite": 4,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "nvidia"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "b423867a4c69",
+  "source": "actuia",
+  "titre": "L'action Anthropic frôle son prix d'introduction à sa deuxième séance",
+  "lien": "https://www.actuia.com/actualite/laction-anthropic-frole-son-prix-dintroduction-a-sa-deuxieme-seance/",
+  "date": "2026-11-23T09:30:00+00:00",
+  "resume": "Après une première séance euphorique, l'action Anthropic recule vers son prix d'introduction dans un marché tech en repli.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 30.8,
+   "criticite": 4,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "anthropic"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "85d3a03e26e7",
   "source": "certfr",
   "titre": "Bulletin d'actualité CERTFR-2026-ACT-049 (23 novembre 2026)",
@@ -1532,9 +1532,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 35.5,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1565,9 +1565,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 35.5,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1598,9 +1598,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 35.5,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1631,9 +1631,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 35.5,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1664,9 +1664,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 35.5,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1697,9 +1697,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 35.5,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1730,9 +1730,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 35.5,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1763,9 +1763,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 35.5,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1801,7 +1801,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 28.8,
+   "source": 28.9,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -1834,9 +1834,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.6,
+   "source": 30.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1863,9 +1863,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1892,9 +1892,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1927,7 +1927,7 @@
   ],
   "score": 29,
   "criteres": {
-   "source": 28.8,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1960,7 +1960,7 @@
   ],
   "score": 29,
   "criteres": {
-   "source": 28.8,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1991,7 +1991,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 28.8,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2025,7 +2025,7 @@
   ],
   "score": 29,
   "criteres": {
-   "source": 28.8,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2121,7 +2121,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 32.8,
+   "source": 30.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

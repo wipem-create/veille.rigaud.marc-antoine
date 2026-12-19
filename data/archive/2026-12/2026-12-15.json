@@ -1,5 +1,47 @@
 [
  {
+  "id": "928ca6903208",
+  "source": "theregister",
+  "titre": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+  "lien": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+  "date": "2026-12-15T22:21:04+00:00",
+  "resume": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H3:Durcissement & DevSecOps"
+  ],
+  "score": 70,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 25,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "exploited",
+    "critical",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
   "id": "4167f132391f",
   "source": "thn",
   "titre": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
@@ -84,86 +126,6 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
-  "id": "928ca6903208",
-  "source": "theregister",
-  "titre": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
-  "lien": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
-  "date": "2026-12-15T22:21:04+00:00",
-  "resume": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H3:Durcissement & DevSecOps"
-  ],
-  "score": 64,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 25,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "exploited",
-    "critical",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
-  "id": "1452137427ae",
-  "source": "darkreading",
-  "titre": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-  "lien": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-  "date": "2026-12-15T22:27:20+00:00",
-  "resume": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Rançongiciels & extorsion"
-  ],
-  "score": 61,
-  "criteres": {
-   "source": 33.0,
-   "criticite": 8,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "ransomware"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "therecord",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.308789+00:00"
- },
- {
   "id": "baf2bd7541d7",
   "source": "msft",
   "titre": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
@@ -177,9 +139,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 61,
+  "score": 62,
   "criteres": {
-   "source": 30.4,
+   "source": 31.0,
    "criticite": 24,
    "corroboration": 7,
    "bruit": 0,
@@ -203,6 +165,45 @@
   "collecte": "2026-12-18T10:57:58.038688+00:00"
  },
  {
+  "id": "1452137427ae",
+  "source": "darkreading",
+  "titre": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+  "lien": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+  "date": "2026-12-15T22:27:20+00:00",
+  "resume": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 61,
+  "criteres": {
+   "source": 33.1,
+   "criticite": 8,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "ransomware"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "therecord",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.308789+00:00"
+ },
+ {
   "id": "311a28563b89",
   "source": "lemagit",
   "titre": "GPT-6.3 Astra : OpenAI doit à nouveau faire ses preuves",
@@ -218,7 +219,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 34.9,
+   "source": 35.4,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -274,9 +275,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "actuia",
+   "lebigdata",
    "lemagit",
    "silicon",
    "zataz"
@@ -339,7 +341,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 33.0,
+   "source": 33.1,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -476,18 +478,24 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
-  "id": "b0b0167c17bb",
-  "source": "theregister",
-  "titre": "Apple delays Watch features that overheard more than wearers bargained for",
-  "lien": "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696",
-  "date": "2026-12-15T15:46:00+00:00",
-  "resume": "Siri Recap and Live Rewind remain in beta as New Hampshire reviews consent and privacy concerns",
+  "id": "210fa554ede1",
+  "source": "darkreading",
+  "titre": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+  "lien": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+  "date": "2026-12-15T22:06:45+00:00",
+  "resume": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
   "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 52,
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H2:Agents IA"
+  ],
+  "score": 53,
   "criteres": {
-   "source": 31.5,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -499,90 +507,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 4,
   "corrobore_par": [
-   "lebigdata",
-   "lmi",
-   "numerama",
+   "bleeping",
+   "securityweek",
    "thn"
   ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
-  "id": "0bc678cede38",
-  "source": "theregister",
-  "titre": "AJ Bell admits intruder accessed customer account information",
-  "lien": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
-  "date": "2026-12-15T09:28:00+00:00",
-  "resume": "Another British investment platform falls victim to a security breach in less than a week",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 6,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "therecord"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
-  "id": "95f3f0d4ae0b",
-  "source": "sans",
-  "titre": "Apple Patches December 2026, (Tue, Dec 15th)",
-  "lien": "https://isc.sans.edu/diary/rss/33626",
-  "date": "2026-12-15T13:33:19+00:00",
-  "resume": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 12,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "exploited"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "securityweek"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.899004+00:00"
+  "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
   "id": "ba4e2d6f3efd",
@@ -621,6 +553,115 @@
   "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
+  "id": "b0b0167c17bb",
+  "source": "theregister",
+  "titre": "Apple delays Watch features that overheard more than wearers bargained for",
+  "lien": "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696",
+  "date": "2026-12-15T15:46:00+00:00",
+  "resume": "Siri Recap and Live Rewind remain in beta as New Hampshire reviews consent and privacy concerns",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 51,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "lebigdata",
+   "lmi",
+   "numerama",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
+  "id": "0bc678cede38",
+  "source": "theregister",
+  "titre": "AJ Bell admits intruder accessed customer account information",
+  "lien": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
+  "date": "2026-12-15T09:28:00+00:00",
+  "resume": "Another British investment platform falls victim to a security breach in less than a week",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 51,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "therecord"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
+  "id": "95f3f0d4ae0b",
+  "source": "sans",
+  "titre": "Apple Patches December 2026, (Tue, Dec 15th)",
+  "lien": "https://isc.sans.edu/diary/rss/33626",
+  "date": "2026-12-15T13:33:19+00:00",
+  "resume": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 50,
+  "criteres": {
+   "source": 30.6,
+   "criticite": 12,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "exploited"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "securityweek"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.899004+00:00"
+ },
+ {
   "id": "e4df7c70f289",
   "source": "certfr",
   "titre": "Vulnérabilité dans GitLab (15 décembre 2026)",
@@ -634,9 +675,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 50,
+  "score": 49,
   "criteres": {
-   "source": 35.5,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -670,9 +711,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 50,
+  "score": 49,
   "criteres": {
-   "source": 29.6,
+   "source": 28.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -695,6 +736,43 @@
   "collecte": "2026-12-18T10:57:58.599530+00:00"
  },
  {
+  "id": "f42452744253",
+  "source": "lemagit",
+  "titre": "NemesIIS : après les rançongiciels, place au ver",
+  "lien": "https://www.lemagit.fr/actualites/366655822/NemesIIS-apres-les-rancongiciels-place-au-ver",
+  "date": "2026-12-15T12:26:00+00:00",
+  "resume": "La vulnérabilité CVE-2026-142748 continue de faire parler d’elle, avec notamment non pas un, mais deux ransomwares déployés dans le sillage de son exploitation, ainsi qu’un ver.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 48,
+  "criteres": {
+   "source": 35.4,
+   "criticite": 13,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "rançongiciel",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:50.067164+00:00"
+ },
+ {
   "id": "e62a0f132902",
   "source": "actuia",
   "titre": "Les banques qui ont introduit Anthropic en Bourse lancent leur suivi du titre à l'achat",
@@ -708,9 +786,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 49,
+  "score": 48,
   "criteres": {
-   "source": 31.6,
+   "source": 30.8,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -731,43 +809,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:53.351572+00:00"
- },
- {
-  "id": "f42452744253",
-  "source": "lemagit",
-  "titre": "NemesIIS : après les rançongiciels, place au ver",
-  "lien": "https://www.lemagit.fr/actualites/366655822/NemesIIS-apres-les-rancongiciels-place-au-ver",
-  "date": "2026-12-15T12:26:00+00:00",
-  "resume": "La vulnérabilité CVE-2026-142748 continue de faire parler d’elle, avec notamment non pas un, mais deux ransomwares déployés dans le sillage de son exploitation, ainsi qu’un ver.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Rançongiciels & extorsion",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 48,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 13,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "rançongiciel",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
   "id": "b3ffcf4ed7a6",
@@ -811,9 +852,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 47,
+  "score": 46,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 15,
    "corroboration": 0,
    "bruit": 0,
@@ -831,44 +872,6 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
-  "id": "210fa554ede1",
-  "source": "darkreading",
-  "titre": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-  "lien": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-  "date": "2026-12-15T22:06:45+00:00",
-  "resume": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT",
-   "H2:Agents IA"
-  ],
-  "score": 47,
-  "criteres": {
-   "source": 33.0,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
   "id": "9dcaa93dc5f8",
@@ -920,9 +923,9 @@
    "H1:Menaces & APT",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 45,
+  "score": 44,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -930,7 +933,7 @@
     "data theft"
    ]
   },
-  "retenu": true,
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
@@ -959,7 +962,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 34.9,
+   "source": 35.4,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -994,7 +997,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 28.8,
+   "source": 28.9,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1032,7 +1035,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 28.8,
+   "source": 28.9,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1069,7 +1072,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 34.9,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1104,7 +1107,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 34.9,
+   "source": 35.4,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1209,7 +1212,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 33.0,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1269,9 +1272,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 39,
+  "score": 38,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1300,9 +1303,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 29.6,
+   "source": 28.8,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1407,7 +1410,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 33.0,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1467,9 +1470,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1501,9 +1504,9 @@
    "H2:Modèles & recherche",
    "H2:Sécurité de l'IA"
   ],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1521,6 +1524,35 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
+  "id": "6d845bf025ee",
+  "source": "zataz",
+  "titre": "Une vidéo pornographique publiée sur l’ENT d’un collège",
+  "lien": "https://www.zataz.com/ecole-outil-video/",
+  "date": "2026-12-15T10:16:54+00:00",
+  "resume": "Onze collégiens face à une vidéo porno sur la plateforme où ils consultent leurs devoirs. Bienvenue dans les 1ers outils pro des enfants ! ",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 29,
+  "criteres": {
+   "source": 28.9,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.983220+00:00"
+ },
+ {
   "id": "6132eef45443",
   "source": "huggingface",
   "titre": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
@@ -1530,9 +1562,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.6,
+   "source": 28.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1563,35 +1595,6 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 30,
-  "criteres": {
-   "source": 29.6,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.599530+00:00"
- },
- {
-  "id": "6d845bf025ee",
-  "source": "zataz",
-  "titre": "Une vidéo pornographique publiée sur l’ENT d’un collège",
-  "lien": "https://www.zataz.com/ecole-outil-video/",
-  "date": "2026-12-15T10:16:54+00:00",
-  "resume": "Onze collégiens face à une vidéo porno sur la plateforme où ils consultent leurs devoirs. Bienvenue dans les 1ers outils pro des enfants ! ",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
   "score": 29,
   "criteres": {
    "source": 28.8,
@@ -1609,7 +1612,7 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.983220+00:00"
+  "collecte": "2026-12-18T10:57:58.599530+00:00"
  },
  {
   "id": "d071be79fab7",
@@ -1623,7 +1626,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 32.8,
+   "source": 30.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

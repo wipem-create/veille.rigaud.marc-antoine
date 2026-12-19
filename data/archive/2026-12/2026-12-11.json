@@ -13,9 +13,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 69,
+  "score": 68,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 23,
    "corroboration": 14,
    "bruit": 0,
@@ -52,9 +52,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 67,
+  "score": 66,
   "criteres": {
-   "source": 35.5,
+   "source": 34.7,
    "criticite": 17,
    "corroboration": 14,
    "bruit": 0,
@@ -94,9 +94,9 @@
    "H2:Modèles & recherche",
    "H2:Régulation & éthique"
   ],
-  "score": 66,
+  "score": 65,
   "criteres": {
-   "source": 31.6,
+   "source": 30.8,
    "criticite": 27,
    "corroboration": 7,
    "bruit": 0,
@@ -136,7 +136,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 33.0,
+   "source": 33.1,
    "criticite": 20,
    "corroboration": 7,
    "bruit": 0,
@@ -184,9 +184,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 7,
   "corrobore_par": [
    "actuia",
+   "lebigdata",
    "lemagit",
    "numerama",
    "silicon",
@@ -194,6 +195,45 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:51.244799+00:00"
+ },
+ {
+  "id": "8b7093b5fe04",
+  "source": "msft",
+  "titre": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+  "lien": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+  "date": "2026-12-11T21:40:18+00:00",
+  "resume": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 58,
+  "criteres": {
+   "source": 31.0,
+   "criticite": 13,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "critical",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "certfr",
+   "lmi"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.038688+00:00"
  },
  {
   "id": "6b53f7357c33",
@@ -235,45 +275,6 @@
   "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
-  "id": "8b7093b5fe04",
-  "source": "msft",
-  "titre": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-  "lien": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-  "date": "2026-12-11T21:40:18+00:00",
-  "resume": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 57,
-  "criteres": {
-   "source": 30.4,
-   "criticite": 13,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "critical",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "certfr",
-   "lmi"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.038688+00:00"
- },
- {
   "id": "5fb3d2fe5763",
   "source": "darkreading",
   "titre": "International Police Take Down Chaos Ransomware, Arrest 4",
@@ -289,7 +290,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 33.0,
+   "source": 33.1,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -420,45 +421,6 @@
   "collecte": "2026-12-18T10:57:51.244799+00:00"
  },
  {
-  "id": "c3a8503f7ecd",
-  "source": "theregister",
-  "titre": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
-  "lien": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
-  "date": "2026-12-11T21:14:28+00:00",
-  "resume": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche",
-   "H2:Sécurité de l'IA"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 22,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "security",
-    "research",
-    "openai"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
   "id": "385b5f32f96e",
   "source": "elastic",
   "titre": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
@@ -476,9 +438,9 @@
    "H3:Journalisation & supervision",
    "H3:Réponse à incident & forensic"
   ],
-  "score": 53,
+  "score": 54,
   "criteres": {
-   "source": 31.0,
+   "source": 31.9,
    "criticite": 22,
    "corroboration": 0,
    "bruit": 0,
@@ -500,6 +462,45 @@
   "collecte": "2026-12-18T10:57:58.157668+00:00"
  },
  {
+  "id": "c3a8503f7ecd",
+  "source": "theregister",
+  "titre": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+  "lien": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+  "date": "2026-12-11T21:14:28+00:00",
+  "resume": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche",
+   "H2:Sécurité de l'IA"
+  ],
+  "score": 53,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 22,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "security",
+    "research",
+    "openai"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
   "id": "f256c00b4171",
   "source": "darkreading",
   "titre": "GitHub Tightens Security for Development Workflows, but Threats Persist",
@@ -513,7 +514,7 @@
   "sous_themes": [],
   "score": 52,
   "criteres": {
-   "source": 33.0,
+   "source": 33.1,
    "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
@@ -548,9 +549,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 50,
+  "score": 49,
   "criteres": {
-   "source": 35.5,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -619,9 +620,9 @@
    "H2:Sécurité de l'IA",
    "H2:Usages & outils"
   ],
-  "score": 46,
+  "score": 45,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -688,15 +689,15 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 44,
+  "score": 45,
   "criteres": {
-   "source": 30.4,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
    "motifs": []
   },
-  "retenu": false,
+  "retenu": true,
   "une": false,
   "flash": false,
   "signal": false,
@@ -709,183 +710,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:58.038688+00:00"
- },
- {
-  "id": "53e1e4c85bc2",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
-  "date": "2026-12-11T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 43,
-  "criteres": {
-   "source": 35.5,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
- },
- {
-  "id": "1b78e6b3edfc",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
-  "date": "2026-12-11T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 43,
-  "criteres": {
-   "source": 35.5,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
- },
- {
-  "id": "0e2b86b91cc9",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
-  "date": "2026-12-11T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H3:SOC & SIEM"
-  ],
-  "score": 43,
-  "criteres": {
-   "source": 35.5,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "securityweek"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
- },
- {
-  "id": "e653f40fe14e",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (11 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
-  "date": "2026-12-11T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 43,
-  "criteres": {
-   "source": 35.5,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
- },
- {
-  "id": "35603432f3db",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Stormshield Network Security (11 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
-  "date": "2026-12-11T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Stormshield Network Security. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS).",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 43,
-  "criteres": {
-   "source": 35.5,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "darkreading"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
  },
  {
   "id": "b6e4159ff78e",
@@ -925,6 +749,183 @@
   "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
+  "id": "53e1e4c85bc2",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
+  "date": "2026-12-11T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 34.7,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
+ },
+ {
+  "id": "1b78e6b3edfc",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
+  "date": "2026-12-11T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 34.7,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
+ },
+ {
+  "id": "0e2b86b91cc9",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
+  "date": "2026-12-11T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H3:SOC & SIEM"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 34.7,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "securityweek"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
+ },
+ {
+  "id": "e653f40fe14e",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (11 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
+  "date": "2026-12-11T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 34.7,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
+ },
+ {
+  "id": "35603432f3db",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Stormshield Network Security (11 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
+  "date": "2026-12-11T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Stormshield Network Security. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS).",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 34.7,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "darkreading"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
+ },
+ {
   "id": "8f6f16e85cfa",
   "source": "actuia",
   "titre": "Nscale suspend le chantier du centre de données promis à Anthropic en attendant son financement",
@@ -938,9 +939,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 42,
+  "score": 41,
   "criteres": {
-   "source": 31.6,
+   "source": 30.8,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -970,9 +971,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 41,
+  "score": 40,
   "criteres": {
-   "source": 31.6,
+   "source": 30.8,
    "criticite": 9,
    "corroboration": 0,
    "bruit": 0,
@@ -993,37 +994,6 @@
   "collecte": "2026-12-18T10:57:53.351572+00:00"
  },
  {
-  "id": "453d4a29c8bd",
-  "source": "theregister",
-  "titre": "GAIA-X needs a product, a price, and a support desk. Fast",
-  "lien": "https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692",
-  "date": "2026-12-11T10:15:00+00:00",
-  "resume": "Europe's digital sovereignty project spent years on architecture, forgot to make it easy for small suppliers, and now has 12 months to prove it can pay its way",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 37,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 5,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "europe"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
   "id": "1f0f37aca37a",
   "source": "elastic",
   "titre": "36 hours, no isolation: Automating containment for agentic attacks",
@@ -1040,9 +1010,9 @@
    "H3:Automatisation & IA au SOC",
    "H3:Durcissement & DevSecOps"
   ],
-  "score": 37,
+  "score": 38,
   "criteres": {
-   "source": 31.0,
+   "source": 31.9,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1062,6 +1032,37 @@
   "collecte": "2026-12-18T10:57:58.157668+00:00"
  },
  {
+  "id": "453d4a29c8bd",
+  "source": "theregister",
+  "titre": "GAIA-X needs a product, a price, and a support desk. Fast",
+  "lien": "https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692",
+  "date": "2026-12-11T10:15:00+00:00",
+  "resume": "Europe's digital sovereignty project spent years on architecture, forgot to make it easy for small suppliers, and now has 12 months to prove it can pay its way",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 36,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 5,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "europe"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
   "id": "4b5457b6b309",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
@@ -1075,9 +1076,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 35.5,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1108,9 +1109,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 35.5,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1141,9 +1142,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 35.5,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1174,9 +1175,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 35.5,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1207,9 +1208,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 35.5,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1240,9 +1241,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 35.5,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1273,9 +1274,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 35.5,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1306,9 +1307,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 35.5,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1359,66 +1360,6 @@
   "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
-  "id": "35ca9e4035b0",
-  "source": "theregister",
-  "titre": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",
-  "lien": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
-  "date": "2026-12-11T15:48:14+00:00",
-  "resume": "Jamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [
-   "H1:Rançongiciels & extorsion"
-  ],
-  "score": 32,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
-  "id": "a3305fab6687",
-  "source": "theregister",
-  "titre": "VIP passports exposed by Swiss cheese border security",
-  "lien": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
-  "date": "2026-12-11T14:01:00+00:00",
-  "resume": "Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 32,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
   "id": "e74ae65ec9ac",
   "source": "mittr",
   "titre": "Why dim software factories are the way forward",
@@ -1448,6 +1389,66 @@
   "collecte": "2026-12-18T10:57:58.441971+00:00"
  },
  {
+  "id": "35ca9e4035b0",
+  "source": "theregister",
+  "titre": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",
+  "lien": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
+  "date": "2026-12-11T15:48:14+00:00",
+  "resume": "Jamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 31,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
+  "id": "a3305fab6687",
+  "source": "theregister",
+  "titre": "VIP passports exposed by Swiss cheese border security",
+  "lien": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
+  "date": "2026-12-11T14:01:00+00:00",
+  "resume": "Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 31,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
   "id": "467fe8445973",
   "source": "krebs",
   "titre": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
@@ -1465,9 +1466,9 @@
    "H2:Marché & industrie",
    "H2:Modèles & recherche"
   ],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 31.2,
+   "source": 30.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1494,9 +1495,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.6,
+   "source": 28.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1525,9 +1526,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.6,
+   "source": 28.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,

@@ -59,7 +59,7 @@
   ],
   "score": 83,
   "criteres": {
-   "source": 36.0,
+   "source": 35.8,
    "criticite": 27,
    "corroboration": 20,
    "bruit": 0,
@@ -74,8 +74,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
+   "darkreading",
    "heise",
    "securityweek",
    "thn"
@@ -114,9 +115,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
+   "darkreading",
    "heise",
    "securityweek",
    "theregister"
@@ -195,15 +197,57 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
+   "darkreading",
    "heise",
    "theverge",
    "thn"
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:56.946168+00:00"
+ },
+ {
+  "id": "742f2ff90c19",
+  "source": "therecord",
+  "titre": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+  "lien": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+  "date": "2026-12-18T15:21:00+00:00",
+  "resume": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 70,
+  "criteres": {
+   "source": 33.1,
+   "criticite": 17,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "energy",
+    "data theft",
+    "europe"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "darkreading",
+   "heise"
+  ],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:58.986020+00:00"
  },
  {
   "id": "03fedc9e645c",
@@ -322,10 +366,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "lebigdata",
    "theregister",
+   "theverge",
    "thn"
   ],
   "iteration": 10,
@@ -345,9 +390,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 67,
+  "score": 66,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 15,
    "corroboration": 20,
    "bruit": 0,
@@ -414,28 +459,30 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
-  "id": "7608b57be984",
-  "source": "therecord",
-  "titre": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-  "lien": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-  "date": "2026-12-18T15:22:00+00:00",
-  "resume": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
+  "id": "9fe2e6e001aa",
+  "source": "thn",
+  "titre": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+  "lien": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+  "date": "2026-12-18T17:44:35+00:00",
+  "resume": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS…",
   "horizon": "H1",
   "themes": [
-   "H1"
+   "H1",
+   "H3"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs"
+   "H1:Vulnérabilités & correctifs",
+   "H3:Durcissement & DevSecOps"
   ],
-  "score": 65,
+  "score": 66,
   "criteres": {
    "source": 34.5,
-   "criticite": 11,
-   "corroboration": 20,
+   "criticite": 25,
+   "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "stolen",
+    "hackers exploit",
+    "critical",
     "cve-"
    ]
   },
@@ -445,17 +492,53 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 2,
   "corrobore_par": [
-   "certfr",
+   "theregister"
+  ],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:14.348821+00:00"
+ },
+ {
+  "id": "10516a361250",
+  "source": "darkreading",
+  "titre": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+  "lien": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+  "date": "2026-12-18T18:38:26+00:00",
+  "resume": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 65,
+  "criteres": {
+   "source": 33.1,
+   "criticite": 12,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "exploited"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "bleeping",
    "heise",
-   "itconnect",
-   "lmi",
+   "securityweek",
    "theregister",
    "thn"
   ],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:58.986020+00:00"
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:14.899798+00:00"
  },
  {
   "id": "066613d66828",
@@ -473,7 +556,7 @@
   ],
   "score": 64,
   "criteres": {
-   "source": 36.0,
+   "source": 35.8,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -579,6 +662,50 @@
   "collecte": "2026-12-18T16:40:57.917472+00:00"
  },
  {
+  "id": "7608b57be984",
+  "source": "therecord",
+  "titre": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+  "lien": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+  "date": "2026-12-18T15:22:00+00:00",
+  "resume": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 64,
+  "criteres": {
+   "source": 33.1,
+   "criticite": 11,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "stolen",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 7,
+  "corrobore_par": [
+   "certfr",
+   "heise",
+   "itconnect",
+   "lmi",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:58.986020+00:00"
+ },
+ {
   "id": "c5288eddbdb6",
   "source": "silicon",
   "titre": "Mistral lance Mistral 5 Nano et Flash, développés avec Nvidia",
@@ -620,27 +747,27 @@
   "collecte": "2026-12-18T16:40:52.354381+00:00"
  },
  {
-  "id": "0c2d4dbff935",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
-  "date": "2026-12-18T00:00:00+00:00",
-  "resume": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation REST de la console de gestion des appareils Secure Mobile...",
+  "id": "e58186e81b73",
+  "source": "bleeping",
+  "titre": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+  "lien": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+  "date": "2026-12-18T20:12:09+00:00",
+  "resume": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H1:Fuites & intrusions"
   ],
-  "score": 61,
+  "score": 62,
   "criteres": {
-   "source": 35.5,
-   "criticite": 5,
+   "source": 35.8,
+   "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "cve-"
+    "energy"
    ]
   },
   "retenu": true,
@@ -649,15 +776,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 4,
   "corrobore_par": [
-   "bleeping",
+   "darkreading",
    "heise",
-   "securityweek",
-   "thn"
+   "therecord"
   ],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:48.944651+00:00"
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:14.100408+00:00"
  },
  {
   "id": "6171dec4530a",
@@ -704,30 +830,27 @@
   "collecte": "2026-12-18T16:40:54.121627+00:00"
  },
  {
-  "id": "fab26c19fd3a",
-  "source": "sans",
-  "titre": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
-  "lien": "https://isc.sans.edu/diary/rss/33636",
-  "date": "2026-12-18T01:04:20+00:00",
-  "resume": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&#;x26;#;39;s) are flooded with variations…",
-  "horizon": "H3",
+  "id": "21967d9c7666",
+  "source": "darkreading",
+  "titre": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+  "date": "2026-12-18T21:36:22+00:00",
+  "resume": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+  "horizon": "H1",
   "themes": [
    "H1",
-   "H3"
+   "H2"
   ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H3:Réponse à incident & forensic"
-  ],
-  "score": 59,
+  "sous_themes": [],
+  "score": 61,
   "criteres": {
-   "source": 32.8,
-   "criticite": 12,
+   "source": 33.1,
+   "criticite": 14,
    "corroboration": 14,
    "bruit": 0,
    "motifs": [
-    "incident response",
-    "new"
+    "critical",
+    "energy"
    ]
   },
   "retenu": true,
@@ -738,11 +861,51 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "msft",
-   "theregister"
+   "bleeping",
+   "therecord"
   ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.899004+00:00"
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:14.899798+00:00"
+ },
+ {
+  "id": "0c2d4dbff935",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+  "date": "2026-12-18T00:00:00+00:00",
+  "resume": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation REST de la console de gestion des appareils Secure Mobile...",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 60,
+  "criteres": {
+   "source": 34.7,
+   "criticite": 5,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "bleeping",
+   "heise",
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:48.944651+00:00"
  },
  {
   "id": "edc7995cf85d",
@@ -761,7 +924,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 34.9,
+   "source": 35.4,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -826,6 +989,167 @@
   "collecte": "2026-12-18T16:40:58.050002+00:00"
  },
  {
+  "id": "ddc34b0a2675",
+  "source": "lebigdata",
+  "titre": "OpenAI lance GPT-Live-1.2, son nouveau modèle vocal avec vidéo en temps réel",
+  "lien": "https://www.lebigdata.fr/openai-lance-gpt-live-1-2-son-nouveau-modele-vocal-avec-video-en-temps-reel",
+  "date": "2026-12-18T19:08:46+00:00",
+  "resume": "OpenAI semble bien décidé à finir l’année en beauté, on dirait. Après avoir présenté GPT-6.3 ... [...] Cet article OpenAI lance GPT-Live-1.2, son nouveau modèle vocal avec vidéo en temps réel a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 58,
+  "criteres": {
+   "source": 27.9,
+   "criticite": 10,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "lance",
+    "openai"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 7,
+  "corrobore_par": [
+   "actuia",
+   "itconnect",
+   "lemagit",
+   "numerama",
+   "theregister",
+   "theverge"
+  ],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:10.213719+00:00"
+ },
+ {
+  "id": "fab26c19fd3a",
+  "source": "sans",
+  "titre": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+  "lien": "https://isc.sans.edu/diary/rss/33636",
+  "date": "2026-12-18T01:04:20+00:00",
+  "resume": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&#;x26;#;39;s) are flooded with variations…",
+  "horizon": "H3",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H3:Réponse à incident & forensic"
+  ],
+  "score": 57,
+  "criteres": {
+   "source": 30.6,
+   "criticite": 12,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "incident response",
+    "new"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "msft",
+   "theregister"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.899004+00:00"
+ },
+ {
+  "id": "2ae32eba1a52",
+  "source": "bleeping",
+  "titre": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+  "lien": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+  "date": "2026-12-18T22:41:27+00:00",
+  "resume": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 35.8,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "securityweek"
+  ],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:14.100408+00:00"
+ },
+ {
+  "id": "5edaaa9d70ca",
+  "source": "theverge",
+  "titre": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+  "lien": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+  "date": "2026-12-18T22:37:33+00:00",
+  "resume": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 56,
+  "criteres": {
+   "source": 30.3,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "acqui"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "bleeping",
+   "securityweek",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:16.342862+00:00"
+ },
+ {
   "id": "b2200c66df5f",
   "source": "securityweek",
   "titre": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
@@ -875,7 +1199,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 36.0,
+   "source": 35.8,
    "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
@@ -897,24 +1221,34 @@
   "collecte": "2026-12-18T16:40:57.735972+00:00"
  },
  {
-  "id": "11ab1c840113",
-  "source": "therecord",
-  "titre": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
-  "lien": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
-  "date": "2026-12-18T00:00:00+00:00",
-  "resume": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
-  "horizon": "H1",
+  "id": "63c9d67e9dd5",
+  "source": "lebigdata",
+  "titre": "Gestion des vulnérabilités : I-TRACING mise sur l’IA agentique",
+  "lien": "https://www.lebigdata.fr/gestion-vulnerabilites-i-tracing-agentic-voc",
+  "date": "2026-12-18T18:40:01+00:00",
+  "resume": "I-TRACING développe l'Agentic VOC, des agents d'IA qui repèrent les actifs exposés à une faille critique et préparent la remédiation, sous contrôle humain. Cet article Gestion des vulnérabilités : I-TRACING mise sur l’IA agentique a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H1",
+   "H2",
+   "H3"
   ],
-  "sous_themes": [],
-  "score": 54,
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Agents IA",
+   "H3:Automatisation & IA au SOC",
+   "H3:Réponse à incident & forensic"
+  ],
+  "score": 55,
   "criteres": {
-   "source": 34.5,
-   "criticite": 0,
-   "corroboration": 20,
+   "source": 27.9,
+   "criticite": 20,
+   "corroboration": 7,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "vulnérab",
+    "agent"
+   ]
   },
   "retenu": true,
   "une": false,
@@ -922,15 +1256,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 2,
   "corrobore_par": [
-   "darkreading",
-   "securityweek",
-   "theregister",
-   "thn"
+   "lmi"
   ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.570295+00:00"
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:10.213719+00:00"
  },
  {
   "id": "b0c0ec817ffb",
@@ -950,7 +1281,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -976,6 +1307,84 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:58.646170+00:00"
+ },
+ {
+  "id": "4a3657375a3b",
+  "source": "lebigdata",
+  "titre": "Nouvelle fuite de données chez Ledger : vos cryptos sont-elles en danger ?",
+  "lien": "https://www.lebigdata.fr/nouvelle-fuite-de-donnees-chez-ledger-vos-cryptos-sont-elles-en-danger",
+  "date": "2026-12-18T15:59:28+00:00",
+  "resume": "Nouvelle fuite de données chez Ledger, cette fois après le piratage de Yotpo, son prestataire ... [...] Cet article Nouvelle fuite de données chez Ledger : vos cryptos sont-elles en danger ? a été publié sur LEBIGDATA.FR .",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 27.9,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "fuite"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "heise",
+   "theregister",
+   "zataz"
+  ],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:53.296760+00:00"
+ },
+ {
+  "id": "98d1e6774e83",
+  "source": "thn",
+  "titre": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+  "lien": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+  "date": "2026-12-18T17:45:31+00:00",
+  "resume": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Menaces & APT"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "elastic",
+   "heise",
+   "itconnect",
+   "silicon"
+  ],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:14.348821+00:00"
  },
  {
   "id": "17b1d53ba8f9",
@@ -1037,10 +1446,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
    "certfr",
+   "darkreading",
    "securityweek",
    "thn"
   ],
@@ -1048,28 +1458,24 @@
   "collecte": "2026-12-18T10:57:54.957008+00:00"
  },
  {
-  "id": "4a3657375a3b",
-  "source": "lebigdata",
-  "titre": "Nouvelle fuite de données chez Ledger : vos cryptos sont-elles en danger ?",
-  "lien": "https://www.lebigdata.fr/nouvelle-fuite-de-donnees-chez-ledger-vos-cryptos-sont-elles-en-danger",
-  "date": "2026-12-18T15:59:28+00:00",
-  "resume": "Nouvelle fuite de données chez Ledger, cette fois après le piratage de Yotpo, son prestataire ... [...] Cet article Nouvelle fuite de données chez Ledger : vos cryptos sont-elles en danger ? a été publié sur LEBIGDATA.FR .",
+  "id": "11ab1c840113",
+  "source": "therecord",
+  "titre": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+  "lien": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+  "date": "2026-12-18T00:00:00+00:00",
+  "resume": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
+  "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 27.2,
-   "criticite": 6,
+   "source": 33.1,
+   "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
-   "motifs": [
-    "fuite"
-   ]
+   "motifs": []
   },
   "retenu": true,
   "une": false,
@@ -1077,14 +1483,15 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
-   "heise",
+   "darkreading",
+   "securityweek",
    "theregister",
-   "zataz"
+   "thn"
   ],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:53.296760+00:00"
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.570295+00:00"
  },
  {
   "id": "2fe5f4ee20ca",
@@ -1110,8 +1517,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
+   "elastic",
    "itconnect",
    "silicon",
    "thn"
@@ -1172,9 +1580,9 @@
    "H2:Agents IA",
    "H2:Marché & industrie"
   ],
-  "score": 51,
+  "score": 52,
   "criteres": {
-   "source": 27.2,
+   "source": 27.9,
    "criticite": 10,
    "corroboration": 14,
    "bruit": 0,
@@ -1198,29 +1606,27 @@
   "collecte": "2026-12-18T10:57:53.598476+00:00"
  },
  {
-  "id": "742f2ff90c19",
-  "source": "therecord",
-  "titre": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
-  "lien": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
-  "date": "2026-12-18T15:21:00+00:00",
-  "resume": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
-  "horizon": "H1",
+  "id": "3e8e878f619a",
+  "source": "lebigdata",
+  "titre": "Vous pouvez enfin utiliser ChatGPT sur votre Apple Watch, mais il y a un hic",
+  "lien": "https://www.lebigdata.fr/vous-pouvez-enfin-utiliser-chatgpt-sur-votre-apple-watch-mais-il-y-a-un-hic",
+  "date": "2026-12-18T12:41:16+00:00",
+  "resume": "Avouons-le, avoir directement ChatGPT accessible sur son Apple Watch est pratique. OpenAI réserve pourtant son ... [...] Cet article Vous pouvez enfin utiliser ChatGPT sur votre Apple Watch, mais il y a un hic a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions"
+   "H2:Marché & industrie"
   ],
-  "score": 51,
+  "score": 52,
   "criteres": {
-   "source": 34.5,
-   "criticite": 17,
-   "corroboration": 0,
+   "source": 27.9,
+   "criticite": 4,
+   "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "energy",
-    "data theft",
-    "europe"
+    "openai"
    ]
   },
   "retenu": true,
@@ -1229,10 +1635,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 4,
+  "corrobore_par": [
+   "numerama",
+   "theregister",
+   "theverge"
+  ],
   "iteration": 11,
-  "collecte": "2026-12-18T16:40:58.986020+00:00"
+  "collecte": "2026-12-18T16:40:53.296760+00:00"
  },
  {
   "id": "de3277b1c27d",
@@ -1251,7 +1661,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 34.9,
+   "source": 35.4,
    "criticite": 14,
    "corroboration": 0,
    "bruit": 0,
@@ -1287,7 +1697,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 36.0,
+   "source": 35.8,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1350,6 +1760,82 @@
   "collecte": "2026-12-18T16:40:54.121627+00:00"
  },
  {
+  "id": "1860f39235d0",
+  "source": "lemagit",
+  "titre": "CetraFS, un stockage pour Proxmox équivalant à VMFS pour VMware",
+  "lien": "https://www.lemagit.fr/actualites/366655948/CetraFS-un-stockage-pour-Proxmox-equivalant-a-VMFS-pour-VMware",
+  "date": "2026-12-18T12:24:00+00:00",
+  "resume": "Encore à l’état de projet personnel, CetraFS est un système de fichiers partagé Open source. Il permet à des clusters Proxmox ou KVM d’utiliser une baie SAN comme le faisait VMFS sous VMware, sans réseau de coordination. Il se pose en alternative à Ceph, à GFS2 et à OCFS2.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 35.4,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lmi",
+   "silicon"
+  ],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:06.970891+00:00"
+ },
+ {
+  "id": "e7be1f2348fc",
+  "source": "lebigdata",
+  "titre": "Des internautes détournent GPT-6.3 Astra en outil d’espionnage : jusqu’où peut-il aller ?",
+  "lien": "https://www.lebigdata.fr/des-internautes-detournent-gpt-6-3-astra-en-outil-despionnage-jusquou-peut-il-aller",
+  "date": "2026-12-18T03:52:08+00:00",
+  "resume": "Des utilisateurs détournent GPT-6.3 Astra pour lire sur les lèvres, deviner des codes de téléphone ... [...] Cet article Des internautes détournent GPT-6.3 Astra en outil d’espionnage : jusqu’où peut-il aller ? a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H2:Usages & outils"
+  ],
+  "score": 48,
+  "criteres": {
+   "source": 27.9,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 7,
+  "corrobore_par": [
+   "actuia",
+   "itconnect",
+   "lemagit",
+   "numerama",
+   "theregister",
+   "theverge"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:53.598476+00:00"
+ },
+ {
   "id": "3d3cbb579229",
   "source": "securityweek",
   "titre": "Fake Job Interview Led to 1Password Data Breach",
@@ -1387,27 +1873,64 @@
   "collecte": "2026-12-18T16:40:58.050002+00:00"
  },
  {
-  "id": "10c965198dc6",
-  "source": "actuia",
-  "titre": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
-  "lien": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/",
-  "date": "2026-12-18T08:26:00+00:00",
-  "resume": "D'après une enquête de Bain & Company publiée le 23 novembre 2026, 77 % des responsables financiers de grandes entreprises ont constaté des coûts d'agents d'IA imprévus, et 17 % des entreprises seulement savent ralentir ou arrêter automatiquement un agent qui atteint sa limite. Le coût d'un agent dépend aussi de ce…",
+  "id": "2dfad361887d",
+  "source": "heise",
+  "titre": "Viele Lücken, erste Exploits: Apple-Nutzer sollten dringend patchen",
+  "lien": "https://www.heise.de/news/Viele-Luecken-erste-Exploits-Apple-Nutzer-sollten-dringend-patchen-11566672.html",
+  "date": "2026-12-18T17:50:00+00:00",
+  "resume": "Ob iPhone, Mac oder iPad: Nutzer sollten Geräte unbedingt auf 27.3 bringen. Für ältere Systeme fehlen teils Patches, auf iOS lauert trotz Update ein Zero-Day.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 48,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 15,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "zero-day"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:12.527074+00:00"
+ },
+ {
+  "id": "906ddc28fa3f",
+  "source": "lebigdata",
+  "titre": "Anthropic et Arm veulent donner aux agents IA les commandes de nos usines",
+  "lien": "https://www.lebigdata.fr/anthropic-arm-mhs-robots-industriels",
+  "date": "2026-12-18T07:57:12+00:00",
+  "resume": "Chez Universal Robots, un agent basé sur Claude a coordonné quatre bras robotisés pour transférer ... [...] Cet article Anthropic et Arm veulent donner aux agents IA les commandes de nos usines a été publié sur LEBIGDATA.FR .",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
   "sous_themes": [
-   "H2:Agents IA"
+   "H2:Agents IA",
+   "H2:Marché & industrie"
   ],
   "score": 47,
   "criteres": {
-   "source": 31.6,
-   "criticite": 8,
+   "source": 27.9,
+   "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "agent"
+    "agent",
+    "anthropic"
    ]
   },
   "retenu": true,
@@ -1418,49 +1941,7 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "silicon"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:53.351572+00:00"
- },
- {
-  "id": "e7be1f2348fc",
-  "source": "lebigdata",
-  "titre": "Des internautes détournent GPT-6.3 Astra en outil d’espionnage : jusqu’où peut-il aller ?",
-  "lien": "https://www.lebigdata.fr/des-internautes-detournent-gpt-6-3-astra-en-outil-despionnage-jusquou-peut-il-aller",
-  "date": "2026-12-18T03:52:08+00:00",
-  "resume": "Des utilisateurs détournent GPT-6.3 Astra pour lire sur les lèvres, deviner des codes de téléphone ... [...] Cet article Des internautes détournent GPT-6.3 Astra en outil d’espionnage : jusqu’où peut-il aller ? a été publié sur LEBIGDATA.FR .",
-  "horizon": "H2",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT",
-   "H2:Usages & outils"
-  ],
-  "score": 47,
-  "criteres": {
-   "source": 27.2,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 7,
-  "corrobore_par": [
-   "actuia",
-   "itconnect",
-   "lemagit",
-   "numerama",
-   "theregister",
-   "theverge"
+   "lemagit"
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:53.598476+00:00"
@@ -1542,13 +2023,79 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
-  "id": "1ae8fedb0d30",
-  "source": "therecord",
-  "titre": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-  "lien": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-  "date": "2026-12-18T11:26:00+00:00",
-  "resume": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
+  "id": "4d76b196df9e",
+  "source": "darkreading",
+  "titre": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+  "lien": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+  "date": "2026-12-18T14:00:00+00:00",
+  "resume": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
   "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 47,
+  "criteres": {
+   "source": 33.1,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "sekoia",
+   "theregister"
+  ],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:58.618965+00:00"
+ },
+ {
+  "id": "38d739ec3af4",
+  "source": "lebigdata",
+  "titre": "L’Europe facilite le financement des jeux vidéo, mais le cinéma garde l’avantage",
+  "lien": "https://www.lebigdata.fr/leurope-facilite-le-financement-des-jeux-video-mais-le-cinema-garde-lavantage",
+  "date": "2026-12-18T18:14:44+00:00",
+  "resume": "L’Union européenne simplifie les aides au jeu vidéo à partir du 1er janvier 2027, ce ... [...] Cet article L’Europe facilite le financement des jeux vidéo, mais le cinéma garde l’avantage a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 47,
+  "criteres": {
+   "source": 27.9,
+   "criticite": 5,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "europe"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lmi",
+   "silicon"
+  ],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:10.213719+00:00"
+ },
+ {
+  "id": "d5de8b7a9916",
+  "source": "sekoia",
+  "titre": "G7 SME Cybersecurity: Fewer Questionnaires, More Defense",
+  "lien": "https://www.sekoia.com/blog/stop-sending-smes-questionnaires-help-them-defend-themselves",
+  "date": "2026-12-18T15:04:00+00:00",
+  "resume": "The G7 wants large organizations to stop burying small suppliers in security questionnaires. SMEs need help detecting and containing intrusions instead.",
+  "horizon": "H3",
   "themes": [
    "H1"
   ],
@@ -1557,13 +2104,11 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 34.5,
-   "criticite": 6,
-   "corroboration": 7,
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 14,
    "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
+   "motifs": []
   },
   "retenu": true,
   "une": false,
@@ -1571,37 +2116,70 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 3,
   "corrobore_par": [
-   "theregister"
+   "certfr",
+   "darkreading"
   ],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:58.986020+00:00"
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:10.418830+00:00"
  },
  {
-  "id": "906ddc28fa3f",
-  "source": "lebigdata",
-  "titre": "Anthropic et Arm veulent donner aux agents IA les commandes de nos usines",
-  "lien": "https://www.lebigdata.fr/anthropic-arm-mhs-robots-industriels",
-  "date": "2026-12-18T07:57:12+00:00",
-  "resume": "Chez Universal Robots, un agent basé sur Claude a coordonné quatre bras robotisés pour transférer ... [...] Cet article Anthropic et Arm veulent donner aux agents IA les commandes de nos usines a été publié sur LEBIGDATA.FR .",
+  "id": "9200b15c3c7b",
+  "source": "heise",
+  "titre": "Hackerangriff trifft Polens Energiekonzern Orlen in mehreren Ländern",
+  "lien": "https://www.heise.de/news/Cyberangriff-auf-Mineraloelkonzern-Orlen-stoert-Kartenzahlungen-11566595.html",
+  "date": "2026-12-18T16:42:00+00:00",
+  "resume": "Eine Cyberattacke auf Polens größten Energiekonzern stört Kartenzahlungen, Tanklager und den Flughafen Warschau. Die Raffinerien laufen weiter.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 47,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "therecord"
+  ],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:12.527074+00:00"
+ },
+ {
+  "id": "10c965198dc6",
+  "source": "actuia",
+  "titre": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
+  "lien": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/",
+  "date": "2026-12-18T08:26:00+00:00",
+  "resume": "D'après une enquête de Bain & Company publiée le 23 novembre 2026, 77 % des responsables financiers de grandes entreprises ont constaté des coûts d'agents d'IA imprévus, et 17 % des entreprises seulement savent ralentir ou arrêter automatiquement un agent qui atteint sa limite. Le coût d'un agent dépend aussi de ce…",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
   "sous_themes": [
-   "H2:Agents IA",
-   "H2:Marché & industrie"
+   "H2:Agents IA"
   ],
   "score": 46,
   "criteres": {
-   "source": 27.2,
-   "criticite": 12,
+   "source": 30.8,
+   "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "agent",
-    "anthropic"
+    "agent"
    ]
   },
   "retenu": true,
@@ -1612,7 +2190,45 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "lemagit"
+   "silicon"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:53.351572+00:00"
+ },
+ {
+  "id": "cd8318a7e60f",
+  "source": "lebigdata",
+  "titre": "Elon Musk dément une puce IA avec Broadcom, SpaceX reste lié à Nvidia",
+  "lien": "https://www.lebigdata.fr/spacex-nvidia-broadcom-puce-ia",
+  "date": "2026-12-18T09:07:04+00:00",
+  "resume": "Elon Musk a démenti une collaboration entre SpaceX et Broadcom sur une puce IA. Pourtant, ... [...] Cet article Elon Musk dément une puce IA avec Broadcom, SpaceX reste lié à Nvidia a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 46,
+  "criteres": {
+   "source": 27.9,
+   "criticite": 4,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "nvidia"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "numerama",
+   "thn"
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:53.598476+00:00"
@@ -1725,6 +2341,80 @@
   "collecte": "2026-12-18T16:40:52.354381+00:00"
  },
  {
+  "id": "1ae8fedb0d30",
+  "source": "therecord",
+  "titre": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+  "lien": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+  "date": "2026-12-18T11:26:00+00:00",
+  "resume": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 46,
+  "criteres": {
+   "source": 33.1,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "theregister"
+  ],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:58.986020+00:00"
+ },
+ {
+  "id": "543d0aac897d",
+  "source": "lemagit",
+  "titre": "Le laboratoire d’IA de Salesforce parie sur l’amélioration auto-récursive",
+  "lien": "https://www.lemagit.fr/actualites/366656095/Le-laboratoire-dIA-de-Salesforce-parie-sur-lamelioration-auto-recursive",
+  "date": "2026-12-18T14:55:00+00:00",
+  "resume": "Alors qu’Anthropic et OpenAI ont joué la carte du marketing de la peur concernant cette technique d’amélioration des IA par les IA, Salesforce AI Research considère pouvoir la maîtriser en 2027 après des expérimentations fructueuses qui a déjà permis d’optimiser le système RAG de Data 360.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 45,
+  "criteres": {
+   "source": 35.4,
+   "criticite": 10,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "research",
+    "anthropic"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:06.970891+00:00"
+ },
+ {
   "id": "1b3446357a2f",
   "source": "theregister",
   "titre": "Blue Badge holders' personal details exposed in parking supplier breach",
@@ -1738,9 +2428,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 45,
+  "score": 44,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1748,7 +2438,7 @@
     "breach"
    ]
   },
-  "retenu": true,
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
@@ -1773,9 +2463,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 45,
+  "score": 44,
   "criteres": {
-   "source": 34.5,
+   "source": 33.1,
    "criticite": 11,
    "corroboration": 0,
    "bruit": 0,
@@ -1784,7 +2474,7 @@
     "europe"
    ]
   },
-  "retenu": true,
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
@@ -1794,117 +2484,6 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:57.570295+00:00"
- },
- {
-  "id": "3e8e878f619a",
-  "source": "lebigdata",
-  "titre": "Vous pouvez enfin utiliser ChatGPT sur votre Apple Watch, mais il y a un hic",
-  "lien": "https://www.lebigdata.fr/vous-pouvez-enfin-utiliser-chatgpt-sur-votre-apple-watch-mais-il-y-a-un-hic",
-  "date": "2026-12-18T12:41:16+00:00",
-  "resume": "Avouons-le, avoir directement ChatGPT accessible sur son Apple Watch est pratique. OpenAI réserve pourtant son ... [...] Cet article Vous pouvez enfin utiliser ChatGPT sur votre Apple Watch, mais il y a un hic a été publié sur LEBIGDATA.FR .",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 45,
-  "criteres": {
-   "source": 27.2,
-   "criticite": 4,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "openai"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "numerama",
-   "theregister"
-  ],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:53.296760+00:00"
- },
- {
-  "id": "e5b2af3cbfed",
-  "source": "lebigdata",
-  "titre": "Meta lance Muse Realtime Voice : l’IA a un deuxième cerveau qui travaille pendant qu’elle parle",
-  "lien": "https://www.lebigdata.fr/meta-lance-muse-realtime-voice-lia-a-un-deuxieme-cerveau-qui-travaille-pendant-quelle-parle",
-  "date": "2026-12-18T09:02:32+00:00",
-  "resume": "Le 17 décembre 2026, le groupe a mis la technologie vocale de son propre assistant ... [...] Cet article Meta lance Muse Realtime Voice : l’IA a un deuxième cerveau qui travaille pendant qu’elle parle a été publié sur LEBIGDATA.FR .",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 44,
-  "criteres": {
-   "source": 27.2,
-   "criticite": 10,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "lance",
-    "meta"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "theverge"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:53.598476+00:00"
- },
- {
-  "id": "937dea44b044",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Node.js (18 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
-  "date": "2026-12-18T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 43,
-  "criteres": {
-   "source": 35.5,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:48.944651+00:00"
  },
  {
   "id": "682fedf96172",
@@ -1939,6 +2518,39 @@
   "collecte": "2026-12-18T16:40:54.121627+00:00"
  },
  {
+  "id": "345f123b0551",
+  "source": "lemagit",
+  "titre": "IAM : 6 tendances à surveiller en 2027",
+  "lien": "https://www.lemagit.fr/actualites/366655947/IAM-6-tendances-a-surveiller-en-2027",
+  "date": "2026-12-18T11:59:00+00:00",
+  "resume": "La gestion des identités et des accès, composante historique de la sécurité d’entreprise, est plus critique que jamais à l’heure de l’IA et de la multiplication des identités non humaines.",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 43,
+  "criteres": {
+   "source": 35.4,
+   "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "critique"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:06.970891+00:00"
+ },
+ {
   "id": "6f02cf2a1807",
   "source": "bleeping",
   "titre": "1Password links November security breach to fake job interview",
@@ -1955,7 +2567,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 36.0,
+   "source": 35.8,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1975,6 +2587,41 @@
   "collecte": "2026-12-18T10:57:56.533302+00:00"
  },
  {
+  "id": "937dea44b044",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Node.js (18 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
+  "date": "2026-12-18T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 34.7,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:48.944651+00:00"
+ },
+ {
   "id": "4fb02e4e3ff0",
   "source": "zataz",
   "titre": "Booking.com : alerte sur les données d’identité",
@@ -1991,7 +2638,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 28.8,
+   "source": 28.9,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -2064,7 +2711,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -2098,7 +2745,7 @@
   "sous_themes": [],
   "score": 41,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
@@ -2120,126 +2767,25 @@
   "collecte": "2026-12-18T10:57:58.646170+00:00"
  },
  {
-  "id": "ec4004e7dcae",
-  "source": "lebigdata",
-  "titre": "Spotify vous laisse enfin écouter vos propres fichiers audio partout… gratuitement",
-  "lien": "https://www.lebigdata.fr/spotify-vous-laisse-enfin-ecouter-vos-propres-fichiers-audio-partout-gratuitement",
-  "date": "2026-12-18T15:06:22+00:00",
-  "resume": "Vous avez peut-être un morceau fétiche que Spotify n’a jamais proposé. Une version acoustique confidentielle, ... [...] Cet article Spotify vous laisse enfin écouter vos propres fichiers audio partout… gratuitement a été publié sur LEBIGDATA.FR .",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [],
-  "score": 41,
-  "criteres": {
-   "source": 27.2,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "mittr",
-   "numerama"
-  ],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:53.296760+00:00"
- },
- {
-  "id": "c69430631627",
-  "source": "lebigdata",
-  "titre": "Hy Image 3.5 : la nouvelle IA de Tencent génère des images en série et les retouche à la demande",
-  "lien": "https://www.lebigdata.fr/hy-image-3-5-la-nouvelle-ia-de-tencent-genere-des-images-en-serie-et-les-retouche-a-la-demande",
-  "date": "2026-12-18T14:20:47+00:00",
-  "resume": "Vous demandez à une IA de changer la couleur d’un vêtement et voilà qu’elle modifie ... [...] Cet article Hy Image 3.5 : la nouvelle IA de Tencent génère des images en série et les retouche à la demande a été publié sur LEBIGDATA.FR .",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 41,
-  "criteres": {
-   "source": 27.2,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "numerama",
-   "thn"
-  ],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:53.296760+00:00"
- },
- {
-  "id": "e83895c18b38",
-  "source": "therecord",
-  "titre": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
-  "lien": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
-  "date": "2026-12-18T14:20:00+00:00",
-  "resume": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on victims' computers” since July.",
+  "id": "656a2f66b5f0",
+  "source": "lemagit",
+  "titre": "Cyberhebdo du 18 décembre 2026 : le secteur de l’énergie polonais dans la tourmente",
+  "lien": "https://www.lemagit.fr/actualites/366656093/Cyberhebdo-du-18-decembre-2026",
+  "date": "2026-12-18T11:15:00+00:00",
+  "resume": "Chaque semaine, dans le Cyberhebdo, nous vous présentons une liste aussi exhaustive que possible des cyberattaques évoquées par la presse dans le monde entier.",
   "horizon": "H1",
   "themes": [
-   "H1",
-   "H3"
+   "H1"
   ],
-  "sous_themes": [
-   "H1:Menaces & APT",
-   "H1:Phishing & fraude"
-  ],
+  "sous_themes": [],
   "score": 41,
   "criteres": {
-   "source": 34.5,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "theregister"
-  ],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:58.986020+00:00"
- },
- {
-  "id": "72d591303e95",
-  "source": "theregister",
-  "titre": "Three critical VMware vulns allow attackers to execute code on the host",
-  "lien": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
-  "date": "2026-12-18T06:11:16+00:00",
-  "resume": "One’s a VM escape made possibly by a virtual SVGA device",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 40,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 8,
+   "source": 35.4,
+   "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "critical"
+    "énergie"
    ]
   },
   "retenu": false,
@@ -2250,8 +2796,44 @@
   "signal_confirme": null,
   "corroboration": 1,
   "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:06.970891+00:00"
+ },
+ {
+  "id": "8d8e82220da3",
+  "source": "msft",
+  "titre": "MDASH helps teams strengthen cryptography in source code",
+  "lien": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+  "date": "2026-12-18T17:00:00+00:00",
+  "resume": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. ",
+  "horizon": "H3",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Détection & threat hunting"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 31.0,
+   "criticite": 10,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "detection",
+    "new"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:15.566072+00:00"
  },
  {
   "id": "af0be94e4026",
@@ -2327,7 +2909,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 33.0,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2347,18 +2929,24 @@
   "collecte": "2026-12-18T16:40:58.618965+00:00"
  },
  {
-  "id": "4d76b196df9e",
-  "source": "darkreading",
-  "titre": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-  "lien": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
-  "date": "2026-12-18T14:00:00+00:00",
-  "resume": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
+  "id": "e83895c18b38",
+  "source": "therecord",
+  "titre": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+  "lien": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+  "date": "2026-12-18T14:20:00+00:00",
+  "resume": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on victims' computers” since July.",
   "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H1:Phishing & fraude"
+  ],
   "score": 40,
   "criteres": {
-   "source": 33.0,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2375,7 +2963,7 @@
    "theregister"
   ],
   "iteration": 11,
-  "collecte": "2026-12-18T16:40:58.618965+00:00"
+  "collecte": "2026-12-18T16:40:58.986020+00:00"
  },
  {
   "id": "94c35e13016c",
@@ -2414,27 +3002,23 @@
   "collecte": "2026-12-18T10:57:53.739471+00:00"
  },
  {
-  "id": "cd8318a7e60f",
-  "source": "lebigdata",
-  "titre": "Elon Musk dément une puce IA avec Broadcom, SpaceX reste lié à Nvidia",
-  "lien": "https://www.lebigdata.fr/spacex-nvidia-broadcom-puce-ia",
-  "date": "2026-12-18T09:07:04+00:00",
-  "resume": "Elon Musk a démenti une collaboration entre SpaceX et Broadcom sur une puce IA. Pourtant, ... [...] Cet article Elon Musk dément une puce IA avec Broadcom, SpaceX reste lié à Nvidia a été publié sur LEBIGDATA.FR .",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 38,
+  "id": "72d591303e95",
+  "source": "theregister",
+  "titre": "Three critical VMware vulns allow attackers to execute code on the host",
+  "lien": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+  "date": "2026-12-18T06:11:16+00:00",
+  "resume": "One’s a VM escape made possibly by a virtual SVGA device",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 39,
   "criteres": {
-   "source": 27.2,
-   "criticite": 4,
-   "corroboration": 7,
+   "source": 31.4,
+   "criticite": 8,
+   "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "nvidia"
+    "critical"
    ]
   },
   "retenu": false,
@@ -2443,10 +3027,78 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
+  "id": "03a1b977b089",
+  "source": "lebigdata",
+  "titre": "Google ne vous montre plus tous ses résultats de recherche si vous n’êtes pas connecté",
+  "lien": "https://www.lebigdata.fr/google-ne-vous-montre-plus-tous-ses-resultats-si-vous-netes-pas-connecte",
+  "date": "2026-12-18T10:16:06+00:00",
+  "resume": "Si comme moi, vous utilisez aussi Google sans compte, vous devez savoir ceci. L’entreprise limite ... [...] Cet article Google ne vous montre plus tous ses résultats de recherche si vous n’êtes pas connecté a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [
+   "H2:Modèles & recherche"
   ],
+  "score": 38,
+  "criteres": {
+   "source": 27.9,
+   "criticite": 10,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "recherche",
+    "google"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:53.598476+00:00"
+ },
+ {
+  "id": "e5b2af3cbfed",
+  "source": "lebigdata",
+  "titre": "Meta lance Muse Realtime Voice : l’IA a un deuxième cerveau qui travaille pendant qu’elle parle",
+  "lien": "https://www.lebigdata.fr/meta-lance-muse-realtime-voice-lia-a-un-deuxieme-cerveau-qui-travaille-pendant-quelle-parle",
+  "date": "2026-12-18T09:02:32+00:00",
+  "resume": "Le 17 décembre 2026, le groupe a mis la technologie vocale de son propre assistant ... [...] Cet article Meta lance Muse Realtime Voice : l’IA a un deuxième cerveau qui travaille pendant qu’elle parle a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 38,
+  "criteres": {
+   "source": 27.9,
+   "criticite": 10,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "lance",
+    "meta"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:53.598476+00:00"
  },
@@ -2486,6 +3138,71 @@
   "collecte": "2026-12-18T16:40:51.122101+00:00"
  },
  {
+  "id": "2fde6e0a5822",
+  "source": "lebigdata",
+  "titre": "Google lance Gemini Helium : plus de vitesse, 40 % de tokens en moins",
+  "lien": "https://www.lebigdata.fr/google-lance-gemini-helium-plus-de-vitesse-40-de-tokens-en-moins",
+  "date": "2026-12-18T17:32:33+00:00",
+  "resume": "Google Gemini Helium arrive ce 18 décembre avec une promesse qui change un peu des ... [...] Cet article Google lance Gemini Helium : plus de vitesse, 40 % de tokens en moins a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 38,
+  "criteres": {
+   "source": 27.9,
+   "criticite": 10,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "lance",
+    "google"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:10.213719+00:00"
+ },
+ {
+  "id": "90be7bc004db",
+  "source": "theregister",
+  "titre": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+  "lien": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+  "date": "2026-12-18T18:06:04+00:00",
+  "resume": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 38,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:13.136383+00:00"
+ },
+ {
   "id": "b6f2668a71bc",
   "source": "theregister",
   "titre": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
@@ -2499,9 +3216,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 38,
+  "score": 37,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2534,9 +3251,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 38,
+  "score": 37,
   "criteres": {
-   "source": 29.6,
+   "source": 28.8,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -2554,40 +3271,6 @@
   "corrobore_par": [],
   "iteration": 11,
   "collecte": "2026-12-18T16:41:00.110573+00:00"
- },
- {
-  "id": "03a1b977b089",
-  "source": "lebigdata",
-  "titre": "Google ne vous montre plus tous ses résultats de recherche si vous n’êtes pas connecté",
-  "lien": "https://www.lebigdata.fr/google-ne-vous-montre-plus-tous-ses-resultats-si-vous-netes-pas-connecte",
-  "date": "2026-12-18T10:16:06+00:00",
-  "resume": "Si comme moi, vous utilisez aussi Google sans compte, vous devez savoir ceci. L’entreprise limite ... [...] Cet article Google ne vous montre plus tous ses résultats de recherche si vous n’êtes pas connecté a été publié sur LEBIGDATA.FR .",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 37,
-  "criteres": {
-   "source": 27.2,
-   "criticite": 10,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "recherche",
-    "google"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:53.598476+00:00"
  },
  {
   "id": "b01b547e408d",
@@ -2691,39 +3374,6 @@
   "collecte": "2026-12-18T10:57:53.739471+00:00"
  },
  {
-  "id": "2d655a7f9885",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
-  "date": "2026-12-18T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 36,
-  "criteres": {
-   "source": 35.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:48.944651+00:00"
- },
- {
   "id": "6f01e67bbf5a",
   "source": "zataz",
   "titre": "Alerte ZATAZ : attention à la fausse mise à jour Ledger",
@@ -2737,7 +3387,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 28.8,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2757,6 +3407,99 @@
   "collecte": "2026-12-18T16:40:49.581850+00:00"
  },
  {
+  "id": "d1cbe45a9096",
+  "source": "numerama",
+  "titre": "SpaceX va tenter d’attraper les 2 étages de la fusée Starship ce dimanche : voici comment suivre ce 16e vol en direct",
+  "lien": "https://www.numerama.com/sciences/2404727-spacex-va-tenter-dattraper-les-2-etages-de-la-fusee-starship-ce-dimanche-voici-comment-suivre-ce-16e-vol-en-direct.html",
+  "date": "2026-12-18T17:05:00+00:00",
+  "resume": "SpaceX diffusera en direct le 16e vol de la fusée Starship, prévu le dimanche 20 décembre 2026, avec une fenêtre de tir qui s'ouvre à 22 heures, heure de Paris. Cette fois, l'entreprise va tenter de rattraper les 2 étages de sa fusée géante avec sa tour de lancement.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 36,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lebigdata"
+  ],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:10.620378+00:00"
+ },
+ {
+  "id": "7992d4e602e0",
+  "source": "bleeping",
+  "titre": "FreshBooks takes accounting platform offline after security threat",
+  "lien": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+  "date": "2026-12-18T21:11:31+00:00",
+  "resume": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 36,
+  "criteres": {
+   "source": 35.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:14.100408+00:00"
+ },
+ {
+  "id": "9ed3679eff15",
+  "source": "bleeping",
+  "titre": "Side-channel attack could leak 1Password vault data to any site",
+  "lien": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+  "date": "2026-12-18T19:54:51+00:00",
+  "resume": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:14.100408+00:00"
+ },
+ {
   "id": "d012c3138dde",
   "source": "zataz",
   "titre": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
@@ -2770,7 +3513,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 28.8,
+   "source": 28.9,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2788,6 +3531,103 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:49.983220+00:00"
+ },
+ {
+  "id": "2d655a7f9885",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+  "date": "2026-12-18T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.7,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:48.944651+00:00"
+ },
+ {
+  "id": "ec4004e7dcae",
+  "source": "lebigdata",
+  "titre": "Spotify vous laisse enfin écouter vos propres fichiers audio partout… gratuitement",
+  "lien": "https://www.lebigdata.fr/spotify-vous-laisse-enfin-ecouter-vos-propres-fichiers-audio-partout-gratuitement",
+  "date": "2026-12-18T15:06:22+00:00",
+  "resume": "Vous avez peut-être un morceau fétiche que Spotify n’a jamais proposé. Une version acoustique confidentielle, ... [...] Cet article Spotify vous laisse enfin écouter vos propres fichiers audio partout… gratuitement a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 35,
+  "criteres": {
+   "source": 27.9,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "mittr"
+  ],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:53.296760+00:00"
+ },
+ {
+  "id": "c69430631627",
+  "source": "lebigdata",
+  "titre": "Hy Image 3.5 : la nouvelle IA de Tencent génère des images en série et les retouche à la demande",
+  "lien": "https://www.lebigdata.fr/hy-image-3-5-la-nouvelle-ia-de-tencent-genere-des-images-en-serie-et-les-retouche-a-la-demande",
+  "date": "2026-12-18T14:20:47+00:00",
+  "resume": "Vous demandez à une IA de changer la couleur d’un vêtement et voilà qu’elle modifie ... [...] Cet article Hy Image 3.5 : la nouvelle IA de Tencent génère des images en série et les retouche à la demande a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 35,
+  "criteres": {
+   "source": 27.9,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:53.296760+00:00"
  },
  {
   "id": "c722b0b70bd4",
@@ -2824,28 +3664,25 @@
   "collecte": "2026-12-18T16:40:58.050002+00:00"
  },
  {
-  "id": "ba9fb1fbc4a9",
-  "source": "huggingface",
-  "titre": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-  "lien": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-  "date": "2026-12-18T05:00:13+00:00",
-  "resume": "",
+  "id": "48988c6f3d31",
+  "source": "lebigdata",
+  "titre": "Apple réserve 8,5 milliards de dollars pour la mémoire 5G de Micron",
+  "lien": "https://www.lebigdata.fr/apple-micron-memoire-americaine-modems-5g",
+  "date": "2026-12-18T06:27:40+00:00",
+  "resume": "Le géant à la pomme connaît déjà l’usine américaine qui fabriquera la mémoire de ses ... [...] Cet article Apple réserve 8,5 milliards de dollars pour la mémoire 5G de Micron a été publié sur LEBIGDATA.FR .",
   "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
+  "themes": [],
   "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Sécurité de l'IA"
+   "H2:Marché & industrie"
   ],
   "score": 34,
   "criteres": {
-   "source": 29.6,
-   "criticite": 4,
+   "source": 27.9,
+   "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "nvidia"
+    "milliard"
    ]
   },
   "retenu": false,
@@ -2857,7 +3694,42 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.599530+00:00"
+  "collecte": "2026-12-18T10:57:53.598476+00:00"
+ },
+ {
+  "id": "51c23f133104",
+  "source": "lebigdata",
+  "titre": "Amazon compte sur l’IA pour porter la croissance d’AWS à 1 000 milliards de dollars",
+  "lien": "https://www.lebigdata.fr/croissance-aws-1000-milliards-ia",
+  "date": "2026-12-18T05:48:17+00:00",
+  "resume": "Andy Jassy estime que deux activités d’Amazon peuvent dépasser chacune 1 000 milliards de dollars ... [...] Cet article Amazon compte sur l’IA pour porter la croissance d’AWS à 1 000 milliards de dollars a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 27.9,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "milliard"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:53.598476+00:00"
  },
  {
   "id": "6072a51df12f",
@@ -2954,25 +3826,23 @@
   "collecte": "2026-12-18T16:40:57.917472+00:00"
  },
  {
-  "id": "48988c6f3d31",
+  "id": "c95ba3ddfd9a",
   "source": "lebigdata",
-  "titre": "Apple réserve 8,5 milliards de dollars pour la mémoire 5G de Micron",
-  "lien": "https://www.lebigdata.fr/apple-micron-memoire-americaine-modems-5g",
-  "date": "2026-12-18T06:27:40+00:00",
-  "resume": "Le géant à la pomme connaît déjà l’usine américaine qui fabriquera la mémoire de ses ... [...] Cet article Apple réserve 8,5 milliards de dollars pour la mémoire 5G de Micron a été publié sur LEBIGDATA.FR .",
+  "titre": "Quelle est la vraie différence entre l’IPTV, l’OTT et la TV classique ?",
+  "lien": "https://www.lebigdata.fr/quelle-est-la-vraie-difference-entre-liptv-lott-et-la-tv-classique",
+  "date": "2026-12-18T08:58:05+00:00",
+  "resume": "En France, la plupart de nos écrans sont connectés, mais les réseaux qui les alimentent ... [...] Cet article Quelle est la vraie différence entre l’IPTV, l’OTT et la TV classique ? a été publié sur LEBIGDATA.FR .",
   "horizon": "H2",
   "themes": [],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
+  "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 27.2,
-   "criticite": 6,
+   "source": 27.9,
+   "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "milliard"
+    "france"
    ]
   },
   "retenu": false,
@@ -2987,27 +3857,28 @@
   "collecte": "2026-12-18T10:57:53.598476+00:00"
  },
  {
-  "id": "51c23f133104",
-  "source": "lebigdata",
-  "titre": "Amazon compte sur l’IA pour porter la croissance d’AWS à 1 000 milliards de dollars",
-  "lien": "https://www.lebigdata.fr/croissance-aws-1000-milliards-ia",
-  "date": "2026-12-18T05:48:17+00:00",
-  "resume": "Andy Jassy estime que deux activités d’Amazon peuvent dépasser chacune 1 000 milliards de dollars ... [...] Cet article Amazon compte sur l’IA pour porter la croissance d’AWS à 1 000 milliards de dollars a été publié sur LEBIGDATA.FR .",
+  "id": "ba9fb1fbc4a9",
+  "source": "huggingface",
+  "titre": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "lien": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "date": "2026-12-18T05:00:13+00:00",
+  "resume": "",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
   "sous_themes": [
-   "H2:Marché & industrie"
+   "H2:Marché & industrie",
+   "H2:Sécurité de l'IA"
   ],
   "score": 33,
   "criteres": {
-   "source": 27.2,
-   "criticite": 6,
+   "source": 28.8,
+   "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "milliard"
+    "nvidia"
    ]
   },
   "retenu": false,
@@ -3019,7 +3890,7 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:53.598476+00:00"
+  "collecte": "2026-12-18T10:57:58.599530+00:00"
  },
  {
   "id": "213a67b6fcf7",
@@ -3140,24 +4011,22 @@
   "collecte": "2026-12-18T16:40:55.730329+00:00"
  },
  {
-  "id": "c95ba3ddfd9a",
-  "source": "lebigdata",
-  "titre": "Quelle est la vraie différence entre l’IPTV, l’OTT et la TV classique ?",
-  "lien": "https://www.lebigdata.fr/quelle-est-la-vraie-difference-entre-liptv-lott-et-la-tv-classique",
-  "date": "2026-12-18T08:58:05+00:00",
-  "resume": "En France, la plupart de nos écrans sont connectés, mais les réseaux qui les alimentent ... [...] Cet article Quelle est la vraie différence entre l’IPTV, l’OTT et la TV classique ? a été publié sur LEBIGDATA.FR .",
-  "horizon": "H2",
+  "id": "fa04c6f59ab6",
+  "source": "therecord",
+  "titre": "Italy passes social media bill for young teens, joining wave of countries banning access",
+  "lien": "https://therecord.media/italy-social-media-ban-children",
+  "date": "2026-12-18T18:32:00+00:00",
+  "resume": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
+  "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 27.2,
-   "criticite": 5,
+   "source": 33.1,
+   "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
-   "motifs": [
-    "france"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -3167,8 +4036,8 @@
   "signal_confirme": null,
   "corroboration": 1,
   "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:53.598476+00:00"
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:15.299502+00:00"
  },
  {
   "id": "da69d16e661e",
@@ -3287,6 +4156,37 @@
   "collecte": "2026-12-18T16:40:52.354381+00:00"
  },
  {
+  "id": "65077a7d505c",
+  "source": "silicon",
+  "titre": "5 questions pratiques que l’IA a posées en 2026",
+  "lien": "https://www.silicon.fr/data-ia-1372/ia-questions-pratiques-2026-231265",
+  "date": "2026-12-18T17:58:16+00:00",
+  "resume": "À partir de son traitement du sujet en 2026, Slicon.fr recontextualise 5 axes de questionnement sur l'IA. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 32,
+  "criteres": {
+   "source": 31.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:08.988941+00:00"
+ },
+ {
   "id": "f5d74f44c48b",
   "source": "theregister",
   "titre": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
@@ -3296,9 +4196,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3314,6 +4214,35 @@
   "corrobore_par": [],
   "iteration": 11,
   "collecte": "2026-12-18T16:40:56.444553+00:00"
+ },
+ {
+  "id": "ca4ad0390bcd",
+  "source": "msft",
+  "titre": "Accelerating the transition to stronger cryptography",
+  "lien": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+  "date": "2026-12-18T17:00:00+00:00",
+  "resume": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. ",
+  "horizon": "H3",
+  "themes": [],
+  "sous_themes": [],
+  "score": 31,
+  "criteres": {
+   "source": 31.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:15.566072+00:00"
  },
  {
   "id": "60ec3435ecc0",
@@ -3513,7 +4442,7 @@
   ],
   "score": 29,
   "criteres": {
-   "source": 28.8,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3569,9 +4498,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 27,
+  "score": 28,
   "criteres": {
-   "source": 27.2,
+   "source": 27.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3598,9 +4527,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 27,
+  "score": 28,
   "criteres": {
-   "source": 27.2,
+   "source": 27.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3632,9 +4561,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 11,
+  "score": 10,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 14,
    "bruit": -35,
@@ -3700,7 +4629,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
@@ -3729,7 +4658,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 32.8,
+   "source": 30.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
