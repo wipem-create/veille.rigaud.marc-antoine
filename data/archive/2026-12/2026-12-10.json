@@ -16,7 +16,7 @@
   ],
   "score": 72,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 17,
    "corroboration": 20,
    "bruit": 0,
@@ -56,9 +56,9 @@
    "H2:Marché & industrie",
    "H2:Modèles & recherche"
   ],
-  "score": 70,
+  "score": 69,
   "criteres": {
-   "source": 33.6,
+   "source": 32.8,
    "criticite": 16,
    "corroboration": 20,
    "bruit": 0,
@@ -137,9 +137,9 @@
    "H1:Fuites & intrusions",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 63,
+  "score": 62,
   "criteres": {
-   "source": 31.9,
+   "source": 31.1,
    "criticite": 17,
    "corroboration": 14,
    "bruit": 0,
@@ -163,6 +163,45 @@
   "collecte": "2026-12-18T10:57:58.157668+00:00"
  },
  {
+  "id": "b9784f58708c",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+  "date": "2026-12-10T00:00:00+00:00",
+  "resume": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*. Elle se trouve dans le moteur anti-pourriels (*Anti-...",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 60,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 5,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
+ },
+ {
   "id": "1546fe4cbb34",
   "source": "darkreading",
   "titre": "Emperador Ransomware Attack Spills From One Company to Another",
@@ -177,9 +216,9 @@
    "H1:Fuites & intrusions",
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 61,
+  "score": 60,
   "criteres": {
-   "source": 33.1,
+   "source": 32.3,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -206,45 +245,6 @@
   "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
-  "id": "b9784f58708c",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
-  "date": "2026-12-10T00:00:00+00:00",
-  "resume": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*. Elle se trouve dans le moteur anti-pourriels (*Anti-...",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 60,
-  "criteres": {
-   "source": 34.7,
-   "criticite": 5,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
- },
- {
   "id": "cdfb738e8974",
   "source": "lmi",
   "titre": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
@@ -258,9 +258,9 @@
   "sous_themes": [
    "H1:Réglementation & conformité"
   ],
-  "score": 59,
+  "score": 58,
   "criteres": {
-   "source": 33.6,
+   "source": 32.8,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -303,9 +303,9 @@
    "H1:Réglementation & conformité",
    "H3:Durcissement & DevSecOps"
   ],
-  "score": 57,
+  "score": 56,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 11,
    "corroboration": 14,
    "bruit": 0,
@@ -343,9 +343,9 @@
    "H2:Agents IA",
    "H3:Automatisation & IA au SOC"
   ],
-  "score": 53,
+  "score": 52,
   "criteres": {
-   "source": 32.8,
+   "source": 32.0,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -385,9 +385,9 @@
    "H2:Modèles & recherche",
    "H2:Régulation & éthique"
   ],
-  "score": 53,
+  "score": 52,
   "criteres": {
-   "source": 33.1,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -420,9 +420,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 52,
+  "score": 51,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -456,9 +456,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 52,
+  "score": 51,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -491,9 +491,9 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 52,
+  "score": 51,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -530,7 +530,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -566,7 +566,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -598,9 +598,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 47,
+  "score": 46,
   "criteres": {
-   "source": 33.1,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -634,9 +634,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 47,
+  "score": 46,
   "criteres": {
-   "source": 33.1,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -670,9 +670,9 @@
   "sous_themes": [
    "H3:SOC & SIEM"
   ],
-  "score": 45,
+  "score": 44,
   "criteres": {
-   "source": 31.0,
+   "source": 30.2,
    "criticite": 14,
    "corroboration": 0,
    "bruit": 0,
@@ -681,7 +681,7 @@
     "alert"
    ]
   },
-  "retenu": true,
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
@@ -731,43 +731,6 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
-  "id": "3b49a988bea0",
-  "source": "elastic",
-  "titre": "PHANTOMPULSE revisited: a new resolver and persistent PowerShell",
-  "lien": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell",
-  "date": "2026-12-10T10:48:14+00:00",
-  "resume": "PHANTOMPULSE follow-up examines changes to blockchain C2 discovery, persistent PowerShell sessions, and a loader carrying an encrypted implant.",
-  "horizon": "H3",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT"
-  ],
-  "score": 43,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 4,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "new"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "itconnect"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.157668+00:00"
- },
- {
   "id": "9619d63aea37",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
@@ -783,7 +746,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -803,28 +766,27 @@
   "collecte": "2026-12-18T10:57:49.357874+00:00"
  },
  {
-  "id": "7d384817503d",
-  "source": "silicon",
-  "titre": "Dario Amodei, personnalité de l’année 2026 de TIME",
-  "lien": "https://www.silicon.fr/business-1367/dario-amodei-personnalite-de-lannee-2026-de-time-231070",
-  "date": "2026-12-10T16:07:54+00:00",
-  "resume": "Dario Amodei est la personnalité de l'année 2026 du magazine TIME. Un titre qui couronne le succès de l'IPO d'Anthropic et son influence mondiale sur le secteur de l'IA. ",
-  "horizon": "H2",
+  "id": "3b49a988bea0",
+  "source": "elastic",
+  "titre": "PHANTOMPULSE revisited: a new resolver and persistent PowerShell",
+  "lien": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell",
+  "date": "2026-12-10T10:48:14+00:00",
+  "resume": "PHANTOMPULSE follow-up examines changes to blockchain C2 discovery, persistent PowerShell sessions, and a loader carrying an encrypted implant.",
+  "horizon": "H3",
   "themes": [
-   "H2"
+   "H1"
   ],
   "sous_themes": [
-   "H2:Marché & industrie"
+   "H1:Menaces & APT"
   ],
   "score": 42,
   "criteres": {
-   "source": 31.8,
-   "criticite": 10,
-   "corroboration": 0,
+   "source": 31.1,
+   "criticite": 4,
+   "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "ipo",
-    "anthropic"
+    "new"
    ]
   },
   "retenu": false,
@@ -833,10 +795,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 2,
+  "corrobore_par": [
+   "itconnect"
+  ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:52.577464+00:00"
+  "collecte": "2026-12-18T10:57:58.157668+00:00"
  },
  {
   "id": "7a1a1b4f15f6",
@@ -874,6 +838,42 @@
   "collecte": "2026-12-18T10:57:58.599530+00:00"
  },
  {
+  "id": "7d384817503d",
+  "source": "silicon",
+  "titre": "Dario Amodei, personnalité de l’année 2026 de TIME",
+  "lien": "https://www.silicon.fr/business-1367/dario-amodei-personnalite-de-lannee-2026-de-time-231070",
+  "date": "2026-12-10T16:07:54+00:00",
+  "resume": "Dario Amodei est la personnalité de l'année 2026 du magazine TIME. Un titre qui couronne le succès de l'IPO d'Anthropic et son influence mondiale sur le secteur de l'IA. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 31.0,
+   "criticite": 10,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "ipo",
+    "anthropic"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:52.577464+00:00"
+ },
+ {
   "id": "31b9b99bd2ec",
   "source": "silicon",
   "titre": "Résilience numérique : premier label IRN pour la Caisse des Dépôts",
@@ -883,9 +883,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 40,
+  "score": 39,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -916,9 +916,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 40,
+  "score": 39,
   "criteres": {
-   "source": 33.1,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -951,9 +951,9 @@
   "sous_themes": [
    "H2:Usages & outils"
   ],
-  "score": 39,
+  "score": 38,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -986,9 +986,9 @@
   "sous_themes": [
    "H2:Usages & outils"
   ],
-  "score": 39,
+  "score": 38,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1023,7 +1023,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1056,7 +1056,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1089,7 +1089,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1122,7 +1122,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1155,7 +1155,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1184,9 +1184,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,

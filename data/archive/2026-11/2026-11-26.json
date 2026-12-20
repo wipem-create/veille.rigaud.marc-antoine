@@ -104,7 +104,7 @@
   ],
   "score": 79,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -145,7 +145,7 @@
   ],
   "score": 76,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 22,
    "corroboration": 20,
    "bruit": 0,
@@ -189,7 +189,7 @@
   ],
   "score": 70,
   "criteres": {
-   "source": 35.8,
+   "source": 36.0,
    "criticite": 27,
    "corroboration": 7,
    "bruit": 0,
@@ -212,6 +212,44 @@
   "collecte": "2026-11-27T14:45:41.877946+00:00"
  },
  {
+  "id": "4bfcf5a03b81",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Drupal (26 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1623/",
+  "date": "2026-11-26T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité. Drupal indique que la vulnérabilité CVE-2026-136716 est activement exploitée.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 59,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 17,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "exploité",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "itconnect"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
   "id": "b5ee3d4cf261",
   "source": "lmi",
   "titre": "Cyberattaque : la FIFA confirme le vol de données personnelles et professionnelles",
@@ -225,9 +263,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 60,
+  "score": 59,
   "criteres": {
-   "source": 33.6,
+   "source": 32.8,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -250,44 +288,6 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:34.108628+00:00"
- },
- {
-  "id": "4bfcf5a03b81",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Drupal (26 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1623/",
-  "date": "2026-11-26T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité. Drupal indique que la vulnérabilité CVE-2026-136716 est activement exploitée.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 59,
-  "criteres": {
-   "source": 34.7,
-   "criticite": 17,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "exploité",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "itconnect"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
  },
  {
   "id": "ecbc7a930c32",
@@ -350,9 +350,9 @@
    "H2:Régulation & éthique",
    "H3:Automatisation & IA au SOC"
   ],
-  "score": 58,
+  "score": 57,
   "criteres": {
-   "source": 33.6,
+   "source": 32.8,
    "criticite": 24,
    "corroboration": 0,
    "bruit": 0,
@@ -424,7 +424,7 @@
   "sous_themes": [],
   "score": 55,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -503,7 +503,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -526,43 +526,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "cd5b01d2b4b4",
-  "source": "lmi",
-  "titre": "De faux tests de recrutement ciblent les développeurs .NET via NuGet",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/de-faux-tests-de-recrutement-ciblent-les-developpeurs-net-via-nuget",
-  "date": "2026-11-26T08:15:00+00:00",
-  "resume": "Une campagne malveillante cible les développeurs .NET en diffusant de faux exercices techniques de recrutement contenant des dépendances NuGet compromises. Dans un rapport publié le 23 novembre 2026, Socket indique avoir identifié 13 paquets suspects, déclinés en 28 versions et associés à quatre comptes de…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 33.6,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "darkreading",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:34.108628+00:00"
- },
- {
   "id": "8f1b8ece031e",
   "source": "bleeping",
   "titre": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
@@ -578,7 +541,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 35.8,
+   "source": 36.0,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -614,7 +577,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -651,7 +614,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -689,7 +652,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -710,6 +673,43 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:33.035912+00:00"
+ },
+ {
+  "id": "cd5b01d2b4b4",
+  "source": "lmi",
+  "titre": "De faux tests de recrutement ciblent les développeurs .NET via NuGet",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/de-faux-tests-de-recrutement-ciblent-les-developpeurs-net-via-nuget",
+  "date": "2026-11-26T08:15:00+00:00",
+  "resume": "Une campagne malveillante cible les développeurs .NET en diffusant de faux exercices techniques de recrutement contenant des dépendances NuGet compromises. Dans un rapport publié le 23 novembre 2026, Socket indique avoir identifié 13 paquets suspects, déclinés en 28 versions et associés à quatre comptes de…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 53,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
   "id": "763fc9247ff6",
@@ -902,9 +902,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 52,
+  "score": 51,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -925,44 +925,6 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:35.409350+00:00"
- },
- {
-  "id": "6bc5b4d02c11",
-  "source": "darkreading",
-  "titre": "Cyprus Becomes Espionage Target for Iranian Hackers",
-  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
-  "date": "2026-11-26T08:00:00+00:00",
-  "resume": "A previously undocumented Iranian threat group called \"Volant Manticore\" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 33.1,
-   "criticite": 5,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "espionage"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.039202+00:00"
  },
  {
   "id": "401d9c3e63d6",
@@ -996,6 +958,44 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
+  "id": "6bc5b4d02c11",
+  "source": "darkreading",
+  "titre": "Cyprus Becomes Espionage Target for Iranian Hackers",
+  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
+  "date": "2026-11-26T08:00:00+00:00",
+  "resume": "A previously undocumented Iranian threat group called \"Volant Manticore\" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT"
+  ],
+  "score": 51,
+  "criteres": {
+   "source": 32.3,
+   "criticite": 5,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "espionage"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.039202+00:00"
  },
  {
   "id": "ef52318ca607",
@@ -1051,7 +1051,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1087,7 +1087,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1125,7 +1125,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 13,
    "corroboration": 0,
    "bruit": 0,
@@ -1162,7 +1162,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1314,7 +1314,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 35.8,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1345,7 +1345,7 @@
   "sous_themes": [],
   "score": 42,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1414,7 +1414,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -1535,39 +1535,6 @@
   "collecte": "2026-11-27T14:45:39.067135+00:00"
  },
  {
-  "id": "02b9563d2517",
-  "source": "therecord",
-  "titre": "UK’s long-awaited National Cyber Action Plan delayed until December",
-  "lien": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
-  "date": "2026-11-26T00:00:00+00:00",
-  "resume": "Officials, who had planned to publish the document in mid-November, now aim to unveil the strategy for defending the wider economy against state-backed and criminal hackers on December 9.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 40,
-  "criteres": {
-   "source": 33.1,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "darkreading"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.324469+00:00"
- },
- {
   "id": "e09bd2e60dbe",
   "source": "itconnect",
   "titre": "AdGuard Home passe en version 1.0 : découvrez la nouvelle interface !",
@@ -1599,6 +1566,39 @@
   "collecte": "2026-11-27T14:45:32.032328+00:00"
  },
  {
+  "id": "02b9563d2517",
+  "source": "therecord",
+  "titre": "UK’s long-awaited National Cyber Action Plan delayed until December",
+  "lien": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
+  "date": "2026-11-26T00:00:00+00:00",
+  "resume": "Officials, who had planned to publish the document in mid-November, now aim to unveil the strategy for defending the wider economy against state-backed and criminal hackers on December 9.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 39,
+  "criteres": {
+   "source": 32.3,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "darkreading"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.324469+00:00"
+ },
+ {
   "id": "dde8ea433cc1",
   "source": "lmi",
   "titre": "Les lunettes Meta dans le viseur de la justice néerlandaise",
@@ -1608,9 +1608,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 39,
+  "score": 38,
   "criteres": {
-   "source": 33.6,
+   "source": 32.8,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -1628,41 +1628,6 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:34.108628+00:00"
- },
- {
-  "id": "7e5a78bcb115",
-  "source": "silicon",
-  "titre": "Cyberattaque chez Inmac Wstore : le site est fermé, les commandes et les livraisons sont perturbées",
-  "lien": "https://www.silicon.fr/cybersecurite-1371/cyberattaque-chez-inmac-wstore-le-site-est-ferme-les-commandes-et-les-livraisons-sont-perturbees-230685",
-  "date": "2026-11-26T11:07:47+00:00",
-  "resume": "Le distributeur de matériel informatique pour les professionnels a isolé une partie de son système d'information après une attaque détectée le 24 novembre. À ce stade, aucune fuite de données n'est confirmée. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 38,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "fuite"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
   "id": "57249ab311d4",
@@ -1727,6 +1692,41 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
+  "id": "7e5a78bcb115",
+  "source": "silicon",
+  "titre": "Cyberattaque chez Inmac Wstore : le site est fermé, les commandes et les livraisons sont perturbées",
+  "lien": "https://www.silicon.fr/cybersecurite-1371/cyberattaque-chez-inmac-wstore-le-site-est-ferme-les-commandes-et-les-livraisons-sont-perturbees-230685",
+  "date": "2026-11-26T11:07:47+00:00",
+  "resume": "Le distributeur de matériel informatique pour les professionnels a isolé une partie de son système d'information après une attaque détectée le 24 novembre. À ce stade, aucune fuite de données n'est confirmée. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 37,
+  "criteres": {
+   "source": 31.0,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "fuite"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:35.409350+00:00"
+ },
+ {
   "id": "29118c5b6887",
   "source": "theregister",
   "titre": "Wyoming uranium operation shuts down after cyberattack",
@@ -1773,7 +1773,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 30.3,
+   "source": 30.2,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1808,7 +1808,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1841,7 +1841,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1874,7 +1874,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1907,7 +1907,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1940,7 +1940,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2037,9 +2037,9 @@
   "sous_themes": [
    "H1:Réglementation & conformité"
   ],
-  "score": 34,
+  "score": 33,
   "criteres": {
-   "source": 33.6,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2070,9 +2070,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 34,
+  "score": 33,
   "criteres": {
-   "source": 33.6,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2163,9 +2163,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2200,9 +2200,9 @@
    "H3:Journalisation & supervision",
    "H3:SOC & SIEM"
   ],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2336,7 +2336,7 @@
   ],
   "score": 21,
   "criteres": {
-   "source": 35.8,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,
@@ -2372,7 +2372,7 @@
   "sous_themes": [],
   "score": 8,
   "criteres": {
-   "source": 35.8,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": -35,

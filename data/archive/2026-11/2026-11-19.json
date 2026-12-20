@@ -14,9 +14,9 @@
    "H2:Marché & industrie",
    "H2:Modèles & recherche"
   ],
-  "score": 70,
+  "score": 69,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 18,
    "corroboration": 20,
    "bruit": 0,
@@ -56,9 +56,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 65,
+  "score": 64,
   "criteres": {
-   "source": 33.1,
+   "source": 32.3,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -68,7 +68,7 @@
    ]
   },
   "retenu": true,
-  "une": true,
+  "une": false,
   "flash": false,
   "signal": false,
   "signal_termes": [],
@@ -95,9 +95,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 59,
+  "score": 58,
   "criteres": {
-   "source": 33.6,
+   "source": 32.8,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -162,6 +162,43 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "c1212fa33c8a",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Mitel (19 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1569/",
+  "date": "2026-11-19T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "heise",
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
+ },
+ {
   "id": "f8490673cee3",
   "source": "darkreading",
   "titre": "Critical PHP Flaws Allow Code Execution, but Don't Panic 'PHP2Shell'-Style",
@@ -175,9 +212,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 33.1,
+   "source": 32.3,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -198,43 +235,6 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:43.039202+00:00"
- },
- {
-  "id": "c1212fa33c8a",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Mitel (19 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1569/",
-  "date": "2026-11-19T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 34.7,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "heise",
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
  },
  {
   "id": "d0560a3e29be",
@@ -274,82 +274,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "503ab6ab8e54",
-  "source": "elastic",
-  "titre": "From posture to root cause: Investigate OpenShift compliance with Elastic Agent Builder",
-  "lien": "https://www.elastic.co/security-labs/blog/openshift-compliance-elastic-agent-builder",
-  "date": "2026-11-19T15:30:00+00:00",
-  "resume": "When an OpenShift compliance control fails, Elastic Agent Builder traces the root cause, from Compliance Operator scans centralized in Elasticsearch and CEL checks for the rules the scanner marks manual.",
-  "horizon": "H3",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H3:Automatisation & IA au SOC",
-   "H3:Détection & threat hunting",
-   "H3:Journalisation & supervision"
-  ],
-  "score": 45,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "darkreading"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.077263+00:00"
- },
- {
-  "id": "4a52e94d3e93",
-  "source": "silicon",
-  "titre": "Présidentielle 2027 : Numeum met cinq propositions sur la table",
-  "lien": "https://www.silicon.fr/business-1367/presidentielle-2027-numeum-met-cinq-propositions-sur-la-table-230545",
-  "date": "2026-11-19T17:50:34+00:00",
-  "resume": "L’essentiel À quelques mois de la présidentielle de 2027, Numeum formule cinq propositions pour renforcer la filière numérique française et européenne. L’organisation professionnelle met l’accent sur l’investissement dans la R&D, les compétences, la commande publique et les conditions d’émergence de grands acteurs…",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 44,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 5,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "français"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lmi"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:35.409350+00:00"
- },
- {
   "id": "3a769521ade4",
   "source": "theregister",
   "titre": "TfL takes Oyster photocard website offline after attackers compromise customer accounts",
@@ -387,6 +311,82 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
+  "id": "503ab6ab8e54",
+  "source": "elastic",
+  "titre": "From posture to root cause: Investigate OpenShift compliance with Elastic Agent Builder",
+  "lien": "https://www.elastic.co/security-labs/blog/openshift-compliance-elastic-agent-builder",
+  "date": "2026-11-19T15:30:00+00:00",
+  "resume": "When an OpenShift compliance control fails, Elastic Agent Builder traces the root cause, from Compliance Operator scans centralized in Elasticsearch and CEL checks for the rules the scanner marks manual.",
+  "horizon": "H3",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H3:Automatisation & IA au SOC",
+   "H3:Détection & threat hunting",
+   "H3:Journalisation & supervision"
+  ],
+  "score": 44,
+  "criteres": {
+   "source": 31.1,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "darkreading"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.077263+00:00"
+ },
+ {
+  "id": "4a52e94d3e93",
+  "source": "silicon",
+  "titre": "Présidentielle 2027 : Numeum met cinq propositions sur la table",
+  "lien": "https://www.silicon.fr/business-1367/presidentielle-2027-numeum-met-cinq-propositions-sur-la-table-230545",
+  "date": "2026-11-19T17:50:34+00:00",
+  "resume": "L’essentiel À quelques mois de la présidentielle de 2027, Numeum formule cinq propositions pour renforcer la filière numérique française et européenne. L’organisation professionnelle met l’accent sur l’investissement dans la R&D, les compétences, la commande publique et les conditions d’émergence de grands acteurs…",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 31.0,
+   "criticite": 5,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "français"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lmi"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:35.409350+00:00"
+ },
+ {
   "id": "6f14c4019903",
   "source": "silicon",
   "titre": "Anthropic en Bourse : ce qu’il faut savoir d’une IPO hors norme",
@@ -400,9 +400,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 42,
+  "score": 41,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -438,9 +438,9 @@
    "H2:Modèles & recherche",
    "H3:SOC & SIEM"
   ],
-  "score": 41,
+  "score": 40,
   "criteres": {
-   "source": 32.8,
+   "source": 32.0,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -474,9 +474,9 @@
    "H2:Agents IA",
    "H2:Modèles & recherche"
   ],
-  "score": 41,
+  "score": 40,
   "criteres": {
-   "source": 33.1,
+   "source": 32.3,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -494,68 +494,6 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:43.039202+00:00"
- },
- {
-  "id": "1d57a898da86",
-  "source": "darkreading",
-  "titre": "Africa Retakes Top Spot as Most Attacked Region, Led by Nigeria Surge",
-  "lien": "https://www.darkreading.com/threat-intelligence/africa-top-spot-most-attacked-region-nigeria-surge",
-  "date": "2026-11-19T08:00:00+00:00",
-  "resume": "Nigeria faced more than double the cyber threats of the previous year, with Angola and Kenya also in the top 5 most-attacked countries globally.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 40,
-  "criteres": {
-   "source": 33.1,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "bleeping"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.039202+00:00"
- },
- {
-  "id": "8afb071e5ed2",
-  "source": "silicon",
-  "titre": "Comment Microsoft calcule la « valeur métier » de Copilot Cowork",
-  "lien": "https://www.silicon.fr/data-ia-1372/copilot-cowork-valeur-metier-230518",
-  "date": "2026-11-19T05:41:50+00:00",
-  "resume": "Dans le centre d'administration Microsoft 365 apparaît depuis peu une visualisation de la « valeur métier » produite par Copilot Cowork. Voici la méthodologie sous-jacente. ",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 39,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "algorithmwatch"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
   "id": "a2a845f875a4",
@@ -593,6 +531,68 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
+  "id": "1d57a898da86",
+  "source": "darkreading",
+  "titre": "Africa Retakes Top Spot as Most Attacked Region, Led by Nigeria Surge",
+  "lien": "https://www.darkreading.com/threat-intelligence/africa-top-spot-most-attacked-region-nigeria-surge",
+  "date": "2026-11-19T08:00:00+00:00",
+  "resume": "Nigeria faced more than double the cyber threats of the previous year, with Angola and Kenya also in the top 5 most-attacked countries globally.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 39,
+  "criteres": {
+   "source": 32.3,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "bleeping"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.039202+00:00"
+ },
+ {
+  "id": "8afb071e5ed2",
+  "source": "silicon",
+  "titre": "Comment Microsoft calcule la « valeur métier » de Copilot Cowork",
+  "lien": "https://www.silicon.fr/data-ia-1372/copilot-cowork-valeur-metier-230518",
+  "date": "2026-11-19T05:41:50+00:00",
+  "resume": "Dans le centre d'administration Microsoft 365 apparaît depuis peu une visualisation de la « valeur métier » produite par Copilot Cowork. Voici la méthodologie sous-jacente. ",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 38,
+  "criteres": {
+   "source": 31.0,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "algorithmwatch"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
   "id": "7e1259753af3",
@@ -682,9 +682,9 @@
    "H2:Régulation & éthique",
    "H2:Sécurité de l'IA"
   ],
-  "score": 33,
+  "score": 32,
   "criteres": {
-   "source": 33.1,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -804,7 +804,7 @@
   ],
   "score": 0,
   "criteres": {
-   "source": 33.1,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

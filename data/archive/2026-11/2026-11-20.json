@@ -15,7 +15,7 @@
   ],
   "score": 88,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 40,
    "corroboration": 14,
    "bruit": 0,
@@ -99,7 +99,7 @@
   ],
   "score": 63,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 15,
    "corroboration": 14,
    "bruit": 0,
@@ -175,9 +175,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 62,
+  "score": 61,
   "criteres": {
-   "source": 33.1,
+   "source": 32.3,
    "criticite": 15,
    "corroboration": 14,
    "bruit": 0,
@@ -200,44 +200,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "964e1c45606f",
-  "source": "darkreading",
-  "titre": "Microsoft Debuts Offensive, Defensive Security Tools for the AI Era",
-  "lien": "https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools",
-  "date": "2026-11-20T13:51:30+00:00",
-  "resume": "At its Ignite technical conference, Microsoft announced AI agent security tools and transparency standards to protect enterprise systems.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Usages & outils"
-  ],
-  "score": 57,
-  "criteres": {
-   "source": 33.1,
-   "criticite": 24,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "security",
-    "agent",
-    "microsoft"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.039202+00:00"
- },
- {
   "id": "839d4b870ab2",
   "source": "thn",
   "titre": "SonicWall Warns Gen 6 Firewalls Won't Get Security Patches, Even for Critical Flaws",
@@ -253,7 +215,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -276,31 +238,30 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "1eeffd410b46",
-  "source": "elastic",
-  "titre": "Mapping the AI threat landscape: MITRE ATLAS comes to Elastic Security",
-  "lien": "https://www.elastic.co/security-labs/blog/mitre-atlas-elastic-security-detection-coverage",
-  "date": "2026-11-20T16:30:00+00:00",
-  "resume": "Elastic Security 9.6 adds MITRE ATLAS to our detection rules and the tools you use to manage them, so you can see which AI attacks your rules already cover.",
-  "horizon": "H3",
+  "id": "964e1c45606f",
+  "source": "darkreading",
+  "titre": "Microsoft Debuts Offensive, Defensive Security Tools for the AI Era",
+  "lien": "https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools",
+  "date": "2026-11-20T13:51:30+00:00",
+  "resume": "At its Ignite technical conference, Microsoft announced AI agent security tools and transparency standards to protect enterprise systems.",
+  "horizon": "H2",
   "themes": [
-   "H2",
-   "H3"
+   "H2"
   ],
   "sous_themes": [
-   "H2:Usages & outils",
-   "H3:Détection & threat hunting"
+   "H2:Agents IA",
+   "H2:Usages & outils"
   ],
-  "score": 54,
+  "score": 56,
   "criteres": {
-   "source": 31.9,
-   "criticite": 22,
+   "source": 32.3,
+   "criticite": 24,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "mitre",
-    "detection",
-    "9.6"
+    "security",
+    "agent",
+    "microsoft"
    ]
   },
   "retenu": true,
@@ -312,7 +273,7 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.077263+00:00"
+  "collecte": "2026-11-27T14:45:43.039202+00:00"
  },
  {
   "id": "805cb6935677",
@@ -349,6 +310,45 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
+  "id": "1eeffd410b46",
+  "source": "elastic",
+  "titre": "Mapping the AI threat landscape: MITRE ATLAS comes to Elastic Security",
+  "lien": "https://www.elastic.co/security-labs/blog/mitre-atlas-elastic-security-detection-coverage",
+  "date": "2026-11-20T16:30:00+00:00",
+  "resume": "Elastic Security 9.6 adds MITRE ATLAS to our detection rules and the tools you use to manage them, so you can see which AI attacks your rules already cover.",
+  "horizon": "H3",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils",
+   "H3:Détection & threat hunting"
+  ],
+  "score": 53,
+  "criteres": {
+   "source": 31.1,
+   "criticite": 22,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "mitre",
+    "detection",
+    "9.6"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.077263+00:00"
+ },
+ {
   "id": "954dcf2f1c0a",
   "source": "silicon",
   "titre": "Signal bride les assistants IA des smartphones pour protéger ses messages",
@@ -365,9 +365,9 @@
    "H2:Régulation & éthique",
    "H2:Usages & outils"
   ],
-  "score": 52,
+  "score": 51,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -405,7 +405,7 @@
   ],
   "score": 51,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 17,
    "corroboration": 0,
    "bruit": 0,
@@ -444,7 +444,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -518,9 +518,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 48,
+  "score": 47,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 9,
    "corroboration": 7,
    "bruit": 0,
@@ -588,9 +588,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 44,
+  "score": 43,
   "criteres": {
-   "source": 33.1,
+   "source": 32.3,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
@@ -610,42 +610,6 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:43.039202+00:00"
- },
- {
-  "id": "a700523f4b91",
-  "source": "silicon",
-  "titre": "Project Suncatcher : Google teste ses TPU dans l'espace",
-  "lien": "https://www.silicon.fr/business-1367/project-suncatcher-google-teste-ses-tpu-dans-lespace-230552",
-  "date": "2026-11-20T10:25:23+00:00",
-  "resume": "Google prépare une constellation de satellites équipés de TPU pour du calcul IA en orbite, premier lancement prévu en 2029.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 42,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 10,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "lance",
-    "google"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": true,
-  "signal_termes": [
-   "tpu"
-  ],
-  "signal_confirme": false,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "a4f31a72ec57",
@@ -685,6 +649,42 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "a700523f4b91",
+  "source": "silicon",
+  "titre": "Project Suncatcher : Google teste ses TPU dans l'espace",
+  "lien": "https://www.silicon.fr/business-1367/project-suncatcher-google-teste-ses-tpu-dans-lespace-230552",
+  "date": "2026-11-20T10:25:23+00:00",
+  "resume": "Google prépare une constellation de satellites équipés de TPU pour du calcul IA en orbite, premier lancement prévu en 2029.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 41,
+  "criteres": {
+   "source": 31.0,
+   "criticite": 10,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "lance",
+    "google"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": true,
+  "signal_termes": [
+   "tpu"
+  ],
+  "signal_confirme": false,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "dc10fbcf018b",
   "source": "thn",
   "titre": "Linux KVM Flaw CVE-2026-99312 Lets Guest VMs Access Host Memory on AMD Hosts",
@@ -700,7 +700,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -733,9 +733,9 @@
   "sous_themes": [
    "H3:SOC & SIEM"
   ],
-  "score": 39,
+  "score": 38,
   "criteres": {
-   "source": 31.0,
+   "source": 30.2,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -753,77 +753,6 @@
   "corrobore_par": [],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "12a96840525c",
-  "source": "mittr",
-  "titre": "The most misunderstood graph in AI just got a major update",
-  "lien": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-  "date": "2026-11-20T18:15:15+00:00",
-  "resume": "Le rapport METR confirme une progression exponentielle des capacités des IA sur les tâches vérifiables.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 38,
-  "criteres": {
-   "source": 32.2,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "rapport"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "aab2db8c6040",
-  "source": "silicon",
-  "titre": "OVHcloud promeut sa « stack IA » : derrière le narratif, un travail d’unification",
-  "lien": "https://www.silicon.fr/cloud-1370/ovhcloud-ia-230544",
-  "date": "2026-11-20T09:46:07+00:00",
-  "resume": "OVHcloud crée du liant à la fois entre ses acquisitions (Dragon LLM, Gladia) et celles qu'Octave Klaba a réalisées à titre individuel (Qwant, Shadow). ",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
-  ],
-  "score": 38,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "acqui"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
   "id": "2beef86b2fb8",
@@ -897,6 +826,77 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "12a96840525c",
+  "source": "mittr",
+  "titre": "The most misunderstood graph in AI just got a major update",
+  "lien": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
+  "date": "2026-11-20T18:15:15+00:00",
+  "resume": "Le rapport METR confirme une progression exponentielle des capacités des IA sur les tâches vérifiables.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 37,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "rapport"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "aab2db8c6040",
+  "source": "silicon",
+  "titre": "OVHcloud promeut sa « stack IA » : derrière le narratif, un travail d’unification",
+  "lien": "https://www.silicon.fr/cloud-1370/ovhcloud-ia-230544",
+  "date": "2026-11-20T09:46:07+00:00",
+  "resume": "OVHcloud crée du liant à la fois entre ses acquisitions (Dragon LLM, Gladia) et celles qu'Octave Klaba a réalisées à titre individuel (Qwant, Shadow). ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 37,
+  "criteres": {
+   "source": 31.0,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "acqui"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:35.409350+00:00"
+ },
+ {
   "id": "33c8a84a3827",
   "source": "silicon",
   "titre": "Le déploiement de Matrix à la Commission européenne prend corps",
@@ -906,9 +906,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 37,
+  "score": 36,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -943,7 +943,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -976,7 +976,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1009,7 +1009,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1042,7 +1042,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1075,7 +1075,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1108,7 +1108,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1178,7 +1178,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1205,9 +1205,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 33,
+  "score": 32,
   "criteres": {
-   "source": 33.1,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1238,9 +1238,9 @@
   "sous_themes": [
    "H2:Usages & outils"
   ],
-  "score": 33,
+  "score": 32,
   "criteres": {
-   "source": 33.1,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1271,9 +1271,9 @@
   "sous_themes": [
    "H3:Durcissement & DevSecOps"
   ],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1304,9 +1304,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1335,9 +1335,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,

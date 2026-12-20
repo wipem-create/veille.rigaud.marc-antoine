@@ -54,7 +54,7 @@
   ],
   "score": 66,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 17,
    "corroboration": 14,
    "bruit": 0,
@@ -134,9 +134,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 60,
+  "score": 59,
   "criteres": {
-   "source": 33.1,
+   "source": 32.3,
    "criticite": 20,
    "corroboration": 7,
    "bruit": 0,
@@ -168,9 +168,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 59,
+  "score": 58,
   "criteres": {
-   "source": 33.6,
+   "source": 32.8,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -210,9 +210,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 58,
+  "score": 57,
   "criteres": {
-   "source": 31.0,
+   "source": 30.2,
    "criticite": 13,
    "corroboration": 14,
    "bruit": 0,
@@ -249,9 +249,9 @@
   "sous_themes": [
    "H1:Réglementation & conformité"
   ],
-  "score": 57,
+  "score": 56,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 11,
    "corroboration": 14,
    "bruit": 0,
@@ -288,9 +288,9 @@
   "sous_themes": [
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 33.1,
+   "source": 32.3,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -327,9 +327,9 @@
    "H1:Fuites & intrusions",
    "H1:Réglementation & conformité"
   ],
-  "score": 54,
+  "score": 53,
   "criteres": {
-   "source": 33.6,
+   "source": 32.8,
    "criticite": 13,
    "corroboration": 7,
    "bruit": 0,
@@ -365,9 +365,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 54,
+  "score": 53,
   "criteres": {
-   "source": 33.6,
+   "source": 32.8,
    "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
@@ -397,9 +397,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 54,
+  "score": 53,
   "criteres": {
-   "source": 33.6,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -419,47 +419,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:51.244799+00:00"
- },
- {
-  "id": "385b5f32f96e",
-  "source": "elastic",
-  "titre": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
-  "lien": "https://www.elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning",
-  "date": "2026-12-11T16:45:00+00:00",
-  "resume": "Elastic Defend now detects encryptors nobody has seen before on your Linux servers, and lets you turn what your team learns from one incident into a memory detection that runs across the fleet.",
-  "horizon": "H3",
-  "themes": [
-   "H1",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Rançongiciels & extorsion",
-   "H3:Détection & threat hunting",
-   "H3:Journalisation & supervision",
-   "H3:Réponse à incident & forensic"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 31.9,
-   "criticite": 22,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "yara",
-    "scanning",
-    "new"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.157668+00:00"
  },
  {
   "id": "c3a8503f7ecd",
@@ -501,6 +460,47 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
+  "id": "385b5f32f96e",
+  "source": "elastic",
+  "titre": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
+  "lien": "https://www.elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning",
+  "date": "2026-12-11T16:45:00+00:00",
+  "resume": "Elastic Defend now detects encryptors nobody has seen before on your Linux servers, and lets you turn what your team learns from one incident into a memory detection that runs across the fleet.",
+  "horizon": "H3",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion",
+   "H3:Détection & threat hunting",
+   "H3:Journalisation & supervision",
+   "H3:Réponse à incident & forensic"
+  ],
+  "score": 53,
+  "criteres": {
+   "source": 31.1,
+   "criticite": 22,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "yara",
+    "scanning",
+    "new"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.157668+00:00"
+ },
+ {
   "id": "f256c00b4171",
   "source": "darkreading",
   "titre": "GitHub Tightens Security for Development Workflows, but Threats Persist",
@@ -512,9 +512,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 52,
+  "score": 51,
   "criteres": {
-   "source": 33.1,
+   "source": 32.3,
    "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
@@ -551,7 +551,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -583,9 +583,9 @@
   "sous_themes": [
    "H1:Réglementation & conformité"
   ],
-  "score": 46,
+  "score": 45,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -689,15 +689,15 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 45,
+  "score": 44,
   "criteres": {
-   "source": 31.0,
+   "source": 30.2,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
    "motifs": []
   },
-  "retenu": true,
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
@@ -710,43 +710,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:58.038688+00:00"
- },
- {
-  "id": "b6e4159ff78e",
-  "source": "silicon",
-  "titre": "OpenAI s’implante à Shanghai pour préparer son virage matériel",
-  "lien": "https://www.silicon.fr/business-1367/openai-simplante-a-shanghai-pour-preparer-son-virage-materiel-231084",
-  "date": "2026-12-11T13:37:37+00:00",
-  "resume": "OpenAI a créé en octobre sa première filiale en Chine continentale, consacrée à la chaîne d'approvisionnement. Ce choix éclaire sa stratégie centrée sur les appareils grand public tout en maintenant ses services d'IA hors de Chine. ",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 43,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 4,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "openai"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lmi"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
   "id": "53e1e4c85bc2",
@@ -764,7 +727,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -799,7 +762,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -836,7 +799,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -871,7 +834,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -906,7 +869,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -924,6 +887,43 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:49.357874+00:00"
+ },
+ {
+  "id": "b6e4159ff78e",
+  "source": "silicon",
+  "titre": "OpenAI s’implante à Shanghai pour préparer son virage matériel",
+  "lien": "https://www.silicon.fr/business-1367/openai-simplante-a-shanghai-pour-preparer-son-virage-materiel-231084",
+  "date": "2026-12-11T13:37:37+00:00",
+  "resume": "OpenAI a créé en octobre sa première filiale en Chine continentale, consacrée à la chaîne d'approvisionnement. Ce choix éclaire sa stratégie centrée sur les appareils grand public tout en maintenant ses services d'IA hors de Chine. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 31.0,
+   "criticite": 4,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "openai"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lmi"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
   "id": "8f6f16e85cfa",
@@ -1010,9 +1010,9 @@
    "H3:Automatisation & IA au SOC",
    "H3:Durcissement & DevSecOps"
   ],
-  "score": 38,
+  "score": 37,
   "criteres": {
-   "source": 31.9,
+   "source": 31.1,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1078,7 +1078,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1111,7 +1111,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1144,7 +1144,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1177,7 +1177,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1210,7 +1210,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1243,7 +1243,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1276,7 +1276,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1309,7 +1309,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1340,9 +1340,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1358,35 +1358,6 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:52.577464+00:00"
- },
- {
-  "id": "e74ae65ec9ac",
-  "source": "mittr",
-  "titre": "Why dim software factories are the way forward",
-  "lien": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-  "date": "2026-12-11T18:23:07+00:00",
-  "resume": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a…",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [],
-  "score": 32,
-  "criteres": {
-   "source": 32.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.441971+00:00"
  },
  {
   "id": "35ca9e4035b0",
@@ -1447,6 +1418,35 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
+  "id": "e74ae65ec9ac",
+  "source": "mittr",
+  "titre": "Why dim software factories are the way forward",
+  "lien": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+  "date": "2026-12-11T18:23:07+00:00",
+  "resume": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a…",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 31,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.441971+00:00"
  },
  {
   "id": "467fe8445973",

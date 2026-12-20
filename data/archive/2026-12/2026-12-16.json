@@ -15,7 +15,7 @@
   ],
   "score": 89,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 35,
    "corroboration": 20,
    "bruit": 0,
@@ -59,7 +59,7 @@
   ],
   "score": 89,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 35,
    "corroboration": 20,
    "bruit": 0,
@@ -102,7 +102,7 @@
   ],
   "score": 79,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -186,7 +186,7 @@
   ],
   "score": 68,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 27,
    "corroboration": 7,
    "bruit": 0,
@@ -210,6 +210,45 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
+  "id": "eee0a0b858a7",
+  "source": "thn",
+  "titre": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+  "lien": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+  "date": "2026-12-16T19:26:51+00:00",
+  "resume": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 65,
+  "criteres": {
+   "source": 33.7,
+   "criticite": 17,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "exploit",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "heise",
+   "securityweek"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:56.900715+00:00"
+ },
+ {
   "id": "176040ef3f67",
   "source": "elastic",
   "titre": "How the Elastic InfoSec team collects Linux security telemetry from 2 million containers a day with Auditbeat",
@@ -224,9 +263,9 @@
    "H3:Détection & threat hunting",
    "H3:SOC & SIEM"
   ],
-  "score": 66,
+  "score": 65,
   "criteres": {
-   "source": 31.9,
+   "source": 31.1,
    "criticite": 14,
    "corroboration": 20,
    "bruit": 0,
@@ -249,45 +288,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:58.157668+00:00"
- },
- {
-  "id": "eee0a0b858a7",
-  "source": "thn",
-  "titre": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-  "lien": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-  "date": "2026-12-16T19:26:51+00:00",
-  "resume": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 65,
-  "criteres": {
-   "source": 34.5,
-   "criticite": 17,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "exploit",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "heise",
-   "securityweek"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
   "id": "eed1e5b650aa",
@@ -348,9 +348,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 62,
+  "score": 61,
   "criteres": {
-   "source": 33.6,
+   "source": 32.8,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -392,7 +392,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 25,
    "corroboration": 0,
    "bruit": 0,
@@ -471,7 +471,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 17,
    "corroboration": 7,
    "bruit": 0,
@@ -589,7 +589,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -629,7 +629,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 34.7,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -670,7 +670,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -710,7 +710,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -744,7 +744,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -779,7 +779,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -802,6 +802,44 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:56.900715+00:00"
+ },
+ {
+  "id": "524e295f8935",
+  "source": "lmi",
+  "titre": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
+  "date": "2026-12-16T07:30:00+00:00",
+  "resume": "Floa, filiale de BNP Paribas spécialisée dans le paiement fractionné, a confirmé le vol de données personnelles et bancaires de certains de ses clients. L'incident, qui impliquerait une personne interne à l'entreprise, concernerait moins de 80 000 comptes. Des noms, des adresses électroniques et des IBAN figurent…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 53,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "fuite"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "silicon",
+   "zataz"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:51.244799+00:00"
  },
  {
   "id": "6c19b7f96601",
@@ -868,55 +906,18 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 8,
   "corrobore_par": [
    "certfr",
    "heise",
    "lmi",
+   "numerama",
    "therecord",
    "theregister",
    "thn"
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:49.208456+00:00"
- },
- {
-  "id": "90d8d835156c",
-  "source": "darkreading",
-  "titre": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-  "lien": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-  "date": "2026-12-16T22:23:17+00:00",
-  "resume": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Régulation & éthique"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 33.1,
-   "criticite": 12,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "exploit"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "msft"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
   "id": "e3710ea987f1",
@@ -934,7 +935,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 30.3,
+   "source": 30.2,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -973,7 +974,7 @@
   ],
   "score": 51,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 9,
    "corroboration": 7,
    "bruit": 0,
@@ -994,6 +995,81 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:50.067164+00:00"
+ },
+ {
+  "id": "22e9146ab96d",
+  "source": "theregister",
+  "titre": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
+  "lien": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
+  "date": "2026-12-16T03:50:45+00:00",
+  "resume": "Fixed 50,000 vulnerable servers. Attackers found one it missed",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 51,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "therecord",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
+  "id": "90d8d835156c",
+  "source": "darkreading",
+  "titre": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+  "lien": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+  "date": "2026-12-16T22:23:17+00:00",
+  "resume": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Régulation & éthique"
+  ],
+  "score": 51,
+  "criteres": {
+   "source": 32.3,
+   "criticite": 12,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "exploit"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "msft"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
   "id": "2e487dcd470c",
@@ -1051,7 +1127,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 14,
    "corroboration": 0,
    "bruit": 0,
@@ -1088,7 +1164,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 30.3,
+   "source": 30.2,
    "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
@@ -1122,7 +1198,7 @@
   "sous_themes": [],
   "score": 48,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1156,7 +1232,7 @@
   "sous_themes": [],
   "score": 48,
   "criteres": {
-   "source": 30.3,
+   "source": 30.2,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -1177,43 +1253,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:58.646170+00:00"
- },
- {
-  "id": "524e295f8935",
-  "source": "lmi",
-  "titre": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
-  "date": "2026-12-16T07:30:00+00:00",
-  "resume": "Floa, filiale de BNP Paribas spécialisée dans le paiement fractionné, a confirmé le vol de données personnelles et bancaires de certains de ses clients. L'incident, qui impliquerait une personne interne à l'entreprise, concernerait moins de 80 000 comptes. Des noms, des adresses électroniques et des IBAN figurent…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 47,
-  "criteres": {
-   "source": 33.6,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "fuite"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "silicon"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:51.244799+00:00"
  },
  {
   "id": "cc4186f52b6a",
@@ -1305,7 +1344,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1340,9 +1379,9 @@
   "sous_themes": [
    "H1:Phishing & fraude"
   ],
-  "score": 47,
+  "score": 46,
   "criteres": {
-   "source": 33.1,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1374,9 +1413,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 47,
+  "score": 46,
   "criteres": {
-   "source": 33.1,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1412,9 +1451,9 @@
    "H1:Vulnérabilités & correctifs",
    "H2:Sécurité de l'IA"
   ],
-  "score": 47,
+  "score": 46,
   "criteres": {
-   "source": 33.1,
+   "source": 32.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1444,9 +1483,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 46,
+  "score": 45,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1476,9 +1515,9 @@
   "horizon": "H3",
   "themes": [],
   "sous_themes": [],
-  "score": 45,
+  "score": 44,
   "criteres": {
-   "source": 32.8,
+   "source": 32.0,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -1486,7 +1525,7 @@
     "france"
    ]
   },
-  "retenu": true,
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
@@ -1498,42 +1537,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:53.689773+00:00"
- },
- {
-  "id": "22e9146ab96d",
-  "source": "theregister",
-  "titre": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
-  "lien": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
-  "date": "2026-12-16T03:50:45+00:00",
-  "resume": "Fixed 50,000 vulnerable servers. Attackers found one it missed",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 45,
-  "criteres": {
-   "source": 31.4,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "therecord",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
   "id": "ed86a8ec6d6e",
@@ -1573,41 +1576,6 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
-  "id": "d2ecb7db0a11",
-  "source": "mittr",
-  "titre": "Making data security an advantage in the AI era",
-  "lien": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-  "date": "2026-12-16T13:00:00+00:00",
-  "resume": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 44,
-  "criteres": {
-   "source": 32.2,
-   "criticite": 12,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "security"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.441971+00:00"
- },
- {
   "id": "81f4efb3ae8f",
   "source": "lemagit",
   "titre": "Agents IA, comment les déployer sans casser son entreprise",
@@ -1624,7 +1592,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -1683,6 +1651,41 @@
   "collecte": "2026-12-18T10:57:57.443849+00:00"
  },
  {
+  "id": "d2ecb7db0a11",
+  "source": "mittr",
+  "titre": "Making data security an advantage in the AI era",
+  "lien": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+  "date": "2026-12-16T13:00:00+00:00",
+  "resume": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 12,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "security"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.441971+00:00"
+ },
+ {
   "id": "41f602c86619",
   "source": "itconnect",
   "titre": "Lyria 4 : Google veut faire de son IA un vrai producteur de musique",
@@ -1719,6 +1722,37 @@
   "collecte": "2026-12-18T10:57:49.208456+00:00"
  },
  {
+  "id": "fb1a7ff1f323",
+  "source": "heise",
+  "titre": "Sicherheitsexperte knackt Kopierschutz mit KI-Hilfe: HDCP 2.x entschlüsselt",
+  "lien": "https://www.heise.de/news/Sicherheitsexperte-knackt-Kopierschutz-mit-KI-Hilfe-HDCP-2-x-entschluesselt-11563248.html",
+  "date": "2026-12-16T13:38:00+00:00",
+  "resume": "Das Schlüsselmaterial für HDCP ließ sich aus Firmwares von Fernsehern und PC-Monitoren extrahieren und mit KI-Hilfe entstand ein FPGA-Decoder.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "numerama"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:54.957008+00:00"
+ },
+ {
   "id": "7f6ef1918ad8",
   "source": "heise",
   "titre": "Australien: Leere Regale in Woolworths-Filialen, Onlineshopping gestoppt",
@@ -1748,41 +1782,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:54.957008+00:00"
- },
- {
-  "id": "7ab730744b26",
-  "source": "darkreading",
-  "titre": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-  "date": "2026-12-16T20:38:20+00:00",
-  "resume": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT"
-  ],
-  "score": 40,
-  "criteres": {
-   "source": 33.1,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
   "id": "abae200f4bea",
@@ -1849,6 +1848,41 @@
   "collecte": "2026-12-18T10:57:49.208456+00:00"
  },
  {
+  "id": "7ab730744b26",
+  "source": "darkreading",
+  "titre": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+  "date": "2026-12-16T20:38:20+00:00",
+  "resume": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT"
+  ],
+  "score": 39,
+  "criteres": {
+   "source": 32.3,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.308789+00:00"
+ },
+ {
   "id": "d9568a28a30a",
   "source": "silicon",
   "titre": "Les bots génèrent 60 % des requêtes HTML en 2026",
@@ -1862,9 +1896,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 39,
+  "score": 38,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1893,9 +1927,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 39,
+  "score": 38,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1913,37 +1947,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:52.577464+00:00"
- },
- {
-  "id": "615accb2a9a4",
-  "source": "mittr",
-  "titre": "Bots have taken over the internet. The data confirms it",
-  "lien": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-  "date": "2026-12-16T14:00:00+00:00",
-  "resume": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire…",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [],
-  "score": 39,
-  "criteres": {
-   "source": 32.2,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lebigdata"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.441971+00:00"
  },
  {
   "id": "466163efee14",
@@ -2012,6 +2015,37 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
+  "id": "615accb2a9a4",
+  "source": "mittr",
+  "titre": "Bots have taken over the internet. The data confirms it",
+  "lien": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+  "date": "2026-12-16T14:00:00+00:00",
+  "resume": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire…",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 38,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lebigdata"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.441971+00:00"
  },
  {
   "id": "816212d0f00b",
@@ -2133,7 +2167,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 30.3,
+   "source": 30.2,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2168,7 +2202,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2197,7 +2231,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2228,7 +2262,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 30.3,
+   "source": 30.2,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -2314,35 +2348,6 @@
   "lien": "https://www.heise.de/news/Datenabfluss-bei-Abrechnungsdienstleister-im-Gesundheitswesen-11560623.html",
   "date": "2026-12-16T16:04:00+00:00",
   "resume": "Mehrere Unternehmen der Dr.-Güldener-Gruppe melden den Abfluss von Patientendaten. Bankdaten sind nach aktuellem Stand nicht betroffen.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 33,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:54.957008+00:00"
- },
- {
-  "id": "fb1a7ff1f323",
-  "source": "heise",
-  "titre": "Sicherheitsexperte knackt Kopierschutz mit KI-Hilfe: HDCP 2.x entschlüsselt",
-  "lien": "https://www.heise.de/news/Sicherheitsexperte-knackt-Kopierschutz-mit-KI-Hilfe-HDCP-2-x-entschluesselt-11563248.html",
-  "date": "2026-12-16T13:38:00+00:00",
-  "resume": "Das Schlüsselmaterial für HDCP ließ sich aus Firmwares von Fernsehern und PC-Monitoren extrahieren und mit KI-Hilfe entstand ein FPGA-Decoder.",
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
@@ -2505,9 +2510,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2536,9 +2541,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.8,
+   "source": 31.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2554,37 +2559,6 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:52.577464+00:00"
- },
- {
-  "id": "81910bb475a4",
-  "source": "mittr",
-  "titre": "Modernizing enterprise infrastructure for AI",
-  "lien": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-  "date": "2026-12-16T13:30:00+00:00",
-  "resume": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 32,
-  "criteres": {
-   "source": 32.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.441971+00:00"
  },
  {
   "id": "26f5fd54cedf",
@@ -2705,6 +2679,37 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:57.899004+00:00"
+ },
+ {
+  "id": "81910bb475a4",
+  "source": "mittr",
+  "titre": "Modernizing enterprise infrastructure for AI",
+  "lien": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+  "date": "2026-12-16T13:30:00+00:00",
+  "resume": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 31,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.441971+00:00"
  },
  {
   "id": "8fca7656449d",
