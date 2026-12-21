@@ -56,9 +56,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 64,
+  "score": 65,
   "criteres": {
-   "source": 32.3,
+   "source": 32.9,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -68,7 +68,7 @@
    ]
   },
   "retenu": true,
-  "une": false,
+  "une": true,
   "flash": false,
   "signal": false,
   "signal_termes": [],
@@ -97,7 +97,7 @@
   ],
   "score": 58,
   "criteres": {
-   "source": 32.8,
+   "source": 33.0,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -137,7 +137,7 @@
   ],
   "score": 57,
   "criteres": {
-   "source": 30.6,
+   "source": 31.4,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -162,43 +162,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "c1212fa33c8a",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Mitel (19 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1569/",
-  "date": "2026-11-19T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "heise",
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
- },
- {
   "id": "f8490673cee3",
   "source": "darkreading",
   "titre": "Critical PHP Flaws Allow Code Execution, but Don't Panic 'PHP2Shell'-Style",
@@ -212,9 +175,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 54,
+  "score": 55,
   "criteres": {
-   "source": 32.3,
+   "source": 32.9,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -250,9 +213,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 49,
+  "score": 48,
   "criteres": {
-   "source": 30.8,
+   "source": 30.0,
    "criticite": 18,
    "corroboration": 0,
    "bruit": 0,
@@ -289,7 +252,7 @@
   ],
   "score": 44,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -423,6 +386,42 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
+  "id": "ca42b6b0ba46",
+  "source": "darkreading",
+  "titre": "Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering",
+  "lien": "https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering",
+  "date": "2026-11-19T22:40:03+00:00",
+  "resume": "Companies deploying AI agents have the illusion of control, but several incidents demonstrate that businesses need to be ready to enforce directions.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Modèles & recherche"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 32.9,
+   "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.039202+00:00"
+ },
+ {
   "id": "d6cfe6cf2e8d",
   "source": "sekoia",
   "titre": "On-Premises vs. Cloud: Choosing the Right SOC Deployment",
@@ -460,29 +459,22 @@
   "collecte": "2026-11-27T14:45:37.197241+00:00"
  },
  {
-  "id": "ca42b6b0ba46",
+  "id": "1d57a898da86",
   "source": "darkreading",
-  "titre": "Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering",
-  "lien": "https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering",
-  "date": "2026-11-19T22:40:03+00:00",
-  "resume": "Companies deploying AI agents have the illusion of control, but several incidents demonstrate that businesses need to be ready to enforce directions.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Modèles & recherche"
-  ],
+  "titre": "Africa Retakes Top Spot as Most Attacked Region, Led by Nigeria Surge",
+  "lien": "https://www.darkreading.com/threat-intelligence/africa-top-spot-most-attacked-region-nigeria-surge",
+  "date": "2026-11-19T08:00:00+00:00",
+  "resume": "Nigeria faced more than double the cyber threats of the previous year, with Angola and Kenya also in the top 5 most-attacked countries globally.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 32.3,
-   "criticite": 8,
-   "corroboration": 0,
+   "source": 32.9,
+   "criticite": 0,
+   "corroboration": 7,
    "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -490,8 +482,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 2,
+  "corrobore_par": [
+   "bleeping"
+  ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:43.039202+00:00"
  },
@@ -513,7 +507,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -531,37 +525,6 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "1d57a898da86",
-  "source": "darkreading",
-  "titre": "Africa Retakes Top Spot as Most Attacked Region, Led by Nigeria Surge",
-  "lien": "https://www.darkreading.com/threat-intelligence/africa-top-spot-most-attacked-region-nigeria-surge",
-  "date": "2026-11-19T08:00:00+00:00",
-  "resume": "Nigeria faced more than double the cyber threats of the previous year, with Angola and Kenya also in the top 5 most-attacked countries globally.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 39,
-  "criteres": {
-   "source": 32.3,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "bleeping"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.039202+00:00"
  },
  {
   "id": "8afb071e5ed2",
@@ -610,7 +573,7 @@
   ],
   "score": 38,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -645,7 +608,7 @@
   ],
   "score": 37,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -665,6 +628,39 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
+  "id": "c1212fa33c8a",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Mitel (19 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1569/",
+  "date": "2026-11-19T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 33.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
+ },
+ {
   "id": "a308b186b28d",
   "source": "darkreading",
   "titre": "Navigating Vulnerability Hysteria in the AI Era",
@@ -682,9 +678,9 @@
    "H2:Régulation & éthique",
    "H2:Sécurité de l'IA"
   ],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.3,
+   "source": 32.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -715,7 +711,7 @@
   "sous_themes": [],
   "score": 31,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -744,7 +740,7 @@
   "sous_themes": [],
   "score": 31,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -804,7 +800,7 @@
   ],
   "score": 0,
   "criteres": {
-   "source": 32.3,
+   "source": 32.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
@@ -833,7 +829,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 30.6,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

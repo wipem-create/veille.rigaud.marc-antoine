@@ -15,7 +15,7 @@
   ],
   "score": 76,
   "criteres": {
-   "source": 33.7,
+   "source": 34.5,
    "criticite": 22,
    "corroboration": 20,
    "bruit": 0,
@@ -30,9 +30,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "darkreading",
+   "heise",
    "securityweek",
    "theregister"
   ],
@@ -57,7 +58,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 26,
    "corroboration": 7,
    "bruit": 0,
@@ -81,6 +82,42 @@
   "collecte": "2026-12-20T10:37:13.689744+00:00"
  },
  {
+  "id": "dc2a11f5e110",
+  "source": "securityweek",
+  "titre": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+  "lien": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+  "date": "2026-12-19T12:58:06+00:00",
+  "resume": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 61,
+  "criteres": {
+   "source": 35.4,
+   "criticite": 12,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "exploited"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "heise",
+   "thn"
+  ],
+  "iteration": 13,
+  "collecte": "2026-12-20T10:37:18.011995+00:00"
+ },
+ {
   "id": "4111d3ef069b",
   "source": "thn",
   "titre": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
@@ -96,7 +133,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 33.7,
+   "source": 34.5,
    "criticite": 18,
    "corroboration": 7,
    "bruit": 0,
@@ -118,6 +155,44 @@
   ],
   "iteration": 12,
   "collecte": "2026-12-19T10:30:14.348821+00:00"
+ },
+ {
+  "id": "4c653597e07a",
+  "source": "bleeping",
+  "titre": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+  "lien": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+  "date": "2026-12-19T15:17:34+00:00",
+  "resume": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 35.8,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "securityweek",
+   "theregister"
+  ],
+  "iteration": 13,
+  "collecte": "2026-12-20T10:37:17.691361+00:00"
  },
  {
   "id": "e1a5234c29dd",
@@ -200,41 +275,6 @@
   "collecte": "2026-12-19T10:30:16.342862+00:00"
  },
  {
-  "id": "dc2a11f5e110",
-  "source": "securityweek",
-  "titre": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-  "lien": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-  "date": "2026-12-19T12:58:06+00:00",
-  "resume": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 54,
-  "criteres": {
-   "source": 35.4,
-   "criticite": 12,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "exploited"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 13,
-  "collecte": "2026-12-20T10:37:18.011995+00:00"
- },
- {
   "id": "4a6d385fc998",
   "source": "numerama",
   "titre": "ChatGPT peut désormais écouter, parler et voir en même temps : avec GPT-Live-1.2, il analyse ce que vous filmez en temps réel et intervient de lui-même",
@@ -251,7 +291,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 10,
    "corroboration": 14,
    "bruit": 0,
@@ -273,84 +313,6 @@
   ],
   "iteration": 12,
   "collecte": "2026-12-19T10:30:10.620378+00:00"
- },
- {
-  "id": "80cfcbb2229e",
-  "source": "numerama",
-  "titre": "« Je ne prends pas cette décision à la légère » : accusée de « sabotage », Anthropic va brider davantage Claude pour freiner la course à l’IA, sauf dans ses propres laboratoires",
-  "lien": "https://www.numerama.com/cyberguerre/2404907-je-ne-prends-pas-cette-decision-a-la-legere-accusee-de-sabotage-anthropic-va-brider-davantage-claude-pour-freiner-la-course-a-lia-sauf-dans-ses-propres-laborat.html",
-  "date": "2026-12-19T11:00:00+00:00",
-  "resume": "Depuis plusieurs semaines, des développeurs soupçonnent Claude de saboter délibérément leurs travaux de recherche en intelligence artificielle. Si Anthropic réfute ces accusations, l’entreprise américaine assume de limiter les capacités de son IA dans ce domaine et entend même aller plus loin avec son prochain modèle.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche",
-   "H2:Régulation & éthique"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 10,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "recherche",
-    "anthropic"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "certfr",
-   "itconnect"
-  ],
-  "iteration": 13,
-  "collecte": "2026-12-20T10:37:13.689744+00:00"
- },
- {
-  "id": "4c653597e07a",
-  "source": "bleeping",
-  "titre": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-  "lien": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-  "date": "2026-12-19T15:17:34+00:00",
-  "resume": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 49,
-  "criteres": {
-   "source": 36.0,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "theregister"
-  ],
-  "iteration": 13,
-  "collecte": "2026-12-20T10:37:17.691361+00:00"
  },
  {
   "id": "125ef537d065",
@@ -402,7 +364,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 36.0,
+   "source": 35.8,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -439,7 +401,7 @@
   ],
   "score": 44,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 15,
    "corroboration": 0,
    "bruit": 0,
@@ -461,42 +423,6 @@
   "collecte": "2026-12-20T10:37:13.689744+00:00"
  },
  {
-  "id": "5c4749ed1a26",
-  "source": "numerama",
-  "titre": "Mémoire des IA : comment j'ai rendu mes souvenirs indépendants de mes assistants",
-  "lien": "https://www.numerama.com/tech/2404417-memoire-des-ia-comment-jai-rendu-mes-souvenirs-independants-de-mes-assistants.html",
-  "date": "2026-12-19T14:03:00+00:00",
-  "resume": "Nos assistants IA en savent de plus en plus sur nous. Comment garder la main sur cette mémoire et la partager entre plusieurs intelligences artificielles ? Depuis plusieurs mois, je teste un système maison, entre Obsidian et Hindsight.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 43,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "certfr",
-   "itconnect"
-  ],
-  "iteration": 13,
-  "collecte": "2026-12-20T10:37:13.689744+00:00"
- },
- {
   "id": "48f3d41ad1b5",
   "source": "thn",
   "titre": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -508,7 +434,7 @@
   "sous_themes": [],
   "score": 42,
   "criteres": {
-   "source": 33.7,
+   "source": 34.5,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -528,6 +454,44 @@
   "collecte": "2026-12-19T10:30:14.348821+00:00"
  },
  {
+  "id": "c39744ae737d",
+  "source": "numerama",
+  "titre": "Crise pour la Fiat 500, faillite d’une marque fumeuse et et la production du Tesla Model Y atteint son maximum : le récap Vroom de la semaine",
+  "lien": "https://www.numerama.com/vroom/2404817-crise-pour-la-fiat-500-faillite-dune-marque-fumeuse-et-et-la-production-du-tesla-model-y-atteint-son-maximum-le-recap-vroom-de-la-semaine.html",
+  "date": "2026-12-19T16:14:00+00:00",
+  "resume": "À la une sur Vroom cette semaine : Stellantis fait face à une demande insuffisante pour la Fiat 500, Faraday Future met la clé sous la porte après des milliards engloutis et Tesla atteint le plafond de son usine de Berlin pour le Model Y.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 29.2,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "milliard"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "silicon"
+  ],
+  "iteration": 13,
+  "collecte": "2026-12-20T10:37:13.689744+00:00"
+ },
+ {
   "id": "12c4866a946c",
   "source": "zataz",
   "titre": "Leocare piraté : les données d’assurés dérobées",
@@ -541,9 +505,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 42,
+  "score": 41,
   "criteres": {
-   "source": 28.6,
+   "source": 27.9,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -579,9 +543,9 @@
    "H1:Fuites & intrusions",
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 42,
+  "score": 41,
   "criteres": {
-   "source": 28.6,
+   "source": 27.9,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -603,44 +567,6 @@
   "collecte": "2026-12-20T10:37:09.957835+00:00"
  },
  {
-  "id": "c39744ae737d",
-  "source": "numerama",
-  "titre": "Crise pour la Fiat 500, faillite d’une marque fumeuse et et la production du Tesla Model Y atteint son maximum : le récap Vroom de la semaine",
-  "lien": "https://www.numerama.com/vroom/2404817-crise-pour-la-fiat-500-faillite-dune-marque-fumeuse-et-et-la-production-du-tesla-model-y-atteint-son-maximum-le-recap-vroom-de-la-semaine.html",
-  "date": "2026-12-19T16:14:00+00:00",
-  "resume": "À la une sur Vroom cette semaine : Stellantis fait face à une demande insuffisante pour la Fiat 500, Faraday Future met la clé sous la porte après des milliards engloutis et Tesla atteint le plafond de son usine de Berlin pour le Model Y.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "milliard"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "silicon"
-  ],
-  "iteration": 13,
-  "collecte": "2026-12-20T10:37:13.689744+00:00"
- },
- {
   "id": "94f3b6c78f10",
   "source": "numerama",
   "titre": "« Je ne sais pas combien de temps il nous reste » : un responsable de Google DeepMind démissionne et appelle à ralentir le développement de l’IA",
@@ -654,7 +580,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
@@ -676,6 +602,77 @@
   "collecte": "2026-12-19T10:30:10.620378+00:00"
  },
  {
+  "id": "80cfcbb2229e",
+  "source": "numerama",
+  "titre": "« Je ne prends pas cette décision à la légère » : accusée de « sabotage », Anthropic va brider davantage Claude pour freiner la course à l’IA, sauf dans ses propres laboratoires",
+  "lien": "https://www.numerama.com/cyberguerre/2404907-je-ne-prends-pas-cette-decision-a-la-legere-accusee-de-sabotage-anthropic-va-brider-davantage-claude-pour-freiner-la-course-a-lia-sauf-dans-ses-propres-laborat.html",
+  "date": "2026-12-19T11:00:00+00:00",
+  "resume": "Depuis plusieurs semaines, des développeurs soupçonnent Claude de saboter délibérément leurs travaux de recherche en intelligence artificielle. Si Anthropic réfute ces accusations, l’entreprise américaine assume de limiter les capacités de son IA dans ce domaine et entend même aller plus loin avec son prochain modèle.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche",
+   "H2:Régulation & éthique"
+  ],
+  "score": 39,
+  "criteres": {
+   "source": 29.2,
+   "criticite": 10,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "recherche",
+    "anthropic"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 13,
+  "collecte": "2026-12-20T10:37:13.689744+00:00"
+ },
+ {
+  "id": "5de976478ede",
+  "source": "theverge",
+  "titre": "When we look at AI all we see is ourselves",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+  "date": "2026-12-19T00:43:06+00:00",
+  "resume": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 37,
+  "criteres": {
+   "source": 30.2,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lmi"
+  ],
+  "iteration": 14,
+  "collecte": "2026-12-21T12:41:58.835243+00:00"
+ },
+ {
   "id": "ae3d92feaf73",
   "source": "numerama",
   "titre": "Sciences, histoire, cinéma : voici 5 BD documentaires incontournables à glisser sous le sapin",
@@ -687,7 +684,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -753,9 +750,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 28.6,
+   "source": 27.9,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -786,7 +783,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -821,7 +818,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -885,7 +882,7 @@
   ],
   "score": 31,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -903,97 +900,6 @@
   "collecte": "2026-12-20T10:37:16.554111+00:00"
  },
  {
-  "id": "c03a005dd66e",
-  "source": "zataz",
-  "titre": "Auchan et Waltio : la vengeance d’un pirate informatique",
-  "lien": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
-  "date": "2026-12-19T12:51:40+00:00",
-  "resume": "Pirate informatique : Auchan et Waltio voient leurs données ressurgir, sur fond de règlement de comptes. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 29,
-  "criteres": {
-   "source": 28.6,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 13,
-  "collecte": "2026-12-20T10:37:09.957835+00:00"
- },
- {
-  "id": "6e03394fb734",
-  "source": "zataz",
-  "titre": "Magic Box : quand les pirates jouent à la boîte mystère",
-  "lien": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/",
-  "date": "2026-12-19T12:29:11+00:00",
-  "resume": "Magic box : une boîte mystère cybercriminelle expose des données personnelles. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 29,
-  "criteres": {
-   "source": 28.6,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 13,
-  "collecte": "2026-12-20T10:37:09.957835+00:00"
- },
- {
-  "id": "322f490be476",
-  "source": "zataz",
-  "titre": "Manifestations : les réseaux sociaux sous surveillance",
-  "lien": "https://www.zataz.com/manifestations-les-reseaux-sociaux-sous-surveillance/",
-  "date": "2026-12-19T11:19:45+00:00",
-  "resume": "Manifestations du 19 décembre : comment le cyber-renseignement détecte les appels à la violence sur les réseaux sociaux. ",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 29,
-  "criteres": {
-   "source": 28.6,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 13,
-  "collecte": "2026-12-20T10:37:09.957835+00:00"
- },
- {
   "id": "af57008b7ac2",
   "source": "numerama",
   "titre": "Après sa descente aux enfers, Marathon est devenu ce qu’il aurait dû être",
@@ -1005,7 +911,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1036,7 +942,40 @@
   ],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 13,
+  "collecte": "2026-12-20T10:37:13.689744+00:00"
+ },
+ {
+  "id": "5c4749ed1a26",
+  "source": "numerama",
+  "titre": "Mémoire des IA : comment j'ai rendu mes souvenirs indépendants de mes assistants",
+  "lien": "https://www.numerama.com/tech/2404417-memoire-des-ia-comment-jai-rendu-mes-souvenirs-independants-de-mes-assistants.html",
+  "date": "2026-12-19T14:03:00+00:00",
+  "resume": "Nos assistants IA en savent de plus en plus sur nous. Comment garder la main sur cette mémoire et la partager entre plusieurs intelligences artificielles ? Depuis plusieurs mois, je teste un système maison, entre Obsidian et Hindsight.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 29,
+  "criteres": {
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1065,7 +1004,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1094,7 +1033,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1110,6 +1049,97 @@
   "corrobore_par": [],
   "iteration": 13,
   "collecte": "2026-12-20T10:37:13.689744+00:00"
+ },
+ {
+  "id": "c03a005dd66e",
+  "source": "zataz",
+  "titre": "Auchan et Waltio : la vengeance d’un pirate informatique",
+  "lien": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
+  "date": "2026-12-19T12:51:40+00:00",
+  "resume": "Pirate informatique : Auchan et Waltio voient leurs données ressurgir, sur fond de règlement de comptes. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 28,
+  "criteres": {
+   "source": 27.9,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 13,
+  "collecte": "2026-12-20T10:37:09.957835+00:00"
+ },
+ {
+  "id": "6e03394fb734",
+  "source": "zataz",
+  "titre": "Magic Box : quand les pirates jouent à la boîte mystère",
+  "lien": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/",
+  "date": "2026-12-19T12:29:11+00:00",
+  "resume": "Magic box : une boîte mystère cybercriminelle expose des données personnelles. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 28,
+  "criteres": {
+   "source": 27.9,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 13,
+  "collecte": "2026-12-20T10:37:09.957835+00:00"
+ },
+ {
+  "id": "322f490be476",
+  "source": "zataz",
+  "titre": "Manifestations : les réseaux sociaux sous surveillance",
+  "lien": "https://www.zataz.com/manifestations-les-reseaux-sociaux-sous-surveillance/",
+  "date": "2026-12-19T11:19:45+00:00",
+  "resume": "Manifestations du 19 décembre : comment le cyber-renseignement détecte les appels à la violence sur les réseaux sociaux. ",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 28,
+  "criteres": {
+   "source": 27.9,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 13,
+  "collecte": "2026-12-20T10:37:09.957835+00:00"
  },
  {
   "id": "f44bb0ecb3ff",

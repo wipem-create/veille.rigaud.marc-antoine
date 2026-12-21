@@ -14,9 +14,9 @@
    "H1:Fuites & intrusions",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 72,
+  "score": 71,
   "criteres": {
-   "source": 34.8,
+   "source": 33.8,
    "criticite": 17,
    "corroboration": 20,
    "bruit": 0,
@@ -56,11 +56,11 @@
    "H2:Marché & industrie",
    "H2:Modèles & recherche"
   ],
-  "score": 69,
+  "score": 63,
   "criteres": {
-   "source": 32.8,
+   "source": 33.0,
    "criticite": 16,
-   "corroboration": 20,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": [
     "security",
@@ -68,17 +68,15 @@
    ]
   },
   "retenu": true,
-  "une": true,
+  "une": false,
   "flash": false,
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 3,
   "corrobore_par": [
-   "lemagit",
    "therecord",
-   "theverge",
-   "zataz"
+   "theverge"
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:51.244799+00:00"
@@ -99,7 +97,7 @@
   ],
   "score": 63,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -163,45 +161,6 @@
   "collecte": "2026-12-18T10:57:58.157668+00:00"
  },
  {
-  "id": "b9784f58708c",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
-  "date": "2026-12-10T00:00:00+00:00",
-  "resume": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*. Elle se trouve dans le moteur anti-pourriels (*Anti-...",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 60,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 5,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
- },
- {
   "id": "1546fe4cbb34",
   "source": "darkreading",
   "titre": "Emperador Ransomware Attack Spills From One Company to Another",
@@ -216,9 +175,9 @@
    "H1:Fuites & intrusions",
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 60,
+  "score": 61,
   "criteres": {
-   "source": 32.3,
+   "source": 32.9,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -245,6 +204,45 @@
   "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
+  "id": "b9784f58708c",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+  "date": "2026-12-10T00:00:00+00:00",
+  "resume": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*. Elle se trouve dans le moteur anti-pourriels (*Anti-...",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 59,
+  "criteres": {
+   "source": 33.8,
+   "criticite": 5,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
+ },
+ {
   "id": "cdfb738e8974",
   "source": "lmi",
   "titre": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
@@ -260,7 +258,7 @@
   ],
   "score": 58,
   "criteres": {
-   "source": 32.8,
+   "source": 33.0,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -274,14 +272,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 7,
+  "corroboration": 5,
   "corrobore_par": [
    "actuia",
-   "lemagit",
    "silicon",
    "therecord",
-   "thn",
-   "zataz"
+   "thn"
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:51.244799+00:00"
@@ -329,6 +325,47 @@
   "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
+  "id": "512294c08511",
+  "source": "darkreading",
+  "titre": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+  "lien": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+  "date": "2026-12-10T21:43:49+00:00",
+  "resume": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Agents IA",
+   "H2:Modèles & recherche",
+   "H2:Régulation & éthique"
+  ],
+  "score": 53,
+  "criteres": {
+   "source": 32.9,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "numerama",
+   "sans",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.308789+00:00"
+ },
+ {
   "id": "db60702a3dd3",
   "source": "sekoia",
   "titre": "ARTEX and Agentic Attacks: What Defenders Must Change",
@@ -366,47 +403,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:53.689773+00:00"
- },
- {
-  "id": "512294c08511",
-  "source": "darkreading",
-  "titre": "Researchers Trick Offensive AI Agents Into Playing Video Games",
-  "lien": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-  "date": "2026-12-10T21:43:49+00:00",
-  "resume": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H2:Agents IA",
-   "H2:Modèles & recherche",
-   "H2:Régulation & éthique"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 32.3,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "numerama",
-   "sans",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
   "id": "333860047785",
@@ -528,9 +524,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 49,
+  "score": 48,
   "criteres": {
-   "source": 34.8,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -564,9 +560,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 49,
+  "score": 48,
   "criteres": {
-   "source": 34.8,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -598,9 +594,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 46,
+  "score": 47,
   "criteres": {
-   "source": 32.3,
+   "source": 32.9,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -634,9 +630,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 46,
+  "score": 47,
   "criteres": {
-   "source": 32.3,
+   "source": 32.9,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -711,7 +707,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -729,41 +725,6 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
-  "id": "9619d63aea37",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
-  "date": "2026-12-10T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. Palo Alto Networks...",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
  },
  {
   "id": "3b49a988bea0",
@@ -803,26 +764,26 @@
   "collecte": "2026-12-18T10:57:58.157668+00:00"
  },
  {
-  "id": "7a1a1b4f15f6",
-  "source": "huggingface",
-  "titre": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-  "lien": "https://huggingface.co/blog/evaleval-eu-ai-office",
+  "id": "9619d63aea37",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
   "date": "2026-12-10T00:00:00+00:00",
-  "resume": "",
-  "horizon": "H2",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. Palo Alto Networks...",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1"
   ],
-  "sous_themes": [],
-  "score": 42,
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 41,
   "criteres": {
-   "source": 28.8,
-   "criticite": 6,
+   "source": 33.8,
+   "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
-   "motifs": [
-    "report"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -832,10 +793,10 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "darkreading"
+   "thn"
   ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.599530+00:00"
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
  },
  {
   "id": "7d384817503d",
@@ -874,6 +835,74 @@
   "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
+  "id": "7a1a1b4f15f6",
+  "source": "huggingface",
+  "titre": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+  "lien": "https://huggingface.co/blog/evaleval-eu-ai-office",
+  "date": "2026-12-10T00:00:00+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 41,
+  "criteres": {
+   "source": 28.1,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "report"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "darkreading"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.599530+00:00"
+ },
+ {
+  "id": "da4c720bad69",
+  "source": "darkreading",
+  "titre": "Who Knew DNA Could Secure Data Storage?",
+  "lien": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
+  "date": "2026-12-10T20:38:29+00:00",
+  "resume": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 32.9,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "securityweek"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.308789+00:00"
+ },
+ {
   "id": "31b9b99bd2ec",
   "source": "silicon",
   "titre": "Résilience numérique : premier label IRN pour la Caisse des Dépôts",
@@ -903,39 +932,6 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:52.577464+00:00"
- },
- {
-  "id": "da4c720bad69",
-  "source": "darkreading",
-  "titre": "Who Knew DNA Could Secure Data Storage?",
-  "lien": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
-  "date": "2026-12-10T20:38:29+00:00",
-  "resume": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 39,
-  "criteres": {
-   "source": 32.3,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "securityweek"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
   "id": "dfcce46cb204",
@@ -1021,9 +1017,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 34.8,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1054,9 +1050,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 34.8,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1087,9 +1083,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 34.8,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1120,9 +1116,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 34.8,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1153,9 +1149,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 34.8,
+   "source": 33.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1215,9 +1211,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 29,
+  "score": 28,
   "criteres": {
-   "source": 28.8,
+   "source": 28.1,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1244,9 +1240,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 29,
+  "score": 28,
   "criteres": {
-   "source": 28.8,
+   "source": 28.1,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1277,9 +1273,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 29,
+  "score": 28,
   "criteres": {
-   "source": 28.8,
+   "source": 28.1,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,

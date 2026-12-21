@@ -16,7 +16,7 @@
   ],
   "score": 87,
   "criteres": {
-   "source": 36.0,
+   "source": 35.8,
    "criticite": 31,
    "corroboration": 20,
    "bruit": 0,
@@ -57,9 +57,9 @@
    "H1:Fuites & intrusions",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 77,
+  "score": 76,
   "criteres": {
-   "source": 32.4,
+   "source": 31.5,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -100,7 +100,7 @@
   ],
   "score": 69,
   "criteres": {
-   "source": 33.7,
+   "source": 34.5,
    "criticite": 35,
    "corroboration": 0,
    "bruit": 0,
@@ -136,9 +136,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 67,
+  "score": 66,
   "criteres": {
-   "source": 32.4,
+   "source": 31.5,
    "criticite": 15,
    "corroboration": 20,
    "bruit": 0,
@@ -173,7 +173,7 @@
   "sous_themes": [],
   "score": 66,
   "criteres": {
-   "source": 32.8,
+   "source": 33.0,
    "criticite": 13,
    "corroboration": 20,
    "bruit": 0,
@@ -253,9 +253,9 @@
    "H2:Agents IA",
    "H2:Usages & outils"
   ],
-  "score": 63,
+  "score": 64,
   "criteres": {
-   "source": 32.3,
+   "source": 32.9,
    "criticite": 24,
    "corroboration": 7,
    "bruit": 0,
@@ -294,7 +294,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 36.0,
+   "source": 35.8,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -333,7 +333,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 33.7,
+   "source": 34.5,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -439,6 +439,46 @@
   "collecte": "2026-11-30T16:39:16.443192+00:00"
  },
  {
+  "id": "d1b1e43a7a23",
+  "source": "darkreading",
+  "titre": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+  "lien": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+  "date": "2026-11-30T19:36:32+00:00",
+  "resume": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Régulation & éthique"
+  ],
+  "score": 61,
+  "criteres": {
+   "source": 32.9,
+   "criticite": 8,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "critical"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:35.649601+00:00"
+ },
+ {
   "id": "0d88c82219f5",
   "source": "thn",
   "titre": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
@@ -454,7 +494,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 33.7,
+   "source": 34.5,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -480,46 +520,6 @@
   "collecte": "2026-11-30T16:39:16.382701+00:00"
  },
  {
-  "id": "d1b1e43a7a23",
-  "source": "darkreading",
-  "titre": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
-  "lien": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
-  "date": "2026-11-30T19:36:32+00:00",
-  "resume": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Régulation & éthique"
-  ],
-  "score": 60,
-  "criteres": {
-   "source": 32.3,
-   "criticite": 8,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "critical"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:35.649601+00:00"
- },
- {
   "id": "60190b4ba497",
   "source": "lmi",
   "titre": "Meta simplifie le signalement de contenus illégaux pour échapper à une sanction européenne",
@@ -533,7 +533,7 @@
   ],
   "score": 58,
   "criteres": {
-   "source": 32.8,
+   "source": 33.0,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -560,44 +560,6 @@
   "collecte": "2026-11-30T16:39:10.500140+00:00"
  },
  {
-  "id": "945a2a69b369",
-  "source": "itconnect",
-  "titre": "Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement",
-  "lien": "https://www.it-connect.fr/rsa-casse-ia-rumeurs-cirg-cryptographie/",
-  "date": "2026-11-30T07:44:14+00:00",
-  "resume": "RSA cassé par l'IA ? 21 cryptographes lancent un groupe chargé de conseiller sur la divulgation d'informations en cas de cassage d'un algorithme de chiffrement. Le post Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement a été publié sur IT-Connect .",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 57,
-  "criteres": {
-   "source": 32.4,
-   "criticite": 18,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "attaque",
-    "lance"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lmi"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.214477+00:00"
- },
- {
   "id": "dc1404d57c8d",
   "source": "numerama",
   "titre": "« La seule façon de garantir que tout le monde respecte les règles » : Dario Amodei déroule ses cinq principes pour imposer un rythme aux géants de l’IA",
@@ -615,7 +577,7 @@
   ],
   "score": 57,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 14,
    "corroboration": 14,
    "bruit": 0,
@@ -680,6 +642,44 @@
   "collecte": "2026-11-30T16:39:19.007621+00:00"
  },
  {
+  "id": "945a2a69b369",
+  "source": "itconnect",
+  "titre": "Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement",
+  "lien": "https://www.it-connect.fr/rsa-casse-ia-rumeurs-cirg-cryptographie/",
+  "date": "2026-11-30T07:44:14+00:00",
+  "resume": "RSA cassé par l'IA ? 21 cryptographes lancent un groupe chargé de conseiller sur la divulgation d'informations en cas de cassage d'un algorithme de chiffrement. Le post Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement a été publié sur IT-Connect .",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 31.5,
+   "criticite": 18,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "attaque",
+    "lance"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lmi"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.214477+00:00"
+ },
+ {
   "id": "5edebe382758",
   "source": "bleeping",
   "titre": "AI agents can cut security corners—and you wouldn’t even notice",
@@ -695,7 +695,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 36.0,
+   "source": 35.8,
    "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
@@ -729,7 +729,7 @@
   "sous_themes": [],
   "score": 56,
   "criteres": {
-   "source": 36.0,
+   "source": 35.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -768,7 +768,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 36.0,
+   "source": 35.8,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -872,7 +872,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -913,7 +913,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 33.7,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -953,7 +953,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 33.7,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1033,7 +1033,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 32.8,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1054,46 +1054,6 @@
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:10.500140+00:00"
- },
- {
-  "id": "521a07d38648",
-  "source": "numerama",
-  "titre": "« Ils essaieront de saboter le travail à chaque étape » : des développeurs accusent Claude de torpiller leurs projets d’IA",
-  "lien": "https://www.numerama.com/cyberguerre/2387891-ils-essaieront-de-saboter-le-travail-a-chaque-etape-des-developpeurs-accusent-claude-de-torpiller-leurs-projets-dia.html",
-  "date": "2026-11-30T15:15:56+00:00",
-  "resume": "Depuis une semaine, la polémique enfle sur X autour de Claude Code. Anthropic dément tout sabotage, mais reconnaît avoir déjà bridé son modèle par le passé.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 4,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "anthropic"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "certfr",
-   "itconnect",
-   "lemagit"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:12.338266+00:00"
  },
  {
   "id": "e96470e81f44",
@@ -1129,81 +1089,6 @@
   "collecte": "2026-12-03T06:30:33.230900+00:00"
  },
  {
-  "id": "f73d5f5c28f2",
-  "source": "itconnect",
-  "titre": "Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque",
-  "lien": "https://www.it-connect.fr/pcloud-pass-cyberattaque-gestionnaire-mots-de-passe/",
-  "date": "2026-11-30T06:02:58+00:00",
-  "resume": "pCloud confirme une cyberattaque contre pCloud Pass : des adresses e-mail exposées et des alertes de connexion suspectes, même avec la 2FA. Voici l'essentiel. Le post Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H3"
-  ],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 32.4,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "bleeping",
-   "heise",
-   "lmi",
-   "thn"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.214477+00:00"
- },
- {
-  "id": "80bec393b13a",
-  "source": "thn",
-  "titre": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-  "lien": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-  "date": "2026-11-30T17:53:41+00:00",
-  "resume": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading…",
-  "horizon": "H2",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT",
-   "H2:Modèles & recherche"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 33.7,
-   "criticite": 18,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "attack",
-    "research"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:35.008127+00:00"
- },
- {
   "id": "ea89c21df306",
   "source": "darkreading",
   "titre": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
@@ -1220,9 +1105,9 @@
    "H1:Phishing & fraude",
    "H2:Usages & outils"
   ],
-  "score": 52,
+  "score": 53,
   "criteres": {
-   "source": 32.3,
+   "source": 32.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1254,9 +1139,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 52,
+  "score": 53,
   "criteres": {
-   "source": 32.3,
+   "source": 32.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1278,6 +1163,81 @@
   "collecte": "2026-12-03T06:30:35.649601+00:00"
  },
  {
+  "id": "80bec393b13a",
+  "source": "thn",
+  "titre": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+  "lien": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+  "date": "2026-11-30T17:53:41+00:00",
+  "resume": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading…",
+  "horizon": "H2",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H2:Modèles & recherche"
+  ],
+  "score": 52,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 18,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "attack",
+    "research"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:35.008127+00:00"
+ },
+ {
+  "id": "f73d5f5c28f2",
+  "source": "itconnect",
+  "titre": "Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque",
+  "lien": "https://www.it-connect.fr/pcloud-pass-cyberattaque-gestionnaire-mots-de-passe/",
+  "date": "2026-11-30T06:02:58+00:00",
+  "resume": "pCloud confirme une cyberattaque contre pCloud Pass : des adresses e-mail exposées et des alertes de connexion suspectes, même avec la 2FA. Voici l'essentiel. Le post Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [],
+  "score": 51,
+  "criteres": {
+   "source": 31.5,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "bleeping",
+   "heise",
+   "lmi",
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.214477+00:00"
+ },
+ {
   "id": "70f97dbed5c8",
   "source": "theregister",
   "titre": "Norway's biggest universities resist an identity crisis made in America",
@@ -1289,7 +1249,7 @@
   "sous_themes": [],
   "score": 51,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1327,7 +1287,7 @@
   ],
   "score": 51,
   "criteres": {
-   "source": 30.6,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1362,7 +1322,7 @@
   "sous_themes": [],
   "score": 51,
   "criteres": {
-   "source": 31.4,
+   "source": 31.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1397,7 +1357,7 @@
   "sous_themes": [],
   "score": 51,
   "criteres": {
-   "source": 31.4,
+   "source": 31.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1419,42 +1379,6 @@
   "collecte": "2026-12-03T06:30:36.805534+00:00"
  },
  {
-  "id": "5dbf0232018c",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
-  "date": "2026-11-30T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 49,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "thn"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
- },
- {
   "id": "9ed37879f1fa",
   "source": "numerama",
   "titre": "Des labos d’IA assis sur une « bombe » cryptographique prête à exploser ? 21 cryptographes créent un collectif pour gérer la crise si elle arrive",
@@ -1468,7 +1392,7 @@
   "sous_themes": [],
   "score": 49,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1502,7 +1426,7 @@
   "sous_themes": [],
   "score": 49,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1518,41 +1442,6 @@
   "corrobore_par": [
    "bleeping",
    "lmi",
-   "silicon",
-   "theregister"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:12.338266+00:00"
- },
- {
-  "id": "7c980358adba",
-  "source": "numerama",
-  "titre": "« Pas d’incidents pertinents » : le Tesla FSD fait ses preuves aux Pays-Bas après 24 millions de kilomètres",
-  "lien": "https://www.numerama.com/vroom/2387729-pas-dincidents-pertinents-le-tesla-fsd-fait-ses-preuves-aux-pays-bas-apres-24-millions-de-kilometres.html",
-  "date": "2026-11-30T11:45:00+00:00",
-  "resume": "Depuis l'autorisation du FSD de Tesla le 10 avril 2026, le régulateur néerlandais RDW n'a eu à intervenir sur aucun incident « pertinent » lié au système. Il avait déjà fait ce constat en juin, après environ 24 millions de kilomètres parcourus.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 49,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "certfr",
-   "itconnect",
-   "lemagit",
    "silicon",
    "theregister"
   ],
@@ -1576,7 +1465,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 36.0,
+   "source": 35.8,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1609,7 +1498,7 @@
   "sous_themes": [],
   "score": 49,
   "criteres": {
-   "source": 33.7,
+   "source": 34.5,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -1631,6 +1520,112 @@
   "collecte": "2026-11-30T16:39:16.382701+00:00"
  },
  {
+  "id": "ae232e30c509",
+  "source": "therecord",
+  "titre": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
+  "lien": "https://therecord.media/russia-post-cyberattack-sentencing",
+  "date": "2026-11-30T15:00:00+00:00",
+  "resume": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 49,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "theregister",
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:17.535583+00:00"
+ },
+ {
+  "id": "443fcdb6da1d",
+  "source": "therecord",
+  "titre": "Japan’s JERA power company says it was hacked",
+  "lien": "https://therecord.media/japan-jera-cyberattack-energy",
+  "date": "2026-11-30T13:30:00+00:00",
+  "resume": "Japan’s largest power generation company, JERA, said an unauthorized party accessed its systems.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "heise"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:17.535583+00:00"
+ },
+ {
+  "id": "5dbf0232018c",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
+  "date": "2026-11-30T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 48,
+  "criteres": {
+   "source": 33.8,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
   "id": "21364e6df1b3",
   "source": "thn",
   "titre": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
@@ -1646,7 +1641,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 33.7,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1665,45 +1660,6 @@
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:35.008127+00:00"
- },
- {
-  "id": "ba022eb3badf",
-  "source": "itconnect",
-  "titre": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
-  "lien": "https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/",
-  "date": "2026-11-30T15:38:19+00:00",
-  "resume": "nvdriver, un pilote noyau Linux open source pour GPU NVIDIA réécrit en Rust avec l'IA, et il promet de lever les bridages logiciels imposés par NVIDIA. Le post nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels a été publié sur IT-Connect .",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Usages & outils"
-  ],
-  "score": 47,
-  "criteres": {
-   "source": 32.4,
-   "criticite": 8,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "nvidia",
-    "open source"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.214477+00:00"
  },
  {
   "id": "394bc14931fc",
@@ -1725,7 +1681,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 32.8,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1815,6 +1771,82 @@
   "collecte": "2026-11-30T16:39:14.203526+00:00"
  },
  {
+  "id": "ba022eb3badf",
+  "source": "itconnect",
+  "titre": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
+  "lien": "https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/",
+  "date": "2026-11-30T15:38:19+00:00",
+  "resume": "nvdriver, un pilote noyau Linux open source pour GPU NVIDIA réécrit en Rust avec l'IA, et il promet de lever les bridages logiciels imposés par NVIDIA. Le post nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels a été publié sur IT-Connect .",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Usages & outils"
+  ],
+  "score": 46,
+  "criteres": {
+   "source": 31.5,
+   "criticite": 8,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "nvidia",
+    "open source"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.214477+00:00"
+ },
+ {
+  "id": "db9899216832",
+  "source": "lmi",
+  "titre": "Cyberattaque au CHU de Bordeaux : 30 Go de données volés",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles",
+  "date": "2026-11-30T14:09:17+00:00",
+  "resume": "Le CHU de Bordeaux a été victime d'une intrusion informatique détectée le 23 novembre. Selon les premières investigations, près de 30 Go de données ont été consultés et exfiltrés, dont une partie provient du dossier patient informatisé.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 46,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "chu"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "zataz"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:10.500140+00:00"
+ },
+ {
   "id": "ddeb044c2cee",
   "source": "huggingface",
   "titre": "State of Open Source on Hugging Face: Fall 2026",
@@ -1828,9 +1860,9 @@
   "sous_themes": [
    "H2:Usages & outils"
   ],
-  "score": 47,
+  "score": 46,
   "criteres": {
-   "source": 28.8,
+   "source": 28.1,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -1853,113 +1885,6 @@
   "collecte": "2026-12-03T06:30:36.894721+00:00"
  },
  {
-  "id": "db9899216832",
-  "source": "lmi",
-  "titre": "Cyberattaque au CHU de Bordeaux : 30 Go de données volés",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles",
-  "date": "2026-11-30T14:09:17+00:00",
-  "resume": "Le CHU de Bordeaux a été victime d'une intrusion informatique détectée le 23 novembre. Selon les premières investigations, près de 30 Go de données ont été consultés et exfiltrés, dont une partie provient du dossier patient informatisé.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 46,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "chu"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "zataz"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:10.500140+00:00"
- },
- {
-  "id": "ae232e30c509",
-  "source": "therecord",
-  "titre": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
-  "lien": "https://therecord.media/russia-post-cyberattack-sentencing",
-  "date": "2026-11-30T15:00:00+00:00",
-  "resume": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 46,
-  "criteres": {
-   "source": 32.3,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "theregister",
-   "thn"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:17.535583+00:00"
- },
- {
-  "id": "443fcdb6da1d",
-  "source": "therecord",
-  "titre": "Japan’s JERA power company says it was hacked",
-  "lien": "https://therecord.media/japan-jera-cyberattack-energy",
-  "date": "2026-11-30T13:30:00+00:00",
-  "resume": "Japan’s largest power generation company, JERA, said an unauthorized party accessed its systems.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 46,
-  "criteres": {
-   "source": 32.3,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "heise"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:17.535583+00:00"
- },
- {
   "id": "56f18befbaa9",
   "source": "lmi",
   "titre": "Identité numérique : Docaposte lance Wallet Ready",
@@ -1971,7 +1896,7 @@
   "sous_themes": [],
   "score": 45,
   "criteres": {
-   "source": 32.8,
+   "source": 33.0,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -2006,7 +1931,7 @@
   "sous_themes": [],
   "score": 44,
   "criteres": {
-   "source": 31.4,
+   "source": 31.2,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -2064,22 +1989,18 @@
   "collecte": "2026-11-30T16:39:09.184297+00:00"
  },
  {
-  "id": "71331debdae3",
-  "source": "huggingface",
-  "titre": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-  "lien": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-  "date": "2026-11-30T15:10:01+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
+  "id": "7c980358adba",
+  "source": "numerama",
+  "titre": "« Pas d’incidents pertinents » : le Tesla FSD fait ses preuves aux Pays-Bas après 24 millions de kilomètres",
+  "lien": "https://www.numerama.com/vroom/2387729-pas-dincidents-pertinents-le-tesla-fsd-fait-ses-preuves-aux-pays-bas-apres-24-millions-de-kilometres.html",
+  "date": "2026-11-30T11:45:00+00:00",
+  "resume": "Depuis l'autorisation du FSD de Tesla le 10 avril 2026, le régulateur néerlandais RDW n'a eu à intervenir sur aucun incident « pertinent » lié au système. Il avait déjà fait ce constat en juin, après environ 24 millions de kilomètres parcourus.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
   "score": 43,
   "criteres": {
-   "source": 28.8,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2093,11 +2014,11 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "actuia",
-   "thn"
+   "silicon",
+   "theregister"
   ],
   "iteration": 3,
-  "collecte": "2026-11-30T16:39:18.907268+00:00"
+  "collecte": "2026-11-30T16:39:12.338266+00:00"
  },
  {
   "id": "eb242d642b94",
@@ -2169,76 +2090,6 @@
   "corrobore_par": [],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:29.629764+00:00"
- },
- {
-  "id": "2858dc39f895",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans GLPI (30 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
-  "date": "2026-11-30T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges et une injection de code indirecte à distance (XSS).",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "itconnect"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
- },
- {
-  "id": "7647006fe493",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
-  "date": "2026-11-30T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
  },
  {
   "id": "66c9e13f27f9",
@@ -2353,7 +2204,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 31.4,
+   "source": 31.2,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
@@ -2373,6 +2224,150 @@
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:18.707373+00:00"
+ },
+ {
+  "id": "71331debdae3",
+  "source": "huggingface",
+  "titre": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "lien": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "date": "2026-11-30T15:10:01+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 28.1,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "actuia",
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:18.907268+00:00"
+ },
+ {
+  "id": "2858dc39f895",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans GLPI (30 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
+  "date": "2026-11-30T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges et une injection de code indirecte à distance (XSS).",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 33.8,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "itconnect"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
+  "id": "7647006fe493",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
+  "date": "2026-11-30T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 33.8,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
+  "id": "6e507dc1fe42",
+  "source": "therecord",
+  "titre": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+  "lien": "https://therecord.media/kazakhstan-bilimclass-second-breach",
+  "date": "2026-11-30T15:55:00+00:00",
+  "resume": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H2:Sécurité de l'IA",
+   "H2:Usages & outils"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:17.535583+00:00"
  },
  {
   "id": "d312885ea9b1",
@@ -2422,9 +2417,9 @@
    "H2:Agents IA",
    "H2:Usages & outils"
   ],
-  "score": 39,
+  "score": 40,
   "criteres": {
-   "source": 32.3,
+   "source": 32.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2444,6 +2439,39 @@
   "collecte": "2026-11-30T16:39:17.251176+00:00"
  },
  {
+  "id": "62df39f3efd6",
+  "source": "therecord",
+  "titre": "Czechia suspends government portals, digital ID service after cyberattack",
+  "lien": "https://therecord.media/czechia-cyberattack-europe-hackers",
+  "date": "2026-11-30T13:15:00+00:00",
+  "resume": "Czech authorities took three major digital government services offline over the weekend following an attempted cyberattack, amid reports of similar incidents targeting public institutions across Europe.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 5,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "europe"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:17.535583+00:00"
+ },
+ {
   "id": "ae76ba5eb202",
   "source": "numerama",
   "titre": "« Je n’en dirai pas plus » : un cryptographe français affirme avoir vu la percée de Claude qu’Anthropic s’apprêterait à dévoiler, et ce n’est pas ce que l’on croyait",
@@ -2459,7 +2487,7 @@
   ],
   "score": 38,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 9,
    "corroboration": 0,
    "bruit": 0,
@@ -2493,7 +2521,7 @@
   "sous_themes": [],
   "score": 38,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2511,77 +2539,6 @@
   ],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:15.039456+00:00"
- },
- {
-  "id": "6e507dc1fe42",
-  "source": "therecord",
-  "titre": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
-  "lien": "https://therecord.media/kazakhstan-bilimclass-second-breach",
-  "date": "2026-11-30T15:55:00+00:00",
-  "resume": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H2:Sécurité de l'IA",
-   "H2:Usages & outils"
-  ],
-  "score": 38,
-  "criteres": {
-   "source": 32.3,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:17.535583+00:00"
- },
- {
-  "id": "62df39f3efd6",
-  "source": "therecord",
-  "titre": "Czechia suspends government portals, digital ID service after cyberattack",
-  "lien": "https://therecord.media/czechia-cyberattack-europe-hackers",
-  "date": "2026-11-30T13:15:00+00:00",
-  "resume": "Czech authorities took three major digital government services offline over the weekend following an attempted cyberattack, amid reports of similar incidents targeting public institutions across Europe.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 37,
-  "criteres": {
-   "source": 32.3,
-   "criticite": 5,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "europe"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:17.535583+00:00"
  },
  {
   "id": "fd2c7f0416ed",
@@ -2631,7 +2588,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2662,7 +2619,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2693,7 +2650,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 36.0,
+   "source": 35.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2709,205 +2666,6 @@
   "corrobore_par": [],
   "iteration": 3,
   "collecte": "2026-11-30T16:39:16.221733+00:00"
- },
- {
-  "id": "735dcabb1412",
-  "source": "huggingface",
-  "titre": "AutoFA: Towards Targeted AI Improvement",
-  "lien": "https://huggingface.co/blog/nvidia/autofa",
-  "date": "2026-11-30T13:56:10+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 36,
-  "criteres": {
-   "source": 28.8,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "securityweek"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:18.907268+00:00"
- },
- {
-  "id": "d870dbb6000c",
-  "source": "huggingface",
-  "titre": "Edge AI in wonderland",
-  "lien": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-  "date": "2026-11-30T11:16:32+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 36,
-  "criteres": {
-   "source": 28.8,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "itconnect"
-  ],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:18.907268+00:00"
- },
- {
-  "id": "b6af529e6c8d",
-  "source": "certfr",
-  "titre": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
-  "date": "2026-11-30T00:00:00+00:00",
-  "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
- },
- {
-  "id": "3818b1da3bc7",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Apache Struts (30 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
-  "date": "2026-11-30T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Apache Struts. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
- },
- {
-  "id": "6cfeb119b1d7",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Kaspersky Container Security (30 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/",
-  "date": "2026-11-30T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Kaspersky Container Security. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
- },
- {
-  "id": "e591f040060b",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
-  "date": "2026-11-30T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 3,
-  "collecte": "2026-11-30T16:39:08.458708+00:00"
  },
  {
   "id": "44668e10c9dd",
@@ -2947,28 +2705,93 @@
   "collecte": "2026-11-30T16:39:11.224889+00:00"
  },
  {
-  "id": "120555713e88",
+  "id": "735dcabb1412",
   "source": "huggingface",
-  "titre": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-  "lien": "https://huggingface.co/blog/allenai/olmicro",
-  "date": "2026-11-30T16:17:39+00:00",
+  "titre": "AutoFA: Towards Targeted AI Improvement",
+  "lien": "https://huggingface.co/blog/nvidia/autofa",
+  "date": "2026-11-30T13:56:10+00:00",
   "resume": "",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
+  "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 28.8,
-   "criticite": 6,
+   "source": 28.1,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "securityweek"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:18.907268+00:00"
+ },
+ {
+  "id": "d870dbb6000c",
+  "source": "huggingface",
+  "titre": "Edge AI in wonderland",
+  "lien": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "date": "2026-11-30T11:16:32+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 35,
+  "criteres": {
+   "source": 28.1,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "itconnect"
+  ],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:18.907268+00:00"
+ },
+ {
+  "id": "b6af529e6c8d",
+  "source": "certfr",
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
+  "date": "2026-11-30T00:00:00+00:00",
+  "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 33.8,
+   "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
-   "motifs": [
-    "introducing"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -2979,7 +2802,106 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 3,
-  "collecte": "2026-11-30T16:39:18.907268+00:00"
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
+  "id": "3818b1da3bc7",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Apache Struts (30 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
+  "date": "2026-11-30T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Apache Struts. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 33.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
+  "id": "6cfeb119b1d7",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Kaspersky Container Security (30 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/",
+  "date": "2026-11-30T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Kaspersky Container Security. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 33.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
+ },
+ {
+  "id": "e591f040060b",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
+  "date": "2026-11-30T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 33.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:08.458708+00:00"
  },
  {
   "id": "e2116cfd4757",
@@ -2993,7 +2915,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -3024,7 +2946,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -3044,27 +2966,27 @@
   "collecte": "2026-11-30T16:39:12.338266+00:00"
  },
  {
-  "id": "6b87370254b6",
-  "source": "zataz",
-  "titre": "Grenoble : un accès à un pare-feu Fortinet mis en vente",
-  "lien": "https://www.zataz.com/grenoble-un-acces-a-un-pare-feu-fortinet-mis-en-vente/",
-  "date": "2026-11-30T19:43:35+00:00",
-  "resume": "Un pirate informatique vend des accès Fortinet et revendique plusieurs intrusions, dont deux entreprises françaises.",
-  "horizon": "H1",
+  "id": "120555713e88",
+  "source": "huggingface",
+  "titre": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "lien": "https://huggingface.co/blog/allenai/olmicro",
+  "date": "2026-11-30T16:17:39+00:00",
+  "resume": "",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions"
+   "H2:Modèles & recherche"
   ],
   "score": 34,
   "criteres": {
-   "source": 28.6,
-   "criticite": 5,
+   "source": 28.1,
+   "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "français"
+    "introducing"
    ]
   },
   "retenu": false,
@@ -3075,8 +2997,44 @@
   "signal_confirme": null,
   "corroboration": 1,
   "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.564096+00:00"
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:18.907268+00:00"
+ },
+ {
+  "id": "521a07d38648",
+  "source": "numerama",
+  "titre": "« Ils essaieront de saboter le travail à chaque étape » : des développeurs accusent Claude de torpiller leurs projets d’IA",
+  "lien": "https://www.numerama.com/cyberguerre/2387891-ils-essaieront-de-saboter-le-travail-a-chaque-etape-des-developpeurs-accusent-claude-de-torpiller-leurs-projets-dia.html",
+  "date": "2026-11-30T15:15:56+00:00",
+  "resume": "Depuis une semaine, la polémique enfle sur X autour de Claude Code. Anthropic dément tout sabotage, mais reconnaît avoir déjà bridé son modèle par le passé.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 33,
+  "criteres": {
+   "source": 29.2,
+   "criticite": 4,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "anthropic"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 3,
+  "collecte": "2026-11-30T16:39:12.338266+00:00"
  },
  {
   "id": "022143dfb0d7",
@@ -3108,6 +3066,41 @@
   "collecte": "2026-11-30T16:39:14.203526+00:00"
  },
  {
+  "id": "6b87370254b6",
+  "source": "zataz",
+  "titre": "Grenoble : un accès à un pare-feu Fortinet mis en vente",
+  "lien": "https://www.zataz.com/grenoble-un-acces-a-un-pare-feu-fortinet-mis-en-vente/",
+  "date": "2026-11-30T19:43:35+00:00",
+  "resume": "Un pirate informatique vend des accès Fortinet et revendique plusieurs intrusions, dont deux entreprises françaises.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 33,
+  "criteres": {
+   "source": 27.9,
+   "criticite": 5,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "français"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.564096+00:00"
+ },
+ {
   "id": "1353e04a92a2",
   "source": "itconnect",
   "titre": "Roc 0.1.0 : après huit ans de développement, ce langage fonctionnel sort sa première version",
@@ -3117,9 +3110,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 32.4,
+   "source": 31.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3179,7 +3172,7 @@
   "sous_themes": [],
   "score": 31,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3247,7 +3240,7 @@
   ],
   "score": 31,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3283,7 +3276,7 @@
   ],
   "score": 31,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3316,7 +3309,7 @@
   ],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3347,7 +3340,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3376,7 +3369,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3411,7 +3404,7 @@
   ],
   "score": 19,
   "criteres": {
-   "source": 33.7,
+   "source": 34.5,
    "criticite": 6,
    "corroboration": 14,
    "bruit": -35,
@@ -3449,7 +3442,7 @@
   ],
   "score": 1,
   "criteres": {
-   "source": 29.4,
+   "source": 29.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": -35,
@@ -3480,7 +3473,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 30.6,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
