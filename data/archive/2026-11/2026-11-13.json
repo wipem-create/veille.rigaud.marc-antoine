@@ -22,7 +22,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
@@ -45,45 +45,6 @@
   "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
-  "id": "de495a7f87ff",
-  "source": "elastic",
-  "titre": "56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion",
-  "lien": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion",
-  "date": "2026-11-13T15:27:20+00:00",
-  "resume": "A CyberStrikeAI server spent 16 days in four AWS accounts using eight identities, and the CloudTrail record shows why six detection rules each caught only part of it.",
-  "horizon": "H3",
-  "themes": [
-   "H1",
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H3:Détection & threat hunting"
-  ],
-  "score": 49,
-  "criteres": {
-   "source": 31.1,
-   "criticite": 18,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "detection rules",
-    "detection"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.077263+00:00"
- },
- {
   "id": "74c2f0ce3f00",
   "source": "msft",
   "titre": "SCKit abuses ScreenConnect to deploy remote access and target technician sessions",
@@ -97,9 +58,9 @@
   "sous_themes": [
    "H3:SOC & SIEM"
   ],
-  "score": 48,
+  "score": 49,
   "criteres": {
-   "source": 30.2,
+   "source": 30.9,
    "criticite": 18,
    "corroboration": 0,
    "bruit": 0,
@@ -120,6 +81,45 @@
   "collecte": "2026-11-27T14:45:43.836765+00:00"
  },
  {
+  "id": "de495a7f87ff",
+  "source": "elastic",
+  "titre": "56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion",
+  "lien": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion",
+  "date": "2026-11-13T15:27:20+00:00",
+  "resume": "A CyberStrikeAI server spent 16 days in four AWS accounts using eight identities, and the CloudTrail record shows why six detection rules each caught only part of it.",
+  "horizon": "H3",
+  "themes": [
+   "H1",
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H3:Détection & threat hunting"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 28.8,
+   "criticite": 18,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "detection rules",
+    "detection"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.077263+00:00"
+ },
+ {
   "id": "f3fd7552fca3",
   "source": "elastic",
   "titre": "Inside the loop: Five AI attack frameworks that never ask permission",
@@ -135,9 +135,9 @@
    "H2:Modèles & recherche",
    "H3:Automatisation & IA au SOC"
   ],
-  "score": 44,
+  "score": 42,
   "criteres": {
-   "source": 31.1,
+   "source": 28.8,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -174,7 +174,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 32.9,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -211,7 +211,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 32.9,
+   "source": 33.1,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -246,7 +246,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 32.9,
+   "source": 33.1,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -279,9 +279,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 31.0,
+   "source": 30.2,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -314,7 +314,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -341,9 +341,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 31.0,
+   "source": 30.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -372,9 +372,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 31.0,
+   "source": 30.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -405,9 +405,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 31.0,
+   "source": 30.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -436,9 +436,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 31.0,
+   "source": 30.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -470,9 +470,9 @@
    "H1:Menaces & APT",
    "H1:Phishing & fraude"
   ],
-  "score": 0,
+  "score": 4,
   "criteres": {
-   "source": 27.2,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": -35,
@@ -490,5 +490,42 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:37.601812+00:00"
+ },
+ {
+  "id": "cb2f290dc93a",
+  "source": "welivesecurity",
+  "titre": "GTA VI isn’t out yet – and the scammers are already out in full force",
+  "lien": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/gta-vi-isnt-out-yet-scams-full-swing/",
+  "date": "2026-11-13T10:00:00+00:00",
+  "resume": "Cybercriminals attempt to cash in on the hype around the game, luring fans with malware-laced downloads and ‘early access’ that doesn’t exist",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H1:Phishing & fraude",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 4,
+  "criteres": {
+   "source": 31.6,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": -35,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "darkreading"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:54.680154+00:00"
  }
 ]

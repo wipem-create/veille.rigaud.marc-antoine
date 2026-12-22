@@ -1,27 +1,31 @@
 [
  {
-  "id": "afb279b641e3",
-  "source": "securityweek",
-  "titre": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
-  "lien": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
-  "date": "2026-12-21T08:37:18+00:00",
-  "resume": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. ",
-  "horizon": "H2",
+  "id": "66478e40e9e6",
+  "source": "itconnect",
+  "titre": "Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes",
+  "lien": "https://www.it-connect.fr/keycloak-cve-2026-127227-faille-exploitee/",
+  "date": "2026-12-21T17:30:53+00:00",
+  "resume": "La faille critique CVE-2026-127227 permet de prendre le contrôle de comptes Keycloak, admins compris, sans mot de passe ni MFA. Voici l'essentiel à savoir. Le post Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes a été publié sur IT-Connect .",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1",
+   "H3"
   ],
   "sous_themes": [
-   "H2:Marché & industrie"
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs",
+   "H3:Durcissement & DevSecOps"
   ],
-  "score": 71,
+  "score": 78,
   "criteres": {
-   "source": 35.4,
-   "criticite": 16,
+   "source": 32.6,
+   "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "security",
-    "nvidia"
+    "exploité",
+    "critique",
+    "cve-"
    ]
   },
   "retenu": true,
@@ -32,12 +36,178 @@
   "signal_confirme": null,
   "corroboration": 4,
   "corrobore_par": [
-   "therecord",
-   "theverge",
-   "thn"
+   "bleeping",
+   "certfr",
+   "heise"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:51.202462+00:00"
+ },
+ {
+  "id": "e1984131e140",
+  "source": "bleeping",
+  "titre": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+  "lien": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+  "date": "2026-12-21T03:53:54+00:00",
+  "resume": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H3:Durcissement & DevSecOps"
+  ],
+  "score": 76,
+  "criteres": {
+   "source": 35.7,
+   "criticite": 20,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "exploited",
+    "critical"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "certfr",
+   "heise",
+   "itconnect"
   ],
   "iteration": 14,
-  "collecte": "2026-12-21T12:41:57.276856+00:00"
+  "collecte": "2026-12-21T12:41:56.963175+00:00"
+ },
+ {
+  "id": "b8f1d68d1308",
+  "source": "thn",
+  "titre": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+  "lien": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+  "date": "2026-12-21T12:21:36+00:00",
+  "resume": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 70,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 22,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "attack",
+    "research",
+    "open-source"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "sans",
+   "securityweek"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:57.289415+00:00"
+ },
+ {
+  "id": "2646ad2dafbb",
+  "source": "therecord",
+  "titre": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+  "lien": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+  "date": "2026-12-21T21:20:00+00:00",
+  "resume": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 66,
+  "criteres": {
+   "source": 35.3,
+   "criticite": 11,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "breach",
+    "france"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "securityweek",
+   "zataz"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:58.040049+00:00"
+ },
+ {
+  "id": "3174c36cfd2e",
+  "source": "theverge",
+  "titre": "Anthropic debuts new models with controversial restrictions on AI research",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+  "date": "2026-12-21T20:35:21+00:00",
+  "resume": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 66,
+  "criteres": {
+   "source": 29.8,
+   "criticite": 16,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "new model",
+    "research",
+    "anthropic"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "actuia",
+   "heise",
+   "numerama",
+   "thn"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:59.301810+00:00"
  },
  {
   "id": "f837931a39ff",
@@ -82,30 +252,29 @@
   "collecte": "2026-12-21T12:41:53.072812+00:00"
  },
  {
-  "id": "e1984131e140",
-  "source": "bleeping",
-  "titre": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-  "lien": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-  "date": "2026-12-21T03:53:54+00:00",
-  "resume": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+  "id": "cb136ea84b3c",
+  "source": "theregister",
+  "titre": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+  "lien": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+  "date": "2026-12-21T21:18:51+00:00",
+  "resume": "The model is the problem and the solution",
   "horizon": "H1",
   "themes": [
    "H1",
-   "H3"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H3:Durcissement & DevSecOps"
+   "H2:Modèles & recherche",
+   "H2:Régulation & éthique"
   ],
   "score": 63,
   "criteres": {
-   "source": 35.8,
-   "criticite": 20,
-   "corroboration": 7,
+   "source": 31.4,
+   "criticite": 12,
+   "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "exploited",
-    "critical"
+    "exploit"
    ]
   },
   "retenu": true,
@@ -114,12 +283,97 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 6,
   "corrobore_par": [
-   "certfr"
+   "heise",
+   "itconnect",
+   "lebigdata",
+   "numerama",
+   "securityweek"
   ],
-  "iteration": 14,
-  "collecte": "2026-12-21T12:41:56.963175+00:00"
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:56.293282+00:00"
+ },
+ {
+  "id": "4ad0619c2288",
+  "source": "bleeping",
+  "titre": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+  "lien": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+  "date": "2026-12-21T21:02:55+00:00",
+  "resume": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 62,
+  "criteres": {
+   "source": 35.7,
+   "criticite": 12,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "agent",
+    "openai"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lebigdata",
+   "theverge"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:57.150919+00:00"
+ },
+ {
+  "id": "74572aa245ea",
+  "source": "securityweek",
+  "titre": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+  "lien": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+  "date": "2026-12-21T13:45:35+00:00",
+  "resume": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 62,
+  "criteres": {
+   "source": 36.0,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "bleeping",
+   "darkreading",
+   "therecord",
+   "theverge"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:57.388838+00:00"
  },
  {
   "id": "034f03e037ef",
@@ -137,7 +391,7 @@
   ],
   "score": 61,
   "criteres": {
-   "source": 35.8,
+   "source": 35.7,
    "criticite": 11,
    "corroboration": 14,
    "bruit": 0,
@@ -176,9 +430,9 @@
    "H2:Marché & industrie",
    "H2:Modèles & recherche"
   ],
-  "score": 60,
+  "score": 61,
   "criteres": {
-   "source": 35.4,
+   "source": 36.0,
    "criticite": 18,
    "corroboration": 7,
    "bruit": 0,
@@ -202,6 +456,406 @@
   "collecte": "2026-12-21T12:41:57.276856+00:00"
  },
  {
+  "id": "8f69dfbfbe0e",
+  "source": "thn",
+  "titre": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+  "lien": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+  "date": "2026-12-21T12:29:54+00:00",
+  "resume": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the…",
+  "horizon": "H2",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H1:Vulnérabilités & correctifs",
+   "H2:Agents IA",
+   "H2:Usages & outils"
+  ],
+  "score": 61,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 20,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "security",
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "sans"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:57.289415+00:00"
+ },
+ {
+  "id": "50f64e368db4",
+  "source": "therecord",
+  "titre": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+  "lien": "https://therecord.media/quest-cyberattack-data-sec",
+  "date": "2026-12-21T16:15:00+00:00",
+  "resume": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 61,
+  "criteres": {
+   "source": 35.3,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "stolen"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "darkreading",
+   "securityweek"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:58.040049+00:00"
+ },
+ {
+  "id": "e43dbfdd487f",
+  "source": "theverge",
+  "titre": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+  "date": "2026-12-21T02:08:49+00:00",
+  "resume": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's…",
+  "horizon": "H2",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 60,
+  "criteres": {
+   "source": 29.8,
+   "criticite": 16,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "security",
+    "openai"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "lebigdata"
+  ],
+  "iteration": 14,
+  "collecte": "2026-12-21T12:41:58.835243+00:00"
+ },
+ {
+  "id": "3976ad6b787a",
+  "source": "thn",
+  "titre": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+  "lien": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+  "date": "2026-12-21T18:53:31+00:00",
+  "resume": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said…",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 60,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "stolen"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "bleeping",
+   "itconnect",
+   "securityweek",
+   "theregister"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:57.289415+00:00"
+ },
+ {
+  "id": "c4857d317fb3",
+  "source": "thn",
+  "titre": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+  "lien": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+  "date": "2026-12-21T15:10:41+00:00",
+  "resume": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with…",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 60,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "bleeping",
+   "certfr",
+   "securityweek",
+   "therecord",
+   "theregister"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:57.289415+00:00"
+ },
+ {
+  "id": "afb279b641e3",
+  "source": "securityweek",
+  "titre": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+  "lien": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+  "date": "2026-12-21T08:37:18+00:00",
+  "resume": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 59,
+  "criteres": {
+   "source": 36.0,
+   "criticite": 16,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "security",
+    "nvidia"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 14,
+  "collecte": "2026-12-21T12:41:57.276856+00:00"
+ },
+ {
+  "id": "8d8f6cbe8729",
+  "source": "zataz",
+  "titre": "ShinyHunters : deux Français inculpés aux États-Unis",
+  "lien": "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/",
+  "date": "2026-12-21T21:46:33+00:00",
+  "resume": "ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 59,
+  "criteres": {
+   "source": 28.2,
+   "criticite": 11,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "breach",
+    "français"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "securityweek",
+   "therecord"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:51.839981+00:00"
+ },
+ {
+  "id": "66da1cdbf05b",
+  "source": "sans",
+  "titre": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
+  "lien": "https://isc.sans.edu/diary/rss/33644",
+  "date": "2026-12-21T12:07:47+00:00",
+  "resume": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]",
+  "horizon": "H3",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Détection & threat hunting"
+  ],
+  "score": 58,
+  "criteres": {
+   "source": 31.5,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "honeypot"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "krebs",
+   "thn"
+  ],
+  "iteration": 14,
+  "collecte": "2026-12-21T12:41:58.095267+00:00"
+ },
+ {
+  "id": "fa119e6c517b",
+  "source": "huggingface",
+  "titre": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+  "lien": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+  "date": "2026-12-21T17:08:49+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Sécurité de l'IA"
+  ],
+  "score": 58,
+  "criteres": {
+   "source": 29.8,
+   "criticite": 8,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "lemagit",
+   "numerama",
+   "silicon"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:59.228697+00:00"
+ },
+ {
+  "id": "3aed300bb069",
+  "source": "itconnect",
+  "titre": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
+  "lien": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
+  "date": "2026-12-21T22:34:02+00:00",
+  "resume": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source. Le post GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source a été publié sur IT-Connect .",
+  "horizon": "H2",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Marché & industrie"
+  ],
+  "score": 57,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 4,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "openai"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "heise",
+   "lebigdata",
+   "numerama",
+   "securityweek",
+   "theregister"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:51.202462+00:00"
+ },
+ {
   "id": "2fdab8e6b688",
   "source": "securityweek",
   "titre": "British Tax Agency Data Breach Impacts 8.5 Million",
@@ -216,9 +870,9 @@
    "H1:Fuites & intrusions",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 55,
+  "score": 56,
   "criteres": {
-   "source": 35.4,
+   "source": 36.0,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -241,6 +895,157 @@
   "collecte": "2026-12-21T12:41:57.276856+00:00"
  },
  {
+  "id": "cd668b9c3cdb",
+  "source": "securityweek",
+  "titre": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+  "lien": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+  "date": "2026-12-21T09:50:31+00:00",
+  "resume": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 36.0,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "therecord",
+   "theverge"
+  ],
+  "iteration": 14,
+  "collecte": "2026-12-21T12:41:57.276856+00:00"
+ },
+ {
+  "id": "f88ae6b57bbf",
+  "source": "bleeping",
+  "titre": "Why Infostealer-Stolen Passwords Outlive the Infection",
+  "lien": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+  "date": "2026-12-21T15:01:11+00:00",
+  "resume": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 35.7,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "stolen"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "heise",
+   "thn"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:57.150919+00:00"
+ },
+ {
+  "id": "efa4e87d0f9e",
+  "source": "therecord",
+  "titre": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+  "lien": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+  "date": "2026-12-21T15:00:00+00:00",
+  "resume": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 55,
+  "criteres": {
+   "source": 35.3,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "lebigdata",
+   "numerama",
+   "thn"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:58.040049+00:00"
+ },
+ {
+  "id": "050fe70a0e91",
+  "source": "lebigdata",
+  "titre": "OpenAI voulait optimiser des puces, ses IA ont organisé un mariage virtuel",
+  "lien": "https://www.lebigdata.fr/openai-voulait-optimiser-des-puces-ses-ia-ont-organise-un-mariage-virtuel",
+  "date": "2026-12-21T05:34:58+00:00",
+  "resume": "Ils devaient optimiser des puces informatiques. Les agents IA EIM1 d’OpenAI ont pourtant composé des ... [...] Cet article OpenAI voulait optimiser des puces, ses IA ont organisé un mariage virtuel a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Marché & industrie"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 27.6,
+   "criticite": 12,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "agent",
+    "openai"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "theverge"
+  ],
+  "iteration": 14,
+  "collecte": "2026-12-21T12:41:52.611137+00:00"
+ },
+ {
   "id": "d37b329e1775",
   "source": "thn",
   "titre": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
@@ -257,7 +1062,47 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "bleeping",
+   "darkreading",
+   "securityweek",
+   "therecord",
+   "welivesecurity"
+  ],
+  "iteration": 14,
+  "collecte": "2026-12-21T12:41:57.210251+00:00"
+ },
+ {
+  "id": "0a55db46e164",
+  "source": "thn",
+  "titre": "Your Post-Quantum Migration Needs Five Deadlines",
+  "lien": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+  "date": "2026-12-21T11:30:00+00:00",
+  "resume": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either…",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Sécurité de l'IA"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -271,10 +1116,10 @@
   "signal_confirme": null,
   "corroboration": 5,
   "corrobore_par": [
-   "bleeping",
    "darkreading",
+   "itconnect",
    "securityweek",
-   "therecord"
+   "theregister"
   ],
   "iteration": 14,
   "collecte": "2026-12-21T12:41:57.210251+00:00"
@@ -291,7 +1136,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -329,7 +1174,80 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "bleeping",
+   "heise",
+   "lebigdata",
+   "numerama",
+   "zataz"
+  ],
+  "iteration": 14,
+  "collecte": "2026-12-21T12:41:50.111283+00:00"
+ },
+ {
+  "id": "dfb082e76a92",
+  "source": "heise",
+  "titre": "Single-Sign-on-System Keycloak: Lücke ermöglicht Kontoübernahme",
+  "lien": "https://www.heise.de/news/Single-Sign-on-System-Keycloak-Luecke-ermoeglicht-Kontouebernahme-11568152.html",
+  "date": "2026-12-21T12:57:00+00:00",
+  "resume": "In Keycloak klafft eine kritische Lücke, die Angreifern aus dem Netz die Übernahme von Konten ermöglicht. Ein Update ist verfügbar.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "certfr",
+   "itconnect"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:55.630068+00:00"
+ },
+ {
+  "id": "3972d6e9ca37",
+  "source": "darkreading",
+  "titre": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+  "lien": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+  "date": "2026-12-21T19:31:58+00:00",
+  "resume": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H1:Phishing & fraude"
+  ],
+  "score": 53,
+  "criteres": {
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -343,73 +1261,29 @@
   "signal_confirme": null,
   "corroboration": 5,
   "corrobore_par": [
-   "bleeping",
-   "heise",
-   "lebigdata",
-   "numerama"
+   "certfr",
+   "securityweek",
+   "therecord",
+   "thn"
   ],
-  "iteration": 14,
-  "collecte": "2026-12-21T12:41:50.111283+00:00"
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:57.892736+00:00"
  },
  {
-  "id": "e43dbfdd487f",
-  "source": "theverge",
-  "titre": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-  "lien": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-  "date": "2026-12-21T02:08:49+00:00",
-  "resume": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's…",
-  "horizon": "H2",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 30.2,
-   "criticite": 16,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "security",
-    "openai"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lebigdata"
-  ],
-  "iteration": 14,
-  "collecte": "2026-12-21T12:41:58.835243+00:00"
- },
- {
-  "id": "0a55db46e164",
-  "source": "thn",
-  "titre": "Your Post-Quantum Migration Needs Five Deadlines",
-  "lien": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-  "date": "2026-12-21T11:30:00+00:00",
-  "resume": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either…",
+  "id": "a6212bcae536",
+  "source": "securityweek",
+  "titre": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+  "lien": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+  "date": "2026-12-21T16:59:49+00:00",
+  "resume": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. ",
   "horizon": "H1",
   "themes": [
    "H2"
   ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Sécurité de l'IA"
-  ],
-  "score": 48,
+  "sous_themes": [],
+  "score": 50,
   "criteres": {
-   "source": 34.5,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -424,34 +1298,35 @@
   "corroboration": 3,
   "corrobore_par": [
    "darkreading",
-   "theregister"
+   "thn"
   ],
-  "iteration": 14,
-  "collecte": "2026-12-21T12:41:57.210251+00:00"
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:57.388838+00:00"
  },
  {
-  "id": "cd668b9c3cdb",
+  "id": "ab337b582dd0",
   "source": "securityweek",
-  "titre": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
-  "lien": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
-  "date": "2026-12-21T09:50:31+00:00",
-  "resume": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. ",
+  "titre": "2026: The Year Cybersecurity Changed Speed",
+  "lien": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+  "date": "2026-12-21T14:00:00+00:00",
+  "resume": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. ",
   "horizon": "H1",
   "themes": [
-   "H1"
+   "H1",
+   "H2",
+   "H3"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions"
+   "H1:Vulnérabilités & correctifs",
+   "H3:Réponse à incident & forensic"
   ],
-  "score": 48,
+  "score": 50,
   "criteres": {
-   "source": 35.4,
-   "criticite": 6,
-   "corroboration": 7,
+   "source": 36.0,
+   "criticite": 0,
+   "corroboration": 14,
    "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
+   "motifs": []
   },
   "retenu": true,
   "une": false,
@@ -459,12 +1334,49 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 3,
   "corrobore_par": [
-   "theverge"
+   "theregister",
+   "thn"
   ],
-  "iteration": 14,
-  "collecte": "2026-12-21T12:41:57.276856+00:00"
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:57.388838+00:00"
+ },
+ {
+  "id": "f3ea708b12de",
+  "source": "securityweek",
+  "titre": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+  "lien": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+  "date": "2026-12-21T13:10:55+00:00",
+  "resume": "Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 50,
+  "criteres": {
+   "source": 36.0,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "thn"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:57.388838+00:00"
  },
  {
   "id": "923f1211351f",
@@ -480,9 +1392,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 48,
+  "score": 49,
   "criteres": {
-   "source": 35.4,
+   "source": 36.0,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -504,6 +1416,44 @@
   "collecte": "2026-12-21T12:41:57.276856+00:00"
  },
  {
+  "id": "97327fb34d37",
+  "source": "lmi",
+  "titre": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia",
+  "date": "2026-12-21T12:59:07+00:00",
+  "resume": "Le texte prévoit notamment une meilleure traçabilité des puces IA et davantage de restrictions sur les équipements de fabrication. Les fournisseurs européens, dont le néerlandais ASML, pourraient également être concernés.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 9,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "nvidia",
+    "européen"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lemagit"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:52.899624+00:00"
+ },
+ {
   "id": "9972ae868ff4",
   "source": "heise",
   "titre": "Datenlecks bei IKEA, mydealz, Yodeck, Eurostar und Native Instruments",
@@ -515,7 +1465,7 @@
   "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 32.8,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -547,7 +1497,7 @@
   "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 32.8,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -568,29 +1518,28 @@
   "collecte": "2026-12-21T12:41:54.415381+00:00"
  },
  {
-  "id": "050fe70a0e91",
-  "source": "lebigdata",
-  "titre": "OpenAI voulait optimiser des puces, ses IA ont organisé un mariage virtuel",
-  "lien": "https://www.lebigdata.fr/openai-voulait-optimiser-des-puces-ses-ia-ont-organise-un-mariage-virtuel",
-  "date": "2026-12-21T05:34:58+00:00",
-  "resume": "Ils devaient optimiser des puces informatiques. Les agents IA EIM1 d’OpenAI ont pourtant composé des ... [...] Cet article OpenAI voulait optimiser des puces, ses IA ont organisé un mariage virtuel a été publié sur LEBIGDATA.FR .",
-  "horizon": "H2",
+  "id": "3c4f66057f92",
+  "source": "thn",
+  "titre": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+  "lien": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+  "date": "2026-12-21T18:33:29+00:00",
+  "resume": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the…",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1"
   ],
   "sous_themes": [
-   "H2:Agents IA",
-   "H2:Marché & industrie"
+   "H1:Fuites & intrusions",
+   "H1:Rançongiciels & extorsion"
   ],
-  "score": 46,
+  "score": 47,
   "criteres": {
-   "source": 27.2,
-   "criticite": 12,
+   "source": 34.3,
+   "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "agent",
-    "openai"
+    "data theft"
    ]
   },
   "retenu": true,
@@ -601,33 +1550,179 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "theverge"
+   "theregister"
   ],
-  "iteration": 14,
-  "collecte": "2026-12-21T12:41:52.611137+00:00"
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:57.289415+00:00"
  },
  {
-  "id": "66da1cdbf05b",
-  "source": "sans",
-  "titre": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
-  "lien": "https://isc.sans.edu/diary/rss/33644",
-  "date": "2026-12-21T12:07:47+00:00",
-  "resume": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]",
-  "horizon": "H3",
+  "id": "c0245022258c",
+  "source": "darkreading",
+  "titre": "How SelectQuote Turned Compliance Into Better Access Control",
+  "lien": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+  "date": "2026-12-21T15:27:39+00:00",
+  "resume": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 47,
+  "criteres": {
+   "source": 33.1,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "sans",
+   "thn"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:57.892736+00:00"
+ },
+ {
+  "id": "7337edba9e74",
+  "source": "itconnect",
+  "titre": "Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP",
+  "lien": "https://www.it-connect.fr/faille-php-mod-php-cve-2026-151113-cve-2026-150630/",
+  "date": "2026-12-21T19:07:00+00:00",
+  "resume": "Deux failles critiques de mod_php (CVE-2026-151113 et CVE-2026-150630) sont corrigées dans PHP. Voici comment savoir si votre serveur Apache est concerné. Le post Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP a été publié sur IT-Connect .",
+  "horizon": "H1",
   "themes": [
-   "H3"
+   "H1"
   ],
   "sous_themes": [
-   "H3:Détection & threat hunting"
+   "H1:Vulnérabilités & correctifs"
   ],
-  "score": 44,
+  "score": 46,
   "criteres": {
-   "source": 31.4,
+   "source": 32.6,
+   "criticite": 13,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "critique",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:51.202462+00:00"
+ },
+ {
+  "id": "921a271adbfb",
+  "source": "lmi",
+  "titre": "Fnac Darty victime d'une cyberattaque : les données personnelles de clients dérobées",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
+  "date": "2026-12-21T15:31:28+00:00",
+  "resume": "Le distributeur a confirmé l'extraction de données personnelles à la suite de l'exploitation d'une faille applicative sur l'un de ses serveurs. Les informations concernées comprennent les noms, prénoms, adresses électroniques et postales.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 46,
+  "criteres": {
+   "source": 32.8,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "honeypot"
+    "dérobé"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "numerama"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:52.899624+00:00"
+ },
+ {
+  "id": "9e1fafc9d2b5",
+  "source": "theverge",
+  "titre": "Instinct is the first AI agent given access to Amazon listings",
+  "lien": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+  "date": "2026-12-21T13:30:22+00:00",
+  "resume": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Usages & outils"
+  ],
+  "score": 45,
+  "criteres": {
+   "source": 29.8,
+   "criticite": 8,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lebigdata"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:59.301810+00:00"
+ },
+ {
+  "id": "b25c4f10c611",
+  "source": "msft",
+  "titre": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+  "lien": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+  "date": "2026-12-21T16:48:41+00:00",
+  "resume": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure. ",
+  "horizon": "H3",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H2:Agents IA",
+   "H3:Automatisation & IA au SOC"
+  ],
+  "score": 44,
+  "criteres": {
+   "source": 30.9,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "agent"
    ]
   },
   "retenu": false,
@@ -638,25 +1733,21 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "krebs"
+   "lmi"
   ],
-  "iteration": 14,
-  "collecte": "2026-12-21T12:41:58.095267+00:00"
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:58.457200+00:00"
  },
  {
-  "id": "b15c1ff1342c",
+  "id": "0c130b209d74",
   "source": "numerama",
-  "titre": "« Je dis ce que j’ai sur le cœur. Ils savent ce que j’en pense » : Samuel L. Jackson ne comprend pas pourquoi il n’est pas dans Avengers Doomsday",
-  "lien": "https://www.numerama.com/pop-culture/2405211-je-dis-ce-que-jai-sur-le-coeur-ils-savent-ce-que-jen-pense-samuel-l-jackson-ne-comprend-pas-pourquoi-il-nest-pas-dans-avengers-doomsday.html",
-  "date": "2026-12-21T08:09:29+00:00",
-  "resume": "Samuel L. Jackson a eu l'occasion de s'exprimer sur son absence dans Avengers: Doomsday. Il ne la comprend pas, tout comme celle des films Avengers: Endgame et Captain America: Civil War.",
+  "titre": "« Je pense qu’il va les déplacer » : le cryptographe à qui Satoshi Nakamoto écrivait avant la création de Bitcoin croit que son mystérieux créateur est toujours vivant et finira par bouger ses 1,1 million de BTC",
+  "lien": "https://www.numerama.com/tech/2405233-je-pense-quil-va-les-deplacer-le-cryptographe-a-qui-satoshi-nakamoto-ecrivait-avant-la-creation-de-bitcoin-croit-que-son-mysterieux-createur-est-toujours-vivant-et-finira-par-bouger.html",
+  "date": "2026-12-21T09:44:50+00:00",
+  "resume": "Adam Back, qui échangeait déjà avec Satoshi Nakamoto en 2008, pense que le créateur de Bitcoin finira par déplacer sa fortune. Près de 50 milliards de dollars dorment sur ses portefeuilles depuis plus de quinze ans.",
   "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT"
-  ],
+  "themes": [],
+  "sous_themes": [],
   "score": 43,
   "criteres": {
    "source": 29.2,
@@ -673,11 +1764,82 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "krebs",
-   "theverge"
+   "mittr",
+   "thn"
   ],
   "iteration": 14,
   "collecte": "2026-12-21T12:41:53.072812+00:00"
+ },
+ {
+  "id": "5b66e208020e",
+  "source": "mittr",
+  "titre": "Why biologists sense an AI reckoning ahead",
+  "lien": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+  "date": "2026-12-21T19:26:41+00:00",
+  "resume": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 10,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "release",
+    "anthropic"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:59.156154+00:00"
+ },
+ {
+  "id": "6c2b5e6666c4",
+  "source": "theverge",
+  "titre": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+  "lien": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+  "date": "2026-12-21T15:19:38+00:00",
+  "resume": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 43,
+  "criteres": {
+   "source": 29.8,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "welcome"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lebigdata"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:59.301810+00:00"
  },
  {
   "id": "2b995b4a7508",
@@ -717,6 +1879,76 @@
   "collecte": "2026-12-21T12:41:53.072812+00:00"
  },
  {
+  "id": "adb9d58742e4",
+  "source": "bleeping",
+  "titre": "Coinbase discloses vendor data breach exposing KYC verification info",
+  "lien": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+  "date": "2026-12-21T15:26:55+00:00",
+  "resume": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 35.7,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:57.150919+00:00"
+ },
+ {
+  "id": "e86a9db3c26f",
+  "source": "bleeping",
+  "titre": "Nestlé data breach exposed information of 1 million accounts",
+  "lien": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+  "date": "2026-12-21T12:56:24+00:00",
+  "resume": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 35.7,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:57.150919+00:00"
+ },
+ {
   "id": "695d93fb0c54",
   "source": "lmi",
   "titre": "Microsoft avance de deux ans son calendrier post-quantique",
@@ -732,7 +1964,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -750,6 +1982,39 @@
   "corrobore_par": [],
   "iteration": 14,
   "collecte": "2026-12-21T12:41:50.111283+00:00"
+ },
+ {
+  "id": "2bf929ba2bad",
+  "source": "lebigdata",
+  "titre": "SpaceX reporte Starship Flight 16… mais le problème ne vient pas de la fusée !",
+  "lien": "https://www.lebigdata.fr/spacex-reporte-starship-flight-16-mais-le-probleme-ne-vient-pas-de-la-fusee",
+  "date": "2026-12-21T08:28:18+00:00",
+  "resume": "Starship Flight 16 devait s’envoler le 20 décembre 2026 pour tenter de récupérer les deux ... [...] Cet article SpaceX reporte Starship Flight 16… mais le problème ne vient pas de la fusée ! a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 41,
+  "criteres": {
+   "source": 27.6,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "report"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "numerama"
+  ],
+  "iteration": 14,
+  "collecte": "2026-12-21T12:41:52.611137+00:00"
  },
  {
   "id": "81ccdcd29c75",
@@ -790,24 +2055,22 @@
   "collecte": "2026-12-21T12:41:53.072812+00:00"
  },
  {
-  "id": "2bf929ba2bad",
-  "source": "lebigdata",
-  "titre": "SpaceX reporte Starship Flight 16… mais le problème ne vient pas de la fusée !",
-  "lien": "https://www.lebigdata.fr/spacex-reporte-starship-flight-16-mais-le-probleme-ne-vient-pas-de-la-fusee",
-  "date": "2026-12-21T08:28:18+00:00",
-  "resume": "Starship Flight 16 devait s’envoler le 20 décembre 2026 pour tenter de récupérer les deux ... [...] Cet article SpaceX reporte Starship Flight 16… mais le problème ne vient pas de la fusée ! a été publié sur LEBIGDATA.FR .",
-  "horizon": "H2",
+  "id": "5ce982eb130e",
+  "source": "thn",
+  "titre": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+  "lien": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+  "date": "2026-12-21T18:09:44+00:00",
+  "resume": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains several other…",
+  "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 40,
+  "score": 41,
   "criteres": {
-   "source": 27.2,
-   "criticite": 6,
+   "source": 34.3,
+   "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
-   "motifs": [
-    "report"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -817,10 +2080,209 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "numerama"
+   "theregister"
   ],
-  "iteration": 14,
-  "collecte": "2026-12-21T12:41:52.611137+00:00"
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:57.289415+00:00"
+ },
+ {
+  "id": "8479e9f15bf2",
+  "source": "thn",
+  "titre": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+  "lien": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+  "date": "2026-12-21T17:56:57+00:00",
+  "resume": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Phishing & fraude"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "zataz"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:57.289415+00:00"
+ },
+ {
+  "id": "6379bfdb7291",
+  "source": "itconnect",
+  "titre": "NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM)",
+  "lien": "https://www.it-connect.fr/netbird-ml-kem-post-quantique-wireguard/",
+  "date": "2026-12-21T20:28:07+00:00",
+  "resume": "NetBird 0.85 ajoute un échange de clés post-quantique ML-KEM à ses tunnels WireGuard. Voici comment activer cette option et ses limites actuelles. Le post NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM) a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:51.202462+00:00"
+ },
+ {
+  "id": "a3c654677ae2",
+  "source": "itconnect",
+  "titre": "NAS Synology : comment le connecter à un réseau NetBird avec Docker ?",
+  "lien": "https://www.it-connect.fr/netbird-synology-client-docker/",
+  "date": "2026-12-21T17:01:35+00:00",
+  "resume": "Installez le client NetBird sur un NAS Synology avec Docker : module TUN, setup key, accès à DSM sans port ouvert et NAS en routing peer. Le post NAS Synology : comment le connecter à un réseau NetBird avec Docker ? a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:51.202462+00:00"
+ },
+ {
+  "id": "449f2f21af94",
+  "source": "heise",
+  "titre": "FISA Section 702: US-Senat verlängert umstrittenes NSA-Überwachungsgesetz",
+  "lien": "https://www.heise.de/news/FISA-Section-702-US-Senat-verlaengert-umstrittenes-NSA-Ueberwachungsgesetz-11568668.html",
+  "date": "2026-12-21T17:08:00+00:00",
+  "resume": "Der US-Senat hat die umstrittene Überwachungsklausel Section 702 bis Juni 2027 verlängert und erzwingt die Veröffentlichung eines geheimen Gerichtsbeschlusses.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "therecord"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:55.630068+00:00"
+ },
+ {
+  "id": "a05119ff2bea",
+  "source": "zataz",
+  "titre": "Carte de presse : une fuite menace les journalistes",
+  "lien": "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/",
+  "date": "2026-12-21T15:45:30+00:00",
+  "resume": "Fuite de données de la CCIJP : 156 242 personnes exposées et de nouveaux risques pour les journalistes français. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 39,
+  "criteres": {
+   "source": 28.2,
+   "criticite": 11,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "fuite",
+    "français"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:51.839981+00:00"
+ },
+ {
+  "id": "c27db65c7aa1",
+  "source": "darkreading",
+  "titre": "1Password Breach Illustrates the Dangers of Fake Interviews",
+  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+  "date": "2026-12-21T21:48:37+00:00",
+  "resume": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 39,
+  "criteres": {
+   "source": 33.1,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:57.892736+00:00"
  },
  {
   "id": "d8b1af7537c9",
@@ -834,9 +2296,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 37,
+  "score": 38,
   "criteres": {
-   "source": 27.2,
+   "source": 27.6,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -855,6 +2317,40 @@
   "corrobore_par": [],
   "iteration": 14,
   "collecte": "2026-12-21T12:41:52.611137+00:00"
+ },
+ {
+  "id": "cb0c5c500d0a",
+  "source": "numerama",
+  "titre": "« Le feu brûle déjà » : le patron de Microsoft admet que l’IA a offert un boulevard aux hackers et réclame une cyberdéfense au prix coûtant",
+  "lien": "https://www.numerama.com/cyberguerre/2405301-le-feu-brule-deja-le-patron-de-microsoft-admet-que-lia-a-offert-un-boulevard-aux-hackers-et-reclame-une-cyberdefense-au-prix-coutant.html",
+  "date": "2026-12-21T12:15:00+00:00",
+  "resume": "Satya Nadella met en garde contre un déséquilibre croissant entre attaquants et défenseurs à l'ère de l'IA. Le patron de Microsoft appelle l'industrie à repenser en profondeur la sécurité des systèmes numériques.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 36,
+  "criteres": {
+   "source": 29.2,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "securityweek"
+  ],
+  "iteration": 14,
+  "collecte": "2026-12-21T12:41:53.072812+00:00"
  },
  {
   "id": "d472b01be826",
@@ -888,49 +2384,20 @@
   "collecte": "2026-12-21T12:41:53.072812+00:00"
  },
  {
-  "id": "0c130b209d74",
-  "source": "numerama",
-  "titre": "« Je pense qu’il va les déplacer » : le cryptographe à qui Satoshi Nakamoto écrivait avant la création de Bitcoin croit que son mystérieux créateur est toujours vivant et finira par bouger ses 1,1 million de BTC",
-  "lien": "https://www.numerama.com/tech/2405233-je-pense-quil-va-les-deplacer-le-cryptographe-a-qui-satoshi-nakamoto-ecrivait-avant-la-creation-de-bitcoin-croit-que-son-mysterieux-createur-est-toujours-vivant-et-finira-par-bouger.html",
-  "date": "2026-12-21T09:44:50+00:00",
-  "resume": "Adam Back, qui échangeait déjà avec Satoshi Nakamoto en 2008, pense que le créateur de Bitcoin finira par déplacer sa fortune. Près de 50 milliards de dollars dorment sur ses portefeuilles depuis plus de quinze ans.",
+  "id": "d5d3d81c7464",
+  "source": "bleeping",
+  "titre": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+  "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+  "date": "2026-12-21T19:02:59+00:00",
+  "resume": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
   "horizon": "H1",
-  "themes": [],
+  "themes": [
+   "H2"
+  ],
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 29.2,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 14,
-  "collecte": "2026-12-21T12:41:53.072812+00:00"
- },
- {
-  "id": "31a2e883ac46",
-  "source": "lemagit",
-  "titre": "Serveurs : la virtualisation de la RAM sur SSD s’impose",
-  "lien": "https://www.lemagit.fr/actualites/366656076/Serveurs-la-virtualisation-de-la-RAM-sur-SSD-simpose",
-  "date": "2026-12-21T05:46:00+00:00",
-  "resume": "Les analystes constatent que les entreprises préfèrent se lancer dans l’utilisation de stockage NVMe en guise de mémoire de travail, plutôt qu’acheter des barrettes cinq fois plus chères qu’il y a deux ans. Une pratique désormais facilitée mais qui n’est pas dénuée de risques.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 35,
-  "criteres": {
-   "source": 34.6,
+   "source": 35.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -944,8 +2411,43 @@
   "signal_confirme": null,
   "corroboration": 1,
   "corrobore_par": [],
-  "iteration": 14,
-  "collecte": "2026-12-21T12:41:48.897568+00:00"
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:57.150919+00:00"
+ },
+ {
+  "id": "0aaf9e40a994",
+  "source": "bleeping",
+  "titre": "LastPass warns of new phishing attacks targeting master passwords",
+  "lien": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+  "date": "2026-12-21T16:01:21+00:00",
+  "resume": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Phishing & fraude",
+   "H3:Durcissement & DevSecOps"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 35.7,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:57.150919+00:00"
  },
  {
   "id": "ec9aef09c258",
@@ -962,9 +2464,9 @@
    "H1:Fuites & intrusions",
    "H1:Phishing & fraude"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 27.2,
+   "source": 27.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -982,6 +2484,105 @@
   ],
   "iteration": 14,
   "collecte": "2026-12-21T12:41:52.611137+00:00"
+ },
+ {
+  "id": "bfeb67c3e511",
+  "source": "certfr",
+  "titre": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+  "date": "2026-12-21T00:00:00+00:00",
+  "resume": "Les membres du Centre de Coordination des Crises Cyber (C4*) ont connaissance de plusieurs incidents de sécurité liés à l’utilisation par les attaquants d’outils exploitant le potentiel de l’intelligence artificielle (IA). Le C4 observe globalement en 2026 une augmentation des compromissions de...",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H2:Agents IA",
+   "H2:Régulation & éthique",
+   "H2:Usages & outils"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.7,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:51.354126+00:00"
+ },
+ {
+  "id": "e79d65c84692",
+  "source": "zataz",
+  "titre": "Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa",
+  "lien": "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/",
+  "date": "2026-12-21T16:25:33+00:00",
+  "resume": "Piratage du Crédit Mutuel Arkéa : neuf mises en examen. Des pirates d'à peine 20 ans, spécialistes de la crypto. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 35,
+  "criteres": {
+   "source": 28.2,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lmi"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:51.839981+00:00"
+ },
+ {
+  "id": "31a2e883ac46",
+  "source": "lemagit",
+  "titre": "Serveurs : la virtualisation de la RAM sur SSD s’impose",
+  "lien": "https://www.lemagit.fr/actualites/366656076/Serveurs-la-virtualisation-de-la-RAM-sur-SSD-simpose",
+  "date": "2026-12-21T05:46:00+00:00",
+  "resume": "Les analystes constatent que les entreprises préfèrent se lancer dans l’utilisation de stockage NVMe en guise de mémoire de travail, plutôt qu’acheter des barrettes cinq fois plus chères qu’il y a deux ans. Une pratique désormais facilitée mais qui n’est pas dénuée de risques.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 34,
+  "criteres": {
+   "source": 33.7,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 14,
+  "collecte": "2026-12-21T12:41:48.897568+00:00"
  },
  {
   "id": "1c953dd8c760",
@@ -1032,7 +2633,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.9,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1068,7 +2669,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 32.9,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1101,7 +2702,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 32.9,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1119,6 +2720,247 @@
   "collecte": "2026-12-21T12:41:57.685124+00:00"
  },
  {
+  "id": "dd2c66085b0d",
+  "source": "itconnect",
+  "titre": "Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012… Découvrez les nouveautés !",
+  "lien": "https://www.it-connect.fr/linux-7-4-nouveautes-rust-binder-ext4/",
+  "date": "2026-12-21T21:19:00+00:00",
+  "resume": "Linux 7.4 est disponible : le pilote Binder d'Android passe entièrement à Rust, ext4 accélère et Hyper-V 2012 est abandonné. Voici l'essentiel. Le post Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012… Découvrez les nouveautés ! a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:51.202462+00:00"
+ },
+ {
+  "id": "be4e10db2a70",
+  "source": "itconnect",
+  "titre": "Proton Translate : le traducteur gratuit et sans logs de Proton face à Google Traduction et DeepL",
+  "lien": "https://www.it-connect.fr/proton-translate-traducteur-ia-gratuit/",
+  "date": "2026-12-21T18:10:00+00:00",
+  "resume": "Proton lance Proton Translate, un traducteur gratuit basé sur son IA Lumo, utilisable sans compte et sans logs. Découvrez cette alternative à DeepL et Google. Le post Proton Translate : le traducteur gratuit et sans logs de Proton face à Google Traduction et DeepL a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:51.202462+00:00"
+ },
+ {
+  "id": "8bc28ce5fff4",
+  "source": "lmi",
+  "titre": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
+  "date": "2026-12-21T16:00:57+00:00",
+  "resume": "Le développement de l'IA facilite la découverte et l'exploitation des vulnérabilités informatiques, accélérant le rythme des cyberattaques. Le patron de Microsoft appelle les acteurs de l'IA à renforcer les capacités de défense des entreprises, tout en évitant que la protection de leurs systèmes ne devienne toujours…",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Régulation & éthique"
+  ],
+  "score": 33,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:52.899624+00:00"
+ },
+ {
+  "id": "b7738b629481",
+  "source": "heise",
+  "titre": "Datenlecks: Millionenschwere Einigung von AT&T mit FCC und US-Bundesstaaten",
+  "lien": "https://www.heise.de/news/Datenlecks-Millionenschwere-Einigung-von-AT-T-mit-FCC-und-US-Bundesstaaten-11568824.html",
+  "date": "2026-12-21T20:09:00+00:00",
+  "resume": "Der US-Konzern AT&T erzielt separate Einigungen mit der FCC und mehreren US-Bundesstaaten und investiert in Maßnahmen zur Verbesserung der Cybersicherheit.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:55.630068+00:00"
+ },
+ {
+  "id": "ef1003695bb9",
+  "source": "heise",
+  "titre": "Urteil: Keine Ende-zu-Ende-Pflicht bei Rechnungen",
+  "lien": "https://www.heise.de/news/Urteil-Keine-Ende-zu-Ende-Pflicht-bei-Rechnungen-11568622.html",
+  "date": "2026-12-21T18:11:00+00:00",
+  "resume": "Nach einem gehackten Postfach scheitert ein VW-Käufer vor Gericht mit einer Schadenersatzforderung. Anders als in einem ähnlichen Fall greift die DSGVO nicht.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:55.630068+00:00"
+ },
+ {
+  "id": "19022e6c7d99",
+  "source": "heise",
+  "titre": "EZB-Bankenaufsicht rät wegen Cyberangriffen zu einem Bargeldvorrat",
+  "lien": "https://www.heise.de/news/EZB-Bankenaufsicht-raet-wegen-Cyberangriffen-zu-einem-Bargeldvorrat-11568676.html",
+  "date": "2026-12-21T17:55:00+00:00",
+  "resume": "Die EZB-Bankenaufseherin Anneli Tuominen empfiehlt Verbrauchern, wegen einer rasanten Zunahme von Cyberangriffen Bargeld für den Notfall vorzuhalten.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:55.630068+00:00"
+ },
+ {
+  "id": "3e81f58949ee",
+  "source": "heise",
+  "titre": "EUDI-Wallet d-you: Bundesregierung reagiert auf Bedrohungen für Verschlüsselung",
+  "lien": "https://www.heise.de/news/EUDI-Wallet-d-you-Bundesregierung-reagiert-auf-Bedrohungen-fuer-Verschluesselung-11568380.html",
+  "date": "2026-12-21T16:07:00+00:00",
+  "resume": "Vor dem Start der Wallet-App d-you wachsen die Zweifel an den kryptografischen Verfahren. Nun erklärt der Bund, wann er auf Alternativen umsteigen will.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:55.630068+00:00"
+ },
+ {
+  "id": "947e84f75db7",
+  "source": "darkreading",
+  "titre": "America's Cybersecurity Wake-Up Call",
+  "lien": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
+  "date": "2026-12-21T14:00:24+00:00",
+  "resume": "How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 33.1,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:57.892736+00:00"
+ },
+ {
   "id": "d93dbf84c6ef",
   "source": "lebigdata",
   "titre": "Même Anthropic s’inquiète : l’IA pourrait nuire à l’apprentissage des élèves",
@@ -1132,9 +2974,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 31,
+  "score": 32,
   "criteres": {
-   "source": 27.2,
+   "source": 27.6,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -1154,21 +2996,22 @@
   "collecte": "2026-12-21T12:41:52.611137+00:00"
  },
  {
-  "id": "cb0c5c500d0a",
-  "source": "numerama",
-  "titre": "« Le feu brûle déjà » : le patron de Microsoft admet que l’IA a offert un boulevard aux hackers et réclame une cyberdéfense au prix coûtant",
-  "lien": "https://www.numerama.com/cyberguerre/2405301-le-feu-brule-deja-le-patron-de-microsoft-admet-que-lia-a-offert-un-boulevard-aux-hackers-et-reclame-une-cyberdefense-au-prix-coutant.html",
-  "date": "2026-12-21T12:15:00+00:00",
-  "resume": "Satya Nadella met en garde contre un déséquilibre croissant entre attaquants et défenseurs à l'ère de l'IA. Le patron de Microsoft appelle l'industrie à repenser en profondeur la sécurité des systèmes numériques.",
-  "horizon": "H1",
+  "id": "6cfe6ff217bb",
+  "source": "welivesecurity",
+  "titre": "AI, quantum computers and your encryption: What changed and what to do now",
+  "lien": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/",
+  "date": "2026-12-21T15:07:49+00:00",
+  "resume": "AI models found new cracks in the math behind encryption, governments told organizations to hurry, and big tech pulled its deadlines forward. Here is what happened, how worried you should be, and what to do about it.",
+  "horizon": "H2",
   "themes": [
-   "H1",
    "H2"
   ],
-  "sous_themes": [],
-  "score": 29,
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 32,
   "criteres": {
-   "source": 29.2,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1182,8 +3025,68 @@
   "signal_confirme": null,
   "corroboration": 1,
   "corrobore_par": [],
-  "iteration": 14,
-  "collecte": "2026-12-21T12:41:53.072812+00:00"
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:54.680154+00:00"
+ },
+ {
+  "id": "ca8c6e69a2cc",
+  "source": "welivesecurity",
+  "titre": "We analyzed 900,000 AI skills. 3,000 were malicious",
+  "lien": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/",
+  "date": "2026-12-21T10:00:00+00:00",
+  "resume": "AI lets businesses build more with less, even without technical expertise. But what happens when the ability to create technology outpaces the ability to secure it?",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 32,
+  "criteres": {
+   "source": 31.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:54.680154+00:00"
+ },
+ {
+  "id": "6a4e6d0224ae",
+  "source": "huggingface",
+  "titre": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+  "lien": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "date": "2026-12-21T18:12:39+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 30,
+  "criteres": {
+   "source": 29.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:59.228697+00:00"
  },
  {
   "id": "790007ae3563",
@@ -1333,6 +3236,39 @@
   "collecte": "2026-12-21T12:41:53.072812+00:00"
  },
  {
+  "id": "b15c1ff1342c",
+  "source": "numerama",
+  "titre": "« Je dis ce que j’ai sur le cœur. Ils savent ce que j’en pense » : Samuel L. Jackson ne comprend pas pourquoi il n’est pas dans Avengers Doomsday",
+  "lien": "https://www.numerama.com/pop-culture/2405211-je-dis-ce-que-jai-sur-le-coeur-ils-savent-ce-que-jen-pense-samuel-l-jackson-ne-comprend-pas-pourquoi-il-nest-pas-dans-avengers-doomsday.html",
+  "date": "2026-12-21T08:09:29+00:00",
+  "resume": "Samuel L. Jackson a eu l'occasion de s'exprimer sur son absence dans Avengers: Doomsday. Il ne la comprend pas, tout comme celle des films Avengers: Endgame et Captain America: Civil War.",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT"
+  ],
+  "score": 29,
+  "criteres": {
+   "source": 29.2,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 14,
+  "collecte": "2026-12-21T12:41:53.072812+00:00"
+ },
+ {
   "id": "6ac78deb2d73",
   "source": "numerama",
   "titre": "Avengers: Doomsday échoue à signer le meilleur lancement de l’histoire",
@@ -1375,9 +3311,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 27,
+  "score": 28,
   "criteres": {
-   "source": 27.2,
+   "source": 27.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1404,9 +3340,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 27,
+  "score": 28,
   "criteres": {
-   "source": 27.2,
+   "source": 27.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1464,7 +3400,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 31.4,
+   "source": 31.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

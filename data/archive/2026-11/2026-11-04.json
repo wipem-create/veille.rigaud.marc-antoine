@@ -1,44 +1,5 @@
 [
  {
-  "id": "775da009320d",
-  "source": "elastic",
-  "titre": "Modernising threat hunting: Using Semantic Search to Find Risky AI Agent Behavior",
-  "lien": "https://www.elastic.co/security-labs/blog/ai-agent-session-monitoring-embedding-models",
-  "date": "2026-11-04T12:45:02+00:00",
-  "resume": "I tested vector search on 7,454 turns of my own agent sessions. One in seven sessions needed review, the agent’s reasoning carried more signal than the prompt, and the stored vectors answer questions nobody thought to ask at ingest.",
-  "horizon": "H2",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Sécurité de l'IA",
-   "H3:Automatisation & IA au SOC",
-   "H3:Détection & threat hunting"
-  ],
-  "score": 39,
-  "criteres": {
-   "source": 31.1,
-   "criticite": 8,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.077263+00:00"
- },
- {
   "id": "cec91d17683d",
   "source": "sekoia",
   "titre": "Poisoned Source: APT29 Watering Holes Targets Mobile Devices",
@@ -53,9 +14,9 @@
    "H1:Menaces & APT",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 36,
+  "score": 37,
   "criteres": {
-   "source": 32.0,
+   "source": 32.6,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -75,6 +36,45 @@
   "collecte": "2026-11-27T14:45:37.197241+00:00"
  },
  {
+  "id": "775da009320d",
+  "source": "elastic",
+  "titre": "Modernising threat hunting: Using Semantic Search to Find Risky AI Agent Behavior",
+  "lien": "https://www.elastic.co/security-labs/blog/ai-agent-session-monitoring-embedding-models",
+  "date": "2026-11-04T12:45:02+00:00",
+  "resume": "I tested vector search on 7,454 turns of my own agent sessions. One in seven sessions needed review, the agent’s reasoning carried more signal than the prompt, and the stored vectors answer questions nobody thought to ask at ingest.",
+  "horizon": "H2",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Sécurité de l'IA",
+   "H3:Automatisation & IA au SOC",
+   "H3:Détection & threat hunting"
+  ],
+  "score": 37,
+  "criteres": {
+   "source": 28.8,
+   "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.077263+00:00"
+ },
+ {
   "id": "5a54f6c51afc",
   "source": "elastic",
   "titre": "When trust becomes the payload: Inside the threats, etc quarterly report",
@@ -88,9 +88,9 @@
   "sous_themes": [
    "H2:Usages & outils"
   ],
-  "score": 35,
+  "score": 33,
   "criteres": {
-   "source": 31.1,
+   "source": 28.8,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -110,6 +110,40 @@
   "collecte": "2026-11-27T14:45:44.077263+00:00"
  },
  {
+  "id": "535ec2c781c1",
+  "source": "welivesecurity",
+  "titre": "The hidden dependencies of AI adoption",
+  "lien": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/ai-supply-chain-security-risks/",
+  "date": "2026-11-04T10:00:00+00:00",
+  "resume": "One compromised dependency, thousands of potential victims.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 32,
+  "criteres": {
+   "source": 31.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:54.680154+00:00"
+ },
+ {
   "id": "a92b66d6c4e3",
   "source": "huggingface",
   "titre": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
@@ -119,9 +153,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 28,
+  "score": 30,
   "criteres": {
-   "source": 28.1,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -154,7 +188,7 @@
   ],
   "score": 0,
   "criteres": {
-   "source": 27.2,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
@@ -170,5 +204,38 @@
   "corrobore_par": [],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "55efb41f6132",
+  "source": "welivesecurity",
+  "titre": "SlippyNunchucks hijacks Sogou Input Method’s brand promotion mechanism to distribute malware",
+  "lien": "https://www.eset.com/blog/en/research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
+  "date": "2026-11-04T09:55:00+00:00",
+  "resume": "ESET Research analyzes a DNS hijacking operation abusing insecure HTTP communications in Windows versions of Sogou Input Method",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT"
+  ],
+  "score": 0,
+  "criteres": {
+   "source": 31.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": -35,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:54.680154+00:00"
  }
 ]

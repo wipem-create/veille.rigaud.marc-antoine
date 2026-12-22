@@ -13,9 +13,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 60,
+  "score": 65,
   "criteres": {
-   "source": 27.2,
+   "source": 31.6,
    "criticite": 13,
    "corroboration": 20,
    "bruit": 0,
@@ -25,7 +25,7 @@
    ]
   },
   "retenu": true,
-  "une": false,
+  "une": true,
   "flash": false,
   "signal": false,
   "signal_termes": [],
@@ -38,6 +38,78 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:37.601812+00:00"
+ },
+ {
+  "id": "ec5780d698f1",
+  "source": "welivesecurity",
+  "titre": "PHP2Shell: What to know about two critical PHP flaws",
+  "lien": "https://www.eset.com/blog/en/videos/php2shell-what-know-two-critical-php-flaws/",
+  "date": "2026-10-26T13:25:00+00:00",
+  "resume": "Here's the lowdown on CVE-2026-109618 and CVE-2026-109619, as well as what website owners and IT teams should do to stay safe – all in a little more than two minutes",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 65,
+  "criteres": {
+   "source": 31.6,
+   "criticite": 13,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "critical",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "elastic",
+   "ncsc",
+   "sekoia"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:54.680154+00:00"
+ },
+ {
+  "id": "916be4c55fa3",
+  "source": "welivesecurity",
+  "titre": "What is air-gapping, and why is it important for critical infrastructure?",
+  "lien": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/air-gapped-systems-critical-infrastructure-security/",
+  "date": "2026-10-26T10:04:06+00:00",
+  "resume": "To connect or not to connect? That is the question.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 46,
+  "criteres": {
+   "source": 31.6,
+   "criticite": 14,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "critical",
+    "critical infrastructure"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:54.680154+00:00"
  },
  {
   "id": "ee695d7eb1a5",
@@ -53,9 +125,9 @@
   "sous_themes": [
    "H3:SOC & SIEM"
   ],
-  "score": 39,
+  "score": 37,
   "criteres": {
-   "source": 31.1,
+   "source": 28.8,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,

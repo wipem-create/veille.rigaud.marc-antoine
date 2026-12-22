@@ -15,7 +15,7 @@
   ],
   "score": 89,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 35,
    "corroboration": 20,
    "bruit": 0,
@@ -59,7 +59,7 @@
   ],
   "score": 89,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 35,
    "corroboration": 20,
    "bruit": 0,
@@ -102,7 +102,7 @@
   ],
   "score": 79,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -144,7 +144,7 @@
   ],
   "score": 76,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -171,6 +171,46 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
+  "id": "eee0a0b858a7",
+  "source": "thn",
+  "titre": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+  "lien": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+  "date": "2026-12-16T19:26:51+00:00",
+  "resume": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 71,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 17,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "exploit",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "heise",
+   "itconnect",
+   "securityweek"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:56.900715+00:00"
+ },
+ {
   "id": "ea4f304804b4",
   "source": "thn",
   "titre": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
@@ -186,7 +226,7 @@
   ],
   "score": 68,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 27,
    "corroboration": 7,
    "bruit": 0,
@@ -210,27 +250,29 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
-  "id": "eee0a0b858a7",
-  "source": "thn",
-  "titre": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-  "lien": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-  "date": "2026-12-16T19:26:51+00:00",
-  "resume": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the…",
+  "id": "1e38d0f8855c",
+  "source": "lemagit",
+  "titre": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
+  "lien": "https://www.lemagit.fr/dessin/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos",
+  "date": "2026-12-16T03:42:00+00:00",
+  "resume": "Alors qu’elle fait l’objet d’une exploitation active, la vulnérabilité CVE-2026-142748 mobilise de nombreuses équipes de réponse à incident et suscite des arrêts de services préventifs partout dans le monde.",
   "horizon": "H1",
   "themes": [
-   "H1"
+   "H1",
+   "H3"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H1:Vulnérabilités & correctifs",
+   "H3:Réponse à incident & forensic"
   ],
   "score": 65,
   "criteres": {
-   "source": 34.5,
+   "source": 33.7,
    "criticite": 17,
    "corroboration": 14,
    "bruit": 0,
    "motifs": [
-    "exploit",
+    "exploitation active",
     "cve-"
    ]
   },
@@ -242,11 +284,55 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "heise",
-   "securityweek"
+   "lmi",
+   "numerama"
   ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:56.900715+00:00"
+  "collecte": "2026-12-18T10:57:50.067164+00:00"
+ },
+ {
+  "id": "bc7106c8a7c4",
+  "source": "actuia",
+  "titre": "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
+  "lien": "https://www.actuia.com/actualite/deepseek-accelere-les-agents-de-son-modele-v41-flash-a-prix-inchange/",
+  "date": "2026-12-16T11:26:17+00:00",
+  "resume": "DeepSeek-V4.1-Flash-1214, servi depuis le 14 décembre sous le nom d'API deepseek-flash au même prix et publié sous licence MIT, lance ses appels d'outils en parallèle et boucle plus vite les tâches d'agents. Artificial Analysis retrouve le progrès sur ses propres tests, avec 41 points contre 32, et classe le modèle…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Modèles & recherche",
+   "H2:Usages & outils"
+  ],
+  "score": 64,
+  "criteres": {
+   "source": 30.3,
+   "criticite": 14,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "agent",
+    "lance"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "lebigdata",
+   "lemagit",
+   "numerama",
+   "silicon",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:53.351572+00:00"
  },
  {
   "id": "176040ef3f67",
@@ -263,9 +349,9 @@
    "H3:Détection & threat hunting",
    "H3:SOC & SIEM"
   ],
-  "score": 65,
+  "score": 63,
   "criteres": {
-   "source": 31.1,
+   "source": 28.8,
    "criticite": 14,
    "corroboration": 20,
    "bruit": 0,
@@ -275,7 +361,7 @@
    ]
   },
   "retenu": true,
-  "une": true,
+  "une": false,
   "flash": false,
   "signal": false,
   "signal_termes": [],
@@ -288,51 +374,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:58.157668+00:00"
- },
- {
-  "id": "eed1e5b650aa",
-  "source": "itconnect",
-  "titre": "Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA",
-  "lien": "https://www.it-connect.fr/sysmon-15-3-rust-sysinternals/",
-  "date": "2026-12-16T15:17:26+00:00",
-  "resume": "Sysmon 15.3 repose sur une nouvelle implémentation en Rust, réalisée en grande partie avec l'IA agentique. D'autres outils Sysinternals suivront. Le post Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA a été publié sur IT-Connect .",
-  "horizon": "H2",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Usages & outils",
-   "H3:Automatisation & IA au SOC",
-   "H3:Journalisation & supervision"
-  ],
-  "score": 63,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 12,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "agent",
-    "microsoft"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "elastic",
-   "heise",
-   "silicon",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.208456+00:00"
  },
  {
   "id": "32828e9e3751",
@@ -350,7 +391,7 @@
   ],
   "score": 61,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -375,43 +416,6 @@
   "collecte": "2026-12-18T10:57:51.244799+00:00"
  },
  {
-  "id": "1e23312fea94",
-  "source": "lemagit",
-  "titre": "Data Marketplace : Huwise organise la cohabitation des humains et des agents IA",
-  "lien": "https://www.lemagit.fr/actualites/366655997/Data-Marketplace-Huwise-organise-la-cohabitation-des-humains-et-des-agents-IA",
-  "date": "2026-12-16T13:29:00+00:00",
-  "resume": "L’éditeur français voit les usages agentiques décoller sur sa place de marché de données. Il cherche à les accompagner en anticipant les enjeux de gouvernance, de sécurité et de monétisation.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 60,
-  "criteres": {
-   "source": 34.6,
-   "criticite": 25,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "sécurité",
-    "agent",
-    "français"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:50.067164+00:00"
- },
- {
   "id": "709b9b24cbaf",
   "source": "securityweek",
   "titre": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
@@ -425,9 +429,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 60,
+  "score": 61,
   "criteres": {
-   "source": 35.4,
+   "source": 36.0,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -452,93 +456,12 @@
   "collecte": "2026-12-18T10:57:56.946168+00:00"
  },
  {
-  "id": "1e38d0f8855c",
+  "id": "1e23312fea94",
   "source": "lemagit",
-  "titre": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
-  "lien": "https://www.lemagit.fr/dessin/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos",
-  "date": "2026-12-16T03:42:00+00:00",
-  "resume": "Alors qu’elle fait l’objet d’une exploitation active, la vulnérabilité CVE-2026-142748 mobilise de nombreuses équipes de réponse à incident et suscite des arrêts de services préventifs partout dans le monde.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H3:Réponse à incident & forensic"
-  ],
-  "score": 59,
-  "criteres": {
-   "source": 34.6,
-   "criticite": 17,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "exploitation active",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lmi"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:50.067164+00:00"
- },
- {
-  "id": "bc7106c8a7c4",
-  "source": "actuia",
-  "titre": "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
-  "lien": "https://www.actuia.com/actualite/deepseek-accelere-les-agents-de-son-modele-v41-flash-a-prix-inchange/",
-  "date": "2026-12-16T11:26:17+00:00",
-  "resume": "DeepSeek-V4.1-Flash-1214, servi depuis le 14 décembre sous le nom d'API deepseek-flash au même prix et publié sous licence MIT, lance ses appels d'outils en parallèle et boucle plus vite les tâches d'agents. Artificial Analysis retrouve le progrès sur ses propres tests, avec 41 points contre 32, et classe le modèle…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Modèles & recherche",
-   "H2:Usages & outils"
-  ],
-  "score": 58,
-  "criteres": {
-   "source": 30.0,
-   "criticite": 14,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "agent",
-    "lance"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lemagit",
-   "silicon"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:53.351572+00:00"
- },
- {
-  "id": "e3710ea987f1",
-  "source": "theverge",
-  "titre": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-  "lien": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-  "date": "2026-12-16T22:15:17+00:00",
-  "resume": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding…",
+  "titre": "Data Marketplace : Huwise organise la cohabitation des humains et des agents IA",
+  "lien": "https://www.lemagit.fr/actualites/366655997/Data-Marketplace-Huwise-organise-la-cohabitation-des-humains-et-des-agents-IA",
+  "date": "2026-12-16T13:29:00+00:00",
+  "resume": "L’éditeur français voit les usages agentiques décoller sur sa place de marché de données. Il cherche à les accompagner en anticipant les enjeux de gouvernance, de sécurité et de monétisation.",
   "horizon": "H2",
   "themes": [
    "H2"
@@ -546,14 +469,16 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 58,
+  "score": 59,
   "criteres": {
-   "source": 30.2,
-   "criticite": 8,
-   "corroboration": 20,
+   "source": 33.7,
+   "criticite": 25,
+   "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "agent"
+    "sécurité",
+    "agent",
+    "français"
    ]
   },
   "retenu": true,
@@ -562,55 +487,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "krebs",
-   "numerama",
-   "thn"
-  ],
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.646170+00:00"
- },
- {
-  "id": "4f2b7baaa49c",
-  "source": "krebs",
-  "titre": "AI Attack Tools are Making Margin Calls on Tech Debt",
-  "lien": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-  "date": "2026-12-16T03:00:29+00:00",
-  "resume": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding…",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H2:Usages & outils"
-  ],
-  "score": 56,
-  "criteres": {
-   "source": 30.4,
-   "criticite": 6,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "numerama",
-   "sans",
-   "theverge"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.443849+00:00"
+  "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
   "id": "cf449c57157c",
@@ -627,9 +507,9 @@
    "H1:Fuites & intrusions",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 55,
+  "score": 57,
   "criteres": {
-   "source": 31.5,
+   "source": 32.6,
    "criticite": 17,
    "corroboration": 7,
    "bruit": 0,
@@ -652,6 +532,46 @@
   "collecte": "2026-12-18T10:57:49.208456+00:00"
  },
  {
+  "id": "d0619ece40ba",
+  "source": "lemagit",
+  "titre": "Puces IA : Vsora en bonne voie pour devenir le Nvidia français",
+  "lien": "https://www.lemagit.fr/actualites/366656016/Puces-IA-Vsora-en-bonne-voie-pour-devenir-le-Nvidia-francais",
+  "date": "2026-12-16T14:15:00+00:00",
+  "resume": "La startup parisienne commercialisera en 2027 le Jotunn8, une puce d’inférence conçue pour rivaliser avec les GPU B300 de Nvidia et MI355X d’AMD. Destinée aux hébergeurs de services d’IA, dont OVHcloud, elle permettrait de produire plus de tokens pour moins cher.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 57,
+  "criteres": {
+   "source": 33.7,
+   "criticite": 9,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "nvidia",
+    "français"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lmi",
+   "silicon"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:50.067164+00:00"
+ },
+ {
   "id": "2f33daaca6d7",
   "source": "certfr",
   "titre": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
@@ -665,9 +585,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 54,
+  "score": 55,
   "criteres": {
-   "source": 33.8,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -703,9 +623,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 54,
+  "score": 55,
   "criteres": {
-   "source": 33.8,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -730,6 +650,46 @@
   "collecte": "2026-12-18T10:57:49.357874+00:00"
  },
  {
+  "id": "bb6705441c29",
+  "source": "actuia",
+  "titre": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
+  "lien": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
+  "date": "2026-12-16T17:12:00+00:00",
+  "resume": "Dust 9B, modèle à poids ouverts du laboratoire français Sandflow, réservé aux usages non commerciaux, génère des objets 3D sous forme de programmes Python qu'on modifie en changeant un nombre. Sur 3DCodeBench, une épreuve de reconstruction d'objets d'après quatre vues, Sandflow le mesure à un centième de Claude Opus…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 30.3,
+   "criticite": 5,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "français"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "heise",
+   "numerama",
+   "theverge",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:53.351572+00:00"
+ },
+ {
   "id": "9c3c1e79d47e",
   "source": "thn",
   "titre": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
@@ -746,47 +706,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.5,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "heise",
-   "theverge"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:56.900715+00:00"
- },
- {
-  "id": "5a015ce2d00f",
-  "source": "thn",
-  "titre": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-  "lien": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-  "date": "2026-12-16T15:16:11+00:00",
-  "resume": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The…",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Menaces & APT",
-   "H3:Détection & threat hunting"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -800,10 +720,10 @@
   "signal_confirme": null,
   "corroboration": 5,
   "corrobore_par": [
-   "elastic",
+   "bleeping",
    "heise",
-   "itconnect",
-   "silicon"
+   "sans",
+   "theverge"
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:56.900715+00:00"
@@ -820,7 +740,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -844,6 +764,39 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
+  "id": "4dd5d14fe154",
+  "source": "thn",
+  "titre": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+  "lien": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+  "date": "2026-12-16T07:14:09+00:00",
+  "resume": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and…",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 54,
+  "criteres": {
+   "source": 34.3,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "elastic",
+   "welivesecurity"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:56.900715+00:00"
+ },
+ {
   "id": "7e5d9fa86be8",
   "source": "thn",
   "titre": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
@@ -855,7 +808,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -893,7 +846,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.0,
+   "source": 32.8,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -932,7 +885,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 32.9,
+   "source": 33.1,
    "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
@@ -954,29 +907,29 @@
   "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
-  "id": "d0619ece40ba",
-  "source": "lemagit",
-  "titre": "Puces IA : Vsora en bonne voie pour devenir le Nvidia français",
-  "lien": "https://www.lemagit.fr/actualites/366656016/Puces-IA-Vsora-en-bonne-voie-pour-devenir-le-Nvidia-francais",
-  "date": "2026-12-16T14:15:00+00:00",
-  "resume": "La startup parisienne commercialisera en 2027 le Jotunn8, une puce d’inférence conçue pour rivaliser avec les GPU B300 de Nvidia et MI355X d’AMD. Destinée aux hébergeurs de services d’IA, dont OVHcloud, elle permettrait de produire plus de tokens pour moins cher.",
-  "horizon": "H2",
+  "id": "547f018169b1",
+  "source": "welivesecurity",
+  "titre": "IIS servers under siege: Inside a week of mass NemesIIS exploitation",
+  "lien": "https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/",
+  "date": "2026-12-16T18:51:30+00:00",
+  "resume": "ESET blocks millions of attempts to exploit the critical flaw as cybercriminals and state-aligned actors alike race to compromise vulnerable IIS servers.",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1"
   ],
   "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
   ],
-  "score": 51,
+  "score": 52,
   "criteres": {
-   "source": 34.6,
-   "criticite": 9,
-   "corroboration": 7,
+   "source": 31.6,
+   "criticite": 20,
+   "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "nvidia",
-    "français"
+    "exploit",
+    "critical"
    ]
   },
   "retenu": true,
@@ -985,12 +938,43 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:54.680154+00:00"
+ },
+ {
+  "id": "5d2f7d8dfe69",
+  "source": "welivesecurity",
+  "titre": "RandReaper: UEFI wiper targets an Israeli company",
+  "lien": "https://www.eset.com/blog/en/research/randreaper-uefi-wiper-targets-israeli-company/",
+  "date": "2026-12-16T06:55:00+00:00",
+  "resume": "ESET Research discovers RandReaper, a Rust-based UEFI wiper deployed in a destructive attack against an Israeli company",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 52,
+  "criteres": {
+   "source": 31.6,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
   "corrobore_par": [
-   "silicon"
+   "darkreading",
+   "elastic",
+   "thn"
   ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:50.067164+00:00"
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:54.680154+00:00"
  },
  {
   "id": "22e9146ab96d",
@@ -1008,7 +992,7 @@
   ],
   "score": 51,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1030,82 +1014,6 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
-  "id": "246b21a3519a",
-  "source": "lemagit",
-  "titre": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
-  "lien": "https://www.lemagit.fr/actualites/366656012/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-senior",
-  "date": "2026-12-16T12:28:00+00:00",
-  "resume": "Des experts en cybersécurité alertent : éliminer les postes d’analyste junior dans les centres opérationnels de sécurité risque de conduire à un déficit de compétences.",
-  "horizon": "H3",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:SOC & SIEM"
-  ],
-  "score": 49,
-  "criteres": {
-   "source": 34.6,
-   "criticite": 14,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "soc",
-    "alert"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:50.067164+00:00"
- },
- {
-  "id": "30892329e164",
-  "source": "theverge",
-  "titre": "OpenAI thinks AI agents need to get simpler",
-  "lien": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-  "date": "2026-12-16T18:36:51+00:00",
-  "resume": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Marché & industrie"
-  ],
-  "score": 49,
-  "criteres": {
-   "source": 30.2,
-   "criticite": 12,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "agent",
-    "openai"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "securityweek"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.646170+00:00"
- },
- {
   "id": "2e487dcd470c",
   "source": "itconnect",
   "titre": "NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés",
@@ -1120,9 +1028,9 @@
    "H1:Fuites & intrusions",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 48,
+  "score": 50,
   "criteres": {
-   "source": 31.5,
+   "source": 32.6,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -1145,22 +1053,30 @@
   "collecte": "2026-12-18T10:57:49.208456+00:00"
  },
  {
-  "id": "4dd5d14fe154",
-  "source": "thn",
-  "titre": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-  "lien": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-  "date": "2026-12-16T07:14:09+00:00",
-  "resume": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and…",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 48,
+  "id": "30892329e164",
+  "source": "theverge",
+  "titre": "OpenAI thinks AI agents need to get simpler",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+  "date": "2026-12-16T18:36:51+00:00",
+  "resume": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Marché & industrie"
+  ],
+  "score": 49,
   "criteres": {
-   "source": 34.5,
-   "criticite": 0,
-   "corroboration": 14,
+   "source": 29.8,
+   "criticite": 12,
+   "corroboration": 7,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "agent",
+    "openai"
+   ]
   },
   "retenu": true,
   "une": false,
@@ -1168,13 +1084,49 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 2,
   "corrobore_par": [
-   "darkreading",
-   "elastic"
+   "securityweek"
   ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:56.900715+00:00"
+  "collecte": "2026-12-18T10:57:58.646170+00:00"
+ },
+ {
+  "id": "246b21a3519a",
+  "source": "lemagit",
+  "titre": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
+  "lien": "https://www.lemagit.fr/actualites/366656012/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-senior",
+  "date": "2026-12-16T12:28:00+00:00",
+  "resume": "Des experts en cybersécurité alertent : éliminer les postes d’analyste junior dans les centres opérationnels de sécurité risque de conduire à un déficit de compétences.",
+  "horizon": "H3",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:SOC & SIEM"
+  ],
+  "score": 48,
+  "criteres": {
+   "source": 33.7,
+   "criticite": 14,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "soc",
+    "alert"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
   "id": "0d725b944e42",
@@ -1190,7 +1142,7 @@
   "sous_themes": [],
   "score": 48,
   "criteres": {
-   "source": 30.2,
+   "source": 29.8,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -1228,7 +1180,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 32.8,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1264,7 +1216,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 32.8,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1300,7 +1252,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 32.8,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1338,7 +1290,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1360,6 +1312,42 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
+  "id": "7ab730744b26",
+  "source": "darkreading",
+  "titre": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+  "date": "2026-12-16T20:38:20+00:00",
+  "resume": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 33.1,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "thn",
+   "welivesecurity"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.308789+00:00"
+ },
+ {
   "id": "00d28ac81066",
   "source": "darkreading",
   "titre": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
@@ -1375,7 +1363,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 32.9,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1409,7 +1397,7 @@
   "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 32.9,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1447,7 +1435,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 32.9,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1468,6 +1456,190 @@
   "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
+  "id": "4f2b7baaa49c",
+  "source": "krebs",
+  "titre": "AI Attack Tools are Making Margin Calls on Tech Debt",
+  "lien": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+  "date": "2026-12-16T03:00:29+00:00",
+  "resume": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding…",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H2:Usages & outils"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 33.6,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "sans"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.443849+00:00"
+ },
+ {
+  "id": "eed1e5b650aa",
+  "source": "itconnect",
+  "titre": "Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA",
+  "lien": "https://www.it-connect.fr/sysmon-15-3-rust-sysinternals/",
+  "date": "2026-12-16T15:17:26+00:00",
+  "resume": "Sysmon 15.3 repose sur une nouvelle implémentation en Rust, réalisée en grande partie avec l'IA agentique. D'autres outils Sysinternals suivront. Le post Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA a été publié sur IT-Connect .",
+  "horizon": "H2",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Usages & outils",
+   "H3:Automatisation & IA au SOC",
+   "H3:Journalisation & supervision"
+  ],
+  "score": 45,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 12,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "agent",
+    "microsoft"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.208456+00:00"
+ },
+ {
+  "id": "987010aedeb9",
+  "source": "sekoia",
+  "titre": "France adopts NIS2: who controls your security operations?",
+  "lien": "https://www.sekoia.com/blog/nis2-is-now-law-in-france-the-real-question-is-who-controls-your-security-operations",
+  "date": "2026-12-16T20:30:00+00:00",
+  "resume": "France has adopted NIS2. Beyond compliance, the directive asks whether organizations keep control of their data, evidence and security operations.",
+  "horizon": "H3",
+  "themes": [],
+  "sous_themes": [],
+  "score": 45,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 5,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "france"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "zataz"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:53.689773+00:00"
+ },
+ {
+  "id": "d2ecb7db0a11",
+  "source": "mittr",
+  "titre": "Making data security an advantage in the AI era",
+  "lien": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+  "date": "2026-12-16T13:00:00+00:00",
+  "resume": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 45,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 12,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "security"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.441971+00:00"
+ },
+ {
+  "id": "e3710ea987f1",
+  "source": "theverge",
+  "titre": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+  "lien": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+  "date": "2026-12-16T22:15:17+00:00",
+  "resume": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 45,
+  "criteres": {
+   "source": 29.8,
+   "criticite": 8,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.646170+00:00"
+ },
+ {
   "id": "d548ba542610",
   "source": "silicon",
   "titre": "Thales lance S3NS en Allemagne",
@@ -1477,15 +1649,15 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 45,
+  "score": 44,
   "criteres": {
-   "source": 31.0,
+   "source": 30.2,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
    "motifs": []
   },
-  "retenu": true,
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
@@ -1498,39 +1670,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:52.577464+00:00"
- },
- {
-  "id": "987010aedeb9",
-  "source": "sekoia",
-  "titre": "France adopts NIS2: who controls your security operations?",
-  "lien": "https://www.sekoia.com/blog/nis2-is-now-law-in-france-the-real-question-is-who-controls-your-security-operations",
-  "date": "2026-12-16T20:30:00+00:00",
-  "resume": "France has adopted NIS2. Beyond compliance, the directive asks whether organizations keep control of their data, evidence and security operations.",
-  "horizon": "H3",
-  "themes": [],
-  "sous_themes": [],
-  "score": 44,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 5,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "france"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "zataz"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:53.689773+00:00"
  },
  {
   "id": "ed86a8ec6d6e",
@@ -1548,7 +1687,7 @@
   ],
   "score": 44,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1570,77 +1709,6 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
-  "id": "81f4efb3ae8f",
-  "source": "lemagit",
-  "titre": "Agents IA, comment les déployer sans casser son entreprise",
-  "lien": "https://www.lemagit.fr/conseil/Agents-IA-comment-les-deployer-sans-casser-son-entreprise",
-  "date": "2026-12-16T12:27:00+00:00",
-  "resume": "Tout automatiser et réduire les effectifs est tentant, mais c’est un mauvais calcul. Pour Jean-Baptiste Bouzige, d’Ekimetrics, et l’essayiste Éric Hazan, les entreprises doivent d’abord repenser leurs modes de prises de décisions, leurs processus et la place qu’y tient l’humain.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Modèles & recherche"
-  ],
-  "score": 43,
-  "criteres": {
-   "source": 34.6,
-   "criticite": 8,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:50.067164+00:00"
- },
- {
-  "id": "d2ecb7db0a11",
-  "source": "mittr",
-  "titre": "Making data security an advantage in the AI era",
-  "lien": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-  "date": "2026-12-16T13:00:00+00:00",
-  "resume": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 43,
-  "criteres": {
-   "source": 31.2,
-   "criticite": 12,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "security"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.441971+00:00"
- },
- {
   "id": "41f602c86619",
   "source": "itconnect",
   "titre": "Lyria 4 : Google veut faire de son IA un vrai producteur de musique",
@@ -1654,9 +1722,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 41,
+  "score": 43,
   "criteres": {
-   "source": 31.5,
+   "source": 32.6,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -1677,6 +1745,106 @@
   "collecte": "2026-12-18T10:57:49.208456+00:00"
  },
  {
+  "id": "81f4efb3ae8f",
+  "source": "lemagit",
+  "titre": "Agents IA, comment les déployer sans casser son entreprise",
+  "lien": "https://www.lemagit.fr/conseil/Agents-IA-comment-les-deployer-sans-casser-son-entreprise",
+  "date": "2026-12-16T12:27:00+00:00",
+  "resume": "Tout automatiser et réduire les effectifs est tentant, mais c’est un mauvais calcul. Pour Jean-Baptiste Bouzige, d’Ekimetrics, et l’essayiste Éric Hazan, les entreprises doivent d’abord repenser leurs modes de prises de décisions, leurs processus et la place qu’y tient l’humain.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Modèles & recherche"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 33.7,
+   "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:50.067164+00:00"
+ },
+ {
+  "id": "abae200f4bea",
+  "source": "itconnect",
+  "titre": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
+  "lien": "https://www.it-connect.fr/nis-2-loi-resilience-adoptee/",
+  "date": "2026-12-16T11:12:00+00:00",
+  "resume": "Le Parlement a définitivement adopté la loi Résilience, qui transpose NIS 2 avec plus de deux ans de retard. Qui est concerné et que faire ? Voici l'essentiel. Le post NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [
+   "H1:Réglementation & conformité"
+  ],
+  "score": 40,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "silicon"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.208456+00:00"
+ },
+ {
+  "id": "fc15ed9b80de",
+  "source": "itconnect",
+  "titre": "Alimentation d’un PC : pourquoi le nombre de watts ne suffit pas à dimensionner",
+  "lien": "https://www.it-connect.fr/alimentation-pc-watts-dimensionner/",
+  "date": "2026-12-16T05:00:00+00:00",
+  "resume": "Pics transitoires, norme ATX 3.1, rendement 80 PLUS, protections : pourquoi le nombre de watts ne suffit pas pour choisir l'alimentation de votre PC. Le post Alimentation d’un PC : pourquoi le nombre de watts ne suffit pas à dimensionner a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "theregister"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.208456+00:00"
+ },
+ {
   "id": "fb1a7ff1f323",
   "source": "heise",
   "titre": "Sicherheitsexperte knackt Kopierschutz mit KI-Hilfe: HDCP 2.x entschlüsselt",
@@ -1688,7 +1856,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 32.8,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1719,7 +1887,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 32.8,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1739,22 +1907,49 @@
   "collecte": "2026-12-18T10:57:54.957008+00:00"
  },
  {
-  "id": "7ab730744b26",
-  "source": "darkreading",
-  "titre": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-  "date": "2026-12-16T20:38:20+00:00",
-  "resume": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT"
-  ],
+  "id": "615accb2a9a4",
+  "source": "mittr",
+  "titre": "Bots have taken over the internet. The data confirms it",
+  "lien": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+  "date": "2026-12-16T14:00:00+00:00",
+  "resume": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire…",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 32.9,
+   "source": 32.6,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lebigdata"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.441971+00:00"
+ },
+ {
+  "id": "be39690f1c47",
+  "source": "sans",
+  "titre": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
+  "lien": "https://isc.sans.edu/diary/rss/33628",
+  "date": "2026-12-16T00:11:40+00:00",
+  "resume": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.",
+  "horizon": "H3",
+  "themes": [],
+  "sous_themes": [],
+  "score": 39,
+  "criteres": {
+   "source": 31.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1771,23 +1966,27 @@
    "thn"
   ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.308789+00:00"
+  "collecte": "2026-12-18T10:57:57.899004+00:00"
  },
  {
-  "id": "abae200f4bea",
-  "source": "itconnect",
-  "titre": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
-  "lien": "https://www.it-connect.fr/nis-2-loi-resilience-adoptee/",
-  "date": "2026-12-16T11:12:00+00:00",
-  "resume": "Le Parlement a définitivement adopté la loi Résilience, qui transpose NIS 2 avec plus de deux ans de retard. Qui est concerné et que faire ? Voici l'essentiel. Le post NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations a été publié sur IT-Connect .",
+  "id": "a70c802174ab",
+  "source": "theregister",
+  "titre": "OpenAI floats a technique that makes exploits become more effective as they run",
+  "lien": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+  "date": "2026-12-16T00:27:41+00:00",
+  "resume": "Meet 'dynamic weird machine programming'",
   "horizon": "H1",
-  "themes": [],
+  "themes": [
+   "H1",
+   "H2"
+  ],
   "sous_themes": [
-   "H1:Réglementation & conformité"
+   "H2:Marché & industrie",
+   "H2:Régulation & éthique"
   ],
   "score": 38,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1801,41 +2000,10 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "silicon"
+   "elastic"
   ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.208456+00:00"
- },
- {
-  "id": "fc15ed9b80de",
-  "source": "itconnect",
-  "titre": "Alimentation d’un PC : pourquoi le nombre de watts ne suffit pas à dimensionner",
-  "lien": "https://www.it-connect.fr/alimentation-pc-watts-dimensionner/",
-  "date": "2026-12-16T05:00:00+00:00",
-  "resume": "Pics transitoires, norme ATX 3.1, rendement 80 PLUS, protections : pourquoi le nombre de watts ne suffit pas pour choisir l'alimentation de votre PC. Le post Alimentation d’un PC : pourquoi le nombre de watts ne suffit pas à dimensionner a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 38,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "theregister"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.208456+00:00"
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
   "id": "d9568a28a30a",
@@ -1851,9 +2019,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 38,
+  "score": 37,
   "criteres": {
-   "source": 31.0,
+   "source": 30.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1882,9 +2050,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 38,
+  "score": 37,
   "criteres": {
-   "source": 31.0,
+   "source": 30.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1904,105 +2072,6 @@
   "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
-  "id": "466163efee14",
-  "source": "theregister",
-  "titre": "Some RIPE Atlas location reports have been off the map for years",
-  "lien": "https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927",
-  "date": "2026-12-16T06:13:40+00:00",
-  "resume": "Folks who host measurement probes aren’t updating geolocation data, creating impossible round trip times",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 38,
-  "criteres": {
-   "source": 30.7,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
-  "id": "a70c802174ab",
-  "source": "theregister",
-  "titre": "OpenAI floats a technique that makes exploits become more effective as they run",
-  "lien": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
-  "date": "2026-12-16T00:27:41+00:00",
-  "resume": "Meet 'dynamic weird machine programming'",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Régulation & éthique"
-  ],
-  "score": 38,
-  "criteres": {
-   "source": 30.7,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "elastic"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
-  "id": "615accb2a9a4",
-  "source": "mittr",
-  "titre": "Bots have taken over the internet. The data confirms it",
-  "lien": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-  "date": "2026-12-16T14:00:00+00:00",
-  "resume": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire…",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [],
-  "score": 38,
-  "criteres": {
-   "source": 31.2,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lebigdata"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.441971+00:00"
- },
- {
   "id": "3d57d1b83407",
   "source": "theregister",
   "titre": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
@@ -2018,7 +2087,7 @@
   ],
   "score": 37,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2054,7 +2123,7 @@
   ],
   "score": 36,
   "criteres": {
-   "source": 30.0,
+   "source": 30.3,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2087,7 +2156,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 30.2,
+   "source": 29.8,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2120,9 +2189,9 @@
   "sous_themes": [
    "H2:Usages & outils"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 34.6,
+   "source": 33.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2140,28 +2209,29 @@
   "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
-  "id": "bb6705441c29",
-  "source": "actuia",
-  "titre": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
-  "lien": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
-  "date": "2026-12-16T17:12:00+00:00",
-  "resume": "Dust 9B, modèle à poids ouverts du laboratoire français Sandflow, réservé aux usages non commerciaux, génère des objets 3D sous forme de programmes Python qu'on modifie en changeant un nombre. Sur 3DCodeBench, une épreuve de reconstruction d'objets d'après quatre vues, Sandflow le mesure à un centième de Claude Opus…",
-  "horizon": "H2",
+  "id": "5a015ce2d00f",
+  "source": "thn",
+  "titre": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+  "lien": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+  "date": "2026-12-16T15:16:11+00:00",
+  "resume": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The…",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1",
+   "H3"
   ],
   "sous_themes": [
-   "H2:Modèles & recherche"
+   "H1:Fuites & intrusions",
+   "H1:Menaces & APT",
+   "H3:Détection & threat hunting"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 30.0,
-   "criticite": 5,
+   "source": 34.3,
+   "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
-   "motifs": [
-    "français"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -2172,7 +2242,7 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:53.351572+00:00"
+  "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
   "id": "1132883963ea",
@@ -2186,7 +2256,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 34.5,
+   "source": 34.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2217,7 +2287,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 30.2,
+   "source": 29.8,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -2237,6 +2307,99 @@
   "collecte": "2026-12-18T10:57:58.646170+00:00"
  },
  {
+  "id": "2809d4f3d175",
+  "source": "itconnect",
+  "titre": "Portable Markdown : ce nouveau format open source veut concurrencer le PDF",
+  "lien": "https://www.it-connect.fr/portable-markdown-format-alternative-pdf/",
+  "date": "2026-12-16T17:49:00+00:00",
+  "resume": "Portable Markdown (PMD) est un format open source : un fichier texte éditable, avec ses polices et une mise en page fixe comme un PDF. Le post Portable Markdown : ce nouveau format open source veut concurrencer le PDF a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 33,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.208456+00:00"
+ },
+ {
+  "id": "7abfd8de8505",
+  "source": "itconnect",
+  "titre": "VirtualBox : le développement presque à l’arrêt, Oracle a-t-il abandonné son hyperviseur ?",
+  "lien": "https://www.it-connect.fr/virtualbox-oracle-developpement-ralenti/",
+  "date": "2026-12-16T16:57:00+00:00",
+  "resume": "Depuis octobre 2026, un seul développeur intègre du code dans VirtualBox et deux anciens de l'équipe auraient quitté Oracle. Voici ce que l'on sait. Le post VirtualBox : le développement presque à l’arrêt, Oracle a-t-il abandonné son hyperviseur ? a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.208456+00:00"
+ },
+ {
+  "id": "287a2c3db418",
+  "source": "itconnect",
+  "titre": "Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant",
+  "lien": "https://www.it-connect.fr/securite-active-directory-resolutions-2027/",
+  "date": "2026-12-16T16:24:13+00:00",
+  "resume": "Audit, mots de passe compromis, retour de congés, helpdesk, onboarding : 7 actions concrètes pour sécuriser votre Active Directory avant de démarrer 2027. Le post Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 33,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.208456+00:00"
+ },
+ {
   "id": "174fab9625f5",
   "source": "heise",
   "titre": "Deutschlands Innenminister möchten IT-Sicherheitsforscher nicht mehr einsperren",
@@ -2250,7 +2413,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.8,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2279,7 +2442,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.8,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2308,7 +2471,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.8,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2341,7 +2504,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 32.8,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2370,7 +2533,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.8,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2388,146 +2551,20 @@
   "collecte": "2026-12-18T10:57:54.957008+00:00"
  },
  {
-  "id": "2809d4f3d175",
-  "source": "itconnect",
-  "titre": "Portable Markdown : ce nouveau format open source veut concurrencer le PDF",
-  "lien": "https://www.it-connect.fr/portable-markdown-format-alternative-pdf/",
-  "date": "2026-12-16T17:49:00+00:00",
-  "resume": "Portable Markdown (PMD) est un format open source : un fichier texte éditable, avec ses polices et une mise en page fixe comme un PDF. Le post Portable Markdown : ce nouveau format open source veut concurrencer le PDF a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 31,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.208456+00:00"
- },
- {
-  "id": "7abfd8de8505",
-  "source": "itconnect",
-  "titre": "VirtualBox : le développement presque à l’arrêt, Oracle a-t-il abandonné son hyperviseur ?",
-  "lien": "https://www.it-connect.fr/virtualbox-oracle-developpement-ralenti/",
-  "date": "2026-12-16T16:57:00+00:00",
-  "resume": "Depuis octobre 2026, un seul développeur intègre du code dans VirtualBox et deux anciens de l'équipe auraient quitté Oracle. Voici ce que l'on sait. Le post VirtualBox : le développement presque à l’arrêt, Oracle a-t-il abandonné son hyperviseur ? a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 31,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.208456+00:00"
- },
- {
-  "id": "287a2c3db418",
-  "source": "itconnect",
-  "titre": "Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant",
-  "lien": "https://www.it-connect.fr/securite-active-directory-resolutions-2027/",
-  "date": "2026-12-16T16:24:13+00:00",
-  "resume": "Audit, mots de passe compromis, retour de congés, helpdesk, onboarding : 7 actions concrètes pour sécuriser votre Active Directory avant de démarrer 2027. Le post Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 31,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.208456+00:00"
- },
- {
-  "id": "0819a8395022",
-  "source": "silicon",
-  "titre": "ARTEX, ce framework offensif devenu symbole des attaques agentiques",
-  "lien": "https://www.silicon.fr/cybersecurite-1371/artex-frameworks-offensifs-autonomes-231193",
-  "date": "2026-12-16T16:13:53+00:00",
-  "resume": "D'origine chinoise, ARTEX est devenu l'emblème de l'utilisation des frameworks offensifs autonomes à des fins malveillantes. ",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 31,
-  "criteres": {
-   "source": 31.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:52.577464+00:00"
- },
- {
-  "id": "1c79cd41fd9e",
-  "source": "silicon",
-  "titre": "L’IA au travail, plus on l’utilise, moins on s’en inquiète ?",
-  "lien": "https://www.silicon.fr/data-ia-1372/ocde-ia-travail-231173",
-  "date": "2026-12-16T08:39:56+00:00",
-  "resume": "Les dernières statistiques de l'OCDE dénotent, en milieu professionnel, une corrélation entre l'adoption de l'IA et le sentiment à son égard. ",
+  "id": "81910bb475a4",
+  "source": "mittr",
+  "titre": "Modernizing enterprise infrastructure for AI",
+  "lien": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+  "date": "2026-12-16T13:30:00+00:00",
+  "resume": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named…",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
   "sous_themes": [],
-  "score": 31,
+  "score": 33,
   "criteres": {
-   "source": 31.0,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2542,7 +2579,36 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:52.577464+00:00"
+  "collecte": "2026-12-18T10:57:58.441971+00:00"
+ },
+ {
+  "id": "e7dfd5b4dc75",
+  "source": "sans",
+  "titre": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
+  "lien": "https://isc.sans.edu/diary/rss/33632",
+  "date": "2026-12-16T15:38:20+00:00",
+  "resume": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.",
+  "horizon": "H3",
+  "themes": [],
+  "sous_themes": [],
+  "score": 32,
+  "criteres": {
+   "source": 31.5,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.899004+00:00"
  },
  {
   "id": "26f5fd54cedf",
@@ -2558,7 +2624,7 @@
   "sous_themes": [],
   "score": 31,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2589,7 +2655,7 @@
   ],
   "score": 31,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2607,13 +2673,13 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
-  "id": "e7dfd5b4dc75",
-  "source": "sans",
-  "titre": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-  "lien": "https://isc.sans.edu/diary/rss/33632",
-  "date": "2026-12-16T15:38:20+00:00",
-  "resume": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.",
-  "horizon": "H3",
+  "id": "466163efee14",
+  "source": "theregister",
+  "titre": "Some RIPE Atlas location reports have been off the map for years",
+  "lien": "https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927",
+  "date": "2026-12-16T06:13:40+00:00",
+  "resume": "Folks who host measurement probes aren’t updating geolocation data, creating impossible round trip times",
+  "horizon": "H1",
   "themes": [],
   "sous_themes": [],
   "score": 31,
@@ -2633,21 +2699,25 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.899004+00:00"
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
-  "id": "be39690f1c47",
-  "source": "sans",
-  "titre": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
-  "lien": "https://isc.sans.edu/diary/rss/33628",
-  "date": "2026-12-16T00:11:40+00:00",
-  "resume": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.",
-  "horizon": "H3",
-  "themes": [],
-  "sous_themes": [],
-  "score": 31,
+  "id": "0819a8395022",
+  "source": "silicon",
+  "titre": "ARTEX, ce framework offensif devenu symbole des attaques agentiques",
+  "lien": "https://www.silicon.fr/cybersecurite-1371/artex-frameworks-offensifs-autonomes-231193",
+  "date": "2026-12-16T16:13:53+00:00",
+  "resume": "D'origine chinoise, ARTEX est devenu l'emblème de l'utilisation des frameworks offensifs autonomes à des fins malveillantes. ",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 30,
   "criteres": {
-   "source": 31.4,
+   "source": 30.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2662,23 +2732,23 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.899004+00:00"
+  "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
-  "id": "81910bb475a4",
-  "source": "mittr",
-  "titre": "Modernizing enterprise infrastructure for AI",
-  "lien": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-  "date": "2026-12-16T13:30:00+00:00",
-  "resume": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named…",
+  "id": "1c79cd41fd9e",
+  "source": "silicon",
+  "titre": "L’IA au travail, plus on l’utilise, moins on s’en inquiète ?",
+  "lien": "https://www.silicon.fr/data-ia-1372/ocde-ia-travail-231173",
+  "date": "2026-12-16T08:39:56+00:00",
+  "resume": "Les dernières statistiques de l'OCDE dénotent, en milieu professionnel, une corrélation entre l'adoption de l'IA et le sentiment à son égard. ",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
   "sous_themes": [],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 31.2,
+   "source": 30.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2693,7 +2763,7 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.441971+00:00"
+  "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
   "id": "8fca7656449d",
@@ -2707,9 +2777,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 28,
+  "score": 30,
   "criteres": {
-   "source": 28.1,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2736,9 +2806,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 28,
+  "score": 30,
   "criteres": {
-   "source": 28.1,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2765,9 +2835,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 10,
+  "score": 12,
   "criteres": {
-   "source": 31.5,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 14,
    "bruit": -35,
@@ -2799,7 +2869,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 31.5,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
@@ -2828,7 +2898,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 31.4,
+   "source": 31.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

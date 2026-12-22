@@ -14,9 +14,9 @@
    "H1:Fuites & intrusions",
    "H3:SOC & SIEM"
   ],
-  "score": 46,
+  "score": 44,
   "criteres": {
-   "source": 31.1,
+   "source": 28.8,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -24,7 +24,7 @@
     "soc"
    ]
   },
-  "retenu": true,
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
@@ -34,39 +34,6 @@
   "corrobore_par": [
    "huggingface"
   ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.077263+00:00"
- },
- {
-  "id": "6bab8d2c6a75",
-  "source": "elastic",
-  "titre": "The Immutable Illusion: Pwning Your Kernel with Cloud Files",
-  "lien": "https://www.elastic.co/security-labs/threat-command/immutable-illusion",
-  "date": "2026-02-20T00:00:00+00:00",
-  "resume": "Threat actors can abuse a class of vulnerabilities to bypass security restrictions and break trust chains.",
-  "horizon": "H3",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 31,
-  "criteres": {
-   "source": 31.1,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:44.077263+00:00"
  },
@@ -82,9 +49,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 28,
+  "score": 30,
   "criteres": {
-   "source": 28.1,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -115,9 +82,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 28,
+  "score": 30,
   "criteres": {
-   "source": 28.1,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -133,5 +100,38 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:44.590005+00:00"
+ },
+ {
+  "id": "6bab8d2c6a75",
+  "source": "elastic",
+  "titre": "The Immutable Illusion: Pwning Your Kernel with Cloud Files",
+  "lien": "https://www.elastic.co/security-labs/threat-command/immutable-illusion",
+  "date": "2026-02-20T00:00:00+00:00",
+  "resume": "Threat actors can abuse a class of vulnerabilities to bypass security restrictions and break trust chains.",
+  "horizon": "H3",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 29,
+  "criteres": {
+   "source": 28.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.077263+00:00"
  }
 ]

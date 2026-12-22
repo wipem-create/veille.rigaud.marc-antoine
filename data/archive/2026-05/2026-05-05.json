@@ -1,25 +1,28 @@
 [
  {
-  "id": "4e9e8dabeee2",
-  "source": "elastic",
-  "titre": "Your UEBA is lying to you: Why entity record quality decides everything",
-  "lien": "https://www.elastic.co/security-labs/blog/ueba-entity-record-quality-analytics",
-  "date": "2026-05-05T00:00:00+00:00",
-  "resume": "Most entity analytics systems are confidently wrong. They track users who do not exist, generate risk scores built on noise, and call it behavioral analytics. Learn why the entities records you don't create matter as much as the ones you do and how a confidence-tiered model changes the game.",
-  "horizon": "H3",
+  "id": "5c0ccdca9a3b",
+  "source": "welivesecurity",
+  "titre": "A rigged game: ScarCruft compromises gaming platform in a supply-chain attack",
+  "lien": "https://www.welivesecurity.com/en/eset-research/rigged-game-scarcruft-compromises-gaming-platform-supply-chain-attack/",
+  "date": "2026-05-05T08:55:27+00:00",
+  "resume": "ESET researchers have investigated an ongoing attack by the ScarCruft APT group that targets the Yanbian region via backdoor-laced Windows and Android games",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1"
   ],
   "sous_themes": [
-   "H2:Modèles & recherche"
+   "H1:Fuites & intrusions",
+   "H1:Menaces & APT"
   ],
-  "score": 38,
+  "score": 37,
   "criteres": {
-   "source": 31.1,
-   "criticite": 0,
-   "corroboration": 7,
+   "source": 31.6,
+   "criticite": 5,
+   "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "apt"
+   ]
   },
   "retenu": false,
   "une": false,
@@ -27,12 +30,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "huggingface"
-  ],
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.077263+00:00"
+  "collecte": "2026-11-27T14:45:37.601812+00:00"
  },
  {
   "id": "ddd987ce8604",
@@ -46,9 +47,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 37,
+  "score": 35,
   "criteres": {
-   "source": 31.1,
+   "source": 28.8,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -82,9 +83,9 @@
    "H3:Détection & threat hunting",
    "H3:Réponse à incident & forensic"
   ],
-  "score": 37,
+  "score": 35,
   "criteres": {
-   "source": 31.1,
+   "source": 28.8,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -113,9 +114,9 @@
   "horizon": "H3",
   "themes": [],
   "sous_themes": [],
-  "score": 35,
+  "score": 33,
   "criteres": {
-   "source": 31.1,
+   "source": 28.8,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -135,29 +136,26 @@
   "collecte": "2026-11-27T14:45:44.077263+00:00"
  },
  {
-  "id": "5c0ccdca9a3b",
-  "source": "welivesecurity",
-  "titre": "A rigged game: ScarCruft compromises gaming platform in a supply-chain attack",
-  "lien": "https://www.welivesecurity.com/en/eset-research/rigged-game-scarcruft-compromises-gaming-platform-supply-chain-attack/",
-  "date": "2026-05-05T08:55:27+00:00",
-  "resume": "ESET researchers have investigated an ongoing attack by the ScarCruft APT group that targets the Yanbian region via backdoor-laced Windows and Android games",
-  "horizon": "H1",
+  "id": "4e9e8dabeee2",
+  "source": "elastic",
+  "titre": "Your UEBA is lying to you: Why entity record quality decides everything",
+  "lien": "https://www.elastic.co/security-labs/blog/ueba-entity-record-quality-analytics",
+  "date": "2026-05-05T00:00:00+00:00",
+  "resume": "Most entity analytics systems are confidently wrong. They track users who do not exist, generate risk scores built on noise, and call it behavioral analytics. Learn why the entities records you don't create matter as much as the ones you do and how a confidence-tiered model changes the game.",
+  "horizon": "H3",
   "themes": [
-   "H1"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Menaces & APT"
+   "H2:Modèles & recherche"
   ],
-  "score": 32,
+  "score": 29,
   "criteres": {
-   "source": 27.2,
-   "criticite": 5,
+   "source": 28.8,
+   "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
-   "motifs": [
-    "apt"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -168,6 +166,6 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:37.601812+00:00"
+  "collecte": "2026-11-27T14:45:44.077263+00:00"
  }
 ]

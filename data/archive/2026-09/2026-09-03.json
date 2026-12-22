@@ -1,36 +1,5 @@
 [
  {
-  "id": "e2cdab4eb79e",
-  "source": "elastic",
-  "titre": "How to correlate Kubernetes audit logs with container runtime data",
-  "lien": "https://www.elastic.co/security-labs/threat-command/kubernetes-audit-logs-container-escape",
-  "date": "2026-09-03T15:19:21+00:00",
-  "resume": "Two fields join the Kubernetes API to what ran inside the pod, and one turns up a container escape your process events never recorded.",
-  "horizon": "H3",
-  "themes": [],
-  "sous_themes": [],
-  "score": 37,
-  "criteres": {
-   "source": 31.1,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "log"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.077263+00:00"
- },
- {
   "id": "73a298a58b99",
   "source": "huggingface",
   "titre": "Give Your Coding Agents a Memory You Own",
@@ -44,9 +13,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 36,
+  "score": 38,
   "criteres": {
-   "source": 28.1,
+   "source": 29.8,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -66,6 +35,99 @@
   "collecte": "2026-11-27T14:45:44.590005+00:00"
  },
  {
+  "id": "e2cdab4eb79e",
+  "source": "elastic",
+  "titre": "How to correlate Kubernetes audit logs with container runtime data",
+  "lien": "https://www.elastic.co/security-labs/threat-command/kubernetes-audit-logs-container-escape",
+  "date": "2026-09-03T15:19:21+00:00",
+  "resume": "Two fields join the Kubernetes API to what ran inside the pod, and one turns up a container escape your process events never recorded.",
+  "horizon": "H3",
+  "themes": [],
+  "sous_themes": [],
+  "score": 35,
+  "criteres": {
+   "source": 28.8,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "log"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.077263+00:00"
+ },
+ {
+  "id": "5e7c650f6cc3",
+  "source": "welivesecurity",
+  "titre": "What is Business Email Compromise (BEC)?",
+  "lien": "https://www.eset.com/blog/en/business-topics/threat-landscape/what-is-business-email-compromise-bec/",
+  "date": "2026-09-03T09:00:00+00:00",
+  "resume": "In the era of instant communication and remote approvals, business email compromise shows how quickly routine processes can become attack paths.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 32,
+  "criteres": {
+   "source": 31.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:54.680154+00:00"
+ },
+ {
+  "id": "5b6c2b5d5a5b",
+  "source": "welivesecurity",
+  "titre": "Too much screen time or internet addiction? How to tell the difference",
+  "lien": "https://www.eset.com/blog/en/home-topics/family-safety-online/screen-time-vs-internet-addiction/",
+  "date": "2026-09-03T07:00:00+00:00",
+  "resume": "Is frequent scrolling a sign of addiction? Not necessarily.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 32,
+  "criteres": {
+   "source": 31.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:54.680154+00:00"
+ },
+ {
   "id": "854a9cd939be",
   "source": "huggingface",
   "titre": "NeoMME: an efficient Multimodal-native and Multilingual Encoder",
@@ -75,9 +137,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 28,
+  "score": 30,
   "criteres": {
-   "source": 28.1,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -108,9 +170,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 28,
+  "score": 30,
   "criteres": {
-   "source": 28.1,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -141,9 +203,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 28,
+  "score": 30,
   "criteres": {
-   "source": 28.1,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,

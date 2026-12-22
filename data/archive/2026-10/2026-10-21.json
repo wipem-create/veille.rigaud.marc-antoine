@@ -1,46 +1,5 @@
 [
  {
-  "id": "3e7c61bf12c3",
-  "source": "elastic",
-  "titre": "php2shell: Assessing Elastic detection coverage relevant to CVE-2026-109618 and CVE-2026-109619",
-  "lien": "https://www.elastic.co/security-labs/threat-command/php2shell-php-rce-detection",
-  "date": "2026-10-20T22:00:00+00:00",
-  "resume": "CVE-2026-109618 and CVE-2026-109619 are critical PHP core RCE flaws that leaked ahead of disclosure. We cover what is verified, why exploitation converges on a web server spawning a shell, and the Elastic detections developed to catch this behavior.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H3:Détection & threat hunting"
-  ],
-  "score": 58,
-  "criteres": {
-   "source": 31.1,
-   "criticite": 13,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "critical",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "ncsc",
-   "welivesecurity"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.077263+00:00"
- },
- {
   "id": "3799943cb88f",
   "source": "ncsc",
   "titre": "Critical security issue affecting PHP",
@@ -80,6 +39,47 @@
   "collecte": "2026-11-27T14:45:37.710863+00:00"
  },
  {
+  "id": "3e7c61bf12c3",
+  "source": "elastic",
+  "titre": "php2shell: Assessing Elastic detection coverage relevant to CVE-2026-109618 and CVE-2026-109619",
+  "lien": "https://www.elastic.co/security-labs/threat-command/php2shell-php-rce-detection",
+  "date": "2026-10-20T22:00:00+00:00",
+  "resume": "CVE-2026-109618 and CVE-2026-109619 are critical PHP core RCE flaws that leaked ahead of disclosure. We cover what is verified, why exploitation converges on a web server spawning a shell, and the Elastic detections developed to catch this behavior.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H3:Détection & threat hunting"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 28.8,
+   "criticite": 13,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "critical",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "ncsc",
+   "welivesecurity"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.077263+00:00"
+ },
+ {
   "id": "c10bebe63e06",
   "source": "sekoia",
   "titre": "Sekoia + Zimperium: Investigate Mobile Threats In Your SOC",
@@ -96,9 +96,9 @@
    "H3:Automatisation & IA au SOC",
    "H3:SOC & SIEM"
   ],
-  "score": 46,
+  "score": 47,
   "criteres": {
-   "source": 32.0,
+   "source": 32.6,
    "criticite": 14,
    "corroboration": 0,
    "bruit": 0,
@@ -132,9 +132,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 39,
+  "score": 40,
   "criteres": {
-   "source": 33.8,
+   "source": 34.7,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -154,6 +154,42 @@
   "collecte": "2026-12-07T16:43:13.900463+00:00"
  },
  {
+  "id": "2de0c5c9b30c",
+  "source": "welivesecurity",
+  "titre": "Meet the team: Inside ESET MDR with security analyst Mitsuyuki Soto, part two",
+  "lien": "https://www.eset.com/blog/en/business-topics/mdr-and-services/inside-eset-mdr-security-analyst-mitsuyuki-soto-part-two/",
+  "date": "2026-10-21T09:00:00+00:00",
+  "resume": "Mr. Soto explains what happens when MDR moves from quiet protection to live incident response.",
+  "horizon": "H3",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Réponse à incident & forensic",
+   "H3:SOC & SIEM"
+  ],
+  "score": 40,
+  "criteres": {
+   "source": 31.6,
+   "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "incident response"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:54.680154+00:00"
+ },
+ {
   "id": "ac8ec5829f7f",
   "source": "krebs",
   "titre": "Widespread PHP Flaw May Cause Many Site Outages Today",
@@ -167,9 +203,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 30,
+  "score": 34,
   "criteres": {
-   "source": 30.4,
+   "source": 33.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -200,9 +236,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 28,
+  "score": 30,
   "criteres": {
-   "source": 28.1,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -229,9 +265,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 28,
+  "score": 30,
   "criteres": {
-   "source": 28.1,
+   "source": 29.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,

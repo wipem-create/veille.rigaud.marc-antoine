@@ -1,40 +1,5 @@
 [
  {
-  "id": "6cb9cd2b4f0e",
-  "source": "elastic",
-  "titre": "Hooked on Linux: Rootkit Taxonomy, Hooking Techniques and Tradecraft",
-  "lien": "https://www.elastic.co/security-labs/threat-command/linux-rootkits-1-hooked-on-linux",
-  "date": "2026-03-05T00:00:00+00:00",
-  "resume": "In this first part of a two-part series, we explore Linux rootkit taxonomy, trace their evolution from userland shared object hijacking and kernel-space loadable kernel module hooking to modern eBPF- and io_uring-powered techniques.",
-  "horizon": "H3",
-  "themes": [
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:Durcissement & DevSecOps"
-  ],
-  "score": 37,
-  "criteres": {
-   "source": 31.1,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "ebpf"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": true,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.077263+00:00"
- },
- {
   "id": "6dcf26b83983",
   "source": "huggingface",
   "titre": "Introducing Modular Diffusers - Composable Building Blocks for Diffusion Pipelines",
@@ -44,9 +9,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 34,
+  "score": 36,
   "criteres": {
-   "source": 28.1,
+   "source": 29.8,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -66,37 +31,39 @@
   "collecte": "2026-11-27T14:45:44.590005+00:00"
  },
  {
-  "id": "38fcc2267618",
-  "source": "huggingface",
-  "titre": "Bringing Robotics AI to Embedded Platforms: Dataset Recording, VLA Fine‑Tuning, and On‑Device Optimizations",
-  "lien": "https://huggingface.co/blog/nxp/bringing-robotics-ai-to-embedded-platforms",
-  "date": "2026-03-05T14:16:49+00:00",
-  "resume": "",
-  "horizon": "H2",
+  "id": "6cb9cd2b4f0e",
+  "source": "elastic",
+  "titre": "Hooked on Linux: Rootkit Taxonomy, Hooking Techniques and Tradecraft",
+  "lien": "https://www.elastic.co/security-labs/threat-command/linux-rootkits-1-hooked-on-linux",
+  "date": "2026-03-05T00:00:00+00:00",
+  "resume": "In this first part of a two-part series, we explore Linux rootkit taxonomy, trace their evolution from userland shared object hijacking and kernel-space loadable kernel module hooking to modern eBPF- and io_uring-powered techniques.",
+  "horizon": "H3",
   "themes": [
-   "H2"
+   "H3"
   ],
   "sous_themes": [
-   "H2:Usages & outils"
+   "H3:Durcissement & DevSecOps"
   ],
-  "score": 28,
+  "score": 35,
   "criteres": {
-   "source": 28.1,
-   "criticite": 0,
+   "source": 28.8,
+   "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "ebpf"
+   ]
   },
   "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
   "signal_termes": [],
-  "signal_confirme": null,
+  "signal_confirme": true,
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.590005+00:00"
+  "collecte": "2026-11-27T14:45:44.077263+00:00"
  },
  {
   "id": "56b884cdd2c3",
@@ -112,9 +79,9 @@
   "sous_themes": [
    "H3:SOC & SIEM"
   ],
-  "score": 27,
+  "score": 32,
   "criteres": {
-   "source": 27.2,
+   "source": 31.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -130,5 +97,38 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:37.601812+00:00"
+ },
+ {
+  "id": "38fcc2267618",
+  "source": "huggingface",
+  "titre": "Bringing Robotics AI to Embedded Platforms: Dataset Recording, VLA Fine‑Tuning, and On‑Device Optimizations",
+  "lien": "https://huggingface.co/blog/nxp/bringing-robotics-ai-to-embedded-platforms",
+  "date": "2026-03-05T14:16:49+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 30,
+  "criteres": {
+   "source": 29.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.590005+00:00"
  }
 ]
