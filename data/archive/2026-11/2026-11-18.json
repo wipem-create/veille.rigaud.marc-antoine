@@ -13,9 +13,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 63,
+  "score": 62,
   "criteres": {
-   "source": 32.6,
+   "source": 32.0,
    "criticite": 10,
    "corroboration": 20,
    "bruit": 0,
@@ -93,7 +93,7 @@
   "sous_themes": [],
   "score": 55,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -132,7 +132,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -325,9 +325,9 @@
    "H1:Vulnérabilités & correctifs",
    "H3:Automatisation & IA au SOC"
   ],
-  "score": 52,
+  "score": 51,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -361,7 +361,7 @@
   "sous_themes": [],
   "score": 50,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -398,7 +398,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -421,80 +421,6 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
-  "id": "b48326e6ee07",
-  "source": "krebs",
-  "titre": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-  "lien": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-  "date": "2026-11-18T02:52:04+00:00",
-  "resume": "Une faille d'Optimizely a servi à injecter des malwares dans au moins 178 grands sites.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 48,
-  "criteres": {
-   "source": 33.6,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "securityweek"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "318722436f9f",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans F5 NGINX (18 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
-  "date": "2026-11-18T00:00:00+00:00",
-  "resume": "Le 18 novembre 2026, F5 a publié deux avis de sécurité concernant les vulnérabilités CVE-2026-123633 et CVE-2026-123007. Celles-ci affectent NGINX Open Source et NGINX Plus permettent à un attaquant non authentifié d'exécuter du code à distance, en utilisant le protocole HTTP en version 2. Le...",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 47,
-  "criteres": {
-   "source": 34.7,
-   "criticite": 5,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "theregister"
-  ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:13.900463+00:00"
- },
- {
   "id": "b9690f84d541",
   "source": "elastic",
   "titre": "We caught the agent-framework PyPI compromise six minutes after it published",
@@ -513,9 +439,9 @@
    "H3:Automatisation & IA au SOC",
    "H3:Durcissement & DevSecOps"
   ],
-  "score": 46,
+  "score": 49,
   "criteres": {
-   "source": 28.8,
+   "source": 31.8,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -538,6 +464,80 @@
   "collecte": "2026-11-27T14:45:44.077263+00:00"
  },
  {
+  "id": "318722436f9f",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans F5 NGINX (18 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
+  "date": "2026-11-18T00:00:00+00:00",
+  "resume": "Le 18 novembre 2026, F5 a publié deux avis de sécurité concernant les vulnérabilités CVE-2026-123633 et CVE-2026-123007. Celles-ci affectent NGINX Open Source et NGINX Plus permettent à un attaquant non authentifié d'exécuter du code à distance, en utilisant le protocole HTTP en version 2. Le...",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 5,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "theregister"
+  ],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:13.900463+00:00"
+ },
+ {
+  "id": "b48326e6ee07",
+  "source": "krebs",
+  "titre": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+  "lien": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+  "date": "2026-11-18T02:52:04+00:00",
+  "resume": "Une faille d'Optimizely a servi à injecter des malwares dans au moins 178 grands sites.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 45,
+  "criteres": {
+   "source": 31.2,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "securityweek"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "ff727f263cd3",
   "source": "silicon",
   "titre": "Face à Claude et ChatGPT, Office devient un argument pour Copilot",
@@ -553,7 +553,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
@@ -584,9 +584,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 39,
+  "score": 38,
   "criteres": {
-   "source": 31.6,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -617,9 +617,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 33,
+  "score": 32,
   "criteres": {
-   "source": 32.6,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -650,9 +650,9 @@
   "sous_themes": [
    "H1:Phishing & fraude"
   ],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.6,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -668,39 +668,6 @@
   "corrobore_par": [],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "db81e4855c89",
-  "source": "welivesecurity",
-  "titre": "Who was that trying to phone me just now? How one-ring phone scams work",
-  "lien": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/who-was-trying-phone-how-one-ring-phone-scams-work/",
-  "date": "2026-11-18T10:00:00+00:00",
-  "resume": "Sometimes it only takes one ring to get your attention – here’s how to keep “wangiri” scammers at bay",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Phishing & fraude"
-  ],
-  "score": 32,
-  "criteres": {
-   "source": 31.6,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 15,
-  "collecte": "2026-12-22T12:27:54.680154+00:00"
  },
  {
   "id": "54a1b07f214f",
@@ -797,6 +764,39 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
+  "id": "db81e4855c89",
+  "source": "welivesecurity",
+  "titre": "Who was that trying to phone me just now? How one-ring phone scams work",
+  "lien": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/who-was-trying-phone-how-one-ring-phone-scams-work/",
+  "date": "2026-11-18T10:00:00+00:00",
+  "resume": "Sometimes it only takes one ring to get your attention – here’s how to keep “wangiri” scammers at bay",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Phishing & fraude"
+  ],
+  "score": 31,
+  "criteres": {
+   "source": 30.7,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:54.680154+00:00"
+ },
+ {
   "id": "8a6b5c2794b6",
   "source": "huggingface",
   "titre": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
@@ -806,9 +806,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.8,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -835,9 +835,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.8,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -868,9 +868,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.8,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -901,9 +901,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.8,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1040,7 +1040,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

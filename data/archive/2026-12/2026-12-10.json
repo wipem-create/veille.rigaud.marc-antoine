@@ -16,7 +16,7 @@
   ],
   "score": 72,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 17,
    "corroboration": 20,
    "bruit": 0,
@@ -121,6 +121,46 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
+  "id": "17e9ee806916",
+  "source": "elastic",
+  "titre": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild",
+  "lien": "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis",
+  "date": "2026-12-10T20:00:00+00:00",
+  "resume": "Following widespread NemesIIS (CVE-2026-142748) exploitation attempts, Elastic Security Labs examines observed post-exploitation activity and shares practical hunting queries, indicators of compromise, and guidance for ASP.NET machine-key recovery.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 63,
+  "criteres": {
+   "source": 31.8,
+   "criticite": 17,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "in the wild",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "securityweek"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.157668+00:00"
+ },
+ {
   "id": "1546fe4cbb34",
   "source": "darkreading",
   "titre": "Emperador Ransomware Attack Spills From One Company to Another",
@@ -179,7 +219,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -201,46 +241,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:49.357874+00:00"
- },
- {
-  "id": "17e9ee806916",
-  "source": "elastic",
-  "titre": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild",
-  "lien": "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis",
-  "date": "2026-12-10T20:00:00+00:00",
-  "resume": "Following widespread NemesIIS (CVE-2026-142748) exploitation attempts, Elastic Security Labs examines observed post-exploitation activity and shares practical hunting queries, indicators of compromise, and guidance for ASP.NET machine-key recovery.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 60,
-  "criteres": {
-   "source": 28.8,
-   "criticite": 17,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "in the wild",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "securityweek"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.157668+00:00"
  },
  {
   "id": "cdfb738e8974",
@@ -301,7 +301,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 11,
    "corroboration": 14,
    "bruit": 0,
@@ -323,45 +323,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:52.577464+00:00"
- },
- {
-  "id": "db60702a3dd3",
-  "source": "sekoia",
-  "titre": "ARTEX and Agentic Attacks: What Defenders Must Change",
-  "lien": "https://www.sekoia.com/blog/artex-and-the-rise-of-autonomous-attacks-what-i-saw-and-what-we-should-do",
-  "date": "2026-12-10T14:01:00+00:00",
-  "resume": "Autonomous attack frameworks like ARTEX are spreading fast. See what the data shows and how defenders should adapt to agentic attacks.",
-  "horizon": "H3",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H3:Automatisation & IA au SOC"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 32.6,
-   "criticite": 6,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:53.689773+00:00"
  },
  {
   "id": "512294c08511",
@@ -405,6 +366,45 @@
   "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
+  "id": "db60702a3dd3",
+  "source": "sekoia",
+  "titre": "ARTEX and Agentic Attacks: What Defenders Must Change",
+  "lien": "https://www.sekoia.com/blog/artex-and-the-rise-of-autonomous-attacks-what-i-saw-and-what-we-should-do",
+  "date": "2026-12-10T14:01:00+00:00",
+  "resume": "Autonomous attack frameworks like ARTEX are spreading fast. See what the data shows and how defenders should adapt to agentic attacks.",
+  "horizon": "H3",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H3:Automatisation & IA au SOC"
+  ],
+  "score": 52,
+  "criteres": {
+   "source": 31.8,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:53.689773+00:00"
+ },
+ {
   "id": "333860047785",
   "source": "silicon",
   "titre": "HashiCorp suspend Terraform SaaS : une dépendance remise en lumière par une cyberattaque",
@@ -418,7 +418,7 @@
   "sous_themes": [],
   "score": 50,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -456,7 +456,7 @@
   ],
   "score": 50,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -493,7 +493,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -529,7 +529,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -635,7 +635,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 30.9,
+   "source": 31.1,
    "criticite": 14,
    "corroboration": 0,
    "bruit": 0,
@@ -671,7 +671,7 @@
   ],
   "score": 44,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -730,6 +730,78 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
+  "id": "3b49a988bea0",
+  "source": "elastic",
+  "titre": "PHANTOMPULSE revisited: a new resolver and persistent PowerShell",
+  "lien": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell",
+  "date": "2026-12-10T10:48:14+00:00",
+  "resume": "PHANTOMPULSE follow-up examines changes to blockchain C2 discovery, persistent PowerShell sessions, and a loader carrying an encrypted implant.",
+  "horizon": "H3",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 31.8,
+   "criticite": 4,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "new"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "itconnect"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.157668+00:00"
+ },
+ {
+  "id": "9619d63aea37",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
+  "date": "2026-12-10T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. Palo Alto Networks...",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
+ },
+ {
   "id": "7a1a1b4f15f6",
   "source": "huggingface",
   "titre": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
@@ -741,9 +813,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 43,
+  "score": 42,
   "criteres": {
-   "source": 29.8,
+   "source": 28.9,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -765,41 +837,6 @@
   "collecte": "2026-12-18T10:57:58.599530+00:00"
  },
  {
-  "id": "9619d63aea37",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
-  "date": "2026-12-10T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. Palo Alto Networks...",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 34.7,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
- },
- {
   "id": "7d384817503d",
   "source": "silicon",
   "titre": "Dario Amodei, personnalité de l’année 2026 de TIME",
@@ -815,7 +852,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -869,78 +906,6 @@
   "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
-  "id": "3b49a988bea0",
-  "source": "elastic",
-  "titre": "PHANTOMPULSE revisited: a new resolver and persistent PowerShell",
-  "lien": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell",
-  "date": "2026-12-10T10:48:14+00:00",
-  "resume": "PHANTOMPULSE follow-up examines changes to blockchain C2 discovery, persistent PowerShell sessions, and a loader carrying an encrypted implant.",
-  "horizon": "H3",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT"
-  ],
-  "score": 40,
-  "criteres": {
-   "source": 28.8,
-   "criticite": 4,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "new"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "itconnect"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.157668+00:00"
- },
- {
-  "id": "dda0b078f8b7",
-  "source": "welivesecurity",
-  "titre": "Shadow AI: When employees become the IT department",
-  "lien": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/shadow-ai-risks-for-small-businesses/",
-  "date": "2026-12-10T10:00:00+00:00",
-  "resume": "Your next data leak could start with a helpful AI prompt.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Sécurité de l'IA"
-  ],
-  "score": 39,
-  "criteres": {
-   "source": 31.6,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "silicon"
-  ],
-  "iteration": 15,
-  "collecte": "2026-12-22T12:27:54.680154+00:00"
- },
- {
   "id": "31b9b99bd2ec",
   "source": "silicon",
   "titre": "Résilience numérique : premier label IRN pour la Caisse des Dépôts",
@@ -952,7 +917,7 @@
   "sous_themes": [],
   "score": 38,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -972,6 +937,41 @@
   "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
+  "id": "dda0b078f8b7",
+  "source": "welivesecurity",
+  "titre": "Shadow AI: When employees become the IT department",
+  "lien": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/shadow-ai-risks-for-small-businesses/",
+  "date": "2026-12-10T10:00:00+00:00",
+  "resume": "Your next data leak could start with a helpful AI prompt.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Sécurité de l'IA"
+  ],
+  "score": 38,
+  "criteres": {
+   "source": 30.7,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "silicon"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:54.680154+00:00"
+ },
+ {
   "id": "a749d11a3c3e",
   "source": "silicon",
   "titre": "Des USA au Japon, le trafic aérien tributaire des pannes IT",
@@ -983,7 +983,7 @@
   "sous_themes": [],
   "score": 37,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1018,7 +1018,7 @@
   ],
   "score": 37,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1053,7 +1053,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1086,7 +1086,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1119,7 +1119,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1152,7 +1152,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1185,7 +1185,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1217,9 +1217,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.6,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1250,9 +1250,9 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.6,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1283,7 +1283,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1312,9 +1312,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.8,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1341,9 +1341,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.8,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1374,9 +1374,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.8,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,

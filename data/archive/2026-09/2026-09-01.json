@@ -1,5 +1,40 @@
 [
  {
+  "id": "cdf381676dab",
+  "source": "elastic",
+  "titre": "Linux Detection Engineering - Fileless Execution",
+  "lien": "https://www.elastic.co/security-labs/threat-command/memfd-create-linux-fileless-execution",
+  "date": "2026-09-01T14:26:37+00:00",
+  "resume": "We reproduced five Linux fileless execution patterns with FENIX, including memfd_create staging, interpreter one-liners, deleted binaries, and in-memory kernel module loads, then mapped each to the Elastic Defend rules that catch it.",
+  "horizon": "H3",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Détection & threat hunting"
+  ],
+  "score": 38,
+  "criteres": {
+   "source": 31.8,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "detection"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.077263+00:00"
+ },
+ {
   "id": "f21d0426963c",
   "source": "huggingface",
   "titre": "BenchMIRT: What are LLM benchmarks actually measuring?",
@@ -13,9 +48,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 29.8,
+   "source": 28.9,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -46,9 +81,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 29.8,
+   "source": 28.9,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -68,41 +103,6 @@
   "collecte": "2026-11-27T14:45:44.590005+00:00"
  },
  {
-  "id": "cdf381676dab",
-  "source": "elastic",
-  "titre": "Linux Detection Engineering - Fileless Execution",
-  "lien": "https://www.elastic.co/security-labs/threat-command/memfd-create-linux-fileless-execution",
-  "date": "2026-09-01T14:26:37+00:00",
-  "resume": "We reproduced five Linux fileless execution patterns with FENIX, including memfd_create staging, interpreter one-liners, deleted binaries, and in-memory kernel module loads, then mapped each to the Elastic Defend rules that catch it.",
-  "horizon": "H3",
-  "themes": [
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:Détection & threat hunting"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 28.8,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "detection"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.077263+00:00"
- },
- {
   "id": "ca30a50cb75b",
   "source": "welivesecurity",
   "titre": "Amazon Scams: How to identify, verify, report, and avoid them",
@@ -116,9 +116,9 @@
   "sous_themes": [
    "H1:Phishing & fraude"
   ],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.6,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,

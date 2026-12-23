@@ -45,42 +45,6 @@
   "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
-  "id": "74c2f0ce3f00",
-  "source": "msft",
-  "titre": "SCKit abuses ScreenConnect to deploy remote access and target technician sessions",
-  "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/",
-  "date": "2026-11-13T21:31:44+00:00",
-  "resume": "SCKit abuses ScreenConnect to deploy unauthorized remote access and target technicians. Explore the attack chain, mitigations, and Microsoft Defender XDR hunting. ",
-  "horizon": "H3",
-  "themes": [
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:SOC & SIEM"
-  ],
-  "score": 49,
-  "criteres": {
-   "source": 30.9,
-   "criticite": 18,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "hunting",
-    "xdr"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:43.836765+00:00"
- },
- {
   "id": "de495a7f87ff",
   "source": "elastic",
   "titre": "56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion",
@@ -97,9 +61,9 @@
    "H1:Fuites & intrusions",
    "H3:Détection & threat hunting"
   ],
-  "score": 47,
+  "score": 50,
   "criteres": {
-   "source": 28.8,
+   "source": 31.8,
    "criticite": 18,
    "corroboration": 0,
    "bruit": 0,
@@ -120,6 +84,42 @@
   "collecte": "2026-11-27T14:45:44.077263+00:00"
  },
  {
+  "id": "74c2f0ce3f00",
+  "source": "msft",
+  "titre": "SCKit abuses ScreenConnect to deploy remote access and target technician sessions",
+  "lien": "https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/",
+  "date": "2026-11-13T21:31:44+00:00",
+  "resume": "SCKit abuses ScreenConnect to deploy unauthorized remote access and target technicians. Explore the attack chain, mitigations, and Microsoft Defender XDR hunting. ",
+  "horizon": "H3",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:SOC & SIEM"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 31.1,
+   "criticite": 18,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "hunting",
+    "xdr"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:43.836765+00:00"
+ },
+ {
   "id": "f3fd7552fca3",
   "source": "elastic",
   "titre": "Inside the loop: Five AI attack frameworks that never ask permission",
@@ -135,9 +135,9 @@
    "H2:Modèles & recherche",
    "H3:Automatisation & IA au SOC"
   ],
-  "score": 42,
+  "score": 45,
   "criteres": {
-   "source": 28.8,
+   "source": 31.8,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -145,7 +145,7 @@
     "agent"
    ]
   },
-  "retenu": false,
+  "retenu": true,
   "une": false,
   "flash": false,
   "signal": false,
@@ -281,7 +281,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -343,7 +343,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -374,7 +374,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -407,7 +407,7 @@
   ],
   "score": 30,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -438,7 +438,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -470,9 +470,9 @@
    "H1:Menaces & APT",
    "H1:Phishing & fraude"
   ],
-  "score": 4,
+  "score": 3,
   "criteres": {
-   "source": 31.6,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": -35,
@@ -507,9 +507,9 @@
    "H1:Phishing & fraude",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 4,
+  "score": 3,
   "criteres": {
-   "source": 31.6,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": -35,

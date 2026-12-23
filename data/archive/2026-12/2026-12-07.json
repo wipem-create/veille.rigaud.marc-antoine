@@ -57,7 +57,7 @@
   ],
   "score": 91,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 35,
    "corroboration": 20,
    "bruit": 0,
@@ -141,7 +141,7 @@
   ],
   "score": 86,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 32,
    "corroboration": 20,
    "bruit": 0,
@@ -211,6 +211,49 @@
   "collecte": "2026-12-07T16:43:20.460776+00:00"
  },
  {
+  "id": "186685b66f9f",
+  "source": "elastic",
+  "titre": "30 new rules for GitHub attacks that start with a stolen identity",
+  "lien": "https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd",
+  "date": "2026-12-07T15:30:00+00:00",
+  "resume": "Elastic Security now ships 50 GitHub threat detection rules. They flag disabled MFA, tokens cloning repositories from unfamiliar networks, and deleted Actions runs. Each alert looks minor alone, so an ES|QL query groups them into one investigation.",
+  "horizon": "H3",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Durcissement & DevSecOps",
+   "H3:Détection & threat hunting"
+  ],
+  "score": 80,
+  "criteres": {
+   "source": 31.8,
+   "criticite": 34,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "detection rules",
+    "alert",
+    "mfa",
+    "detection",
+    "new"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": true,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "mittr",
+   "securityweek"
+  ],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:21.801850+00:00"
+ },
+ {
   "id": "1b7e9645b655",
   "source": "thn",
   "titre": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
@@ -226,7 +269,7 @@
   ],
   "score": 77,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 23,
    "corroboration": 20,
    "bruit": 0,
@@ -253,49 +296,6 @@
   "collecte": "2026-12-07T16:43:20.295468+00:00"
  },
  {
-  "id": "186685b66f9f",
-  "source": "elastic",
-  "titre": "30 new rules for GitHub attacks that start with a stolen identity",
-  "lien": "https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd",
-  "date": "2026-12-07T15:30:00+00:00",
-  "resume": "Elastic Security now ships 50 GitHub threat detection rules. They flag disabled MFA, tokens cloning repositories from unfamiliar networks, and deleted Actions runs. Each alert looks minor alone, so an ES|QL query groups them into one investigation.",
-  "horizon": "H3",
-  "themes": [
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:Durcissement & DevSecOps",
-   "H3:Détection & threat hunting"
-  ],
-  "score": 77,
-  "criteres": {
-   "source": 28.8,
-   "criticite": 34,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "detection rules",
-    "alert",
-    "mfa",
-    "detection",
-    "new"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "mittr",
-   "securityweek"
-  ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:21.801850+00:00"
- },
- {
   "id": "5066139abeea",
   "source": "thn",
   "titre": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
@@ -314,7 +314,7 @@
   ],
   "score": 75,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 27,
    "corroboration": 14,
    "bruit": 0,
@@ -395,9 +395,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 72,
+  "score": 71,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 20,
    "corroboration": 20,
    "bruit": 0,
@@ -439,7 +439,7 @@
   ],
   "score": 70,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 26,
    "corroboration": 14,
    "bruit": 0,
@@ -562,7 +562,7 @@
   ],
   "score": 69,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 35,
    "corroboration": 0,
    "bruit": 0,
@@ -644,7 +644,7 @@
   ],
   "score": 67,
   "criteres": {
-   "source": 32.6,
+   "source": 33.4,
    "criticite": 20,
    "corroboration": 14,
    "bruit": 0,
@@ -683,7 +683,7 @@
   ],
   "score": 67,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 17,
    "corroboration": 14,
    "bruit": 0,
@@ -722,7 +722,7 @@
   ],
   "score": 66,
   "criteres": {
-   "source": 32.6,
+   "source": 33.4,
    "criticite": 13,
    "corroboration": 20,
    "bruit": 0,
@@ -827,46 +827,6 @@
   "collecte": "2026-12-07T16:43:20.460776+00:00"
  },
  {
-  "id": "c12a7ae730ba",
-  "source": "lebigdata",
-  "titre": "Apple pourrait lancer un App Store… entièrement dédié aux agents IA",
-  "lien": "https://www.lebigdata.fr/apple-pourrait-lancer-un-app-store-entierement-dedie-aux-agents-ia",
-  "date": "2026-12-07T11:27:53+00:00",
-  "resume": "Combien d’applications utilisez-vous pour organiser un simple week-end ? Entre les réservations, la météo, les ... [...] Cet article Apple pourrait lancer un App Store… entièrement dédié aux agents IA a été publié sur LEBIGDATA.FR .",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 62,
-  "criteres": {
-   "source": 27.6,
-   "criticite": 14,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "agent",
-    "lance"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "lmi",
-   "numerama",
-   "silicon"
-  ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:17.001893+00:00"
- },
- {
   "id": "a5fb3f22e25b",
   "source": "bleeping",
   "titre": "DoorDash hack allegedly exposed 274 million email addresses",
@@ -882,7 +842,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -911,6 +871,46 @@
   "collecte": "2026-12-07T16:43:20.166535+00:00"
  },
  {
+  "id": "c12a7ae730ba",
+  "source": "lebigdata",
+  "titre": "Apple pourrait lancer un App Store… entièrement dédié aux agents IA",
+  "lien": "https://www.lebigdata.fr/apple-pourrait-lancer-un-app-store-entierement-dedie-aux-agents-ia",
+  "date": "2026-12-07T11:27:53+00:00",
+  "resume": "Combien d’applications utilisez-vous pour organiser un simple week-end ? Entre les réservations, la météo, les ... [...] Cet article Apple pourrait lancer un App Store… entièrement dédié aux agents IA a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 61,
+  "criteres": {
+   "source": 27.4,
+   "criticite": 14,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "agent",
+    "lance"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "lmi",
+   "numerama",
+   "silicon"
+  ],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:17.001893+00:00"
+ },
+ {
   "id": "8e94bc8d8b8f",
   "source": "thn",
   "titre": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
@@ -932,7 +932,7 @@
   ],
   "score": 61,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 20,
    "corroboration": 7,
    "bruit": 0,
@@ -971,7 +971,7 @@
   ],
   "score": 61,
   "criteres": {
-   "source": 35.3,
+   "source": 35.4,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -993,6 +993,43 @@
   ],
   "iteration": 8,
   "collecte": "2026-12-07T16:43:21.085239+00:00"
+ },
+ {
+  "id": "86ade6693afb",
+  "source": "lemagit",
+  "titre": "IA : « Pour la première fois, mon DAF ne veut pas couper dans l’IT » (Anne Rigail, Air France)",
+  "lien": "https://www.lemagit.fr/actualites/366655391/IA-Pour-la-premiere-fois-mon-DAF-ne-veut-pas-couper-dans-lIT-Anne-Rigail-Air-France",
+  "date": "2026-12-07T09:54:00+00:00",
+  "resume": "Parmi la centaine de cas d'usage de l'IA chez Air France, cinquante rapporteraient dix euros par euro investi. Mais pour obtenir un tel ROI, il faut suivre les coûts d’exécution et construire les projets avec les équipes pour susciter l’adoption, avertit la DG de la compagnie aérienne, Anne Rigail, qui anticipe déjà…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 60,
+  "criteres": {
+   "source": 34.7,
+   "criticite": 11,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "rapport",
+    "france"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lmi",
+   "numerama"
+  ],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:14.537457+00:00"
  },
  {
   "id": "ee004594f908",
@@ -1060,7 +1097,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -1101,7 +1138,7 @@
   "sous_themes": [],
   "score": 59,
   "criteres": {
-   "source": 32.6,
+   "source": 33.4,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -1123,43 +1160,6 @@
   ],
   "iteration": 8,
   "collecte": "2026-12-07T16:43:13.683013+00:00"
- },
- {
-  "id": "86ade6693afb",
-  "source": "lemagit",
-  "titre": "IA : « Pour la première fois, mon DAF ne veut pas couper dans l’IT » (Anne Rigail, Air France)",
-  "lien": "https://www.lemagit.fr/actualites/366655391/IA-Pour-la-premiere-fois-mon-DAF-ne-veut-pas-couper-dans-lIT-Anne-Rigail-Air-France",
-  "date": "2026-12-07T09:54:00+00:00",
-  "resume": "Parmi la centaine de cas d'usage de l'IA chez Air France, cinquante rapporteraient dix euros par euro investi. Mais pour obtenir un tel ROI, il faut suivre les coûts d’exécution et construire les projets avec les équipes pour susciter l’adoption, avertit la DG de la compagnie aérienne, Anne Rigail, qui anticipe déjà…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 59,
-  "criteres": {
-   "source": 33.7,
-   "criticite": 11,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "rapport",
-    "france"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lmi",
-   "numerama"
-  ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:14.537457+00:00"
  },
  {
   "id": "b69ad2b90deb",
@@ -1258,7 +1258,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1296,7 +1296,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1334,7 +1334,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -1372,7 +1372,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -1395,51 +1395,6 @@
   "collecte": "2026-12-07T16:43:13.900463+00:00"
  },
  {
-  "id": "682514aeb8ad",
-  "source": "zataz",
-  "titre": "DoorDash piraté avec l’aide de l’IA, des données clients dérobées",
-  "lien": "https://www.zataz.com/doordash-pirate-avec-laide-de-lia-des-donnees-clients-derobees/",
-  "date": "2026-12-07T12:45:03+00:00",
-  "resume": "DoorDash a révélé le 3 décembre 2026 une fuite de données touchant des clients de sa plateforme de livraison. Selon l’entreprise, les pirates ont utilisé des outils automatisés d’intelligence artificielle pour accéder à ses systèmes. Des noms, des numéros de téléphone et des adresses de livraison figurent parmi les…",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H2:Usages & outils"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 28.2,
-   "criticite": 6,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "dérobé"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 8,
-  "corrobore_par": [
-   "bleeping",
-   "heise",
-   "lebigdata",
-   "securityweek",
-   "therecord",
-   "theregister",
-   "theverge"
-  ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:14.362146+00:00"
- },
- {
   "id": "c113b5ff7652",
   "source": "thn",
   "titre": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
@@ -1451,7 +1406,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1489,7 +1444,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 32.6,
+   "source": 33.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1509,45 +1464,6 @@
   ],
   "iteration": 8,
   "collecte": "2026-12-07T16:43:13.683013+00:00"
- },
- {
-  "id": "4d294b461bac",
-  "source": "zataz",
-  "titre": "Linux corrige une faille de pare-feu vieille de 20 ans",
-  "lien": "https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/",
-  "date": "2026-12-07T12:58:24+00:00",
-  "resume": "CVE-2026-139281 permet de contourner le pare-feu Linux via IPv6. Versions corrigées et suivi par distribution.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 28.2,
-   "criticite": 5,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "itconnect",
-   "thn"
-  ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:14.362146+00:00"
  },
  {
   "id": "b6c07049b33d",
@@ -1635,7 +1551,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 32.6,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1669,7 +1585,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 32.6,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1708,7 +1624,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -1744,7 +1660,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 32.6,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1768,6 +1684,126 @@
   ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:53.383019+00:00"
+ },
+ {
+  "id": "682514aeb8ad",
+  "source": "zataz",
+  "titre": "DoorDash piraté avec l’aide de l’IA, des données clients dérobées",
+  "lien": "https://www.zataz.com/doordash-pirate-avec-laide-de-lia-des-donnees-clients-derobees/",
+  "date": "2026-12-07T12:45:03+00:00",
+  "resume": "DoorDash a révélé le 3 décembre 2026 une fuite de données touchant des clients de sa plateforme de livraison. Selon l’entreprise, les pirates ont utilisé des outils automatisés d’intelligence artificielle pour accéder à ses systèmes. Des noms, des numéros de téléphone et des adresses de livraison figurent parmi les…",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H2:Usages & outils"
+  ],
+  "score": 52,
+  "criteres": {
+   "source": 26.4,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "dérobé"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 8,
+  "corrobore_par": [
+   "bleeping",
+   "heise",
+   "lebigdata",
+   "securityweek",
+   "therecord",
+   "theregister",
+   "theverge"
+  ],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:14.362146+00:00"
+ },
+ {
+  "id": "4d294b461bac",
+  "source": "zataz",
+  "titre": "Linux corrige une faille de pare-feu vieille de 20 ans",
+  "lien": "https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/",
+  "date": "2026-12-07T12:58:24+00:00",
+  "resume": "CVE-2026-139281 permet de contourner le pare-feu Linux via IPv6. Versions corrigées et suivi par distribution.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 51,
+  "criteres": {
+   "source": 26.4,
+   "criticite": 5,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "itconnect",
+   "thn"
+  ],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:14.362146+00:00"
+ },
+ {
+  "id": "bc7fd447e29c",
+  "source": "lemagit",
+  "titre": "Au Royaume-Uni, certaines organisations n’auront plus le droit de céder aux rançongiciels",
+  "lien": "https://www.lemagit.fr/dessin/Au-Royaume-Uni-certaines-organisations-nauront-plus-le-droit-de-ceder-aux-rancongiciels",
+  "date": "2026-12-07T04:21:00+00:00",
+  "resume": "Les opérateurs d’infrastructures critiques, les hôpitaux, les conseils municipaux et les écoles seront parmi ceux à qui il sera interdit de céder aux demandes des cybercriminels.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 51,
+  "criteres": {
+   "source": 34.7,
+   "criticite": 16,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "critique",
+    "rançongiciel"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:14.537457+00:00"
  },
  {
   "id": "86daf3613dc8",
@@ -1803,44 +1839,6 @@
   ],
   "iteration": 8,
   "collecte": "2026-12-07T16:43:19.100710+00:00"
- },
- {
-  "id": "91817ebf66da",
-  "source": "mittr",
-  "titre": "OpenAI’s chief scientist: “We must establish a stopping point”",
-  "lien": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-  "date": "2026-12-07T11:21:08+00:00",
-  "resume": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 51,
-  "criteres": {
-   "source": 32.6,
-   "criticite": 4,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "openai"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "elastic",
-   "securityweek"
-  ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:22.039704+00:00"
  },
  {
   "id": "16295b9d6ff2",
@@ -1989,42 +1987,6 @@
   "collecte": "2026-12-09T18:43:53.974892+00:00"
  },
  {
-  "id": "bc7fd447e29c",
-  "source": "lemagit",
-  "titre": "Au Royaume-Uni, certaines organisations n’auront plus le droit de céder aux rançongiciels",
-  "lien": "https://www.lemagit.fr/dessin/Au-Royaume-Uni-certaines-organisations-nauront-plus-le-droit-de-ceder-aux-rancongiciels",
-  "date": "2026-12-07T04:21:00+00:00",
-  "resume": "Les opérateurs d’infrastructures critiques, les hôpitaux, les conseils municipaux et les écoles seront parmi ceux à qui il sera interdit de céder aux demandes des cybercriminels.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Rançongiciels & extorsion"
-  ],
-  "score": 50,
-  "criteres": {
-   "source": 33.7,
-   "criticite": 16,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "critique",
-    "rançongiciel"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:14.537457+00:00"
- },
- {
   "id": "848de40e66c9",
   "source": "securityweek",
   "titre": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
@@ -2059,6 +2021,44 @@
   "collecte": "2026-12-07T16:43:20.460776+00:00"
  },
  {
+  "id": "91817ebf66da",
+  "source": "mittr",
+  "titre": "OpenAI’s chief scientist: “We must establish a stopping point”",
+  "lien": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+  "date": "2026-12-07T11:21:08+00:00",
+  "resume": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 50,
+  "criteres": {
+   "source": 32.0,
+   "criticite": 4,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "openai"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "elastic",
+   "securityweek"
+  ],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:22.039704+00:00"
+ },
+ {
   "id": "c4e5fb7a14f5",
   "source": "lemagit",
   "titre": "Adopt AI : l’industrialisation de l’IA agentique pousse les entreprises à revoir leurs processus",
@@ -2072,9 +2072,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 49,
+  "score": 50,
   "criteres": {
-   "source": 33.7,
+   "source": 34.7,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -2096,24 +2096,29 @@
   "collecte": "2026-12-09T18:43:48.235506+00:00"
  },
  {
-  "id": "3cd1db93f9f8",
-  "source": "lebigdata",
-  "titre": "YouTube serre la vis à la musique IA : les créateurs ne toucheront plus certains revenus",
-  "lien": "https://www.lebigdata.fr/youtube-serre-la-vis-a-la-musique-ia-les-createurs-ne-toucheront-plus-certains-revenus",
-  "date": "2026-12-07T10:51:49+00:00",
-  "resume": "Vous comptiez arrondir vos fins de mois en publiant des chansons créées avec Suno sur ... [...] Cet article YouTube serre la vis à la musique IA : les créateurs ne toucheront plus certains revenus a été publié sur LEBIGDATA.FR .",
+  "id": "686771bbddfa",
+  "source": "lemagit",
+  "titre": "Harnais IA et machine learning : IBM se rapproche du Français Probabl",
+  "lien": "https://www.lemagit.fr/actualites/366655718/Harnais-IA-et-machine-learning-IBM-se-rapproche-du-Francais-Probabl",
+  "date": "2026-12-07T06:13:00+00:00",
+  "resume": "IBM intègre son IDE agentique IBM Bob à Skore, un « harnais statistique » conçu par la startup française Probabl. L’enjeu : équiper les agents IA afin d’accélérer les travaux des data scientists.",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
-  "sous_themes": [],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
   "score": 48,
   "criteres": {
-   "source": 27.6,
-   "criticite": 0,
-   "corroboration": 20,
+   "source": 34.7,
+   "criticite": 13,
+   "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "agent",
+    "français"
+   ]
   },
   "retenu": true,
   "une": false,
@@ -2121,14 +2126,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "numerama",
-   "theverge"
-  ],
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 8,
-  "collecte": "2026-12-07T16:43:17.001893+00:00"
+  "collecte": "2026-12-07T16:43:14.537457+00:00"
  },
  {
   "id": "4fb5b497a865",
@@ -2180,7 +2181,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 32.6,
+   "source": 32.8,
    "criticite": 15,
    "corroboration": 0,
    "bruit": 0,
@@ -2215,7 +2216,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -2251,7 +2252,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 35.3,
+   "source": 35.4,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -2288,7 +2289,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 32.6,
+   "source": 33.4,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2307,42 +2308,6 @@
   ],
   "iteration": 8,
   "collecte": "2026-12-07T16:43:13.683013+00:00"
- },
- {
-  "id": "686771bbddfa",
-  "source": "lemagit",
-  "titre": "Harnais IA et machine learning : IBM se rapproche du Français Probabl",
-  "lien": "https://www.lemagit.fr/actualites/366655718/Harnais-IA-et-machine-learning-IBM-se-rapproche-du-Francais-Probabl",
-  "date": "2026-12-07T06:13:00+00:00",
-  "resume": "IBM intègre son IDE agentique IBM Bob à Skore, un « harnais statistique » conçu par la startup française Probabl. L’enjeu : équiper les agents IA afin d’accélérer les travaux des data scientists.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 47,
-  "criteres": {
-   "source": 33.7,
-   "criticite": 13,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "agent",
-    "français"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:14.537457+00:00"
  },
  {
   "id": "ac342732ea24",
@@ -2379,6 +2344,41 @@
   "collecte": "2026-12-07T16:43:15.468791+00:00"
  },
  {
+  "id": "3cd1db93f9f8",
+  "source": "lebigdata",
+  "titre": "YouTube serre la vis à la musique IA : les créateurs ne toucheront plus certains revenus",
+  "lien": "https://www.lebigdata.fr/youtube-serre-la-vis-a-la-musique-ia-les-createurs-ne-toucheront-plus-certains-revenus",
+  "date": "2026-12-07T10:51:49+00:00",
+  "resume": "Vous comptiez arrondir vos fins de mois en publiant des chansons créées avec Suno sur ... [...] Cet article YouTube serre la vis à la musique IA : les créateurs ne toucheront plus certains revenus a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 47,
+  "criteres": {
+   "source": 27.4,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "numerama",
+   "theverge"
+  ],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:17.001893+00:00"
+ },
+ {
   "id": "c0177907a8ee",
   "source": "heise",
   "titre": "G.Skill: Downloads schleusten eine Woche lang Backdoor-Trojaner ein",
@@ -2394,7 +2394,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 32.6,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2415,44 +2415,6 @@
   "collecte": "2026-12-09T18:43:53.383019+00:00"
  },
  {
-  "id": "01823ea3f2b6",
-  "source": "mittr",
-  "titre": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-  "lien": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-  "date": "2026-12-07T18:28:21+00:00",
-  "resume": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But…",
-  "horizon": "H2",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils",
-   "H3:Durcissement & DevSecOps"
-  ],
-  "score": 47,
-  "criteres": {
-   "source": 32.6,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:58.815660+00:00"
- },
- {
   "id": "1b0a2f7132e0",
   "source": "itconnect",
   "titre": "L’IA qui répond au téléphone et appelle vos clients fonctionne désormais dans le standard",
@@ -2468,7 +2430,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 32.6,
+   "source": 33.4,
    "criticite": 13,
    "corroboration": 0,
    "bruit": 0,
@@ -2529,20 +2491,24 @@
   "collecte": "2026-12-07T16:43:17.244021+00:00"
  },
  {
-  "id": "94ece4d56558",
-  "source": "welivesecurity",
-  "titre": "In the crosshairs: How to secure cloud workloads",
-  "lien": "https://www.eset.com/blog/en/business-topics/cloud-and-application-security/securing-cloud-workloads/",
-  "date": "2026-12-07T10:00:00+00:00",
-  "resume": "With regulations like DORA, third-party risk gains new consequences.",
-  "horizon": "H1",
-  "themes": [],
+  "id": "01823ea3f2b6",
+  "source": "mittr",
+  "titre": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+  "lien": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+  "date": "2026-12-07T18:28:21+00:00",
+  "resume": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But…",
+  "horizon": "H2",
+  "themes": [
+   "H2",
+   "H3"
+  ],
   "sous_themes": [
-   "H1:Réglementation & conformité"
+   "H2:Usages & outils",
+   "H3:Durcissement & DevSecOps"
   ],
   "score": 46,
   "criteres": {
-   "source": 31.6,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2556,11 +2522,11 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "lmi",
-   "silicon"
+   "securityweek",
+   "thn"
   ],
-  "iteration": 15,
-  "collecte": "2026-12-22T12:27:54.680154+00:00"
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:58.815660+00:00"
  },
  {
   "id": "09cef22f3ea0",
@@ -2595,6 +2561,40 @@
   "collecte": "2026-12-07T16:43:19.100710+00:00"
  },
  {
+  "id": "94ece4d56558",
+  "source": "welivesecurity",
+  "titre": "In the crosshairs: How to secure cloud workloads",
+  "lien": "https://www.eset.com/blog/en/business-topics/cloud-and-application-security/securing-cloud-workloads/",
+  "date": "2026-12-07T10:00:00+00:00",
+  "resume": "With regulations like DORA, third-party risk gains new consequences.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [
+   "H1:Réglementation & conformité"
+  ],
+  "score": 45,
+  "criteres": {
+   "source": 30.7,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lmi",
+   "silicon"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:54.680154+00:00"
+ },
+ {
   "id": "474789518758",
   "source": "lebigdata",
   "titre": "La cryptographie d’Internet présente des failles : OpenAI et Anthropic verrouillent leurs recherches",
@@ -2611,9 +2611,9 @@
    "H2:Marché & industrie",
    "H2:Modèles & recherche"
   ],
-  "score": 44,
+  "score": 43,
   "criteres": {
-   "source": 27.6,
+   "source": 27.4,
    "criticite": 16,
    "corroboration": 0,
    "bruit": 0,
@@ -2731,39 +2731,6 @@
   "collecte": "2026-12-09T18:43:53.974892+00:00"
  },
  {
-  "id": "d81ed9a3a1f0",
-  "source": "therecord",
-  "titre": "Greece takes tax portal offline amid investigation into cyberattack",
-  "lien": "https://therecord.media/greece-tax-portal-myaade-disruption",
-  "date": "2026-12-07T14:32:00+00:00",
-  "resume": "Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens’ personal data was leaked.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 42,
-  "criteres": {
-   "source": 35.3,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "darkreading"
-  ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:21.085239+00:00"
- },
- {
   "id": "762c0b468092",
   "source": "lemagit",
   "titre": "Puces IA : avec Trainium3SR, AWS se dote d’une mémoire 58 fois plus rapide",
@@ -2775,9 +2742,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 41,
+  "score": 42,
   "criteres": {
-   "source": 33.7,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2797,26 +2764,24 @@
   "collecte": "2026-12-07T16:43:14.537457+00:00"
  },
  {
-  "id": "744017772c5c",
-  "source": "lebigdata",
-  "titre": "TSMC maintient son investissement de 265 milliards de dollars malgré Trump",
-  "lien": "https://www.lebigdata.fr/tsmc-investissement-arizona-puces-ia",
-  "date": "2026-12-07T09:20:29+00:00",
-  "resume": "Le fondeur taïwanais accélère en Arizona avec la construction de sa cinquième usine de semi-conducteurs. ... [...] Cet article TSMC maintient son investissement de 265 milliards de dollars malgré Trump a été publié sur LEBIGDATA.FR .",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [
-   "H2:Marché & industrie"
+  "id": "d81ed9a3a1f0",
+  "source": "therecord",
+  "titre": "Greece takes tax portal offline amid investigation into cyberattack",
+  "lien": "https://therecord.media/greece-tax-portal-myaade-disruption",
+  "date": "2026-12-07T14:32:00+00:00",
+  "resume": "Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens’ personal data was leaked.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
   ],
-  "score": 41,
+  "sous_themes": [],
+  "score": 42,
   "criteres": {
-   "source": 27.6,
-   "criticite": 6,
+   "source": 35.4,
+   "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
-   "motifs": [
-    "milliard"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -2826,10 +2791,10 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "theverge"
+   "darkreading"
   ],
   "iteration": 8,
-  "collecte": "2026-12-07T16:43:17.001893+00:00"
+  "collecte": "2026-12-07T16:43:21.085239+00:00"
  },
  {
   "id": "8d0532b199b4",
@@ -2841,9 +2806,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 41,
+  "score": 42,
   "criteres": {
-   "source": 33.7,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2877,9 +2842,9 @@
    "H2:Modèles & recherche",
    "H2:Usages & outils"
   ],
-  "score": 41,
+  "score": 42,
   "criteres": {
-   "source": 33.7,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2899,43 +2864,6 @@
   "collecte": "2026-12-09T18:43:48.235506+00:00"
  },
  {
-  "id": "99646ef3f33a",
-  "source": "theverge",
-  "titre": "Google’s Nano Banana 3 AI image generator can match your custom style",
-  "lien": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-  "date": "2026-12-07T22:45:39+00:00",
-  "resume": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One […]",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 41,
-  "criteres": {
-   "source": 29.8,
-   "criticite": 4,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "google"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "itconnect"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:59.216479+00:00"
- },
- {
   "id": "8c2626a70457",
   "source": "itconnect",
   "titre": "Wireshark 5.0 affiche enfin quel processus a envoyé ou reçu chaque paquet",
@@ -2947,7 +2875,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 32.6,
+   "source": 33.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3000,29 +2928,25 @@
   "collecte": "2026-12-07T16:43:15.468791+00:00"
  },
  {
-  "id": "5e2016f87835",
+  "id": "744017772c5c",
   "source": "lebigdata",
-  "titre": "OpenAI convoite Cowboy Labs pour structurer le marché des agents IA",
-  "lien": "https://www.lebigdata.fr/openai-cowboy-labs-marketplace-agents-ia",
-  "date": "2026-12-07T10:51:48+00:00",
-  "resume": "Le 2 décembre 2026, des pourparlers entre OpenAI et Cowboy Labs ont fuité dans la ... [...] Cet article OpenAI convoite Cowboy Labs pour structurer le marché des agents IA a été publié sur LEBIGDATA.FR .",
+  "titre": "TSMC maintient son investissement de 265 milliards de dollars malgré Trump",
+  "lien": "https://www.lebigdata.fr/tsmc-investissement-arizona-puces-ia",
+  "date": "2026-12-07T09:20:29+00:00",
+  "resume": "Le fondeur taïwanais accélère en Arizona avec la construction de sa cinquième usine de semi-conducteurs. ... [...] Cet article TSMC maintient son investissement de 265 milliards de dollars malgré Trump a été publié sur LEBIGDATA.FR .",
   "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
+  "themes": [],
   "sous_themes": [
-   "H2:Agents IA",
    "H2:Marché & industrie"
   ],
   "score": 40,
   "criteres": {
-   "source": 27.6,
-   "criticite": 12,
-   "corroboration": 0,
+   "source": 27.4,
+   "criticite": 6,
+   "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "agent",
-    "openai"
+    "milliard"
    ]
   },
   "retenu": false,
@@ -3031,8 +2955,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 2,
+  "corrobore_par": [
+   "theverge"
+  ],
   "iteration": 8,
   "collecte": "2026-12-07T16:43:17.001893+00:00"
  },
@@ -3085,7 +3011,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 32.6,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3136,6 +3062,80 @@
   "collecte": "2026-12-09T18:43:57.127261+00:00"
  },
  {
+  "id": "99646ef3f33a",
+  "source": "theverge",
+  "titre": "Google’s Nano Banana 3 AI image generator can match your custom style",
+  "lien": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+  "date": "2026-12-07T22:45:39+00:00",
+  "resume": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One […]",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 40,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 4,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "google"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "itconnect"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:59.216479+00:00"
+ },
+ {
+  "id": "5e2016f87835",
+  "source": "lebigdata",
+  "titre": "OpenAI convoite Cowboy Labs pour structurer le marché des agents IA",
+  "lien": "https://www.lebigdata.fr/openai-cowboy-labs-marketplace-agents-ia",
+  "date": "2026-12-07T10:51:48+00:00",
+  "resume": "Le 2 décembre 2026, des pourparlers entre OpenAI et Cowboy Labs ont fuité dans la ... [...] Cet article OpenAI convoite Cowboy Labs pour structurer le marché des agents IA a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Marché & industrie"
+  ],
+  "score": 39,
+  "criteres": {
+   "source": 27.4,
+   "criticite": 12,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "agent",
+    "openai"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:17.001893+00:00"
+ },
+ {
   "id": "96406fa3877a",
   "source": "silicon",
   "titre": "En 2026, Slackbot a fait sa mue agentique",
@@ -3151,7 +3151,7 @@
   ],
   "score": 38,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -3171,42 +3171,6 @@
   "collecte": "2026-12-07T16:43:15.994001+00:00"
  },
  {
-  "id": "9f3ca1133666",
-  "source": "lebigdata",
-  "titre": "Meta négocie des milliards pour louer les puces IA de Google",
-  "lien": "https://www.lebigdata.fr/meta-location-puces-ia-google-tpu",
-  "date": "2026-12-07T11:35:17+00:00",
-  "resume": "Meta négocie la location des puces IA de Google via Crux AI, coentreprise lancée par ... [...] Cet article Meta négocie des milliards pour louer les puces IA de Google a été publié sur LEBIGDATA.FR .",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 38,
-  "criteres": {
-   "source": 27.6,
-   "criticite": 10,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "milliard",
-    "meta"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:17.001893+00:00"
- },
- {
   "id": "9ab17a6eda75",
   "source": "itconnect",
   "titre": "UniFi Protect : Keystone, le projet open source qui remplace l’AI Key d’Ubiquiti à 799 dollars",
@@ -3222,7 +3186,7 @@
   ],
   "score": 37,
   "criteres": {
-   "source": 32.6,
+   "source": 33.4,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -3278,6 +3242,42 @@
   "collecte": "2026-12-07T16:43:15.468791+00:00"
  },
  {
+  "id": "9f3ca1133666",
+  "source": "lebigdata",
+  "titre": "Meta négocie des milliards pour louer les puces IA de Google",
+  "lien": "https://www.lebigdata.fr/meta-location-puces-ia-google-tpu",
+  "date": "2026-12-07T11:35:17+00:00",
+  "resume": "Meta négocie la location des puces IA de Google via Crux AI, coentreprise lancée par ... [...] Cet article Meta négocie des milliards pour louer les puces IA de Google a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 37,
+  "criteres": {
+   "source": 27.4,
+   "criticite": 10,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "milliard",
+    "meta"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:17.001893+00:00"
+ },
+ {
   "id": "39164c97ec8b",
   "source": "heise",
   "titre": "KI und Kryptografie: OpenAI und Anthropic äußern sich – nebulös",
@@ -3293,7 +3293,7 @@
   ],
   "score": 37,
   "criteres": {
-   "source": 32.6,
+   "source": 32.8,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -3328,7 +3328,7 @@
   ],
   "score": 36,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -3395,7 +3395,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3428,7 +3428,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3461,7 +3461,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3479,39 +3479,6 @@
   "collecte": "2026-12-07T16:43:13.900463+00:00"
  },
  {
-  "id": "10da1cd97586",
-  "source": "lebigdata",
-  "titre": "Tidal va supprimer 29 millions de morceaux générés par IA et assume son choix",
-  "lien": "https://www.lebigdata.fr/tidal-va-supprimer-29-millions-de-morceaux-generes-par-ia-et-assume-son-choix",
-  "date": "2026-12-07T11:51:26+00:00",
-  "resume": "Vous en avez assez de tomber sur des chansons fabriquées par des algorithmes sans même ... [...] Cet article Tidal va supprimer 29 millions de morceaux générés par IA et assume son choix a été publié sur LEBIGDATA.FR .",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 35,
-  "criteres": {
-   "source": 27.6,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "theverge"
-  ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:17.001893+00:00"
- },
- {
   "id": "4f81e13fa40f",
   "source": "therecord",
   "titre": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
@@ -3523,7 +3490,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 35.3,
+   "source": 35.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3541,28 +3508,24 @@
   "collecte": "2026-12-07T16:43:21.085239+00:00"
  },
  {
-  "id": "511754afa9ef",
+  "id": "10da1cd97586",
   "source": "lebigdata",
-  "titre": "MiniMax M4 : cette IA chinoise est si puissante que ses créateurs l’ont bridée",
-  "lien": "https://www.lebigdata.fr/minimax-m4-cette-ia-chinoise-est-si-puissante-que-ses-createurs-lont-bridee",
-  "date": "2026-12-07T09:15:46+00:00",
-  "resume": "Avec ses 2 740 milliards de paramètres, la nouvelle IA chinoise MiniMax M4 affiche une ... [...] Cet article MiniMax M4 : cette IA chinoise est si puissante que ses créateurs l’ont bridée a été publié sur LEBIGDATA.FR .",
+  "titre": "Tidal va supprimer 29 millions de morceaux générés par IA et assume son choix",
+  "lien": "https://www.lebigdata.fr/tidal-va-supprimer-29-millions-de-morceaux-generes-par-ia-et-assume-son-choix",
+  "date": "2026-12-07T11:51:26+00:00",
+  "resume": "Vous en avez assez de tomber sur des chansons fabriquées par des algorithmes sans même ... [...] Cet article Tidal va supprimer 29 millions de morceaux générés par IA et assume son choix a été publié sur LEBIGDATA.FR .",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
+  "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 27.6,
-   "criticite": 6,
-   "corroboration": 0,
+   "source": 27.4,
+   "criticite": 0,
+   "corroboration": 7,
    "bruit": 0,
-   "motifs": [
-    "milliard"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -3570,8 +3533,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 2,
+  "corrobore_par": [
+   "theverge"
+  ],
   "iteration": 8,
   "collecte": "2026-12-07T16:43:17.001893+00:00"
  },
@@ -3653,7 +3618,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.6,
+   "source": 33.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3669,70 +3634,6 @@
   "corrobore_par": [],
   "iteration": 8,
   "collecte": "2026-12-07T16:43:13.683013+00:00"
- },
- {
-  "id": "5abeae8b08eb",
-  "source": "zataz",
-  "titre": "Football : une nouvelle fausse billetterie imite la FFF",
-  "lien": "https://www.zataz.com/football-une-nouvelle-fausse-billetterie-imite-la-fff/",
-  "date": "2026-12-07T13:27:23+00:00",
-  "resume": "Une fausse billetterie FFF propose des places pour les futurs matchs des équipes de France.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 33,
-  "criteres": {
-   "source": 28.2,
-   "criticite": 5,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "france"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:14.362146+00:00"
- },
- {
-  "id": "c0daed97249a",
-  "source": "zataz",
-  "titre": "Un pirate revendique 29 publications de données « made in France » !",
-  "lien": "https://www.zataz.com/un-pirate-revendique-29-publications-de-donnees-made-in-france/",
-  "date": "2026-12-07T08:57:04+00:00",
-  "resume": "Un pirate informatique revendique 1,9 million de logs appartenant à 29 entreprises françaises.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 33,
-  "criteres": {
-   "source": 28.2,
-   "criticite": 5,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "france"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:14.362146+00:00"
  },
  {
   "id": "1d7a472e77be",
@@ -3767,6 +3668,41 @@
   "corrobore_par": [],
   "iteration": 8,
   "collecte": "2026-12-07T16:43:15.468791+00:00"
+ },
+ {
+  "id": "511754afa9ef",
+  "source": "lebigdata",
+  "titre": "MiniMax M4 : cette IA chinoise est si puissante que ses créateurs l’ont bridée",
+  "lien": "https://www.lebigdata.fr/minimax-m4-cette-ia-chinoise-est-si-puissante-que-ses-createurs-lont-bridee",
+  "date": "2026-12-07T09:15:46+00:00",
+  "resume": "Avec ses 2 740 milliards de paramètres, la nouvelle IA chinoise MiniMax M4 affiche une ... [...] Cet article MiniMax M4 : cette IA chinoise est si puissante que ses créateurs l’ont bridée a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 33,
+  "criteres": {
+   "source": 27.4,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "milliard"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:17.001893+00:00"
  },
  {
   "id": "2907bc80e217",
@@ -3815,7 +3751,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.6,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3844,7 +3780,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.6,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3877,7 +3813,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 32.6,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3922,35 +3858,6 @@
   "corrobore_par": [],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:57.127261+00:00"
- },
- {
-  "id": "65d00d460f9c",
-  "source": "sans",
-  "titre": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
-  "lien": "https://isc.sans.edu/diary/rss/33584",
-  "date": "2026-12-07T21:49:52+00:00",
-  "resume": "All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us. I often talk about standing on the shoulders of giants and needing to be the shoulders other stand on. And…",
-  "horizon": "H3",
-  "themes": [],
-  "sous_themes": [],
-  "score": 32,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:57.889079+00:00"
  },
  {
   "id": "ab23bdd0d65e",
@@ -4015,6 +3922,70 @@
   "collecte": "2026-12-18T10:57:56.500650+00:00"
  },
  {
+  "id": "5abeae8b08eb",
+  "source": "zataz",
+  "titre": "Football : une nouvelle fausse billetterie imite la FFF",
+  "lien": "https://www.zataz.com/football-une-nouvelle-fausse-billetterie-imite-la-fff/",
+  "date": "2026-12-07T13:27:23+00:00",
+  "resume": "Une fausse billetterie FFF propose des places pour les futurs matchs des équipes de France.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 31,
+  "criteres": {
+   "source": 26.4,
+   "criticite": 5,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "france"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:14.362146+00:00"
+ },
+ {
+  "id": "c0daed97249a",
+  "source": "zataz",
+  "titre": "Un pirate revendique 29 publications de données « made in France » !",
+  "lien": "https://www.zataz.com/un-pirate-revendique-29-publications-de-donnees-made-in-france/",
+  "date": "2026-12-07T08:57:04+00:00",
+  "resume": "Un pirate informatique revendique 1,9 million de logs appartenant à 29 entreprises françaises.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 31,
+  "criteres": {
+   "source": 26.4,
+   "criticite": 5,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "france"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:14.362146+00:00"
+ },
+ {
   "id": "05dd6f60d78a",
   "source": "theregister",
   "titre": "LG battery biz pulls plug on factories worldwide after cyberattack",
@@ -4077,6 +4048,35 @@
   "collecte": "2026-12-07T16:43:19.100710+00:00"
  },
  {
+  "id": "65d00d460f9c",
+  "source": "sans",
+  "titre": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
+  "lien": "https://isc.sans.edu/diary/rss/33584",
+  "date": "2026-12-07T21:49:52+00:00",
+  "resume": "All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us. I often talk about standing on the shoulders of giants and needing to be the shoulders other stand on. And…",
+  "horizon": "H3",
+  "themes": [],
+  "sous_themes": [],
+  "score": 31,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:57.889079+00:00"
+ },
+ {
   "id": "ae010fe9d907",
   "source": "silicon",
   "titre": "SpaceX et Tesla renoncent, pour l’instant, à fusionner",
@@ -4088,7 +4088,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4117,7 +4117,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4148,7 +4148,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4164,35 +4164,6 @@
   "corrobore_par": [],
   "iteration": 8,
   "collecte": "2026-12-07T16:43:15.994001+00:00"
- },
- {
-  "id": "d303a7da0158",
-  "source": "huggingface",
-  "titre": "Harness Adapters for All, Now!",
-  "lien": "https://huggingface.co/blog/harness-adapters-for-all",
-  "date": "2026-12-07T00:00:00+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [],
-  "score": 30,
-  "criteres": {
-   "source": 29.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:22.157224+00:00"
  },
  {
   "id": "65dd957a09cf",
@@ -4315,6 +4286,95 @@
   "collecte": "2026-12-07T16:43:17.244021+00:00"
  },
  {
+  "id": "d303a7da0158",
+  "source": "huggingface",
+  "titre": "Harness Adapters for All, Now!",
+  "lien": "https://huggingface.co/blog/harness-adapters-for-all",
+  "date": "2026-12-07T00:00:00+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 29,
+  "criteres": {
+   "source": 28.9,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:22.157224+00:00"
+ },
+ {
+  "id": "b974ad0dc83a",
+  "source": "lebigdata",
+  "titre": "Une cyberattaque secoue LG : 15 usines de batteries paralysées à travers le monde",
+  "lien": "https://www.lebigdata.fr/une-cyberattaque-secoue-lg-15-usines-de-batteries-paralysees-a-travers-le-monde",
+  "date": "2026-12-07T12:42:12+00:00",
+  "resume": "Une cyberattaque chez LG vient de rappeler à quel point l’industrie automobile dépend de quelques ... [...] Cet article Une cyberattaque secoue LG : 15 usines de batteries paralysées à travers le monde a été publié sur LEBIGDATA.FR .",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 27,
+  "criteres": {
+   "source": 27.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:17.001893+00:00"
+ },
+ {
+  "id": "1755fdae9cb1",
+  "source": "lebigdata",
+  "titre": "IPTV sur PC et mobile : comment regarder la télévision en ligne en 2026 ?",
+  "lien": "https://www.lebigdata.fr/iptv-sur-pc-et-mobile-comment-regarder-la-television-en-ligne-en-2026",
+  "date": "2026-12-07T08:45:52+00:00",
+  "resume": "Un ordinateur portable, un smartphone et une connexion Internet suffisent désormais pour regarder une grande ... [...] Cet article IPTV sur PC et mobile : comment regarder la télévision en ligne en 2026 ? a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 27,
+  "criteres": {
+   "source": 27.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:17.001893+00:00"
+ },
+ {
   "id": "57f011692e34",
   "source": "zataz",
   "titre": "Handala revendique le piratage de prisons américaines",
@@ -4326,9 +4386,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 28,
+  "score": 26,
   "criteres": {
-   "source": 28.2,
+   "source": 26.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4359,9 +4419,9 @@
   "sous_themes": [
    "H1:Phishing & fraude"
   ],
-  "score": 28,
+  "score": 26,
   "criteres": {
-   "source": 28.2,
+   "source": 26.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4377,66 +4437,6 @@
   "corrobore_par": [],
   "iteration": 8,
   "collecte": "2026-12-07T16:43:14.362146+00:00"
- },
- {
-  "id": "b974ad0dc83a",
-  "source": "lebigdata",
-  "titre": "Une cyberattaque secoue LG : 15 usines de batteries paralysées à travers le monde",
-  "lien": "https://www.lebigdata.fr/une-cyberattaque-secoue-lg-15-usines-de-batteries-paralysees-a-travers-le-monde",
-  "date": "2026-12-07T12:42:12+00:00",
-  "resume": "Une cyberattaque chez LG vient de rappeler à quel point l’industrie automobile dépend de quelques ... [...] Cet article Une cyberattaque secoue LG : 15 usines de batteries paralysées à travers le monde a été publié sur LEBIGDATA.FR .",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 28,
-  "criteres": {
-   "source": 27.6,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:17.001893+00:00"
- },
- {
-  "id": "1755fdae9cb1",
-  "source": "lebigdata",
-  "titre": "IPTV sur PC et mobile : comment regarder la télévision en ligne en 2026 ?",
-  "lien": "https://www.lebigdata.fr/iptv-sur-pc-et-mobile-comment-regarder-la-television-en-ligne-en-2026",
-  "date": "2026-12-07T08:45:52+00:00",
-  "resume": "Un ordinateur portable, un smartphone et une connexion Internet suffisent désormais pour regarder une grande ... [...] Cet article IPTV sur PC et mobile : comment regarder la télévision en ligne en 2026 ? a été publié sur LEBIGDATA.FR .",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [],
-  "score": 28,
-  "criteres": {
-   "source": 27.6,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:17.001893+00:00"
  },
  {
   "id": "c5ab6ecbb382",
@@ -4455,7 +4455,7 @@
   ],
   "score": 21,
   "criteres": {
-   "source": 35.7,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,
@@ -4559,7 +4559,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 28.2,
+   "source": 26.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": -35,
@@ -4590,7 +4590,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

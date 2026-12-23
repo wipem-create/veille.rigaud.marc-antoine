@@ -58,7 +58,7 @@
   ],
   "score": 70,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 29,
    "corroboration": 7,
    "bruit": 0,
@@ -101,7 +101,7 @@
   ],
   "score": 67,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 13,
    "corroboration": 20,
    "bruit": 0,
@@ -141,7 +141,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 30.9,
+   "source": 31.1,
    "criticite": 24,
    "corroboration": 7,
    "bruit": 0,
@@ -233,10 +233,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "actuia",
    "lebigdata",
+   "numerama",
    "silicon"
   ],
   "iteration": 10,
@@ -331,7 +332,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -343,8 +344,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
+   "bleeping",
    "darkreading",
    "numerama",
    "securityweek",
@@ -369,7 +371,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -407,7 +409,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -446,7 +448,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 9,
    "corroboration": 14,
    "bruit": 0,
@@ -532,11 +534,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
    "securityweek",
    "therecord",
+   "theverge",
    "thn"
   ],
   "iteration": 10,
@@ -559,7 +562,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -616,117 +619,6 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
-  "id": "95f3f0d4ae0b",
-  "source": "sans",
-  "titre": "Apple Patches December 2026, (Tue, Dec 15th)",
-  "lien": "https://isc.sans.edu/diary/rss/33626",
-  "date": "2026-12-15T13:33:19+00:00",
-  "resume": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 51,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 12,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "exploited"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "securityweek"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.899004+00:00"
- },
- {
-  "id": "cbf4e37a6277",
-  "source": "huggingface",
-  "titre": "Building Robust and Domain-Adapted Tabular Foundation Models",
-  "lien": "https://huggingface.co/blog/ibm-research/rad-tfm",
-  "date": "2026-12-15T15:13:08+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 50,
-  "criteres": {
-   "source": 29.8,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "heise",
-   "silicon",
-   "theverge",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.599530+00:00"
- },
- {
-  "id": "e4df7c70f289",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans GitLab (15 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
-  "date": "2026-12-15T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 49,
-  "criteres": {
-   "source": 34.7,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "theregister",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
- },
- {
   "id": "11ff3e30295c",
   "source": "lemagit",
   "titre": "Relate : Neo4j mise sur une base de données graphes à destination des agents IA",
@@ -740,9 +632,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 49,
+  "score": 50,
   "criteres": {
-   "source": 33.7,
+   "source": 34.7,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -764,6 +656,79 @@
   "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
+  "id": "95f3f0d4ae0b",
+  "source": "sans",
+  "titre": "Apple Patches December 2026, (Tue, Dec 15th)",
+  "lien": "https://isc.sans.edu/diary/rss/33626",
+  "date": "2026-12-15T13:33:19+00:00",
+  "resume": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 50,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 12,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "exploited"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "securityweek"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.899004+00:00"
+ },
+ {
+  "id": "e4df7c70f289",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans GitLab (15 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+  "date": "2026-12-15T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "theregister",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
+ },
+ {
   "id": "ba4e2d6f3efd",
   "source": "silicon",
   "titre": "Cybersécurité : le Parlement adopte la transposition de NIS 2",
@@ -777,7 +742,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -800,6 +765,44 @@
   "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
+  "id": "cbf4e37a6277",
+  "source": "huggingface",
+  "titre": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "lien": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "date": "2026-12-15T15:13:08+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 28.9,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "heise",
+   "silicon",
+   "theverge",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.599530+00:00"
+ },
+ {
   "id": "f42452744253",
   "source": "lemagit",
   "titre": "NemesIIS : après les rançongiciels, place au ver",
@@ -814,9 +817,9 @@
    "H1:Rançongiciels & extorsion",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 47,
+  "score": 48,
   "criteres": {
-   "source": 33.7,
+   "source": 34.7,
    "criticite": 13,
    "corroboration": 0,
    "bruit": 0,
@@ -852,7 +855,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 30.3,
+   "source": 30.1,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -886,9 +889,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 47,
+  "score": 46,
   "criteres": {
-   "source": 32.6,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -948,44 +951,6 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
-  "id": "e0b1fa7bdb01",
-  "source": "zataz",
-  "titre": "NIS2 et fuites de données : ce que change le texte",
-  "lien": "https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/",
-  "date": "2026-12-15T10:41:15+00:00",
-  "resume": "Le projet de loi Résilience transpose NIS2 et précise l’information du public face aux risques après une fuite de données. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Réglementation & conformité"
-  ],
-  "score": 41,
-  "criteres": {
-   "source": 28.2,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "fuite"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "sekoia"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.983220+00:00"
- },
- {
   "id": "84ce6be52778",
   "source": "lemagit",
   "titre": "Artex : quand l’intrusion devient une chaîne d’assemblage",
@@ -999,9 +964,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 41,
+  "score": 42,
   "criteres": {
-   "source": 33.7,
+   "source": 34.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1017,6 +982,41 @@
   "corrobore_par": [
    "lebigdata"
   ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:50.067164+00:00"
+ },
+ {
+  "id": "9c505abaf3cd",
+  "source": "lemagit",
+  "titre": "Dossier re:Invent26 : AWS veut démontrer qu’il est davantage un artisan de l’IA",
+  "lien": "https://www.lemagit.fr/essentialguide/Dossier-reInvent26-AWS-veut-demontrer-quil-est-davantage-un-artisan-de-lIA",
+  "date": "2026-12-15T09:41:00+00:00",
+  "resume": "L’hyperscaler d’Amazon doit s’efforcer de maintenir l’écart avec ses deux concurrents qui progressent plus vite que lui grâce à l’IA. Lors de sa conférence annuelle, il a donc présenté de nouveaux produits dont le développement interne lui aura coûté près de 220 milliards de dollars sur l’année.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 34.7,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "milliard"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
@@ -1038,7 +1038,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1073,7 +1073,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1091,41 +1091,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:56.900715+00:00"
- },
- {
-  "id": "9c505abaf3cd",
-  "source": "lemagit",
-  "titre": "Dossier re:Invent26 : AWS veut démontrer qu’il est davantage un artisan de l’IA",
-  "lien": "https://www.lemagit.fr/essentialguide/Dossier-reInvent26-AWS-veut-demontrer-quil-est-davantage-un-artisan-de-lIA",
-  "date": "2026-12-15T09:41:00+00:00",
-  "resume": "L’hyperscaler d’Amazon doit s’efforcer de maintenir l’écart avec ses deux concurrents qui progressent plus vite que lui grâce à l’IA. Lors de sa conférence annuelle, il a donc présenté de nouveaux produits dont le développement interne lui aura coûté près de 220 milliards de dollars sur l’année.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 40,
-  "criteres": {
-   "source": 33.7,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "milliard"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
   "id": "411af4e9523a",
@@ -1161,6 +1126,79 @@
   "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
+  "id": "e0b1fa7bdb01",
+  "source": "zataz",
+  "titre": "NIS2 et fuites de données : ce que change le texte",
+  "lien": "https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/",
+  "date": "2026-12-15T10:41:15+00:00",
+  "resume": "Le projet de loi Résilience transpose NIS2 et précise l’information du public face aux risques après une fuite de données. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Réglementation & conformité"
+  ],
+  "score": 39,
+  "criteres": {
+   "source": 26.4,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "fuite"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "sekoia"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.983220+00:00"
+ },
+ {
+  "id": "311a28563b89",
+  "source": "lemagit",
+  "titre": "GPT-6.3 Astra : OpenAI doit à nouveau faire ses preuves",
+  "lien": "https://www.lemagit.fr/actualites/366655885/GPT-63-Astra-OpenAI-doit-a-nouveau-faire-ses-preuves",
+  "date": "2026-12-15T06:51:00+00:00",
+  "resume": "Moins populaire qu’Anthropic auprès des développeurs et des entreprises, OpenAI tente de se différencier par une meilleure gestion des coûts. Or, la montée en régime de Google l’oblige à gommer des défauts persistants que GPT-6.3 Astra ne résout pas encore.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 39,
+  "criteres": {
+   "source": 34.7,
+   "criticite": 4,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "openai"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:50.067164+00:00"
+ },
+ {
   "id": "1f8ca9a4c340",
   "source": "lmi",
   "titre": "iLovePDF victime d'une fuite de données après une intrusion",
@@ -1194,41 +1232,6 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:51.244799+00:00"
- },
- {
-  "id": "311a28563b89",
-  "source": "lemagit",
-  "titre": "GPT-6.3 Astra : OpenAI doit à nouveau faire ses preuves",
-  "lien": "https://www.lemagit.fr/actualites/366655885/GPT-63-Astra-OpenAI-doit-a-nouveau-faire-ses-preuves",
-  "date": "2026-12-15T06:51:00+00:00",
-  "resume": "Moins populaire qu’Anthropic auprès des développeurs et des entreprises, OpenAI tente de se différencier par une meilleure gestion des coûts. Or, la montée en régime de Google l’oblige à gommer des défauts persistants que GPT-6.3 Astra ne résout pas encore.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 38,
-  "criteres": {
-   "source": 33.7,
-   "criticite": 4,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "openai"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
   "id": "7136c5136b67",
@@ -1302,9 +1305,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 29.8,
+   "source": 28.9,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1322,41 +1325,6 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:58.599530+00:00"
- },
- {
-  "id": "81dcbee81696",
-  "source": "zataz",
-  "titre": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
-  "lien": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
-  "date": "2026-12-15T15:00:04+00:00",
-  "resume": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 28.2,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "fuite"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.983220+00:00"
  },
  {
   "id": "d8fa01e36269",
@@ -1378,7 +1346,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1427,6 +1395,41 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:57.308789+00:00"
+ },
+ {
+  "id": "81dcbee81696",
+  "source": "zataz",
+  "titre": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
+  "lien": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
+  "date": "2026-12-15T15:00:04+00:00",
+  "resume": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 32,
+  "criteres": {
+   "source": 26.4,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "fuite"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.983220+00:00"
  },
  {
   "id": "0873380b1d95",
@@ -1507,7 +1510,7 @@
   ],
   "score": 30,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1534,9 +1537,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.8,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1567,9 +1570,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.8,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1596,9 +1599,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 28,
+  "score": 26,
   "criteres": {
-   "source": 28.2,
+   "source": 26.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1627,7 +1630,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

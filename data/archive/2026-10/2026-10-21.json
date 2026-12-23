@@ -1,5 +1,46 @@
 [
  {
+  "id": "3e7c61bf12c3",
+  "source": "elastic",
+  "titre": "php2shell: Assessing Elastic detection coverage relevant to CVE-2026-109618 and CVE-2026-109619",
+  "lien": "https://www.elastic.co/security-labs/threat-command/php2shell-php-rce-detection",
+  "date": "2026-10-20T22:00:00+00:00",
+  "resume": "CVE-2026-109618 and CVE-2026-109619 are critical PHP core RCE flaws that leaked ahead of disclosure. We cover what is verified, why exploitation converges on a web server spawning a shell, and the Elastic detections developed to catch this behavior.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H3:Détection & threat hunting"
+  ],
+  "score": 59,
+  "criteres": {
+   "source": 31.8,
+   "criticite": 13,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "critical",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "ncsc",
+   "welivesecurity"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.077263+00:00"
+ },
+ {
   "id": "3799943cb88f",
   "source": "ncsc",
   "titre": "Critical security issue affecting PHP",
@@ -39,47 +80,6 @@
   "collecte": "2026-11-27T14:45:37.710863+00:00"
  },
  {
-  "id": "3e7c61bf12c3",
-  "source": "elastic",
-  "titre": "php2shell: Assessing Elastic detection coverage relevant to CVE-2026-109618 and CVE-2026-109619",
-  "lien": "https://www.elastic.co/security-labs/threat-command/php2shell-php-rce-detection",
-  "date": "2026-10-20T22:00:00+00:00",
-  "resume": "CVE-2026-109618 and CVE-2026-109619 are critical PHP core RCE flaws that leaked ahead of disclosure. We cover what is verified, why exploitation converges on a web server spawning a shell, and the Elastic detections developed to catch this behavior.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H3:Détection & threat hunting"
-  ],
-  "score": 56,
-  "criteres": {
-   "source": 28.8,
-   "criticite": 13,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "critical",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "ncsc",
-   "welivesecurity"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.077263+00:00"
- },
- {
   "id": "c10bebe63e06",
   "source": "sekoia",
   "titre": "Sekoia + Zimperium: Investigate Mobile Threats In Your SOC",
@@ -96,9 +96,9 @@
    "H3:Automatisation & IA au SOC",
    "H3:SOC & SIEM"
   ],
-  "score": 47,
+  "score": 46,
   "criteres": {
-   "source": 32.6,
+   "source": 31.8,
    "criticite": 14,
    "corroboration": 0,
    "bruit": 0,
@@ -134,7 +134,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -168,9 +168,9 @@
    "H3:Réponse à incident & forensic",
    "H3:SOC & SIEM"
   ],
-  "score": 40,
+  "score": 39,
   "criteres": {
-   "source": 31.6,
+   "source": 30.7,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -203,9 +203,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 31,
   "criteres": {
-   "source": 33.6,
+   "source": 31.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -236,9 +236,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.8,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -265,9 +265,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.8,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,

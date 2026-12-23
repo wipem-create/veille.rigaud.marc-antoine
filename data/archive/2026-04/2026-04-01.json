@@ -15,9 +15,9 @@
    "H1:Fuites & intrusions",
    "H3:Détection & threat hunting"
   ],
-  "score": 61,
+  "score": 64,
   "criteres": {
-   "source": 28.8,
+   "source": 31.8,
    "criticite": 32,
    "corroboration": 0,
    "bruit": 0,
@@ -29,6 +29,39 @@
    ]
   },
   "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.077263+00:00"
+ },
+ {
+  "id": "777597aab62a",
+  "source": "elastic",
+  "titre": "Inside the Axios supply chain compromise - one RAT to rule them all",
+  "lien": "https://www.elastic.co/security-labs/threat-command/axios-one-rat-to-rule-them-all",
+  "date": "2026-04-01T00:00:00+00:00",
+  "resume": "Elastic Security Labs analyzes a supply chain compromise of the axios npm package delivering a unified cross-platform RAT",
+  "horizon": "H3",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 32,
+  "criteres": {
+   "source": 31.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
@@ -53,9 +86,9 @@
   "sous_themes": [
    "H1:Phishing & fraude"
   ],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.6,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -82,9 +115,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.8,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -111,9 +144,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.8,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -129,38 +162,5 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:44.590005+00:00"
- },
- {
-  "id": "777597aab62a",
-  "source": "elastic",
-  "titre": "Inside the Axios supply chain compromise - one RAT to rule them all",
-  "lien": "https://www.elastic.co/security-labs/threat-command/axios-one-rat-to-rule-them-all",
-  "date": "2026-04-01T00:00:00+00:00",
-  "resume": "Elastic Security Labs analyzes a supply chain compromise of the axios npm package delivering a unified cross-platform RAT",
-  "horizon": "H3",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 29,
-  "criteres": {
-   "source": 28.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.077263+00:00"
  }
 ]

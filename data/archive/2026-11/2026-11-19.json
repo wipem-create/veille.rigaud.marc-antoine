@@ -16,7 +16,7 @@
   ],
   "score": 68,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 18,
    "corroboration": 20,
    "bruit": 0,
@@ -135,9 +135,9 @@
   "sous_themes": [
    "H3:Détection & threat hunting"
   ],
-  "score": 58,
+  "score": 57,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -215,7 +215,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 30.3,
+   "source": 30.1,
    "criticite": 18,
    "corroboration": 0,
    "bruit": 0,
@@ -235,6 +235,47 @@
   "corrobore_par": [],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "503ab6ab8e54",
+  "source": "elastic",
+  "titre": "From posture to root cause: Investigate OpenShift compliance with Elastic Agent Builder",
+  "lien": "https://www.elastic.co/security-labs/blog/openshift-compliance-elastic-agent-builder",
+  "date": "2026-11-19T15:30:00+00:00",
+  "resume": "When an OpenShift compliance control fails, Elastic Agent Builder traces the root cause, from Compliance Operator scans centralized in Elasticsearch and CEL checks for the rules the scanner marks manual.",
+  "horizon": "H3",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H3:Automatisation & IA au SOC",
+   "H3:Détection & threat hunting",
+   "H3:Journalisation & supervision"
+  ],
+  "score": 45,
+  "criteres": {
+   "source": 31.8,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "darkreading"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.077263+00:00"
  },
  {
   "id": "3a769521ade4",
@@ -287,7 +328,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -307,84 +348,6 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:35.409350+00:00"
- },
- {
-  "id": "503ab6ab8e54",
-  "source": "elastic",
-  "titre": "From posture to root cause: Investigate OpenShift compliance with Elastic Agent Builder",
-  "lien": "https://www.elastic.co/security-labs/blog/openshift-compliance-elastic-agent-builder",
-  "date": "2026-11-19T15:30:00+00:00",
-  "resume": "When an OpenShift compliance control fails, Elastic Agent Builder traces the root cause, from Compliance Operator scans centralized in Elasticsearch and CEL checks for the rules the scanner marks manual.",
-  "horizon": "H3",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H3:Automatisation & IA au SOC",
-   "H3:Détection & threat hunting",
-   "H3:Journalisation & supervision"
-  ],
-  "score": 42,
-  "criteres": {
-   "source": 28.8,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "darkreading"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.077263+00:00"
- },
- {
-  "id": "d6cfe6cf2e8d",
-  "source": "sekoia",
-  "titre": "On-Premises vs. Cloud: Choosing the Right SOC Deployment",
-  "lien": "https://www.sekoia.com/blog/on-premises-vs-cloud-how-to-choose-a-deployment-model-for-your-soc",
-  "date": "2026-11-19T15:01:00+00:00",
-  "resume": "Cloud or on-premises? Hybrid or self-hosted? See how each model handles cost and control, then pick the SOC deployment that fits your data and your team.",
-  "horizon": "H3",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche",
-   "H3:SOC & SIEM"
-  ],
-  "score": 41,
-  "criteres": {
-   "source": 32.6,
-   "criticite": 8,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "soc"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:37.197241+00:00"
  },
  {
   "id": "ca42b6b0ba46",
@@ -438,7 +401,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -457,6 +420,43 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:35.409350+00:00"
+ },
+ {
+  "id": "d6cfe6cf2e8d",
+  "source": "sekoia",
+  "titre": "On-Premises vs. Cloud: Choosing the Right SOC Deployment",
+  "lien": "https://www.sekoia.com/blog/on-premises-vs-cloud-how-to-choose-a-deployment-model-for-your-soc",
+  "date": "2026-11-19T15:01:00+00:00",
+  "resume": "Cloud or on-premises? Hybrid or self-hosted? See how each model handles cost and control, then pick the SOC deployment that fits your data and your team.",
+  "horizon": "H3",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche",
+   "H3:SOC & SIEM"
+  ],
+  "score": 40,
+  "criteres": {
+   "source": 31.8,
+   "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "soc"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:37.197241+00:00"
  },
  {
   "id": "1d57a898da86",
@@ -573,7 +573,7 @@
   "sous_themes": [],
   "score": 37,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -643,7 +643,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -707,9 +707,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 31,
   "criteres": {
-   "source": 31.6,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -725,68 +725,6 @@
   "corrobore_par": [],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "8af54448fdf5",
-  "source": "welivesecurity",
-  "titre": "Is eBay safe? Common eBay scams to look out for",
-  "lien": "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-ebay-safe/",
-  "date": "2026-11-19T08:00:00+00:00",
-  "resume": "eBay is one of the most recognized and established online shopping platforms, something scammers are very aware of, and often use to their advantage.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Phishing & fraude"
-  ],
-  "score": 32,
-  "criteres": {
-   "source": 31.6,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 15,
-  "collecte": "2026-12-22T12:27:54.680154+00:00"
- },
- {
-  "id": "51eaa730b819",
-  "source": "welivesecurity",
-  "titre": "My IoT devices are no longer supported – is my smart home safe?",
-  "lien": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/iot-devices-no-longer-supported-smart-home-safe/",
-  "date": "2026-11-19T08:00:00+00:00",
-  "resume": "End-of-life smart devices can be a security risk if left unmanaged – here’s what to do instead",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 32,
-  "criteres": {
-   "source": 31.6,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 15,
-  "collecte": "2026-12-22T12:27:54.680154+00:00"
  },
  {
   "id": "8070973c470f",
@@ -849,6 +787,68 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
+  "id": "8af54448fdf5",
+  "source": "welivesecurity",
+  "titre": "Is eBay safe? Common eBay scams to look out for",
+  "lien": "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-ebay-safe/",
+  "date": "2026-11-19T08:00:00+00:00",
+  "resume": "eBay is one of the most recognized and established online shopping platforms, something scammers are very aware of, and often use to their advantage.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Phishing & fraude"
+  ],
+  "score": 31,
+  "criteres": {
+   "source": 30.7,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:54.680154+00:00"
+ },
+ {
+  "id": "51eaa730b819",
+  "source": "welivesecurity",
+  "titre": "My IoT devices are no longer supported – is my smart home safe?",
+  "lien": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/iot-devices-no-longer-supported-smart-home-safe/",
+  "date": "2026-11-19T08:00:00+00:00",
+  "resume": "End-of-life smart devices can be a security risk if left unmanaged – here’s what to do instead",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 31,
+  "criteres": {
+   "source": 30.7,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:54.680154+00:00"
+ },
+ {
   "id": "d46f38f088f9",
   "source": "darkreading",
   "titre": "Why Holiday Security Can't Wait for Black Friday",
@@ -891,7 +891,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

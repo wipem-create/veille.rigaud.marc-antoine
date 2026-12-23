@@ -15,7 +15,7 @@
   ],
   "score": 89,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 35,
    "corroboration": 20,
    "bruit": 0,
@@ -59,7 +59,7 @@
   ],
   "score": 89,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 35,
    "corroboration": 20,
    "bruit": 0,
@@ -102,7 +102,7 @@
   ],
   "score": 79,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -171,6 +171,46 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
+  "id": "ea4f304804b4",
+  "source": "thn",
+  "titre": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+  "lien": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+  "date": "2026-12-16T10:24:02+00:00",
+  "resume": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 75,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 27,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "hackers exploit",
+    "cvss 10",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "lemagit"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:56.900715+00:00"
+ },
+ {
   "id": "eee0a0b858a7",
   "source": "thn",
   "titre": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
@@ -186,7 +226,7 @@
   ],
   "score": 71,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 17,
    "corroboration": 20,
    "bruit": 0,
@@ -211,69 +251,29 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
-  "id": "ea4f304804b4",
-  "source": "thn",
-  "titre": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-  "lien": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-  "date": "2026-12-16T10:24:02+00:00",
-  "resume": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP…",
-  "horizon": "H1",
+  "id": "176040ef3f67",
+  "source": "elastic",
+  "titre": "How the Elastic InfoSec team collects Linux security telemetry from 2 million containers a day with Auditbeat",
+  "lien": "https://www.elastic.co/security-labs/blog/auditbeat-linux-cloud-server-monitoring",
+  "date": "2026-12-16T15:30:00+00:00",
+  "resume": "The Auditbeat detections our SIEM runs, the zero day they caught, how our SRE teams deploy it on Kubernetes and Terraform, and a starter config you can run on your own Linux servers.",
+  "horizon": "H3",
   "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 68,
-  "criteres": {
-   "source": 34.3,
-   "criticite": 27,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "hackers exploit",
-    "cvss 10",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "bleeping"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:56.900715+00:00"
- },
- {
-  "id": "1e38d0f8855c",
-  "source": "lemagit",
-  "titre": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
-  "lien": "https://www.lemagit.fr/dessin/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos",
-  "date": "2026-12-16T03:42:00+00:00",
-  "resume": "Alors qu’elle fait l’objet d’une exploitation active, la vulnérabilité CVE-2026-142748 mobilise de nombreuses équipes de réponse à incident et suscite des arrêts de services préventifs partout dans le monde.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
    "H3"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H3:Réponse à incident & forensic"
+   "H3:Détection & threat hunting",
+   "H3:SOC & SIEM"
   ],
-  "score": 65,
+  "score": 66,
   "criteres": {
-   "source": 33.7,
-   "criticite": 17,
-   "corroboration": 14,
+   "source": 31.8,
+   "criticite": 14,
+   "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "exploitation active",
-    "cve-"
+    "siem",
+    "detection"
    ]
   },
   "retenu": true,
@@ -282,13 +282,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 4,
   "corrobore_par": [
-   "lmi",
-   "numerama"
+   "certfr",
+   "securityweek",
+   "silicon"
   ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:50.067164+00:00"
+  "collecte": "2026-12-18T10:57:58.157668+00:00"
  },
  {
   "id": "bc7106c8a7c4",
@@ -308,7 +309,7 @@
   ],
   "score": 64,
   "criteres": {
-   "source": 30.3,
+   "source": 30.1,
    "criticite": 14,
    "corroboration": 20,
    "bruit": 0,
@@ -323,57 +324,17 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 7,
   "corrobore_par": [
    "lebigdata",
    "lemagit",
    "numerama",
    "silicon",
+   "therecord",
    "thn"
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:53.351572+00:00"
- },
- {
-  "id": "176040ef3f67",
-  "source": "elastic",
-  "titre": "How the Elastic InfoSec team collects Linux security telemetry from 2 million containers a day with Auditbeat",
-  "lien": "https://www.elastic.co/security-labs/blog/auditbeat-linux-cloud-server-monitoring",
-  "date": "2026-12-16T15:30:00+00:00",
-  "resume": "The Auditbeat detections our SIEM runs, the zero day they caught, how our SRE teams deploy it on Kubernetes and Terraform, and a starter config you can run on your own Linux servers.",
-  "horizon": "H3",
-  "themes": [
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:Détection & threat hunting",
-   "H3:SOC & SIEM"
-  ],
-  "score": 63,
-  "criteres": {
-   "source": 28.8,
-   "criticite": 14,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "siem",
-    "detection"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "certfr",
-   "securityweek",
-   "silicon"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.157668+00:00"
  },
  {
   "id": "32828e9e3751",
@@ -469,9 +430,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 59,
+  "score": 60,
   "criteres": {
-   "source": 33.7,
+   "source": 34.7,
    "criticite": 25,
    "corroboration": 0,
    "bruit": 0,
@@ -493,29 +454,28 @@
   "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
-  "id": "cf449c57157c",
-  "source": "itconnect",
-  "titre": "ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux",
-  "lien": "https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/",
-  "date": "2026-12-16T05:53:40+00:00",
-  "resume": "La faille CVE-2026-142119 d'ONLYOFFICE Workspace permet d'exécuter des commandes sans authentification sous Linux. Elle est exploitée : voici comment réagir. Le post ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux a été publié sur IT-Connect .",
+  "id": "90d8d835156c",
+  "source": "darkreading",
+  "titre": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+  "lien": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+  "date": "2026-12-16T22:23:17+00:00",
+  "resume": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
   "horizon": "H1",
   "themes": [
-   "H1"
+   "H1",
+   "H2"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs"
+   "H2:Régulation & éthique"
   ],
-  "score": 57,
+  "score": 59,
   "criteres": {
-   "source": 32.6,
-   "criticite": 17,
-   "corroboration": 7,
+   "source": 33.1,
+   "criticite": 12,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": [
-    "exploité",
-    "cve-"
+    "exploit"
    ]
   },
   "retenu": true,
@@ -524,12 +484,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 3,
   "corrobore_par": [
-   "thn"
+   "bleeping",
+   "msft"
   ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.208456+00:00"
+  "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
   "id": "d0619ece40ba",
@@ -546,9 +507,9 @@
    "H2:Marché & industrie",
    "H2:Modèles & recherche"
   ],
-  "score": 57,
+  "score": 58,
   "criteres": {
-   "source": 33.7,
+   "source": 34.7,
    "criticite": 9,
    "corroboration": 14,
    "bruit": 0,
@@ -572,6 +533,45 @@
   "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
+  "id": "cf449c57157c",
+  "source": "itconnect",
+  "titre": "ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux",
+  "lien": "https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/",
+  "date": "2026-12-16T05:53:40+00:00",
+  "resume": "La faille CVE-2026-142119 d'ONLYOFFICE Workspace permet d'exécuter des commandes sans authentification sous Linux. Elle est exploitée : voici comment réagir. Le post ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 57,
+  "criteres": {
+   "source": 33.4,
+   "criticite": 17,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "exploité",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.208456+00:00"
+ },
+ {
   "id": "2f33daaca6d7",
   "source": "certfr",
   "titre": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
@@ -587,7 +587,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -625,7 +625,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -665,7 +665,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 30.3,
+   "source": 30.1,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -679,9 +679,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "heise",
+   "lemagit",
    "numerama",
    "theverge",
    "thn"
@@ -706,7 +707,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -718,11 +719,52 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
+   "darkreading",
    "heise",
    "sans",
+   "theverge"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:56.900715+00:00"
+ },
+ {
+  "id": "cf059481a81f",
+  "source": "thn",
+  "titre": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+  "lien": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+  "date": "2026-12-16T16:56:17+00:00",
+  "resume": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to…",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H3:Durcissement & DevSecOps"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 34.5,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
    "theverge"
   ],
   "iteration": 10,
@@ -740,7 +782,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -775,7 +817,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -787,10 +829,11 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "darkreading",
    "elastic",
+   "itconnect",
    "welivesecurity"
   ],
   "iteration": 10,
@@ -808,7 +851,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -869,93 +912,22 @@
   "collecte": "2026-12-18T10:57:51.244799+00:00"
  },
  {
-  "id": "90d8d835156c",
+  "id": "7ab730744b26",
   "source": "darkreading",
-  "titre": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-  "lien": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-  "date": "2026-12-16T22:23:17+00:00",
-  "resume": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Régulation & éthique"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 33.1,
-   "criticite": 12,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "exploit"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "msft"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.308789+00:00"
- },
- {
-  "id": "547f018169b1",
-  "source": "welivesecurity",
-  "titre": "IIS servers under siege: Inside a week of mass NemesIIS exploitation",
-  "lien": "https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/",
-  "date": "2026-12-16T18:51:30+00:00",
-  "resume": "ESET blocks millions of attempts to exploit the critical flaw as cybercriminals and state-aligned actors alike race to compromise vulnerable IIS servers.",
+  "titre": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+  "date": "2026-12-16T20:38:20+00:00",
+  "resume": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs"
+   "H1:Menaces & APT"
   ],
-  "score": 52,
+  "score": 53,
   "criteres": {
-   "source": 31.6,
-   "criticite": 20,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "exploit",
-    "critical"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 15,
-  "collecte": "2026-12-22T12:27:54.680154+00:00"
- },
- {
-  "id": "5d2f7d8dfe69",
-  "source": "welivesecurity",
-  "titre": "RandReaper: UEFI wiper targets an Israeli company",
-  "lien": "https://www.eset.com/blog/en/research/randreaper-uefi-wiper-targets-israeli-company/",
-  "date": "2026-12-16T06:55:00+00:00",
-  "resume": "ESET Research discovers RandReaper, a Rust-based UEFI wiper deployed in a destructive attack against an Israeli company",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 31.6,
+   "source": 33.1,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -969,12 +941,127 @@
   "signal_confirme": null,
   "corroboration": 4,
   "corrobore_par": [
-   "darkreading",
-   "elastic",
+   "itconnect",
+   "thn",
+   "welivesecurity"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.308789+00:00"
+ },
+ {
+  "id": "5ecf4f1d389d",
+  "source": "darkreading",
+  "titre": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+  "date": "2026-12-16T01:00:00+00:00",
+  "resume": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Sécurité de l'IA"
+  ],
+  "score": 53,
+  "criteres": {
+   "source": 33.1,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "securityweek",
+   "therecord",
    "thn"
   ],
-  "iteration": 15,
-  "collecte": "2026-12-22T12:27:54.680154+00:00"
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.308789+00:00"
+ },
+ {
+  "id": "0d725b944e42",
+  "source": "theverge",
+  "titre": "Google scraps plan to force schools to allow AI summaries to use search",
+  "lien": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+  "date": "2026-12-16T20:13:54+00:00",
+  "resume": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 4,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "google"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "bleeping",
+   "lebigdata",
+   "numerama",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.646170+00:00"
+ },
+ {
+  "id": "1e38d0f8855c",
+  "source": "lemagit",
+  "titre": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
+  "lien": "https://www.lemagit.fr/dessin/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos",
+  "date": "2026-12-16T03:42:00+00:00",
+  "resume": "Alors qu’elle fait l’objet d’une exploitation active, la vulnérabilité CVE-2026-142748 mobilise de nombreuses équipes de réponse à incident et suscite des arrêts de services préventifs partout dans le monde.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H3:Réponse à incident & forensic"
+  ],
+  "score": 52,
+  "criteres": {
+   "source": 34.7,
+   "criticite": 17,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "exploitation active",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
   "id": "22e9146ab96d",
@@ -1014,6 +1101,117 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
+  "id": "4f2b7baaa49c",
+  "source": "krebs",
+  "titre": "AI Attack Tools are Making Margin Calls on Tech Debt",
+  "lien": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+  "date": "2026-12-16T03:00:29+00:00",
+  "resume": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding…",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H2:Usages & outils"
+  ],
+  "score": 51,
+  "criteres": {
+   "source": 31.2,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "sans",
+   "securityweek"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.443849+00:00"
+ },
+ {
+  "id": "547f018169b1",
+  "source": "welivesecurity",
+  "titre": "IIS servers under siege: Inside a week of mass NemesIIS exploitation",
+  "lien": "https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/",
+  "date": "2026-12-16T18:51:30+00:00",
+  "resume": "ESET blocks millions of attempts to exploit the critical flaw as cybercriminals and state-aligned actors alike race to compromise vulnerable IIS servers.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 51,
+  "criteres": {
+   "source": 30.7,
+   "criticite": 20,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "exploit",
+    "critical"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:54.680154+00:00"
+ },
+ {
+  "id": "5d2f7d8dfe69",
+  "source": "welivesecurity",
+  "titre": "RandReaper: UEFI wiper targets an Israeli company",
+  "lien": "https://www.eset.com/blog/en/research/randreaper-uefi-wiper-targets-israeli-company/",
+  "date": "2026-12-16T06:55:00+00:00",
+  "resume": "ESET Research discovers RandReaper, a Rust-based UEFI wiper deployed in a destructive attack against an Israeli company",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 51,
+  "criteres": {
+   "source": 30.7,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "darkreading",
+   "elastic",
+   "itconnect",
+   "thn"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:54.680154+00:00"
+ },
+ {
   "id": "2e487dcd470c",
   "source": "itconnect",
   "titre": "NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés",
@@ -1030,7 +1228,7 @@
   ],
   "score": 50,
   "criteres": {
-   "source": 32.6,
+   "source": 33.4,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -1053,6 +1251,43 @@
   "collecte": "2026-12-18T10:57:49.208456+00:00"
  },
  {
+  "id": "246b21a3519a",
+  "source": "lemagit",
+  "titre": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
+  "lien": "https://www.lemagit.fr/actualites/366656012/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-senior",
+  "date": "2026-12-16T12:28:00+00:00",
+  "resume": "Des experts en cybersécurité alertent : éliminer les postes d’analyste junior dans les centres opérationnels de sécurité risque de conduire à un déficit de compétences.",
+  "horizon": "H3",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:SOC & SIEM"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 34.7,
+   "criticite": 14,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "soc",
+    "alert"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:50.067164+00:00"
+ },
+ {
   "id": "30892329e164",
   "source": "theverge",
   "titre": "OpenAI thinks AI agents need to get simpler",
@@ -1067,9 +1302,9 @@
    "H2:Agents IA",
    "H2:Marché & industrie"
   ],
-  "score": 49,
+  "score": 48,
   "criteres": {
-   "source": 29.8,
+   "source": 29.4,
    "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
@@ -1092,79 +1327,6 @@
   "collecte": "2026-12-18T10:57:58.646170+00:00"
  },
  {
-  "id": "246b21a3519a",
-  "source": "lemagit",
-  "titre": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
-  "lien": "https://www.lemagit.fr/actualites/366656012/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-senior",
-  "date": "2026-12-16T12:28:00+00:00",
-  "resume": "Des experts en cybersécurité alertent : éliminer les postes d’analyste junior dans les centres opérationnels de sécurité risque de conduire à un déficit de compétences.",
-  "horizon": "H3",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:SOC & SIEM"
-  ],
-  "score": 48,
-  "criteres": {
-   "source": 33.7,
-   "criticite": 14,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "soc",
-    "alert"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:50.067164+00:00"
- },
- {
-  "id": "0d725b944e42",
-  "source": "theverge",
-  "titre": "Google scraps plan to force schools to allow AI summaries to use search",
-  "lien": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-  "date": "2026-12-16T20:13:54+00:00",
-  "resume": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 48,
-  "criteres": {
-   "source": 29.8,
-   "criticite": 4,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "google"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.646170+00:00"
- },
- {
   "id": "cc4186f52b6a",
   "source": "heise",
   "titre": "Code-Diebstahl per Webcam: KI-Modell löst Diskussionen aus",
@@ -1180,7 +1342,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 32.6,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1216,7 +1378,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 32.6,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1252,7 +1414,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 32.6,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1273,61 +1435,18 @@
   "collecte": "2026-12-18T10:57:54.957008+00:00"
  },
  {
-  "id": "cf059481a81f",
-  "source": "thn",
-  "titre": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-  "lien": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-  "date": "2026-12-16T16:56:17+00:00",
-  "resume": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to…",
+  "id": "7f6ef1918ad8",
+  "source": "heise",
+  "titre": "Australien: Leere Regale in Woolworths-Filialen, Onlineshopping gestoppt",
+  "lien": "https://www.heise.de/news/Woolworths-Cyberangriffe-leeren-die-Regale-in-australischen-Supermaerkten-11562748.html",
+  "date": "2026-12-16T10:22:00+00:00",
+  "resume": "Nach zwei Cyberangriffen kämpft Woolworths in Australien und Neuseeland mit Logistikproblemen, viele Regale sind leer. Das Onlineshopping wurde ganz gestoppt.",
   "horizon": "H1",
-  "themes": [
-   "H1",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H3:Durcissement & DevSecOps"
-  ],
+  "themes": [],
+  "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 34.3,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "darkreading"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:56.900715+00:00"
- },
- {
-  "id": "7ab730744b26",
-  "source": "darkreading",
-  "titre": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-  "date": "2026-12-16T20:38:20+00:00",
-  "resume": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT"
-  ],
-  "score": 47,
-  "criteres": {
-   "source": 33.1,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1341,11 +1460,11 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "thn",
-   "welivesecurity"
+   "securityweek",
+   "theregister"
   ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.308789+00:00"
+  "collecte": "2026-12-18T10:57:54.957008+00:00"
  },
  {
   "id": "00d28ac81066",
@@ -1418,83 +1537,6 @@
   "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
-  "id": "5ecf4f1d389d",
-  "source": "darkreading",
-  "titre": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
-  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
-  "date": "2026-12-16T01:00:00+00:00",
-  "resume": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H2:Sécurité de l'IA"
-  ],
-  "score": 47,
-  "criteres": {
-   "source": 33.1,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "therecord",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.308789+00:00"
- },
- {
-  "id": "4f2b7baaa49c",
-  "source": "krebs",
-  "titre": "AI Attack Tools are Making Margin Calls on Tech Debt",
-  "lien": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-  "date": "2026-12-16T03:00:29+00:00",
-  "resume": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding…",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H2:Usages & outils"
-  ],
-  "score": 47,
-  "criteres": {
-   "source": 33.6,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "sans"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.443849+00:00"
- },
- {
   "id": "eed1e5b650aa",
   "source": "itconnect",
   "titre": "Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA",
@@ -1514,7 +1556,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 32.6,
+   "source": 33.4,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -1535,109 +1577,40 @@
   "collecte": "2026-12-18T10:57:49.208456+00:00"
  },
  {
-  "id": "987010aedeb9",
-  "source": "sekoia",
-  "titre": "France adopts NIS2: who controls your security operations?",
-  "lien": "https://www.sekoia.com/blog/nis2-is-now-law-in-france-the-real-question-is-who-controls-your-security-operations",
-  "date": "2026-12-16T20:30:00+00:00",
-  "resume": "France has adopted NIS2. Beyond compliance, the directive asks whether organizations keep control of their data, evidence and security operations.",
-  "horizon": "H3",
-  "themes": [],
-  "sous_themes": [],
-  "score": 45,
-  "criteres": {
-   "source": 32.6,
-   "criticite": 5,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "france"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "zataz"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:53.689773+00:00"
- },
- {
-  "id": "d2ecb7db0a11",
-  "source": "mittr",
-  "titre": "Making data security an advantage in the AI era",
-  "lien": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-  "date": "2026-12-16T13:00:00+00:00",
-  "resume": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data…",
-  "horizon": "H2",
+  "id": "d9568a28a30a",
+  "source": "silicon",
+  "titre": "Les bots génèrent 60 % des requêtes HTML en 2026",
+  "lien": "https://www.silicon.fr/cloud-1370/cloudflare-radar-2026-les-bots-generent-60-des-requetes-html-231205",
+  "date": "2026-12-16T16:55:00+00:00",
+  "resume": "Environ trois requêtes HTML sur cinq reçues par le réseau de Cloudflare en 2026 venaient de robots. La collecte de données pour entraîner l'IA pèse désormais presque autant que l'indexation des moteurs de recherche. ",
+  "horizon": "H1",
   "themes": [
    "H2"
   ],
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 45,
+  "score": 44,
   "criteres": {
-   "source": 32.6,
-   "criticite": 12,
-   "corroboration": 0,
+   "source": 30.3,
+   "criticite": 0,
+   "corroboration": 14,
    "bruit": 0,
-   "motifs": [
-    "security"
-   ]
+   "motifs": []
   },
-  "retenu": true,
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.441971+00:00"
- },
- {
-  "id": "e3710ea987f1",
-  "source": "theverge",
-  "titre": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-  "lien": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-  "date": "2026-12-16T22:15:17+00:00",
-  "resume": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 45,
-  "criteres": {
-   "source": 29.8,
-   "criticite": 8,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 3,
   "corrobore_par": [
+   "sans",
    "thn"
   ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.646170+00:00"
+  "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
   "id": "d548ba542610",
@@ -1651,7 +1624,7 @@
   "sous_themes": [],
   "score": 44,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1670,6 +1643,39 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:52.577464+00:00"
+ },
+ {
+  "id": "987010aedeb9",
+  "source": "sekoia",
+  "titre": "France adopts NIS2: who controls your security operations?",
+  "lien": "https://www.sekoia.com/blog/nis2-is-now-law-in-france-the-real-question-is-who-controls-your-security-operations",
+  "date": "2026-12-16T20:30:00+00:00",
+  "resume": "France has adopted NIS2. Beyond compliance, the directive asks whether organizations keep control of their data, evidence and security operations.",
+  "horizon": "H3",
+  "themes": [],
+  "sous_themes": [],
+  "score": 44,
+  "criteres": {
+   "source": 31.8,
+   "criticite": 5,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "france"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "zataz"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:53.689773+00:00"
  },
  {
   "id": "ed86a8ec6d6e",
@@ -1709,6 +1715,78 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
+  "id": "d2ecb7db0a11",
+  "source": "mittr",
+  "titre": "Making data security an advantage in the AI era",
+  "lien": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+  "date": "2026-12-16T13:00:00+00:00",
+  "resume": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 44,
+  "criteres": {
+   "source": 32.0,
+   "criticite": 12,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "security"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.441971+00:00"
+ },
+ {
+  "id": "e3710ea987f1",
+  "source": "theverge",
+  "titre": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+  "lien": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+  "date": "2026-12-16T22:15:17+00:00",
+  "resume": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 44,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 8,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.646170+00:00"
+ },
+ {
   "id": "41f602c86619",
   "source": "itconnect",
   "titre": "Lyria 4 : Google veut faire de son IA un vrai producteur de musique",
@@ -1724,7 +1802,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 32.6,
+   "source": 33.4,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -1759,9 +1837,9 @@
    "H2:Agents IA",
    "H2:Modèles & recherche"
   ],
-  "score": 42,
+  "score": 43,
   "criteres": {
-   "source": 33.7,
+   "source": 34.7,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -1794,7 +1872,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 32.6,
+   "source": 33.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1825,7 +1903,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 32.6,
+   "source": 33.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1856,7 +1934,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 32.6,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1876,37 +1954,6 @@
   "collecte": "2026-12-18T10:57:54.957008+00:00"
  },
  {
-  "id": "7f6ef1918ad8",
-  "source": "heise",
-  "titre": "Australien: Leere Regale in Woolworths-Filialen, Onlineshopping gestoppt",
-  "lien": "https://www.heise.de/news/Woolworths-Cyberangriffe-leeren-die-Regale-in-australischen-Supermaerkten-11562748.html",
-  "date": "2026-12-16T10:22:00+00:00",
-  "resume": "Nach zwei Cyberangriffen kämpft Woolworths in Australien und Neuseeland mit Logistikproblemen, viele Regale sind leer. Das Onlineshopping wurde ganz gestoppt.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 40,
-  "criteres": {
-   "source": 32.6,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "theregister"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:54.957008+00:00"
- },
- {
   "id": "615accb2a9a4",
   "source": "mittr",
   "titre": "Bots have taken over the internet. The data confirms it",
@@ -1916,9 +1963,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 40,
+  "score": 39,
   "criteres": {
-   "source": 32.6,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1936,37 +1983,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:58.441971+00:00"
- },
- {
-  "id": "be39690f1c47",
-  "source": "sans",
-  "titre": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
-  "lien": "https://isc.sans.edu/diary/rss/33628",
-  "date": "2026-12-16T00:11:40+00:00",
-  "resume": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.",
-  "horizon": "H3",
-  "themes": [],
-  "sous_themes": [],
-  "score": 39,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.899004+00:00"
  },
  {
   "id": "a70c802174ab",
@@ -2006,22 +2022,18 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
-  "id": "d9568a28a30a",
-  "source": "silicon",
-  "titre": "Les bots génèrent 60 % des requêtes HTML en 2026",
-  "lien": "https://www.silicon.fr/cloud-1370/cloudflare-radar-2026-les-bots-generent-60-des-requetes-html-231205",
-  "date": "2026-12-16T16:55:00+00:00",
-  "resume": "Environ trois requêtes HTML sur cinq reçues par le réseau de Cloudflare en 2026 venaient de robots. La collecte de données pour entraîner l'IA pèse désormais presque autant que l'indexation des moteurs de recherche. ",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 37,
+  "id": "be39690f1c47",
+  "source": "sans",
+  "titre": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
+  "lien": "https://isc.sans.edu/diary/rss/33628",
+  "date": "2026-12-16T00:11:40+00:00",
+  "resume": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.",
+  "horizon": "H3",
+  "themes": [],
+  "sous_themes": [],
+  "score": 38,
   "criteres": {
-   "source": 30.2,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2035,10 +2047,10 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "sans"
+   "thn"
   ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:52.577464+00:00"
+  "collecte": "2026-12-18T10:57:57.899004+00:00"
  },
  {
   "id": "4672460afb53",
@@ -2052,7 +2064,7 @@
   "sous_themes": [],
   "score": 37,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2123,7 +2135,7 @@
   ],
   "score": 36,
   "criteres": {
-   "source": 30.3,
+   "source": 30.1,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2143,6 +2155,39 @@
   "collecte": "2026-12-18T10:57:53.351572+00:00"
  },
  {
+  "id": "652fc3b9fdf7",
+  "source": "lemagit",
+  "titre": "IA : la communauté fait ses adieux à TensorFlow",
+  "lien": "https://www.lemagit.fr/actualites/366655994/IA-la-communaute-fait-ses-adieux-a-TensorFlow",
+  "date": "2026-12-16T07:11:00+00:00",
+  "resume": "The Register a mis en lumière une information publique depuis le mois de mars 2026 : la fin du développement actif de TensorFlow. Si l’outil ne disparaît pas dans l’immédiat, les professionnels estiment que l’entrée en mode maintenance semblait inévitable face à la popularité de PyTorch.",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.7,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:50.067164+00:00"
+ },
+ {
   "id": "d6810d6fbd77",
   "source": "theverge",
   "titre": "Photoshop and Lightroom will let you disable generative AI",
@@ -2154,9 +2199,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 29.8,
+   "source": 29.4,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2174,39 +2219,6 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:58.646170+00:00"
- },
- {
-  "id": "652fc3b9fdf7",
-  "source": "lemagit",
-  "titre": "IA : la communauté fait ses adieux à TensorFlow",
-  "lien": "https://www.lemagit.fr/actualites/366655994/IA-la-communaute-fait-ses-adieux-a-TensorFlow",
-  "date": "2026-12-16T07:11:00+00:00",
-  "resume": "The Register a mis en lumière une information publique depuis le mois de mars 2026 : la fin du développement actif de TensorFlow. Si l’outil ne disparaît pas dans l’immédiat, les professionnels estiment que l’entrée en mode maintenance semblait inévitable face à la popularité de PyTorch.",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 33.7,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
   "id": "5a015ce2d00f",
@@ -2227,7 +2239,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2256,7 +2268,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 34.3,
+   "source": 34.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2274,39 +2286,6 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
-  "id": "9275ebe2ac62",
-  "source": "theverge",
-  "titre": "You can talk to Muse on Meta’s AI smart glasses now",
-  "lien": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-  "date": "2026-12-16T18:00:15+00:00",
-  "resume": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 34,
-  "criteres": {
-   "source": 29.8,
-   "criticite": 4,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "meta"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.646170+00:00"
- },
- {
   "id": "2809d4f3d175",
   "source": "itconnect",
   "titre": "Portable Markdown : ce nouveau format open source veut concurrencer le PDF",
@@ -2320,7 +2299,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 32.6,
+   "source": 33.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2349,7 +2328,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.6,
+   "source": 33.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2382,7 +2361,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 32.6,
+   "source": 33.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2413,7 +2392,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.6,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2442,7 +2421,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.6,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2471,7 +2450,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.6,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2504,7 +2483,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 32.6,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2533,7 +2512,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.6,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2551,6 +2530,39 @@
   "collecte": "2026-12-18T10:57:54.957008+00:00"
  },
  {
+  "id": "9275ebe2ac62",
+  "source": "theverge",
+  "titre": "You can talk to Muse on Meta’s AI smart glasses now",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+  "date": "2026-12-16T18:00:15+00:00",
+  "resume": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 4,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "meta"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.646170+00:00"
+ },
+ {
   "id": "81910bb475a4",
   "source": "mittr",
   "titre": "Modernizing enterprise infrastructure for AI",
@@ -2562,9 +2574,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 33,
+  "score": 32,
   "criteres": {
-   "source": 32.6,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2580,35 +2592,6 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:58.441971+00:00"
- },
- {
-  "id": "e7dfd5b4dc75",
-  "source": "sans",
-  "titre": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-  "lien": "https://isc.sans.edu/diary/rss/33632",
-  "date": "2026-12-16T15:38:20+00:00",
-  "resume": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.",
-  "horizon": "H3",
-  "themes": [],
-  "sous_themes": [],
-  "score": 32,
-  "criteres": {
-   "source": 31.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.899004+00:00"
  },
  {
   "id": "26f5fd54cedf",
@@ -2702,6 +2685,35 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
+  "id": "e7dfd5b4dc75",
+  "source": "sans",
+  "titre": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
+  "lien": "https://isc.sans.edu/diary/rss/33632",
+  "date": "2026-12-16T15:38:20+00:00",
+  "resume": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.",
+  "horizon": "H3",
+  "themes": [],
+  "sous_themes": [],
+  "score": 31,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.899004+00:00"
+ },
+ {
   "id": "0819a8395022",
   "source": "silicon",
   "titre": "ARTEX, ce framework offensif devenu symbole des attaques agentiques",
@@ -2717,7 +2729,7 @@
   ],
   "score": 30,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2748,7 +2760,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 30.2,
+   "source": 30.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2777,9 +2789,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.8,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2806,9 +2818,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 29.8,
+   "source": 28.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2837,7 +2849,7 @@
   "sous_themes": [],
   "score": 12,
   "criteres": {
-   "source": 32.6,
+   "source": 33.4,
    "criticite": 0,
    "corroboration": 14,
    "bruit": -35,
@@ -2869,7 +2881,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 32.6,
+   "source": 33.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
@@ -2898,7 +2910,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 31.5,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
