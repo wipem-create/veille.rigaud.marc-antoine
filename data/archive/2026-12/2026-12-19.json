@@ -13,11 +13,11 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 76,
+  "score": 70,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 22,
-   "corroboration": 20,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": [
     "hackers exploit",
@@ -30,12 +30,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 3,
   "corrobore_par": [
-   "darkreading",
    "heise",
-   "securityweek",
-   "theregister"
+   "securityweek"
   ],
   "iteration": 12,
   "collecte": "2026-12-19T10:30:14.348821+00:00"
@@ -56,7 +54,7 @@
   ],
   "score": 66,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 18,
    "corroboration": 14,
    "bruit": 0,
@@ -98,7 +96,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 29.2,
+   "source": 29.4,
    "criticite": 26,
    "corroboration": 7,
    "bruit": 0,
@@ -135,7 +133,7 @@
   "sous_themes": [],
   "score": 62,
   "criteres": {
-   "source": 36.0,
+   "source": 35.9,
    "criticite": 12,
    "corroboration": 14,
    "bruit": 0,
@@ -158,6 +156,44 @@
   "collecte": "2026-12-20T10:37:18.011995+00:00"
  },
  {
+  "id": "4c653597e07a",
+  "source": "bleeping",
+  "titre": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+  "lien": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+  "date": "2026-12-19T15:17:34+00:00",
+  "resume": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 36.1,
+   "criticite": 6,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "securityweek",
+   "theregister"
+  ],
+  "iteration": 13,
+  "collecte": "2026-12-20T10:37:17.691361+00:00"
+ },
+ {
   "id": "e1a5234c29dd",
   "source": "elastic",
   "titre": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
@@ -171,9 +207,9 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 56,
+  "score": 54,
   "criteres": {
-   "source": 31.8,
+   "source": 30.0,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -197,27 +233,30 @@
   "collecte": "2026-12-19T10:30:15.846005+00:00"
  },
  {
-  "id": "4c653597e07a",
+  "id": "07364e74ca32",
   "source": "bleeping",
-  "titre": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-  "lien": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-  "date": "2026-12-19T15:17:34+00:00",
-  "resume": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
-  "horizon": "H1",
+  "titre": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+  "lien": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+  "date": "2026-12-19T15:26:32+00:00",
+  "resume": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H1",
+   "H2"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions"
+   "H1:Menaces & APT",
+   "H2:Marché & industrie"
   ],
-  "score": 56,
+  "score": 53,
   "criteres": {
-   "source": 36.0,
-   "criticite": 6,
-   "corroboration": 14,
+   "source": 36.1,
+   "criticite": 10,
+   "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "breach"
+    "report",
+    "openai"
    ]
   },
   "retenu": true,
@@ -226,10 +265,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 2,
   "corrobore_par": [
-   "securityweek",
-   "theregister"
+   "securityweek"
   ],
   "iteration": 13,
   "collecte": "2026-12-20T10:37:17.691361+00:00"
@@ -244,9 +282,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 53,
+  "score": 52,
   "criteres": {
-   "source": 32.8,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -268,6 +306,41 @@
   "collecte": "2026-12-20T10:37:15.901722+00:00"
  },
  {
+  "id": "5de976478ede",
+  "source": "theverge",
+  "titre": "When we look at AI all we see is ourselves",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+  "date": "2026-12-19T00:43:06+00:00",
+  "resume": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 50,
+  "criteres": {
+   "source": 29.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "lebigdata",
+   "lmi",
+   "numerama"
+  ],
+  "iteration": 14,
+  "collecte": "2026-12-21T12:41:58.835243+00:00"
+ },
+ {
   "id": "48f3d41ad1b5",
   "source": "thn",
   "titre": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -279,7 +352,7 @@
   "sous_themes": [],
   "score": 49,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -317,7 +390,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 29.2,
+   "source": 29.4,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -340,44 +413,6 @@
   "collecte": "2026-12-19T10:30:10.620378+00:00"
  },
  {
-  "id": "07364e74ca32",
-  "source": "bleeping",
-  "titre": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-  "lien": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-  "date": "2026-12-19T15:26:32+00:00",
-  "resume": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
-  "horizon": "H2",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT",
-   "H2:Marché & industrie"
-  ],
-  "score": 46,
-  "criteres": {
-   "source": 36.0,
-   "criticite": 10,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "report",
-    "openai"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 13,
-  "collecte": "2026-12-20T10:37:17.691361+00:00"
- },
- {
   "id": "6c0a3ba8795d",
   "source": "numerama",
   "titre": "Appel au boycott du mathématicien d’Anthropic, 2,3 millions d’hypothèses en biologie à vérifier, course au « Soleil artificiel » – le récap’ sciences de la semaine",
@@ -394,7 +429,7 @@
   ],
   "score": 44,
   "criteres": {
-   "source": 29.2,
+   "source": 29.4,
    "criticite": 15,
    "corroboration": 0,
    "bruit": 0,
@@ -432,7 +467,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 29.2,
+   "source": 29.4,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -454,77 +489,6 @@
   "collecte": "2026-12-20T10:37:13.689744+00:00"
  },
  {
-  "id": "94f3b6c78f10",
-  "source": "numerama",
-  "titre": "« Je ne sais pas combien de temps il nous reste » : un responsable de Google DeepMind démissionne et appelle à ralentir le développement de l’IA",
-  "lien": "https://www.numerama.com/tech/2404871-je-ne-sais-pas-combien-de-temps-il-nous-reste-un-responsable-de-google-deepmind-demissionne-et-appelle-a-ralentir-le-developpement-de-lia.html",
-  "date": "2026-12-19T08:55:31+00:00",
-  "resume": "Après trois ans à la tête de l’équipe chargée de décrypter le fonctionnement des intelligences artificielles de Google DeepMind, Neel Nanda a annoncé sa démission. Le chercheur estime que les progrès de l’IA sont tels que les scientifiques pourraient bientôt perdre l’un de leurs principaux moyens de surveiller ces…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 40,
-  "criteres": {
-   "source": 29.2,
-   "criticite": 4,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "google"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lemagit"
-  ],
-  "iteration": 12,
-  "collecte": "2026-12-19T10:30:10.620378+00:00"
- },
- {
-  "id": "b8858c32e60e",
-  "source": "theverge",
-  "titre": "ChatGPT’s Skydive voice control is now on Windows",
-  "lien": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-  "date": "2026-12-18T23:04:08+00:00",
-  "resume": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 39,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 10,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "launch",
-    "openai"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 12,
-  "collecte": "2026-12-19T10:30:16.342862+00:00"
- },
- {
   "id": "12c4866a946c",
   "source": "zataz",
   "titre": "Leocare piraté : les données d’assurés dérobées",
@@ -538,9 +502,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 39,
+  "score": 41,
   "criteres": {
-   "source": 26.4,
+   "source": 27.6,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -576,9 +540,9 @@
    "H1:Fuites & intrusions",
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 39,
+  "score": 41,
   "criteres": {
-   "source": 26.4,
+   "source": 27.6,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -600,6 +564,77 @@
   "collecte": "2026-12-20T10:37:09.957835+00:00"
  },
  {
+  "id": "94f3b6c78f10",
+  "source": "numerama",
+  "titre": "« Je ne sais pas combien de temps il nous reste » : un responsable de Google DeepMind démissionne et appelle à ralentir le développement de l’IA",
+  "lien": "https://www.numerama.com/tech/2404871-je-ne-sais-pas-combien-de-temps-il-nous-reste-un-responsable-de-google-deepmind-demissionne-et-appelle-a-ralentir-le-developpement-de-lia.html",
+  "date": "2026-12-19T08:55:31+00:00",
+  "resume": "Après trois ans à la tête de l’équipe chargée de décrypter le fonctionnement des intelligences artificielles de Google DeepMind, Neel Nanda a annoncé sa démission. Le chercheur estime que les progrès de l’IA sont tels que les scientifiques pourraient bientôt perdre l’un de leurs principaux moyens de surveiller ces…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 4,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "google"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lemagit"
+  ],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:10.620378+00:00"
+ },
+ {
+  "id": "b8858c32e60e",
+  "source": "theverge",
+  "titre": "ChatGPT’s Skydive voice control is now on Windows",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "date": "2026-12-18T23:04:08+00:00",
+  "resume": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 40,
+  "criteres": {
+   "source": 29.8,
+   "criticite": 10,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "launch",
+    "openai"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:16.342862+00:00"
+ },
+ {
   "id": "80cfcbb2229e",
   "source": "numerama",
   "titre": "« Je ne prends pas cette décision à la légère » : accusée de « sabotage », Anthropic va brider davantage Claude pour freiner la course à l’IA, sauf dans ses propres laboratoires",
@@ -617,7 +652,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 29.2,
+   "source": 29.4,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -649,7 +684,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 29.2,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -680,7 +715,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 29.2,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -711,7 +746,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 29.2,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -731,39 +766,6 @@
   "collecte": "2026-12-20T10:37:13.689744+00:00"
  },
  {
-  "id": "5de976478ede",
-  "source": "theverge",
-  "titre": "When we look at AI all we see is ourselves",
-  "lien": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-  "date": "2026-12-19T00:43:06+00:00",
-  "resume": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 36,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lmi"
-  ],
-  "iteration": 14,
-  "collecte": "2026-12-21T12:41:58.835243+00:00"
- },
- {
   "id": "0f70c014398e",
   "source": "theverge",
   "titre": "Our favorite Installer things of 2026",
@@ -775,9 +777,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 35,
+  "score": 36,
   "criteres": {
-   "source": 29.4,
+   "source": 29.8,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -797,6 +799,41 @@
   "collecte": "2026-12-20T10:37:19.867812+00:00"
  },
  {
+  "id": "dbd2fdf1c36c",
+  "source": "zataz",
+  "titre": "Banque alimentaire : une fuite de données revendiquée",
+  "lien": "https://www.zataz.com/banque-alimentaire-pirate/",
+  "date": "2026-12-19T11:42:24+00:00",
+  "resume": "Une fuite présumée expose des données personnelles et sociales attribuées aux bénéficiaires de la Banque alimentaire. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 27.6,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "fuite"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 13,
+  "collecte": "2026-12-20T10:37:09.957835+00:00"
+ },
+ {
   "id": "27b33eba14ef",
   "source": "numerama",
   "titre": "À l’occasion de la sortie d’Avengers: Doomsday, on a classé les 5 films Avengers du pire au meilleur",
@@ -808,7 +845,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 29.2,
+   "source": 29.4,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -843,7 +880,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 29.2,
+   "source": 29.4,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -872,9 +909,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 33,
+  "score": 32,
   "criteres": {
-   "source": 32.8,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -892,41 +929,6 @@
   "collecte": "2026-12-20T10:37:15.901722+00:00"
  },
  {
-  "id": "dbd2fdf1c36c",
-  "source": "zataz",
-  "titre": "Banque alimentaire : une fuite de données revendiquée",
-  "lien": "https://www.zataz.com/banque-alimentaire-pirate/",
-  "date": "2026-12-19T11:42:24+00:00",
-  "resume": "Une fuite présumée expose des données personnelles et sociales attribuées aux bénéficiaires de la Banque alimentaire. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 32,
-  "criteres": {
-   "source": 26.4,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "fuite"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 13,
-  "collecte": "2026-12-20T10:37:09.957835+00:00"
- },
- {
   "id": "febe2afb1fe8",
   "source": "theregister",
   "titre": "Never-before-seen cyberweapon used in US water system attacks",
@@ -942,7 +944,7 @@
   ],
   "score": 31,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -971,7 +973,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.2,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1002,7 +1004,7 @@
   ],
   "score": 29,
   "criteres": {
-   "source": 29.2,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1035,7 +1037,7 @@
   ],
   "score": 29,
   "criteres": {
-   "source": 29.2,
+   "source": 29.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1064,9 +1066,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 26,
+  "score": 28,
   "criteres": {
-   "source": 26.4,
+   "source": 27.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1095,9 +1097,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 26,
+  "score": 28,
   "criteres": {
-   "source": 26.4,
+   "source": 27.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1124,9 +1126,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 26,
+  "score": 28,
   "criteres": {
-   "source": 26.4,
+   "source": 27.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1155,9 +1157,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 26,
+  "score": 27,
   "criteres": {
-   "source": 29.4,
+   "source": 29.8,
    "criticite": 18,
    "corroboration": 14,
    "bruit": -35,
@@ -1194,7 +1196,7 @@
   "sous_themes": [],
   "score": 1,
   "criteres": {
-   "source": 36.0,
+   "source": 35.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

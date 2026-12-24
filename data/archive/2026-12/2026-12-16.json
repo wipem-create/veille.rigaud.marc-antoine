@@ -15,7 +15,7 @@
   ],
   "score": 89,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 35,
    "corroboration": 20,
    "bruit": 0,
@@ -59,7 +59,7 @@
   ],
   "score": 89,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 35,
    "corroboration": 20,
    "bruit": 0,
@@ -76,9 +76,8 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 4,
   "corrobore_par": [
-   "darkreading",
    "itconnect",
    "securityweek",
    "theregister"
@@ -102,7 +101,7 @@
   ],
   "score": 79,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -144,7 +143,7 @@
   ],
   "score": 76,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -160,8 +159,9 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
+   "bleeping",
    "certfr",
    "itconnect",
    "securityweek",
@@ -186,7 +186,7 @@
   ],
   "score": 75,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 27,
    "corroboration": 14,
    "bruit": 0,
@@ -226,7 +226,7 @@
   ],
   "score": 71,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 17,
    "corroboration": 20,
    "bruit": 0,
@@ -241,55 +241,15 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "heise",
    "itconnect",
+   "numerama",
    "securityweek"
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:56.900715+00:00"
- },
- {
-  "id": "176040ef3f67",
-  "source": "elastic",
-  "titre": "How the Elastic InfoSec team collects Linux security telemetry from 2 million containers a day with Auditbeat",
-  "lien": "https://www.elastic.co/security-labs/blog/auditbeat-linux-cloud-server-monitoring",
-  "date": "2026-12-16T15:30:00+00:00",
-  "resume": "The Auditbeat detections our SIEM runs, the zero day they caught, how our SRE teams deploy it on Kubernetes and Terraform, and a starter config you can run on your own Linux servers.",
-  "horizon": "H3",
-  "themes": [
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:Détection & threat hunting",
-   "H3:SOC & SIEM"
-  ],
-  "score": 66,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 14,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "siem",
-    "detection"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "certfr",
-   "securityweek",
-   "silicon"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.157668+00:00"
  },
  {
   "id": "bc7106c8a7c4",
@@ -309,7 +269,7 @@
   ],
   "score": 64,
   "criteres": {
-   "source": 30.1,
+   "source": 30.0,
    "criticite": 14,
    "corroboration": 20,
    "bruit": 0,
@@ -337,6 +297,47 @@
   "collecte": "2026-12-18T10:57:53.351572+00:00"
  },
  {
+  "id": "176040ef3f67",
+  "source": "elastic",
+  "titre": "How the Elastic InfoSec team collects Linux security telemetry from 2 million containers a day with Auditbeat",
+  "lien": "https://www.elastic.co/security-labs/blog/auditbeat-linux-cloud-server-monitoring",
+  "date": "2026-12-16T15:30:00+00:00",
+  "resume": "The Auditbeat detections our SIEM runs, the zero day they caught, how our SRE teams deploy it on Kubernetes and Terraform, and a starter config you can run on your own Linux servers.",
+  "horizon": "H3",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Détection & threat hunting",
+   "H3:SOC & SIEM"
+  ],
+  "score": 64,
+  "criteres": {
+   "source": 30.0,
+   "criticite": 14,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "siem",
+    "detection"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "certfr",
+   "securityweek",
+   "silicon"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.157668+00:00"
+ },
+ {
   "id": "32828e9e3751",
   "source": "lmi",
   "titre": "Oracle corrige une faille critique vieille de 24 ans dans Oracle Database",
@@ -352,7 +353,7 @@
   ],
   "score": 61,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -392,7 +393,7 @@
   ],
   "score": 61,
   "criteres": {
-   "source": 36.0,
+   "source": 35.9,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -432,7 +433,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 25,
    "corroboration": 0,
    "bruit": 0,
@@ -470,7 +471,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 33.1,
+   "source": 32.9,
    "criticite": 12,
    "corroboration": 14,
    "bruit": 0,
@@ -509,7 +510,7 @@
   ],
   "score": 58,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 9,
    "corroboration": 14,
    "bruit": 0,
@@ -572,6 +573,87 @@
   "collecte": "2026-12-18T10:57:49.208456+00:00"
  },
  {
+  "id": "30892329e164",
+  "source": "theverge",
+  "titre": "OpenAI thinks AI agents need to get simpler",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+  "date": "2026-12-16T18:36:51+00:00",
+  "resume": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Marché & industrie"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 29.8,
+   "criticite": 12,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "agent",
+    "openai"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.646170+00:00"
+ },
+ {
+  "id": "bb6705441c29",
+  "source": "actuia",
+  "titre": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
+  "lien": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
+  "date": "2026-12-16T17:12:00+00:00",
+  "resume": "Dust 9B, modèle à poids ouverts du laboratoire français Sandflow, réservé aux usages non commerciaux, génère des objets 3D sous forme de programmes Python qu'on modifie en changeant un nombre. Sur 3DCodeBench, une épreuve de reconstruction d'objets d'après quatre vues, Sandflow le mesure à un centième de Claude Opus…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 30.0,
+   "criticite": 5,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "français"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "heise",
+   "lemagit",
+   "numerama",
+   "theverge",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:53.351572+00:00"
+ },
+ {
   "id": "2f33daaca6d7",
   "source": "certfr",
   "titre": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
@@ -585,9 +667,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 34.9,
+   "source": 34.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -623,9 +705,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 34.9,
+   "source": 34.2,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -650,47 +732,6 @@
   "collecte": "2026-12-18T10:57:49.357874+00:00"
  },
  {
-  "id": "bb6705441c29",
-  "source": "actuia",
-  "titre": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
-  "lien": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
-  "date": "2026-12-16T17:12:00+00:00",
-  "resume": "Dust 9B, modèle à poids ouverts du laboratoire français Sandflow, réservé aux usages non commerciaux, génère des objets 3D sous forme de programmes Python qu'on modifie en changeant un nombre. Sur 3DCodeBench, une épreuve de reconstruction d'objets d'après quatre vues, Sandflow le mesure à un centième de Claude Opus…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 30.1,
-   "criticite": 5,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "français"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "heise",
-   "lemagit",
-   "numerama",
-   "theverge",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:53.351572+00:00"
- },
- {
   "id": "9c3c1e79d47e",
   "source": "thn",
   "titre": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
@@ -707,7 +748,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -719,11 +760,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 7,
   "corrobore_par": [
    "bleeping",
    "darkreading",
    "heise",
+   "mittr",
    "sans",
    "theverge"
   ],
@@ -748,7 +790,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -782,7 +824,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -817,7 +859,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -851,7 +893,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -874,6 +916,45 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
+  "id": "0d725b944e42",
+  "source": "theverge",
+  "titre": "Google scraps plan to force schools to allow AI summaries to use search",
+  "lien": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+  "date": "2026-12-16T20:13:54+00:00",
+  "resume": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 54,
+  "criteres": {
+   "source": 29.8,
+   "criticite": 4,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "google"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "bleeping",
+   "lebigdata",
+   "mittr",
+   "numerama",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.646170+00:00"
+ },
+ {
   "id": "524e295f8935",
   "source": "lmi",
   "titre": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
@@ -889,7 +970,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -927,7 +1008,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.1,
+   "source": 32.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -966,7 +1047,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.1,
+   "source": 32.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -988,44 +1069,6 @@
   "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
-  "id": "0d725b944e42",
-  "source": "theverge",
-  "titre": "Google scraps plan to force schools to allow AI summaries to use search",
-  "lien": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-  "date": "2026-12-16T20:13:54+00:00",
-  "resume": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 53,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 4,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "google"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "bleeping",
-   "lebigdata",
-   "numerama",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.646170+00:00"
- },
- {
   "id": "1e38d0f8855c",
   "source": "lemagit",
   "titre": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
@@ -1043,7 +1086,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 17,
    "corroboration": 0,
    "bruit": 0,
@@ -1079,7 +1122,7 @@
   ],
   "score": 51,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1157,7 +1200,7 @@
   ],
   "score": 51,
   "criteres": {
-   "source": 30.7,
+   "source": 30.9,
    "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
@@ -1189,7 +1232,7 @@
   "sous_themes": [],
   "score": 51,
   "criteres": {
-   "source": 30.7,
+   "source": 30.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1267,7 +1310,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 14,
    "corroboration": 0,
    "bruit": 0,
@@ -1288,185 +1331,6 @@
   "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
-  "id": "30892329e164",
-  "source": "theverge",
-  "titre": "OpenAI thinks AI agents need to get simpler",
-  "lien": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-  "date": "2026-12-16T18:36:51+00:00",
-  "resume": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Marché & industrie"
-  ],
-  "score": 48,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 12,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "agent",
-    "openai"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "securityweek"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.646170+00:00"
- },
- {
-  "id": "cc4186f52b6a",
-  "source": "heise",
-  "titre": "Code-Diebstahl per Webcam: KI-Modell löst Diskussionen aus",
-  "lien": "https://www.heise.de/news/KI-soll-iPhone-Code-allein-aus-Tippbewegungen-erraten-11563561.html",
-  "date": "2026-12-16T16:13:00+00:00",
-  "resume": "Im Netz kursiert ein Video, in dem iPhone-Codes anhand von Tipp-Handbewegungen ermittelt werden. Ganz so einfach ist es jedoch nicht.",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 47,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "itconnect",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:54.957008+00:00"
- },
- {
-  "id": "6c19b7f96601",
-  "source": "heise",
-  "titre": "Oracle verteilt 305 Softwareflicken am Dezember-Patchday",
-  "lien": "https://www.heise.de/news/Oracle-Patchday-305-Sicherheitspatches-fuer-diverse-Programme-11562920.html",
-  "date": "2026-12-16T10:59:00+00:00",
-  "resume": "Oracle verteilt am Dezember-Patchday mehr als 300 Flicken, die teils kritische Sicherheitslücken in diverser Software schließen.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 47,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:54.957008+00:00"
- },
- {
-  "id": "52b179d7f5c9",
-  "source": "heise",
-  "titre": "BSI zeigt Hinweis auf Schadsoftware auf betroffenen Geräten",
-  "lien": "https://www.heise.de/news/BSI-zeigt-Hinweis-auf-Schadsoftware-auf-betroffenen-Geraeten-11562778.html",
-  "date": "2026-12-16T10:27:00+00:00",
-  "resume": "Das BSI warnt auf Geräten, die mit der Malware Keenadu infiziert sind, mit einem Pop-up vor der Infektion. Der BfDI stimmt zu.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT"
-  ],
-  "score": 47,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:54.957008+00:00"
- },
- {
-  "id": "7f6ef1918ad8",
-  "source": "heise",
-  "titre": "Australien: Leere Regale in Woolworths-Filialen, Onlineshopping gestoppt",
-  "lien": "https://www.heise.de/news/Woolworths-Cyberangriffe-leeren-die-Regale-in-australischen-Supermaerkten-11562748.html",
-  "date": "2026-12-16T10:22:00+00:00",
-  "resume": "Nach zwei Cyberangriffen kämpft Woolworths in Australien und Neuseeland mit Logistikproblemen, viele Regale sind leer. Das Onlineshopping wurde ganz gestoppt.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 47,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "securityweek",
-   "theregister"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:54.957008+00:00"
- },
- {
   "id": "00d28ac81066",
   "source": "darkreading",
   "titre": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
@@ -1482,7 +1346,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 33.1,
+   "source": 32.9,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1516,7 +1380,7 @@
   "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 33.1,
+   "source": 32.9,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1535,6 +1399,181 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:57.308789+00:00"
+ },
+ {
+  "id": "cc4186f52b6a",
+  "source": "heise",
+  "titre": "Code-Diebstahl per Webcam: KI-Modell löst Diskussionen aus",
+  "lien": "https://www.heise.de/news/KI-soll-iPhone-Code-allein-aus-Tippbewegungen-erraten-11563561.html",
+  "date": "2026-12-16T16:13:00+00:00",
+  "resume": "Im Netz kursiert ein Video, in dem iPhone-Codes anhand von Tipp-Handbewegungen ermittelt werden. Ganz so einfach ist es jedoch nicht.",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 46,
+  "criteres": {
+   "source": 32.0,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "itconnect",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:54.957008+00:00"
+ },
+ {
+  "id": "6c19b7f96601",
+  "source": "heise",
+  "titre": "Oracle verteilt 305 Softwareflicken am Dezember-Patchday",
+  "lien": "https://www.heise.de/news/Oracle-Patchday-305-Sicherheitspatches-fuer-diverse-Programme-11562920.html",
+  "date": "2026-12-16T10:59:00+00:00",
+  "resume": "Oracle verteilt am Dezember-Patchday mehr als 300 Flicken, die teils kritische Sicherheitslücken in diverser Software schließen.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 46,
+  "criteres": {
+   "source": 32.0,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:54.957008+00:00"
+ },
+ {
+  "id": "52b179d7f5c9",
+  "source": "heise",
+  "titre": "BSI zeigt Hinweis auf Schadsoftware auf betroffenen Geräten",
+  "lien": "https://www.heise.de/news/BSI-zeigt-Hinweis-auf-Schadsoftware-auf-betroffenen-Geraeten-11562778.html",
+  "date": "2026-12-16T10:27:00+00:00",
+  "resume": "Das BSI warnt auf Geräten, die mit der Malware Keenadu infiziert sind, mit einem Pop-up vor der Infektion. Der BfDI stimmt zu.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT"
+  ],
+  "score": 46,
+  "criteres": {
+   "source": 32.0,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:54.957008+00:00"
+ },
+ {
+  "id": "7f6ef1918ad8",
+  "source": "heise",
+  "titre": "Australien: Leere Regale in Woolworths-Filialen, Onlineshopping gestoppt",
+  "lien": "https://www.heise.de/news/Woolworths-Cyberangriffe-leeren-die-Regale-in-australischen-Supermaerkten-11562748.html",
+  "date": "2026-12-16T10:22:00+00:00",
+  "resume": "Nach zwei Cyberangriffen kämpft Woolworths in Australien und Neuseeland mit Logistikproblemen, viele Regale sind leer. Das Onlineshopping wurde ganz gestoppt.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 46,
+  "criteres": {
+   "source": 32.0,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "securityweek",
+   "theregister"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:54.957008+00:00"
+ },
+ {
+  "id": "d2ecb7db0a11",
+  "source": "mittr",
+  "titre": "Making data security an advantage in the AI era",
+  "lien": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+  "date": "2026-12-16T13:00:00+00:00",
+  "resume": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 46,
+  "criteres": {
+   "source": 33.6,
+   "criticite": 12,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "security"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.441971+00:00"
  },
  {
   "id": "eed1e5b650aa",
@@ -1577,6 +1616,43 @@
   "collecte": "2026-12-18T10:57:49.208456+00:00"
  },
  {
+  "id": "e3710ea987f1",
+  "source": "theverge",
+  "titre": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+  "lien": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+  "date": "2026-12-16T22:15:17+00:00",
+  "resume": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 45,
+  "criteres": {
+   "source": 29.8,
+   "criticite": 8,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.646170+00:00"
+ },
+ {
   "id": "d9568a28a30a",
   "source": "silicon",
   "titre": "Les bots génèrent 60 % des requêtes HTML en 2026",
@@ -1592,7 +1668,7 @@
   ],
   "score": 44,
   "criteres": {
-   "source": 30.3,
+   "source": 30.5,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1624,7 +1700,7 @@
   "sous_themes": [],
   "score": 44,
   "criteres": {
-   "source": 30.3,
+   "source": 30.5,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1693,7 +1769,7 @@
   ],
   "score": 44,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1713,78 +1789,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
-  "id": "d2ecb7db0a11",
-  "source": "mittr",
-  "titre": "Making data security an advantage in the AI era",
-  "lien": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-  "date": "2026-12-16T13:00:00+00:00",
-  "resume": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 44,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 12,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "security"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.441971+00:00"
- },
- {
-  "id": "e3710ea987f1",
-  "source": "theverge",
-  "titre": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-  "lien": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-  "date": "2026-12-16T22:15:17+00:00",
-  "resume": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 44,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 8,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.646170+00:00"
  },
  {
   "id": "41f602c86619",
@@ -1839,7 +1843,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -1857,6 +1861,37 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:50.067164+00:00"
+ },
+ {
+  "id": "615accb2a9a4",
+  "source": "mittr",
+  "titre": "Bots have taken over the internet. The data confirms it",
+  "lien": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+  "date": "2026-12-16T14:00:00+00:00",
+  "resume": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire…",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 41,
+  "criteres": {
+   "source": 33.6,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lebigdata"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.441971+00:00"
  },
  {
   "id": "abae200f4bea",
@@ -1932,9 +1967,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 40,
+  "score": 39,
   "criteres": {
-   "source": 32.8,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1954,37 +1989,6 @@
   "collecte": "2026-12-18T10:57:54.957008+00:00"
  },
  {
-  "id": "615accb2a9a4",
-  "source": "mittr",
-  "titre": "Bots have taken over the internet. The data confirms it",
-  "lien": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-  "date": "2026-12-16T14:00:00+00:00",
-  "resume": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire…",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [],
-  "score": 39,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lebigdata"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.441971+00:00"
- },
- {
   "id": "a70c802174ab",
   "source": "theregister",
   "titre": "OpenAI floats a technique that makes exploits become more effective as they run",
@@ -2002,7 +2006,7 @@
   ],
   "score": 38,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2033,7 +2037,7 @@
   "sous_themes": [],
   "score": 38,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2064,7 +2068,7 @@
   "sous_themes": [],
   "score": 37,
   "criteres": {
-   "source": 30.3,
+   "source": 30.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2099,7 +2103,7 @@
   ],
   "score": 37,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2135,7 +2139,7 @@
   ],
   "score": 36,
   "criteres": {
-   "source": 30.1,
+   "source": 30.0,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2155,39 +2159,6 @@
   "collecte": "2026-12-18T10:57:53.351572+00:00"
  },
  {
-  "id": "652fc3b9fdf7",
-  "source": "lemagit",
-  "titre": "IA : la communauté fait ses adieux à TensorFlow",
-  "lien": "https://www.lemagit.fr/actualites/366655994/IA-la-communaute-fait-ses-adieux-a-TensorFlow",
-  "date": "2026-12-16T07:11:00+00:00",
-  "resume": "The Register a mis en lumière une information publique depuis le mois de mars 2026 : la fin du développement actif de TensorFlow. Si l’outil ne disparaît pas dans l’immédiat, les professionnels estiment que l’entrée en mode maintenance semblait inévitable face à la popularité de PyTorch.",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.7,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:50.067164+00:00"
- },
- {
   "id": "d6810d6fbd77",
   "source": "theverge",
   "titre": "Photoshop and Lightroom will let you disable generative AI",
@@ -2199,9 +2170,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 35,
+  "score": 36,
   "criteres": {
-   "source": 29.4,
+   "source": 29.8,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2219,6 +2190,39 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:58.646170+00:00"
+ },
+ {
+  "id": "652fc3b9fdf7",
+  "source": "lemagit",
+  "titre": "IA : la communauté fait ses adieux à TensorFlow",
+  "lien": "https://www.lemagit.fr/actualites/366655994/IA-la-communaute-fait-ses-adieux-a-TensorFlow",
+  "date": "2026-12-16T07:11:00+00:00",
+  "resume": "The Register a mis en lumière une information publique depuis le mois de mars 2026 : la fin du développement actif de TensorFlow. Si l’outil ne disparaît pas dans l’immédiat, les professionnels estiment que l’entrée en mode maintenance semblait inévitable face à la popularité de PyTorch.",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.9,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
   "id": "5a015ce2d00f",
@@ -2239,7 +2243,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2268,7 +2272,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2284,6 +2288,70 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:56.900715+00:00"
+ },
+ {
+  "id": "81910bb475a4",
+  "source": "mittr",
+  "titre": "Modernizing enterprise infrastructure for AI",
+  "lien": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+  "date": "2026-12-16T13:30:00+00:00",
+  "resume": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 34,
+  "criteres": {
+   "source": 33.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.441971+00:00"
+ },
+ {
+  "id": "9275ebe2ac62",
+  "source": "theverge",
+  "titre": "You can talk to Muse on Meta’s AI smart glasses now",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+  "date": "2026-12-16T18:00:15+00:00",
+  "resume": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 34,
+  "criteres": {
+   "source": 29.8,
+   "criticite": 4,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "meta"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.646170+00:00"
  },
  {
   "id": "2809d4f3d175",
@@ -2390,9 +2458,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 33,
+  "score": 32,
   "criteres": {
-   "source": 32.8,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2419,9 +2487,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 33,
+  "score": 32,
   "criteres": {
-   "source": 32.8,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2448,9 +2516,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 33,
+  "score": 32,
   "criteres": {
-   "source": 32.8,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2481,9 +2549,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 33,
+  "score": 32,
   "criteres": {
-   "source": 32.8,
+   "source": 32.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2510,70 +2578,6 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 33,
-  "criteres": {
-   "source": 32.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:54.957008+00:00"
- },
- {
-  "id": "9275ebe2ac62",
-  "source": "theverge",
-  "titre": "You can talk to Muse on Meta’s AI smart glasses now",
-  "lien": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-  "date": "2026-12-16T18:00:15+00:00",
-  "resume": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 33,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 4,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "meta"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.646170+00:00"
- },
- {
-  "id": "81910bb475a4",
-  "source": "mittr",
-  "titre": "Modernizing enterprise infrastructure for AI",
-  "lien": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-  "date": "2026-12-16T13:30:00+00:00",
-  "resume": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
   "score": 32,
   "criteres": {
    "source": 32.0,
@@ -2591,7 +2595,7 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.441971+00:00"
+  "collecte": "2026-12-18T10:57:54.957008+00:00"
  },
  {
   "id": "26f5fd54cedf",
@@ -2607,7 +2611,7 @@
   "sous_themes": [],
   "score": 31,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2638,7 +2642,7 @@
   ],
   "score": 31,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2667,7 +2671,7 @@
   "sous_themes": [],
   "score": 31,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2696,7 +2700,7 @@
   "sous_themes": [],
   "score": 31,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2729,7 +2733,7 @@
   ],
   "score": 30,
   "criteres": {
-   "source": 30.3,
+   "source": 30.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2760,7 +2764,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 30.3,
+   "source": 30.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2789,9 +2793,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 29,
+  "score": 27,
   "criteres": {
-   "source": 28.9,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2818,9 +2822,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 29,
+  "score": 27,
   "criteres": {
-   "source": 28.9,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2910,7 +2914,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

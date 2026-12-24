@@ -15,7 +15,7 @@
   ],
   "score": 68,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 23,
    "corroboration": 14,
    "bruit": 0,
@@ -52,9 +52,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 66,
+  "score": 65,
   "criteres": {
-   "source": 34.9,
+   "source": 34.2,
    "criticite": 17,
    "corroboration": 14,
    "bruit": 0,
@@ -96,7 +96,7 @@
   ],
   "score": 64,
   "criteres": {
-   "source": 30.1,
+   "source": 30.0,
    "criticite": 27,
    "corroboration": 7,
    "bruit": 0,
@@ -137,7 +137,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 13,
    "corroboration": 14,
    "bruit": 0,
@@ -176,7 +176,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 33.1,
+   "source": 32.9,
    "criticite": 20,
    "corroboration": 7,
    "bruit": 0,
@@ -210,7 +210,7 @@
   "sous_themes": [],
   "score": 58,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -249,7 +249,7 @@
   ],
   "score": 58,
   "criteres": {
-   "source": 31.1,
+   "source": 31.2,
    "criticite": 13,
    "corroboration": 14,
    "bruit": 0,
@@ -288,7 +288,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 30.3,
+   "source": 30.5,
    "criticite": 11,
    "corroboration": 14,
    "bruit": 0,
@@ -327,7 +327,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 33.1,
+   "source": 32.9,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -350,47 +350,6 @@
   "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
-  "id": "385b5f32f96e",
-  "source": "elastic",
-  "titre": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
-  "lien": "https://www.elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning",
-  "date": "2026-12-11T16:45:00+00:00",
-  "resume": "Elastic Defend now detects encryptors nobody has seen before on your Linux servers, and lets you turn what your team learns from one incident into a memory detection that runs across the fleet.",
-  "horizon": "H3",
-  "themes": [
-   "H1",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Rançongiciels & extorsion",
-   "H3:Détection & threat hunting",
-   "H3:Journalisation & supervision",
-   "H3:Réponse à incident & forensic"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 22,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "yara",
-    "scanning",
-    "new"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.157668+00:00"
- },
- {
   "id": "356af078b471",
   "source": "lmi",
   "titre": "Microsoft publie un correctif d'urgence pour une faille exploitée dans IIS",
@@ -406,7 +365,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
@@ -438,7 +397,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -477,7 +436,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 22,
    "corroboration": 0,
    "bruit": 0,
@@ -512,7 +471,7 @@
   "sous_themes": [],
   "score": 52,
   "criteres": {
-   "source": 33.1,
+   "source": 32.9,
    "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
@@ -534,6 +493,47 @@
   "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
+  "id": "385b5f32f96e",
+  "source": "elastic",
+  "titre": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
+  "lien": "https://www.elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning",
+  "date": "2026-12-11T16:45:00+00:00",
+  "resume": "Elastic Defend now detects encryptors nobody has seen before on your Linux servers, and lets you turn what your team learns from one incident into a memory detection that runs across the fleet.",
+  "horizon": "H3",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion",
+   "H3:Détection & threat hunting",
+   "H3:Journalisation & supervision",
+   "H3:Réponse à incident & forensic"
+  ],
+  "score": 52,
+  "criteres": {
+   "source": 30.0,
+   "criticite": 22,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "yara",
+    "scanning",
+    "new"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.157668+00:00"
+ },
+ {
   "id": "4fba8465ab9b",
   "source": "silicon",
   "titre": "Cybersécurité : accord en CMP pour transposer NIS 2, DORA et REC",
@@ -547,7 +547,7 @@
   ],
   "score": 50,
   "criteres": {
-   "source": 30.3,
+   "source": 30.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -582,9 +582,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 49,
+  "score": 48,
   "criteres": {
-   "source": 34.9,
+   "source": 34.2,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -621,7 +621,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -690,7 +690,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 31.1,
+   "source": 31.2,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -724,9 +724,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 42,
+  "score": 41,
   "criteres": {
-   "source": 34.9,
+   "source": 34.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -759,9 +759,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 42,
+  "score": 41,
   "criteres": {
-   "source": 34.9,
+   "source": 34.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -796,9 +796,9 @@
    "H1:Vulnérabilités & correctifs",
    "H3:SOC & SIEM"
   ],
-  "score": 42,
+  "score": 41,
   "criteres": {
-   "source": 34.9,
+   "source": 34.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -831,9 +831,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 42,
+  "score": 41,
   "criteres": {
-   "source": 34.9,
+   "source": 34.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -866,9 +866,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 42,
+  "score": 41,
   "criteres": {
-   "source": 34.9,
+   "source": 34.2,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -903,7 +903,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 30.3,
+   "source": 30.5,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
@@ -940,7 +940,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 30.1,
+   "source": 30.0,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -972,7 +972,7 @@
   "sous_themes": [],
   "score": 39,
   "criteres": {
-   "source": 30.1,
+   "source": 30.0,
    "criticite": 9,
    "corroboration": 0,
    "bruit": 0,
@@ -1009,7 +1009,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 30.7,
+   "source": 30.9,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -1029,44 +1029,6 @@
   "collecte": "2026-12-22T12:27:54.680154+00:00"
  },
  {
-  "id": "1f0f37aca37a",
-  "source": "elastic",
-  "titre": "36 hours, no isolation: Automating containment for agentic attacks",
-  "lien": "https://www.elastic.co/security-labs/threat-command/agentic-attack-endpoint-telemetry-detection",
-  "date": "2026-12-11T11:54:42+00:00",
-  "resume": "Task identifiers like i39350_secrets and echo banners tied 15,000 Elastic Defend behavior alerts to four suspected agentic sessions, and we published the ES|QL rule that catches them.",
-  "horizon": "H3",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H3:Automatisation & IA au SOC",
-   "H3:Durcissement & DevSecOps"
-  ],
-  "score": 38,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.157668+00:00"
- },
- {
   "id": "453d4a29c8bd",
   "source": "theregister",
   "titre": "GAIA-X needs a product, a price, and a support desk. Fast",
@@ -1078,7 +1040,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -1098,6 +1060,44 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
+  "id": "1f0f37aca37a",
+  "source": "elastic",
+  "titre": "36 hours, no isolation: Automating containment for agentic attacks",
+  "lien": "https://www.elastic.co/security-labs/threat-command/agentic-attack-endpoint-telemetry-detection",
+  "date": "2026-12-11T11:54:42+00:00",
+  "resume": "Task identifiers like i39350_secrets and echo banners tied 15,000 Elastic Defend behavior alerts to four suspected agentic sessions, and we published the ES|QL rule that catches them.",
+  "horizon": "H3",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H3:Automatisation & IA au SOC",
+   "H3:Durcissement & DevSecOps"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 30.0,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.157668+00:00"
+ },
+ {
   "id": "4b5457b6b309",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
@@ -1111,9 +1111,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 34.9,
+   "source": 34.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1144,9 +1144,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 34.9,
+   "source": 34.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1177,9 +1177,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 34.9,
+   "source": 34.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1210,9 +1210,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 34.9,
+   "source": 34.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1243,9 +1243,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 34.9,
+   "source": 34.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1276,9 +1276,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 34.9,
+   "source": 34.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1309,9 +1309,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 34.9,
+   "source": 34.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1342,9 +1342,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 34.9,
+   "source": 34.2,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1371,9 +1371,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 34,
   "criteres": {
-   "source": 32.0,
+   "source": 33.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1404,7 +1404,7 @@
   ],
   "score": 31,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1433,7 +1433,7 @@
   "sous_themes": [],
   "score": 31,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1499,7 +1499,7 @@
   "sous_themes": [],
   "score": 31,
   "criteres": {
-   "source": 30.7,
+   "source": 30.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1528,7 +1528,7 @@
   "sous_themes": [],
   "score": 31,
   "criteres": {
-   "source": 30.7,
+   "source": 30.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1561,7 +1561,7 @@
   ],
   "score": 30,
   "criteres": {
-   "source": 30.3,
+   "source": 30.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1588,9 +1588,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 29,
+  "score": 27,
   "criteres": {
-   "source": 28.9,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1619,9 +1619,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 29,
+  "score": 27,
   "criteres": {
-   "source": 28.9,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,

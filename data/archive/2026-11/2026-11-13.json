@@ -22,7 +22,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
@@ -45,45 +45,6 @@
   "collecte": "2026-11-27T14:45:34.108628+00:00"
  },
  {
-  "id": "de495a7f87ff",
-  "source": "elastic",
-  "titre": "56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion",
-  "lien": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion",
-  "date": "2026-11-13T15:27:20+00:00",
-  "resume": "A CyberStrikeAI server spent 16 days in four AWS accounts using eight identities, and the CloudTrail record shows why six detection rules each caught only part of it.",
-  "horizon": "H3",
-  "themes": [
-   "H1",
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H3:Détection & threat hunting"
-  ],
-  "score": 50,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 18,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "detection rules",
-    "detection"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.077263+00:00"
- },
- {
   "id": "74c2f0ce3f00",
   "source": "msft",
   "titre": "SCKit abuses ScreenConnect to deploy remote access and target technician sessions",
@@ -99,7 +60,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 31.1,
+   "source": 31.2,
    "criticite": 18,
    "corroboration": 0,
    "bruit": 0,
@@ -120,6 +81,45 @@
   "collecte": "2026-11-27T14:45:43.836765+00:00"
  },
  {
+  "id": "de495a7f87ff",
+  "source": "elastic",
+  "titre": "56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion",
+  "lien": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion",
+  "date": "2026-11-13T15:27:20+00:00",
+  "resume": "A CyberStrikeAI server spent 16 days in four AWS accounts using eight identities, and the CloudTrail record shows why six detection rules each caught only part of it.",
+  "horizon": "H3",
+  "themes": [
+   "H1",
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H3:Détection & threat hunting"
+  ],
+  "score": 48,
+  "criteres": {
+   "source": 30.0,
+   "criticite": 18,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "detection rules",
+    "detection"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:44.077263+00:00"
+ },
+ {
   "id": "f3fd7552fca3",
   "source": "elastic",
   "titre": "Inside the loop: Five AI attack frameworks that never ask permission",
@@ -135,9 +135,9 @@
    "H2:Modèles & recherche",
    "H3:Automatisation & IA au SOC"
   ],
-  "score": 45,
+  "score": 43,
   "criteres": {
-   "source": 31.8,
+   "source": 30.0,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -145,7 +145,7 @@
     "agent"
    ]
   },
-  "retenu": true,
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
@@ -174,7 +174,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 33.1,
+   "source": 32.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -211,7 +211,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 33.1,
+   "source": 32.9,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -246,7 +246,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 33.1,
+   "source": 32.9,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -281,7 +281,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 30.3,
+   "source": 30.5,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -314,7 +314,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -343,7 +343,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 30.3,
+   "source": 30.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -374,7 +374,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 30.3,
+   "source": 30.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -407,7 +407,7 @@
   ],
   "score": 30,
   "criteres": {
-   "source": 30.3,
+   "source": 30.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -438,7 +438,7 @@
   "sous_themes": [],
   "score": 30,
   "criteres": {
-   "source": 30.3,
+   "source": 30.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -472,7 +472,7 @@
   ],
   "score": 3,
   "criteres": {
-   "source": 30.7,
+   "source": 30.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": -35,
@@ -509,7 +509,7 @@
   ],
   "score": 3,
   "criteres": {
-   "source": 30.7,
+   "source": 30.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": -35,

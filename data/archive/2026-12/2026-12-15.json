@@ -1,47 +1,5 @@
 [
  {
-  "id": "928ca6903208",
-  "source": "theregister",
-  "titre": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
-  "lien": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
-  "date": "2026-12-15T22:21:04+00:00",
-  "resume": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H3:Durcissement & DevSecOps"
-  ],
-  "score": 70,
-  "criteres": {
-   "source": 31.4,
-   "criticite": 25,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "exploited",
-    "critical",
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
   "id": "4167f132391f",
   "source": "thn",
   "titre": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
@@ -58,7 +16,7 @@
   ],
   "score": 70,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 29,
    "corroboration": 7,
    "bruit": 0,
@@ -101,7 +59,7 @@
   ],
   "score": 67,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 13,
    "corroboration": 20,
    "bruit": 0,
@@ -126,6 +84,47 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
+  "id": "928ca6903208",
+  "source": "theregister",
+  "titre": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+  "lien": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+  "date": "2026-12-15T22:21:04+00:00",
+  "resume": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H3:Durcissement & DevSecOps"
+  ],
+  "score": 63,
+  "criteres": {
+   "source": 30.7,
+   "criticite": 25,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "exploited",
+    "critical",
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
   "id": "baf2bd7541d7",
   "source": "msft",
   "titre": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
@@ -141,7 +140,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 31.1,
+   "source": 31.2,
    "criticite": 24,
    "corroboration": 7,
    "bruit": 0,
@@ -180,7 +179,7 @@
   ],
   "score": 61,
   "criteres": {
-   "source": 33.1,
+   "source": 32.9,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -219,7 +218,7 @@
   ],
   "score": 58,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -259,7 +258,7 @@
   ],
   "score": 57,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -298,7 +297,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 33.1,
+   "source": 32.9,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -332,7 +331,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -371,7 +370,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -383,12 +382,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 9,
+  "corroboration": 10,
   "corrobore_par": [
    "bleeping",
    "certfr",
    "darkreading",
    "huggingface",
+   "lemagit",
    "mittr",
    "numerama",
    "securityweek",
@@ -409,7 +409,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -448,7 +448,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 30.3,
+   "source": 30.5,
    "criticite": 9,
    "corroboration": 14,
    "bruit": 0,
@@ -483,7 +483,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 15,
    "corroboration": 7,
    "bruit": 0,
@@ -522,7 +522,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.1,
+   "source": 32.9,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -562,7 +562,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 30.3,
+   "source": 30.5,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -596,7 +596,7 @@
   "sous_themes": [],
   "score": 51,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -634,7 +634,7 @@
   ],
   "score": 50,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -671,7 +671,7 @@
   ],
   "score": 50,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
@@ -693,42 +693,6 @@
   "collecte": "2026-12-18T10:57:57.899004+00:00"
  },
  {
-  "id": "e4df7c70f289",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans GitLab (15 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
-  "date": "2026-12-15T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 49,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "theregister",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
- },
- {
   "id": "ba4e2d6f3efd",
   "source": "silicon",
   "titre": "Cybersécurité : le Parlement adopte la transposition de NIS 2",
@@ -742,7 +706,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 30.3,
+   "source": 30.5,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -765,24 +729,24 @@
   "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
-  "id": "cbf4e37a6277",
-  "source": "huggingface",
-  "titre": "Building Robust and Domain-Adapted Tabular Foundation Models",
-  "lien": "https://huggingface.co/blog/ibm-research/rad-tfm",
-  "date": "2026-12-15T15:13:08+00:00",
-  "resume": "",
-  "horizon": "H2",
+  "id": "e4df7c70f289",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans GitLab (15 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+  "date": "2026-12-15T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1"
   ],
   "sous_themes": [
-   "H2:Modèles & recherche"
+   "H1:Vulnérabilités & correctifs"
   ],
-  "score": 49,
+  "score": 48,
   "criteres": {
-   "source": 28.9,
+   "source": 34.2,
    "criticite": 0,
-   "corroboration": 20,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": []
   },
@@ -792,15 +756,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 3,
   "corrobore_par": [
-   "heise",
-   "silicon",
-   "theverge",
+   "theregister",
    "thn"
   ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.599530+00:00"
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
  },
  {
   "id": "f42452744253",
@@ -819,7 +781,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 13,
    "corroboration": 0,
    "bruit": 0,
@@ -840,6 +802,40 @@
   "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
+  "id": "9dcaa93dc5f8",
+  "source": "mittr",
+  "titre": "AI taught robots to think. Now they need to learn to move.",
+  "lien": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+  "date": "2026-12-15T08:24:23+00:00",
+  "resume": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 48,
+  "criteres": {
+   "source": 33.6,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "theverge"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.441971+00:00"
+ },
+ {
   "id": "e62a0f132902",
   "source": "actuia",
   "titre": "Les banques qui ont introduit Anthropic en Bourse lancent leur suivi du titre à l'achat",
@@ -855,7 +851,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 30.1,
+   "source": 30.0,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -878,22 +874,24 @@
   "collecte": "2026-12-18T10:57:53.351572+00:00"
  },
  {
-  "id": "9dcaa93dc5f8",
-  "source": "mittr",
-  "titre": "AI taught robots to think. Now they need to learn to move.",
-  "lien": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-  "date": "2026-12-15T08:24:23+00:00",
-  "resume": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
+  "id": "cbf4e37a6277",
+  "source": "huggingface",
+  "titre": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "lien": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "date": "2026-12-15T15:13:08+00:00",
+  "resume": "",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
-  "sous_themes": [],
-  "score": 46,
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 47,
   "criteres": {
-   "source": 32.0,
+   "source": 27.5,
    "criticite": 0,
-   "corroboration": 14,
+   "corroboration": 20,
    "bruit": 0,
    "motifs": []
   },
@@ -903,13 +901,15 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 5,
   "corrobore_par": [
-   "bleeping",
-   "theverge"
+   "heise",
+   "silicon",
+   "theverge",
+   "thn"
   ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.441971+00:00"
+  "collecte": "2026-12-18T10:57:58.599530+00:00"
  },
  {
   "id": "6f1f5b8de716",
@@ -929,7 +929,7 @@
   ],
   "score": 44,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -966,7 +966,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -986,6 +986,44 @@
   "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
+  "id": "e0b1fa7bdb01",
+  "source": "zataz",
+  "titre": "NIS2 et fuites de données : ce que change le texte",
+  "lien": "https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/",
+  "date": "2026-12-15T10:41:15+00:00",
+  "resume": "Le projet de loi Résilience transpose NIS2 et précise l’information du public face aux risques après une fuite de données. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Réglementation & conformité"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 27.6,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "fuite"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "sekoia"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.983220+00:00"
+ },
+ {
   "id": "9c505abaf3cd",
   "source": "lemagit",
   "titre": "Dossier re:Invent26 : AWS veut démontrer qu’il est davantage un artisan de l’IA",
@@ -1001,7 +1039,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1038,7 +1076,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1073,7 +1111,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1106,7 +1144,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 33.1,
+   "source": 32.9,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1126,44 +1164,6 @@
   "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
-  "id": "e0b1fa7bdb01",
-  "source": "zataz",
-  "titre": "NIS2 et fuites de données : ce que change le texte",
-  "lien": "https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/",
-  "date": "2026-12-15T10:41:15+00:00",
-  "resume": "Le projet de loi Résilience transpose NIS2 et précise l’information du public face aux risques après une fuite de données. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Réglementation & conformité"
-  ],
-  "score": 39,
-  "criteres": {
-   "source": 26.4,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "fuite"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "sekoia"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.983220+00:00"
- },
- {
   "id": "311a28563b89",
   "source": "lemagit",
   "titre": "GPT-6.3 Astra : OpenAI doit à nouveau faire ses preuves",
@@ -1179,7 +1179,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 34.7,
+   "source": 34.9,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -1214,7 +1214,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1245,7 +1245,7 @@
   "sous_themes": [],
   "score": 38,
   "criteres": {
-   "source": 32.8,
+   "source": 32.7,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -1276,7 +1276,7 @@
   "sous_themes": [],
   "score": 38,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1296,23 +1296,27 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
-  "id": "966a65caada7",
-  "source": "huggingface",
-  "titre": "Introducing Diffusers.js: local image, video and music generation in your browser",
-  "lien": "https://huggingface.co/blog/diffusersjs",
-  "date": "2026-12-15T00:00:00+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [],
-  "score": 35,
+  "id": "81dcbee81696",
+  "source": "zataz",
+  "titre": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
+  "lien": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
+  "date": "2026-12-15T15:00:04+00:00",
+  "resume": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 34,
   "criteres": {
-   "source": 28.9,
+   "source": 27.6,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "introducing"
+    "fuite"
    ]
   },
   "retenu": false,
@@ -1324,7 +1328,7 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.599530+00:00"
+  "collecte": "2026-12-18T10:57:49.983220+00:00"
  },
  {
   "id": "d8fa01e36269",
@@ -1346,7 +1350,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 34.5,
+   "source": 34.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1379,7 +1383,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 33.1,
+   "source": 32.9,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1397,27 +1401,23 @@
   "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
-  "id": "81dcbee81696",
-  "source": "zataz",
-  "titre": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
-  "lien": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
-  "date": "2026-12-15T15:00:04+00:00",
-  "resume": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 32,
+  "id": "966a65caada7",
+  "source": "huggingface",
+  "titre": "Introducing Diffusers.js: local image, video and music generation in your browser",
+  "lien": "https://huggingface.co/blog/diffusersjs",
+  "date": "2026-12-15T00:00:00+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
   "criteres": {
-   "source": 26.4,
+   "source": 27.5,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "fuite"
+    "introducing"
    ]
   },
   "retenu": false,
@@ -1429,7 +1429,7 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.983220+00:00"
+  "collecte": "2026-12-18T10:57:58.599530+00:00"
  },
  {
   "id": "0873380b1d95",
@@ -1445,7 +1445,7 @@
   ],
   "score": 31,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1479,7 +1479,7 @@
   ],
   "score": 31,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1510,7 +1510,7 @@
   ],
   "score": 30,
   "criteres": {
-   "source": 30.3,
+   "source": 30.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1528,6 +1528,35 @@
   "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
+  "id": "6d845bf025ee",
+  "source": "zataz",
+  "titre": "Une vidéo pornographique publiée sur l’ENT d’un collège",
+  "lien": "https://www.zataz.com/ecole-outil-video/",
+  "date": "2026-12-15T10:16:54+00:00",
+  "resume": "Onze collégiens face à une vidéo porno sur la plateforme où ils consultent leurs devoirs. Bienvenue dans les 1ers outils pro des enfants ! ",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 28,
+  "criteres": {
+   "source": 27.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.983220+00:00"
+ },
+ {
   "id": "6132eef45443",
   "source": "huggingface",
   "titre": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
@@ -1537,9 +1566,9 @@
   "horizon": "H2",
   "themes": [],
   "sous_themes": [],
-  "score": 29,
+  "score": 27,
   "criteres": {
-   "source": 28.9,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1570,9 +1599,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 29,
+  "score": 27,
   "criteres": {
-   "source": 28.9,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1590,35 +1619,6 @@
   "collecte": "2026-12-18T10:57:58.599530+00:00"
  },
  {
-  "id": "6d845bf025ee",
-  "source": "zataz",
-  "titre": "Une vidéo pornographique publiée sur l’ENT d’un collège",
-  "lien": "https://www.zataz.com/ecole-outil-video/",
-  "date": "2026-12-15T10:16:54+00:00",
-  "resume": "Onze collégiens face à une vidéo porno sur la plateforme où ils consultent leurs devoirs. Bienvenue dans les 1ers outils pro des enfants ! ",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 26,
-  "criteres": {
-   "source": 26.4,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.983220+00:00"
- },
- {
   "id": "d071be79fab7",
   "source": "sans",
   "titre": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
@@ -1630,7 +1630,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 31.4,
+   "source": 30.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
