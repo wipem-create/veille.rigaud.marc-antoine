@@ -97,7 +97,7 @@
   ],
   "score": 75,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 35,
    "corroboration": 7,
    "bruit": 0,
@@ -180,9 +180,9 @@
    "H2:Modèles & recherche",
    "H2:Régulation & éthique"
   ],
-  "score": 69,
+  "score": 68,
   "criteres": {
-   "source": 32.7,
+   "source": 32.4,
    "criticite": 16,
    "corroboration": 20,
    "bruit": 0,
@@ -220,9 +220,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 66,
+  "score": 63,
   "criteres": {
-   "source": 31.8,
+   "source": 29.4,
    "criticite": 20,
    "corroboration": 14,
    "bruit": 0,
@@ -232,7 +232,7 @@
    ]
   },
   "retenu": true,
-  "une": true,
+  "une": false,
   "flash": false,
   "signal": false,
   "signal_termes": [],
@@ -244,44 +244,6 @@
   ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:51.845519+00:00"
- },
- {
-  "id": "cd8a61da30d1",
-  "source": "theregister",
-  "titre": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days",
-  "lien": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
-  "date": "2026-12-08T21:46:25+00:00",
-  "resume": "Record-setting year for Redmond's security flaws",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 60,
-  "criteres": {
-   "source": 30.7,
-   "criticite": 15,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "zero-day"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "krebs",
-   "numerama"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:53.974892+00:00"
  },
  {
   "id": "80923f31c34d",
@@ -341,7 +303,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 10,
    "corroboration": 20,
    "bruit": 0,
@@ -368,6 +330,44 @@
   "collecte": "2026-12-09T18:43:59.216479+00:00"
  },
  {
+  "id": "cd8a61da30d1",
+  "source": "theregister",
+  "titre": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days",
+  "lien": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
+  "date": "2026-12-08T21:46:25+00:00",
+  "resume": "Record-setting year for Redmond's security flaws",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 59,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 15,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "zero-day"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "krebs",
+   "numerama"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:53.974892+00:00"
+ },
+ {
   "id": "548afd0d29be",
   "source": "itconnect",
   "titre": "Patch Tuesday – Décembre 2026 : 1 327 failles corrigées, mais pas la zero-day d’Exchange",
@@ -383,7 +383,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 23,
    "corroboration": 0,
    "bruit": 0,
@@ -448,39 +448,6 @@
   "collecte": "2026-12-09T18:43:55.019471+00:00"
  },
  {
-  "id": "57f802d70c3c",
-  "source": "bleeping",
-  "titre": "ExtendThemes supply chain attack creates rogue WordPress admins",
-  "lien": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-  "date": "2026-12-08T20:55:48+00:00",
-  "resume": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 56,
-  "criteres": {
-   "source": 36.1,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "heise",
-   "lmi",
-   "thn"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:55.019471+00:00"
- },
- {
   "id": "4bedb2c0a669",
   "source": "securityweek",
   "titre": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
@@ -496,7 +463,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -535,7 +502,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
@@ -646,7 +613,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -682,7 +649,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -717,7 +684,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -788,7 +755,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -827,7 +794,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -864,7 +831,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -903,7 +870,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 22,
    "corroboration": 0,
    "bruit": 0,
@@ -925,44 +892,6 @@
   "collecte": "2026-12-09T18:43:59.216479+00:00"
  },
  {
-  "id": "d6b754806d08",
-  "source": "theregister",
-  "titre": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
-  "lien": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
-  "date": "2026-12-08T16:46:00+00:00",
-  "resume": "Security biz insists customer data is safe, but questions remain over blanket license revocation",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 51,
-  "criteres": {
-   "source": 30.7,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "darkreading",
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:53.974892+00:00"
- },
- {
   "id": "d05fd7cbacfc",
   "source": "securityweek",
   "titre": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
@@ -978,7 +907,7 @@
   ],
   "score": 51,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 15,
    "corroboration": 0,
    "bruit": 0,
@@ -1013,7 +942,7 @@
   ],
   "score": 51,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
@@ -1034,27 +963,27 @@
   "collecte": "2026-12-09T18:43:57.889079+00:00"
  },
  {
-  "id": "d64b673e9449",
-  "source": "lmi",
-  "titre": "Cybersécurité : 130 M€ fléchés vers l’IA défensive dans le plan de 200 millions de l’État",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-130-m-fleches-vers-l-ia-defensive-dans-le-plan-de-200-millions-de-l-etat",
-  "date": "2026-12-08T09:43:14+00:00",
-  "resume": "Sur les 200 M€ annoncés pour renforcer la cybersécurité française, près des deux tiers seront consacrés à l’IA appliquée à la défense numérique. Le reste financera notamment la cryptographie post-quantique,la sécurité des télécoms et le développement de la filière française.",
-  "horizon": "H2",
+  "id": "d6b754806d08",
+  "source": "theregister",
+  "titre": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
+  "lien": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+  "date": "2026-12-08T16:46:00+00:00",
+  "resume": "Security biz insists customer data is safe, but questions remain over blanket license revocation",
+  "horizon": "H1",
   "themes": [
+   "H1",
    "H2"
   ],
-  "sous_themes": [],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
   "score": 50,
   "criteres": {
-   "source": 32.7,
-   "criticite": 17,
-   "corroboration": 0,
+   "source": 29.7,
+   "criticite": 0,
+   "corroboration": 20,
    "bruit": 0,
-   "motifs": [
-    "sécurité",
-    "français"
-   ]
+   "motifs": []
   },
   "retenu": true,
   "une": false,
@@ -1062,38 +991,32 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "securityweek",
+   "thn"
+  ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:49.395018+00:00"
+  "collecte": "2026-12-09T18:43:53.974892+00:00"
  },
  {
-  "id": "39261c166e77",
-  "source": "silicon",
-  "titre": "IA et RGPD : la CNIL et l’ANSSI publient une V1 de PANAME",
-  "lien": "https://www.silicon.fr/data-ia-1372/fuites-de-donnees-des-ia-la-cnil-et-l-anssi-publient-paname-230970",
-  "date": "2026-12-08T15:28:22+00:00",
-  "resume": "La CNIL, Inria, le PEReN et l'ANSSI diffusent une. une V1 de la bibliothèque open source qui standardise les tests d'extraction de données personnelles, souvent requis pour sortir un modèle d'IA du champ du RGPD. ",
+  "id": "57f802d70c3c",
+  "source": "bleeping",
+  "titre": "ExtendThemes supply chain attack creates rogue WordPress admins",
+  "lien": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+  "date": "2026-12-08T20:55:48+00:00",
+  "resume": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
   "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Réglementation & conformité",
-   "H1:Vulnérabilités & correctifs",
-   "H2:Modèles & recherche",
-   "H2:Usages & outils"
-  ],
-  "score": 49,
+  "themes": [],
+  "sous_themes": [],
+  "score": 50,
   "criteres": {
-   "source": 30.5,
-   "criticite": 5,
+   "source": 36.1,
+   "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
-   "motifs": [
-    "cnil"
-   ]
+   "motifs": []
   },
   "retenu": true,
   "une": false,
@@ -1103,11 +1026,11 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "actuia",
-   "lmi"
+   "lmi",
+   "thn"
   ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:50.441979+00:00"
+  "collecte": "2026-12-09T18:43:55.019471+00:00"
  },
  {
   "id": "6d7da560fc60",
@@ -1123,9 +1046,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 48,
+  "score": 49,
   "criteres": {
-   "source": 34.2,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1146,6 +1069,40 @@
   "collecte": "2026-12-09T18:43:47.248025+00:00"
  },
  {
+  "id": "d64b673e9449",
+  "source": "lmi",
+  "titre": "Cybersécurité : 130 M€ fléchés vers l’IA défensive dans le plan de 200 millions de l’État",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-130-m-fleches-vers-l-ia-defensive-dans-le-plan-de-200-millions-de-l-etat",
+  "date": "2026-12-08T09:43:14+00:00",
+  "resume": "Sur les 200 M€ annoncés pour renforcer la cybersécurité française, près des deux tiers seront consacrés à l’IA appliquée à la défense numérique. Le reste financera notamment la cryptographie post-quantique,la sécurité des télécoms et le développement de la filière française.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 49,
+  "criteres": {
+   "source": 32.4,
+   "criticite": 17,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "sécurité",
+    "français"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:49.395018+00:00"
+ },
+ {
   "id": "e8a25fe3e7d8",
   "source": "zataz",
   "titre": "LG Energy Solution relance ses usines après une attaque",
@@ -1159,7 +1116,7 @@
   "sous_themes": [],
   "score": 48,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -1195,7 +1152,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1215,6 +1172,48 @@
   ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:47.854535+00:00"
+ },
+ {
+  "id": "39261c166e77",
+  "source": "silicon",
+  "titre": "IA et RGPD : la CNIL et l’ANSSI publient une V1 de PANAME",
+  "lien": "https://www.silicon.fr/data-ia-1372/fuites-de-donnees-des-ia-la-cnil-et-l-anssi-publient-paname-230970",
+  "date": "2026-12-08T15:28:22+00:00",
+  "resume": "La CNIL, Inria, le PEReN et l'ANSSI diffusent une. une V1 de la bibliothèque open source qui standardise les tests d'extraction de données personnelles, souvent requis pour sortir un modèle d'IA du champ du RGPD. ",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Réglementation & conformité",
+   "H1:Vulnérabilités & correctifs",
+   "H2:Modèles & recherche",
+   "H2:Usages & outils"
+  ],
+  "score": 48,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 5,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "cnil"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "actuia",
+   "lmi"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:50.441979+00:00"
  },
  {
   "id": "e1bafa88c5c0",
@@ -1324,30 +1323,22 @@
   "collecte": "2026-12-09T18:43:55.291250+00:00"
  },
  {
-  "id": "ce154a6ecfab",
-  "source": "elastic",
-  "titre": "Machine learning threat detection in Elastic Security",
-  "lien": "https://www.elastic.co/security-labs/blog/machine-learning-threat-detection",
-  "date": "2026-12-08T09:59:15+00:00",
-  "resume": "Elastic Security has seven prebuilt integrations for machine learning threat detection, 60 detection rules behind them, and no training data for you to supply.",
-  "horizon": "H3",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:Détection & threat hunting"
-  ],
-  "score": 48,
+  "id": "89fab7b675ff",
+  "source": "heise",
+  "titre": "Angriff auf Nestlé: Zwei Erpresserbanden reklamieren Datenklau",
+  "lien": "https://www.heise.de/news/Angriff-auf-Nestle-Zwei-Erpresserbanden-reklamieren-Datenklau-11553317.html",
+  "date": "2026-12-08T13:49:00+00:00",
+  "resume": "Die relativ neuen Gruppen Emperador und Cabal haben offenbar Zugangsdaten und weitere Informationen abgezogen; womöglich mit KI-Hilfe.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 47,
   "criteres": {
-   "source": 30.0,
-   "criticite": 18,
-   "corroboration": 0,
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 14,
    "bruit": 0,
-   "motifs": [
-    "detection rules",
-    "detection"
-   ]
+   "motifs": []
   },
   "retenu": true,
   "une": false,
@@ -1355,10 +1346,45 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "darkreading"
+  ],
   "iteration": 9,
-  "collecte": "2026-12-09T18:43:58.596212+00:00"
+  "collecte": "2026-12-09T18:43:53.383019+00:00"
+ },
+ {
+  "id": "1e41b72bef75",
+  "source": "heise",
+  "titre": "Neue Befugnisse: BND rüstet für Cyberoperationen in der Ukraine",
+  "lien": "https://www.heise.de/news/Neue-Befugnisse-BND-ruestet-fuer-Cyberoperationen-in-der-Ukraine-11552728.html",
+  "date": "2026-12-08T09:36:00+00:00",
+  "resume": "Bald darf der BND selbst operativ tätig werden. Dafür plant der Auslandsgeheimdienst laut einem Bericht Einsätze mit ukrainischen Cyber- und Drohneneinheiten.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 47,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "algorithmwatch",
+   "therecord"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:53.383019+00:00"
  },
  {
   "id": "ae07c20dc9a7",
@@ -1376,7 +1402,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1397,6 +1423,43 @@
   "collecte": "2026-12-09T18:43:57.127261+00:00"
  },
  {
+  "id": "ce154a6ecfab",
+  "source": "elastic",
+  "titre": "Machine learning threat detection in Elastic Security",
+  "lien": "https://www.elastic.co/security-labs/blog/machine-learning-threat-detection",
+  "date": "2026-12-08T09:59:15+00:00",
+  "resume": "Elastic Security has seven prebuilt integrations for machine learning threat detection, 60 detection rules behind them, and no training data for you to supply.",
+  "horizon": "H3",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Détection & threat hunting"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 18,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "detection rules",
+    "detection"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:58.596212+00:00"
+ },
+ {
   "id": "25cc10bb69f7",
   "source": "zataz",
   "titre": "Des identifiants Azure API Management dérobés",
@@ -1412,7 +1475,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 18,
    "corroboration": 0,
    "bruit": 0,
@@ -1449,7 +1512,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
@@ -1469,70 +1532,6 @@
   ],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:48.235506+00:00"
- },
- {
-  "id": "89fab7b675ff",
-  "source": "heise",
-  "titre": "Angriff auf Nestlé: Zwei Erpresserbanden reklamieren Datenklau",
-  "lien": "https://www.heise.de/news/Angriff-auf-Nestle-Zwei-Erpresserbanden-reklamieren-Datenklau-11553317.html",
-  "date": "2026-12-08T13:49:00+00:00",
-  "resume": "Die relativ neuen Gruppen Emperador und Cabal haben offenbar Zugangsdaten und weitere Informationen abgezogen; womöglich mit KI-Hilfe.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 46,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "darkreading"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:53.383019+00:00"
- },
- {
-  "id": "1e41b72bef75",
-  "source": "heise",
-  "titre": "Neue Befugnisse: BND rüstet für Cyberoperationen in der Ukraine",
-  "lien": "https://www.heise.de/news/Neue-Befugnisse-BND-ruestet-fuer-Cyberoperationen-in-der-Ukraine-11552728.html",
-  "date": "2026-12-08T09:36:00+00:00",
-  "resume": "Bald darf der BND selbst operativ tätig werden. Dafür plant der Auslandsgeheimdienst laut einem Bericht Einsätze mit ukrainischen Cyber- und Drohneneinheiten.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 46,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "algorithmwatch",
-   "therecord"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:53.383019+00:00"
  },
  {
   "id": "7fc9ffdee25b",
@@ -1592,7 +1591,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -1627,7 +1626,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -1661,9 +1660,9 @@
   "sous_themes": [
    "H3:Durcissement & DevSecOps"
   ],
-  "score": 44,
+  "score": 43,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1693,9 +1692,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 44,
+  "score": 43,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1730,9 +1729,9 @@
    "H1:Fuites & intrusions",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 44,
+  "score": 43,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1769,9 +1768,9 @@
    "H1:Fuites & intrusions",
    "H2:Marché & industrie"
   ],
-  "score": 44,
+  "score": 43,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1864,77 +1863,6 @@
   "collecte": "2026-12-09T18:43:55.019471+00:00"
  },
  {
-  "id": "aa8731783ad4",
-  "source": "msft",
-  "titre": "ClickFix campaign targets crypto users with AI coding agent",
-  "lien": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
-  "date": "2026-12-08T19:31:32+00:00",
-  "resume": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. ",
-  "horizon": "H2",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H3:Automatisation & IA au SOC"
-  ],
-  "score": 43,
-  "criteres": {
-   "source": 31.2,
-   "criticite": 12,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "agent",
-    "microsoft"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:58.131001+00:00"
- },
- {
-  "id": "488c24deb1a5",
-  "source": "silicon",
-  "titre": "Présidentielle 2027 : Hexatrust et le Forum INCYBER veulent un Buy European Act",
-  "lien": "https://www.silicon.fr/business-1367/cyber-2027-hexatrust-et-le-forum-incyber-veulent-un-buy-230937",
-  "date": "2026-12-08T11:16:12+00:00",
-  "resume": "Hexatrust et le Forum INCYBER adressent un livre blanc de propositions aux candidats à la présidentielle de 2027. Plusieurs d'entre elles concernent la commande publique numérique de l'État. ",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 42,
-  "criteres": {
-   "source": 30.5,
-   "criticite": 5,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "europe"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lemagit"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:50.441979+00:00"
- },
- {
   "id": "51ccb73ac03d",
   "source": "certfr",
   "titre": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
@@ -1948,9 +1876,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 41,
+  "score": 42,
   "criteres": {
-   "source": 34.2,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1985,9 +1913,9 @@
    "H1:Vulnérabilités & correctifs",
    "H3:SOC & SIEM"
   ],
-  "score": 41,
+  "score": 42,
   "criteres": {
-   "source": 34.2,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2007,6 +1935,77 @@
   "collecte": "2026-12-09T18:43:47.248025+00:00"
  },
  {
+  "id": "aa8731783ad4",
+  "source": "msft",
+  "titre": "ClickFix campaign targets crypto users with AI coding agent",
+  "lien": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+  "date": "2026-12-08T19:31:32+00:00",
+  "resume": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. ",
+  "horizon": "H2",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H3:Automatisation & IA au SOC"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 30.1,
+   "criticite": 12,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "agent",
+    "microsoft"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:58.131001+00:00"
+ },
+ {
+  "id": "488c24deb1a5",
+  "source": "silicon",
+  "titre": "Présidentielle 2027 : Hexatrust et le Forum INCYBER veulent un Buy European Act",
+  "lien": "https://www.silicon.fr/business-1367/cyber-2027-hexatrust-et-le-forum-incyber-veulent-un-buy-230937",
+  "date": "2026-12-08T11:16:12+00:00",
+  "resume": "Hexatrust et le Forum INCYBER adressent un livre blanc de propositions aux candidats à la présidentielle de 2027. Plusieurs d'entre elles concernent la commande publique numérique de l'État. ",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 41,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 5,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "europe"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lemagit"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:50.441979+00:00"
+ },
+ {
   "id": "0f5b27ca56df",
   "source": "huggingface",
   "titre": "Post-quantum SSH on the Hub",
@@ -2018,7 +2017,7 @@
   "sous_themes": [],
   "score": 41,
   "criteres": {
-   "source": 27.5,
+   "source": 26.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2054,7 +2053,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -2073,6 +2072,68 @@
   "corrobore_par": [],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:47.854535+00:00"
+ },
+ {
+  "id": "54186877f3de",
+  "source": "heise",
+  "titre": "Viele Konzernteile betroffen: So massiv war der Cyberangriff auf Ionos",
+  "lien": "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html",
+  "date": "2026-12-08T14:10:00+00:00",
+  "resume": "Eine Pressemitteilung ließ bereits das Ausmaß der Attacke erahnen, Stück für Stück kommen neue Details ans Licht.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "algorithmwatch"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:53.383019+00:00"
+ },
+ {
+  "id": "60bd67b2b363",
+  "source": "heise",
+  "titre": "Angriff auf Hoster webgo: Kundendaten bei Cyberkriminellen gelandet",
+  "lien": "https://www.heise.de/news/Sicherheitsvorfall-bei-webgo-Cyberkriminelle-gelangen-an-Kundendaten-11552770.html",
+  "date": "2026-12-08T10:41:00+00:00",
+  "resume": "Unbefugte haben sich Anfang Dezember Zugang zu personenbezogenen Daten verschafft, Mail- und Hostingserver jedoch nicht übernommen. Betroffene sollten handeln.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "algorithmwatch"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:53.383019+00:00"
  },
  {
   "id": "4aed9e769ec9",
@@ -2094,9 +2155,9 @@
    "H3:Automatisation & IA au SOC",
    "H3:Réponse à incident & forensic"
   ],
-  "score": 40,
+  "score": 39,
   "criteres": {
-   "source": 32.7,
+   "source": 32.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2129,9 +2190,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 40,
+  "score": 39,
   "criteres": {
-   "source": 33.6,
+   "source": 33.0,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2151,68 +2212,6 @@
   "collecte": "2026-12-09T18:43:58.815660+00:00"
  },
  {
-  "id": "54186877f3de",
-  "source": "heise",
-  "titre": "Viele Konzernteile betroffen: So massiv war der Cyberangriff auf Ionos",
-  "lien": "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html",
-  "date": "2026-12-08T14:10:00+00:00",
-  "resume": "Eine Pressemitteilung ließ bereits das Ausmaß der Attacke erahnen, Stück für Stück kommen neue Details ans Licht.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 39,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "algorithmwatch"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:53.383019+00:00"
- },
- {
-  "id": "60bd67b2b363",
-  "source": "heise",
-  "titre": "Angriff auf Hoster webgo: Kundendaten bei Cyberkriminellen gelandet",
-  "lien": "https://www.heise.de/news/Sicherheitsvorfall-bei-webgo-Cyberkriminelle-gelangen-an-Kundendaten-11552770.html",
-  "date": "2026-12-08T10:41:00+00:00",
-  "resume": "Unbefugte haben sich Anfang Dezember Zugang zu personenbezogenen Daten verschafft, Mail- und Hostingserver jedoch nicht übernommen. Betroffene sollten handeln.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 39,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "algorithmwatch"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:53.383019+00:00"
- },
- {
   "id": "0165f6910ad7",
   "source": "itconnect",
   "titre": "ibou : le moteur de recherche français et souverain ouvre à tous",
@@ -2224,7 +2223,7 @@
   "sous_themes": [],
   "score": 38,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -2260,7 +2259,7 @@
   ],
   "score": 38,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -2280,37 +2279,6 @@
   "collecte": "2026-12-09T18:43:59.216479+00:00"
  },
  {
-  "id": "b86b0257b72d",
-  "source": "silicon",
-  "titre": "Nextcloud Hub va intégrer Tchap et Visio",
-  "lien": "https://www.silicon.fr/workspace-1376/nextcloud-hub-va-integrer-tchap-et-visio-les-outils-de-l-230959",
-  "date": "2026-12-08T14:34:48+00:00",
-  "resume": "Nextcloud propose aux administrations un espace de travail unique avec Tchap et Visio, la messagerie et la visioconférence de l'État. Premières briques prévues en février 2027, sans date pour une intégration native. ",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 37,
-  "criteres": {
-   "source": 30.5,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "itconnect"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:50.441979+00:00"
- },
- {
   "id": "72dce1772600",
   "source": "theverge",
   "titre": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
@@ -2324,7 +2292,7 @@
   "sous_themes": [],
   "score": 37,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2344,26 +2312,22 @@
   "collecte": "2026-12-09T18:43:59.216479+00:00"
  },
  {
-  "id": "c136c1960cf8",
+  "id": "b86b0257b72d",
   "source": "silicon",
-  "titre": "Scénario AI 2027 : ce qui s’est vérifié jusque-là",
-  "lien": "https://www.silicon.fr/data-ia-1372/ai-2027-230938",
-  "date": "2026-12-08T14:54:11+00:00",
-  "resume": "Voilà près de deux ans que des chercheurs en IA ont publié cette étude prospective. Ils avaient visé juste... sur certains points. ",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
+  "titre": "Nextcloud Hub va intégrer Tchap et Visio",
+  "lien": "https://www.silicon.fr/workspace-1376/nextcloud-hub-va-integrer-tchap-et-visio-les-outils-de-l-230959",
+  "date": "2026-12-08T14:34:48+00:00",
+  "resume": "Nextcloud propose aux administrations un espace de travail unique avec Tchap et Visio, la messagerie et la visioconférence de l'État. Premières briques prévues en février 2027, sans date pour une intégration native. ",
+  "horizon": "H1",
+  "themes": [],
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 30.5,
-   "criticite": 6,
-   "corroboration": 0,
+   "source": 29.0,
+   "criticite": 0,
+   "corroboration": 7,
    "bruit": 0,
-   "motifs": [
-    "étude"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -2371,43 +2335,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:50.441979+00:00"
- },
- {
-  "id": "f4cc4e9d3248",
-  "source": "silicon",
-  "titre": "AMD rachète Robotec.ai pour la simulation robotique",
-  "lien": "https://www.silicon.fr/business-1367/ia-physique-amd-rachete-robotec-ai-pour-la-simulation-230950",
-  "date": "2026-12-08T12:58:29+00:00",
-  "resume": "AMD rachète Robotec.ai, spécialiste polonais de la simulation robotique, pour permettre à ses clients de tester leurs logiciels de robots sur son matériel avant de figer une conception. ",
-  "horizon": "H2",
-  "themes": [
-   "H2"
+  "corroboration": 2,
+  "corrobore_par": [
+   "itconnect"
   ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 36,
-  "criteres": {
-   "source": 30.5,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "rachète"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:50.441979+00:00"
  },
@@ -2443,6 +2374,138 @@
   "collecte": "2026-12-09T18:43:55.019471+00:00"
  },
  {
+  "id": "e55c45338d31",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
+  "date": "2026-12-08T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une élévation de privilèges.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "e1c157848395",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits SAP (08 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1691/",
+  "date": "2026-12-08T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits SAP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de requêtes côté serveur (SSRF).",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "c2fa65477f31",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Elastic Cloud sur Kubernetes (08 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
+  "date": "2026-12-08T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Elastic Cloud sur Kubernetes. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
+  "id": "3995383bf2ab",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Google Android (08 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
+  "date": "2026-12-08T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Google Android. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:47.248025+00:00"
+ },
+ {
   "id": "c9aca05c55d5",
   "source": "zataz",
   "titre": "Des domaines suspects imitent des sites éducatifs",
@@ -2458,7 +2521,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2497,7 +2560,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2515,6 +2578,103 @@
   "collecte": "2026-12-09T18:43:48.235506+00:00"
  },
  {
+  "id": "c136c1960cf8",
+  "source": "silicon",
+  "titre": "Scénario AI 2027 : ce qui s’est vérifié jusque-là",
+  "lien": "https://www.silicon.fr/data-ia-1372/ai-2027-230938",
+  "date": "2026-12-08T14:54:11+00:00",
+  "resume": "Voilà près de deux ans que des chercheurs en IA ont publié cette étude prospective. Ils avaient visé juste... sur certains points. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 35,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "étude"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:50.441979+00:00"
+ },
+ {
+  "id": "f4cc4e9d3248",
+  "source": "silicon",
+  "titre": "AMD rachète Robotec.ai pour la simulation robotique",
+  "lien": "https://www.silicon.fr/business-1367/ia-physique-amd-rachete-robotec-ai-pour-la-simulation-230950",
+  "date": "2026-12-08T12:58:29+00:00",
+  "resume": "AMD rachète Robotec.ai, spécialiste polonais de la simulation robotique, pour permettre à ses clients de tester leurs logiciels de robots sur son matériel avant de figer une conception. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "rachète"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:50.441979+00:00"
+ },
+ {
+  "id": "d2aab0c4b347",
+  "source": "therecord",
+  "titre": "UK unveils rules to ban children under 16 from social media starting in May",
+  "lien": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
+  "date": "2026-12-08T21:30:00+00:00",
+  "resume": "The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 35,
+  "criteres": {
+   "source": 34.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:57.399633+00:00"
+ },
+ {
   "id": "bb1d985a06d0",
   "source": "silicon",
   "titre": "Numérique : Numeum relève à 3,5 % sa prévision de croissance 2026",
@@ -2526,9 +2686,9 @@
   "sous_themes": [
    "H1:Réglementation & conformité"
   ],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -2557,9 +2717,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 35,
+  "score": 34,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -2579,167 +2739,6 @@
   "collecte": "2026-12-09T18:43:50.441979+00:00"
  },
  {
-  "id": "d2aab0c4b347",
-  "source": "therecord",
-  "titre": "UK unveils rules to ban children under 16 from social media starting in May",
-  "lien": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
-  "date": "2026-12-08T21:30:00+00:00",
-  "resume": "The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 35,
-  "criteres": {
-   "source": 35.4,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:57.399633+00:00"
- },
- {
-  "id": "e55c45338d31",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
-  "date": "2026-12-08T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une élévation de privilèges.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
-  "id": "e1c157848395",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits SAP (08 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1691/",
-  "date": "2026-12-08T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits SAP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de requêtes côté serveur (SSRF).",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
-  "id": "c2fa65477f31",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Elastic Cloud sur Kubernetes (08 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
-  "date": "2026-12-08T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Elastic Cloud sur Kubernetes. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
-  "id": "3995383bf2ab",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Google Android (08 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
-  "date": "2026-12-08T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Google Android. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:47.248025+00:00"
- },
- {
   "id": "421adf76230f",
   "source": "theverge",
   "titre": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
@@ -2753,7 +2752,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -2773,74 +2772,6 @@
   "collecte": "2026-12-09T18:43:59.216479+00:00"
  },
  {
-  "id": "759d9cbe66f6",
-  "source": "darkreading",
-  "titre": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
-  "lien": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-  "date": "2026-12-08T21:38:32+00:00",
-  "resume": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H2:Modèles & recherche"
-  ],
-  "score": 33,
-  "criteres": {
-   "source": 32.9,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:57.127261+00:00"
- },
- {
-  "id": "4b10721637a8",
-  "source": "sekoia",
-  "titre": "MI6 Warns On AI Warfare: What It Means For Cyber Defense",
-  "lien": "https://www.sekoia.com/blog/when-intelligence-becomes-the-threat-cyber-defense-must-evolve",
-  "date": "2026-12-08T08:10:00+00:00",
-  "resume": "MI6 chief Blaise Metreweli warns AI is reshaping conflict. Here is what faster attacks, cognitive warfare and sovereignty mean for security teams.",
-  "horizon": "H3",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 32,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:51.845519+00:00"
- },
- {
   "id": "e66c579edad4",
   "source": "heise",
   "titre": "Linux-Kernel 5.10 und 5.15: RIP",
@@ -2850,9 +2781,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2883,9 +2814,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2916,9 +2847,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2936,6 +2867,41 @@
   "collecte": "2026-12-09T18:43:53.383019+00:00"
  },
  {
+  "id": "759d9cbe66f6",
+  "source": "darkreading",
+  "titre": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+  "lien": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+  "date": "2026-12-08T21:38:32+00:00",
+  "resume": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Modèles & recherche"
+  ],
+  "score": 33,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:57.127261+00:00"
+ },
+ {
   "id": "b56fcc5d3e5c",
   "source": "theregister",
   "titre": "Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic",
@@ -2945,9 +2911,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2974,9 +2940,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2992,6 +2958,39 @@
   "corrobore_par": [],
   "iteration": 9,
   "collecte": "2026-12-09T18:43:50.441979+00:00"
+ },
+ {
+  "id": "4b10721637a8",
+  "source": "sekoia",
+  "titre": "MI6 Warns On AI Warfare: What It Means For Cyber Defense",
+  "lien": "https://www.sekoia.com/blog/when-intelligence-becomes-the-threat-cyber-defense-must-evolve",
+  "date": "2026-12-08T08:10:00+00:00",
+  "resume": "MI6 chief Blaise Metreweli warns AI is reshaping conflict. Here is what faster attacks, cognitive warfare and sovereignty mean for security teams.",
+  "horizon": "H3",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 29,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:51.845519+00:00"
  },
  {
   "id": "583a0e5bf872",
@@ -3012,7 +3011,7 @@
   ],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3048,7 +3047,7 @@
   ],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3077,7 +3076,7 @@
   "sous_themes": [],
   "score": 27,
   "criteres": {
-   "source": 27.5,
+   "source": 26.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3106,7 +3105,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
@@ -3135,7 +3134,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

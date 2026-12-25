@@ -276,7 +276,7 @@
   ],
   "score": 76,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 20,
    "corroboration": 20,
    "bruit": 0,
@@ -317,7 +317,7 @@
   ],
   "score": 73,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 17,
    "corroboration": 20,
    "bruit": 0,
@@ -360,7 +360,7 @@
   ],
   "score": 72,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 17,
    "corroboration": 20,
    "bruit": 0,
@@ -376,12 +376,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
    "darkreading",
    "heise",
-   "lemagit"
+   "lemagit",
+   "securityweek"
   ],
   "iteration": 11,
   "collecte": "2026-12-18T16:40:58.986020+00:00"
@@ -447,7 +448,7 @@
   ],
   "score": 70,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 14,
    "corroboration": 20,
    "bruit": 0,
@@ -493,7 +494,7 @@
   ],
   "score": 67,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 18,
    "corroboration": 20,
    "bruit": 0,
@@ -533,7 +534,7 @@
   "sous_themes": [],
   "score": 67,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 14,
    "corroboration": 20,
    "bruit": 0,
@@ -548,9 +549,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 5,
   "corrobore_par": [
    "bleeping",
+   "securityweek",
    "therecord",
    "thn"
   ],
@@ -571,9 +573,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 66,
+  "score": 65,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 15,
    "corroboration": 20,
    "bruit": 0,
@@ -613,7 +615,7 @@
   ],
   "score": 65,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -723,44 +725,6 @@
   "collecte": "2026-12-18T16:40:57.917472+00:00"
  },
  {
-  "id": "54c1e69abe5a",
-  "source": "bleeping",
-  "titre": "Chatbots Are Your Frontline and Your Biggest Risk",
-  "lien": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-  "date": "2026-12-18T15:00:10+00:00",
-  "resume": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 62,
-  "criteres": {
-   "source": 36.1,
-   "criticite": 12,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "security"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "securityweek"
-  ],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:57.735972+00:00"
- },
- {
   "id": "2ae32eba1a52",
   "source": "bleeping",
   "titre": "Quest Diagnostics breach exposes health data of 2.45 million patients",
@@ -829,11 +793,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "darkreading",
    "heise",
    "lemagit",
+   "securityweek",
    "therecord"
   ],
   "iteration": 12,
@@ -857,7 +822,7 @@
   ],
   "score": 61,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -881,6 +846,45 @@
   ],
   "iteration": 11,
   "collecte": "2026-12-18T16:40:54.121627+00:00"
+ },
+ {
+  "id": "1ae8fedb0d30",
+  "source": "therecord",
+  "titre": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+  "lien": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+  "date": "2026-12-18T11:26:00+00:00",
+  "resume": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 61,
+  "criteres": {
+   "source": 34.6,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:58.986020+00:00"
  },
  {
   "id": "a4e9833d49d3",
@@ -919,29 +923,27 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
-  "id": "c5288eddbdb6",
-  "source": "silicon",
-  "titre": "Mistral lance Mistral 5 Nano et Flash, développés avec Nvidia",
-  "lien": "https://www.silicon.fr/data-ia-1372/mistral-ai-lance-mistral-5-nano-et-flash-deux-modeles-231261",
-  "date": "2026-12-18T14:14:24+00:00",
-  "resume": "Mistral publie Mistral 5 Nano et Flash, deux modèles à poids ouverts conçus avec Nvidia. ",
-  "horizon": "H2",
+  "id": "0c2d4dbff935",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+  "date": "2026-12-18T00:00:00+00:00",
+  "resume": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation REST de la console de gestion des appareils Secure Mobile...",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1"
   ],
   "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
+   "H1:Vulnérabilités & correctifs"
   ],
   "score": 60,
   "criteres": {
-   "source": 30.5,
-   "criticite": 10,
+   "source": 34.8,
+   "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
    "motifs": [
-    "lance",
-    "mistral"
+    "cve-"
    ]
   },
   "retenu": true,
@@ -950,16 +952,17 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 7,
   "corrobore_par": [
-   "actuia",
-   "huggingface",
-   "lebigdata",
+   "bleeping",
+   "darkreading",
+   "heise",
    "lemagit",
-   "numerama"
+   "securityweek",
+   "thn"
   ],
   "iteration": 11,
-  "collecte": "2026-12-18T16:40:52.354381+00:00"
+  "collecte": "2026-12-18T16:40:48.944651+00:00"
  },
  {
   "id": "60a709bef71a",
@@ -980,7 +983,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 17,
    "corroboration": 7,
    "bruit": 0,
@@ -1019,7 +1022,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 11,
    "corroboration": 14,
    "bruit": 0,
@@ -1043,48 +1046,6 @@
   "collecte": "2026-12-18T16:40:58.986020+00:00"
  },
  {
-  "id": "0c2d4dbff935",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
-  "date": "2026-12-18T00:00:00+00:00",
-  "resume": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation REST de la console de gestion des appareils Secure Mobile...",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 59,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 5,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 7,
-  "corrobore_par": [
-   "bleeping",
-   "darkreading",
-   "heise",
-   "lemagit",
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:48.944651+00:00"
- },
- {
   "id": "edc7995cf85d",
   "source": "lemagit",
   "titre": "Avec Mistral 5 Flash et Nano, Mistral AI s’affiche en expert de l’optimisation des LLM",
@@ -1101,7 +1062,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -1125,6 +1086,49 @@
   ],
   "iteration": 11,
   "collecte": "2026-12-18T16:40:49.915260+00:00"
+ },
+ {
+  "id": "c5288eddbdb6",
+  "source": "silicon",
+  "titre": "Mistral lance Mistral 5 Nano et Flash, développés avec Nvidia",
+  "lien": "https://www.silicon.fr/data-ia-1372/mistral-ai-lance-mistral-5-nano-et-flash-deux-modeles-231261",
+  "date": "2026-12-18T14:14:24+00:00",
+  "resume": "Mistral publie Mistral 5 Nano et Flash, deux modèles à poids ouverts conçus avec Nvidia. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 59,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 10,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "lance",
+    "mistral"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "actuia",
+   "huggingface",
+   "lebigdata",
+   "lemagit",
+   "numerama"
+  ],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:52.354381+00:00"
  },
  {
   "id": "e8e4172e7545",
@@ -1167,45 +1171,6 @@
   "collecte": "2026-12-18T16:40:57.917472+00:00"
  },
  {
-  "id": "411a8f033f80",
-  "source": "silicon",
-  "titre": "Claude : le marché noir des comptes prospère en Asie du Sud-Est",
-  "lien": "https://www.silicon.fr/business-1367/claude-le-marche-noir-des-comptes-prospere-en-asie-du-sud-est-231257",
-  "date": "2026-12-18T13:23:14+00:00",
-  "resume": "Des intermédiaires chinois installés en Indonésie, en Thaïlande ou au Laos organisent l'accès à Claude pour des utilisateurs chinois, alors qu'Anthropic interdit l'utilisation de son service depuis la Chine. ",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 58,
-  "criteres": {
-   "source": 30.5,
-   "criticite": 14,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "interdi",
-    "anthropic"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lebigdata",
-   "lemagit"
-  ],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:52.354381+00:00"
- },
- {
   "id": "fab26c19fd3a",
   "source": "sans",
   "titre": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
@@ -1223,7 +1188,7 @@
   ],
   "score": 57,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 12,
    "corroboration": 14,
    "bruit": 0,
@@ -1247,44 +1212,6 @@
   "collecte": "2026-12-18T10:57:57.899004+00:00"
  },
  {
-  "id": "4b2598c2694b",
-  "source": "bleeping",
-  "titre": "Deloitte data breach exposed info of nearly 390,000 employees",
-  "lien": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-  "date": "2026-12-18T10:20:40+00:00",
-  "resume": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 56,
-  "criteres": {
-   "source": 36.1,
-   "criticite": 6,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "mittr",
-   "securityweek"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:56.533302+00:00"
- },
- {
   "id": "b2200c66df5f",
   "source": "securityweek",
   "titre": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
@@ -1296,7 +1223,7 @@
   "sous_themes": [],
   "score": 56,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1333,7 +1260,7 @@
   "sous_themes": [],
   "score": 56,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -1374,7 +1301,7 @@
   "sous_themes": [],
   "score": 55,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1397,28 +1324,26 @@
   "collecte": "2026-12-18T10:57:57.570295+00:00"
  },
  {
-  "id": "1ae8fedb0d30",
-  "source": "therecord",
-  "titre": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-  "lien": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-  "date": "2026-12-18T11:26:00+00:00",
-  "resume": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
+  "id": "937dea44b044",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Node.js (18 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
+  "date": "2026-12-18T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions"
+   "H1:Vulnérabilités & correctifs"
   ],
   "score": 55,
   "criteres": {
-   "source": 35.4,
-   "criticite": 6,
-   "corroboration": 14,
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 20,
    "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
+   "motifs": []
   },
   "retenu": true,
   "une": false,
@@ -1426,13 +1351,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 4,
   "corrobore_par": [
-   "bleeping",
-   "theregister"
+   "heise",
+   "msft",
+   "thn"
   ],
   "iteration": 11,
-  "collecte": "2026-12-18T16:40:58.986020+00:00"
+  "collecte": "2026-12-18T16:40:48.944651+00:00"
  },
  {
   "id": "1860f39235d0",
@@ -1448,7 +1374,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1490,7 +1416,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 20,
    "corroboration": 7,
    "bruit": 0,
@@ -1524,7 +1450,7 @@
   "sous_themes": [],
   "score": 55,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1584,43 +1510,6 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
-  "id": "937dea44b044",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Node.js (18 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
-  "date": "2026-12-18T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "heise",
-   "msft",
-   "thn"
-  ],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:48.944651+00:00"
- },
- {
   "id": "4a3657375a3b",
   "source": "lebigdata",
   "titre": "Nouvelle fuite de données chez Ledger : vos cryptos sont-elles en danger ?",
@@ -1636,7 +1525,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -1690,15 +1579,119 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 4,
   "corrobore_par": [
-   "darkreading",
    "elastic",
    "securityweek",
    "welivesecurity"
   ],
   "iteration": 12,
   "collecte": "2026-12-19T10:30:14.348821+00:00"
+ },
+ {
+  "id": "17b1d53ba8f9",
+  "source": "heise",
+  "titre": "VMware: Angreifer können aus virtuellen Maschinen ausbrechen",
+  "lien": "https://www.heise.de/news/VMware-Angreifer-koennen-aus-virtuellen-Maschinen-ausbrechen-11565586.html",
+  "date": "2026-12-18T08:49:00+00:00",
+  "resume": "Mehrere Sicherheitslücken gefährden unter anderem VMware Cloud Foundation und Workstation. Sicherheitspatches sind verfügbar.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 53,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "huggingface",
+   "silicon",
+   "theverge",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:54.957008+00:00"
+ },
+ {
+  "id": "3b2319104d73",
+  "source": "heise",
+  "titre": "Angriffe auf Barracuda ESG, Drupal, PingAM und SonicWall",
+  "lien": "https://www.heise.de/news/Angriffe-auf-Barracuda-ESG-Drupal-PingAM-und-SonicWall-11565434.html",
+  "date": "2026-12-18T07:42:00+00:00",
+  "resume": "Sicherheitslücken in Barracuda ESG, Drupal, PingAM und SonicWall stehen derzeit im Fokus von Angreifern im Netz. Updates helfen.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 7,
+  "corrobore_par": [
+   "bleeping",
+   "certfr",
+   "darkreading",
+   "lemagit",
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:54.957008+00:00"
+ },
+ {
+  "id": "ff1d4cd5771c",
+  "source": "heise",
+  "titre": "Linux-Lücke „Dirty Wrap“ ermöglicht Rechteausweitung",
+  "lien": "https://www.heise.de/news/Dirty-Wrap-Linux-Luecke-verschafft-Root-Rechte-11565544.html",
+  "date": "2026-12-18T11:30:00+00:00",
+  "resume": "Lokale Nutzer können sich unter Linux aufgrund einer Schwachstelle Root-Rechte verschaffen. Der Entdecker nennt sie „Dirty Wrap“.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "itconnect",
+   "numerama",
+   "thn"
+  ],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:55.730329+00:00"
  },
  {
   "id": "38d739ec3af4",
@@ -1712,7 +1705,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -1736,6 +1729,41 @@
   "collecte": "2026-12-19T10:30:10.213719+00:00"
  },
  {
+  "id": "9200b15c3c7b",
+  "source": "heise",
+  "titre": "Hackerangriff trifft Polens Energiekonzern Orlen in mehreren Ländern",
+  "lien": "https://www.heise.de/news/Cyberangriff-auf-Mineraloelkonzern-Orlen-stoert-Kartenzahlungen-11566595.html",
+  "date": "2026-12-18T16:42:00+00:00",
+  "resume": "Eine Cyberattacke auf Polens größten Energiekonzern stört Kartenzahlungen, Tanklager und den Flughafen Warschau. Die Raffinerien laufen weiter.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "lemagit",
+   "therecord"
+  ],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:12.527074+00:00"
+ },
+ {
   "id": "cd8318a7e60f",
   "source": "lebigdata",
   "titre": "Elon Musk dément une puce IA avec Broadcom, SpaceX reste lié à Nvidia",
@@ -1751,7 +1779,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -1792,7 +1820,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 10,
    "corroboration": 14,
    "bruit": 0,
@@ -1816,183 +1844,6 @@
   "collecte": "2026-12-18T10:57:53.598476+00:00"
  },
  {
-  "id": "17b1d53ba8f9",
-  "source": "heise",
-  "titre": "VMware: Angreifer können aus virtuellen Maschinen ausbrechen",
-  "lien": "https://www.heise.de/news/VMware-Angreifer-koennen-aus-virtuellen-Maschinen-ausbrechen-11565586.html",
-  "date": "2026-12-18T08:49:00+00:00",
-  "resume": "Mehrere Sicherheitslücken gefährden unter anderem VMware Cloud Foundation und Workstation. Sicherheitspatches sind verfügbar.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "huggingface",
-   "silicon",
-   "theverge",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:54.957008+00:00"
- },
- {
-  "id": "3b2319104d73",
-  "source": "heise",
-  "titre": "Angriffe auf Barracuda ESG, Drupal, PingAM und SonicWall",
-  "lien": "https://www.heise.de/news/Angriffe-auf-Barracuda-ESG-Drupal-PingAM-und-SonicWall-11565434.html",
-  "date": "2026-12-18T07:42:00+00:00",
-  "resume": "Sicherheitslücken in Barracuda ESG, Drupal, PingAM und SonicWall stehen derzeit im Fokus von Angreifern im Netz. Updates helfen.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 7,
-  "corrobore_par": [
-   "bleeping",
-   "certfr",
-   "darkreading",
-   "lemagit",
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:54.957008+00:00"
- },
- {
-  "id": "ff1d4cd5771c",
-  "source": "heise",
-  "titre": "Linux-Lücke „Dirty Wrap“ ermöglicht Rechteausweitung",
-  "lien": "https://www.heise.de/news/Dirty-Wrap-Linux-Luecke-verschafft-Root-Rechte-11565544.html",
-  "date": "2026-12-18T11:30:00+00:00",
-  "resume": "Lokale Nutzer können sich unter Linux aufgrund einer Schwachstelle Root-Rechte verschaffen. Der Entdecker nennt sie „Dirty Wrap“.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "itconnect",
-   "numerama",
-   "thn"
-  ],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:55.730329+00:00"
- },
- {
-  "id": "d5de8b7a9916",
-  "source": "sekoia",
-  "titre": "G7 SME Cybersecurity: Fewer Questionnaires, More Defense",
-  "lien": "https://www.sekoia.com/blog/stop-sending-smes-questionnaires-help-them-defend-themselves",
-  "date": "2026-12-18T15:04:00+00:00",
-  "resume": "The G7 wants large organizations to stop burying small suppliers in security questionnaires. SMEs need help detecting and containing intrusions instead.",
-  "horizon": "H3",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "certfr",
-   "darkreading",
-   "securityweek"
-  ],
-  "iteration": 12,
-  "collecte": "2026-12-19T10:30:10.418830+00:00"
- },
- {
-  "id": "9200b15c3c7b",
-  "source": "heise",
-  "titre": "Hackerangriff trifft Polens Energiekonzern Orlen in mehreren Ländern",
-  "lien": "https://www.heise.de/news/Cyberangriff-auf-Mineraloelkonzern-Orlen-stoert-Kartenzahlungen-11566595.html",
-  "date": "2026-12-18T16:42:00+00:00",
-  "resume": "Eine Cyberattacke auf Polens größten Energiekonzern stört Kartenzahlungen, Tanklager und den Flughafen Warschau. Die Raffinerien laufen weiter.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "lemagit",
-   "therecord"
-  ],
-  "iteration": 12,
-  "collecte": "2026-12-19T10:30:12.527074+00:00"
- },
- {
   "id": "de3277b1c27d",
   "source": "lemagit",
   "titre": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
@@ -2009,7 +1860,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 14,
    "corroboration": 0,
    "bruit": 0,
@@ -2030,6 +1881,43 @@
   "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
+  "id": "4b2598c2694b",
+  "source": "bleeping",
+  "titre": "Deloitte data breach exposed info of nearly 390,000 employees",
+  "lien": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+  "date": "2026-12-18T10:20:40+00:00",
+  "resume": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 36.1,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "securityweek"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:56.533302+00:00"
+ },
+ {
   "id": "3d3cbb579229",
   "source": "securityweek",
   "titre": "Fake Job Interview Led to 1Password Data Breach",
@@ -2045,7 +1933,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -2084,7 +1972,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2105,6 +1993,43 @@
   "collecte": "2026-12-18T16:40:58.986020+00:00"
  },
  {
+  "id": "d5de8b7a9916",
+  "source": "sekoia",
+  "titre": "G7 SME Cybersecurity: Fewer Questionnaires, More Defense",
+  "lien": "https://www.sekoia.com/blog/stop-sending-smes-questionnaires-help-them-defend-themselves",
+  "date": "2026-12-18T15:04:00+00:00",
+  "resume": "The G7 wants large organizations to stop burying small suppliers in security questionnaires. SMEs need help detecting and containing intrusions instead.",
+  "horizon": "H3",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "certfr",
+   "darkreading",
+   "securityweek"
+  ],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:10.418830+00:00"
+ },
+ {
   "id": "b0c0ec817ffb",
   "source": "theverge",
   "titre": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
@@ -2122,7 +2047,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -2145,6 +2070,76 @@
   "collecte": "2026-12-18T10:57:58.646170+00:00"
  },
  {
+  "id": "54c1e69abe5a",
+  "source": "bleeping",
+  "titre": "Chatbots Are Your Frontline and Your Biggest Risk",
+  "lien": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+  "date": "2026-12-18T15:00:10+00:00",
+  "resume": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 48,
+  "criteres": {
+   "source": 36.1,
+   "criticite": 12,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "security"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:57.735972+00:00"
+ },
+ {
+  "id": "2dfad361887d",
+  "source": "heise",
+  "titre": "Viele Lücken, erste Exploits: Apple-Nutzer sollten dringend patchen",
+  "lien": "https://www.heise.de/news/Viele-Luecken-erste-Exploits-Apple-Nutzer-sollten-dringend-patchen-11566672.html",
+  "date": "2026-12-18T17:50:00+00:00",
+  "resume": "Ob iPhone, Mac oder iPad: Nutzer sollten Geräte unbedingt auf 27.3 bringen. Für ältere Systeme fehlen teils Patches, auf iOS lauert trotz Update ein Zero-Day.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 48,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 15,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "zero-day"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:12.527074+00:00"
+ },
+ {
   "id": "906ddc28fa3f",
   "source": "lebigdata",
   "titre": "Anthropic et Arm veulent donner aux agents IA les commandes de nos usines",
@@ -2161,7 +2156,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
@@ -2201,7 +2196,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 18,
    "corroboration": 0,
    "bruit": 0,
@@ -2223,18 +2218,18 @@
   "collecte": "2026-12-18T10:57:53.739471+00:00"
  },
  {
-  "id": "6072a51df12f",
-  "source": "lmi",
-  "titre": "Régulation numérique : Meta débouté par la justice britannique face à Ofcom",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/regulation-numerique-meta-deboute-par-la-justice-britannique-face-a-ofcom",
-  "date": "2026-12-18T13:34:46+00:00",
-  "resume": "Le groupe de Mark Zuckerberg a perdu son recours devant la Haute Cour de Londres contre Ofcom, le régulateur britannique des médias et des télécommunications.",
+  "id": "af0be94e4026",
+  "source": "heise",
+  "titre": "IPFire zeigt, wo es im Netzwerk hakt",
+  "lien": "https://www.heise.de/news/Firewall-Distribution-IPFire-bekommt-neues-Netzwerk-Monitoring-11566223.html",
+  "date": "2026-12-18T13:58:00+00:00",
+  "resume": "Wie stark ist der VPN-Tunnel ausgelastet, warum lahmt das WLAN? Mit Core Update 207 liefert IPFire neue Messwerte für die Fehlersuche.",
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 32.7,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2248,43 +2243,11 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "lebigdata",
-   "theverge"
+   "itconnect",
+   "thn"
   ],
   "iteration": 11,
-  "collecte": "2026-12-18T16:40:51.122101+00:00"
- },
- {
-  "id": "ab74b8823c2c",
-  "source": "darkreading",
-  "titre": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-  "lien": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-  "date": "2026-12-18T15:00:00+00:00",
-  "resume": "If your team can't report time to ownership, you need to build that metric.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 47,
-  "criteres": {
-   "source": 32.9,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "securityweek"
-  ],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:58.618965+00:00"
+  "collecte": "2026-12-18T16:40:55.730329+00:00"
  },
  {
   "id": "4d76b196df9e",
@@ -2298,7 +2261,7 @@
   "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2319,41 +2282,6 @@
   "collecte": "2026-12-18T16:40:58.618965+00:00"
  },
  {
-  "id": "2dfad361887d",
-  "source": "heise",
-  "titre": "Viele Lücken, erste Exploits: Apple-Nutzer sollten dringend patchen",
-  "lien": "https://www.heise.de/news/Viele-Luecken-erste-Exploits-Apple-Nutzer-sollten-dringend-patchen-11566672.html",
-  "date": "2026-12-18T17:50:00+00:00",
-  "resume": "Ob iPhone, Mac oder iPad: Nutzer sollten Geräte unbedingt auf 27.3 bringen. Für ältere Systeme fehlen teils Patches, auf iOS lauert trotz Update ein Zero-Day.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 47,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 15,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "zero-day"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 12,
-  "collecte": "2026-12-19T10:30:12.527074+00:00"
- },
- {
   "id": "ff023a4292ce",
   "source": "darkreading",
   "titre": "How CISOs Are Compressing Post-Quantum Migration Plans",
@@ -2365,7 +2293,7 @@
   "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2399,7 +2327,7 @@
   "sous_themes": [],
   "score": 46,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 11,
    "corroboration": 0,
    "bruit": 0,
@@ -2420,6 +2348,38 @@
   "collecte": "2026-12-18T10:57:57.570295+00:00"
  },
  {
+  "id": "6072a51df12f",
+  "source": "lmi",
+  "titre": "Régulation numérique : Meta débouté par la justice britannique face à Ofcom",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/regulation-numerique-meta-deboute-par-la-justice-britannique-face-a-ofcom",
+  "date": "2026-12-18T13:34:46+00:00",
+  "resume": "Le groupe de Mark Zuckerberg a perdu son recours devant la Haute Cour de Londres contre Ofcom, le régulateur britannique des médias et des télécommunications.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 46,
+  "criteres": {
+   "source": 32.4,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lebigdata",
+   "theverge"
+  ],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:51.122101+00:00"
+ },
+ {
   "id": "3e8e878f619a",
   "source": "lebigdata",
   "titre": "Vous pouvez enfin utiliser ChatGPT sur votre Apple Watch, mais il y a un hic",
@@ -2435,7 +2395,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -2458,113 +2418,6 @@
   "collecte": "2026-12-18T16:40:53.296760+00:00"
  },
  {
-  "id": "af0be94e4026",
-  "source": "heise",
-  "titre": "IPFire zeigt, wo es im Netzwerk hakt",
-  "lien": "https://www.heise.de/news/Firewall-Distribution-IPFire-bekommt-neues-Netzwerk-Monitoring-11566223.html",
-  "date": "2026-12-18T13:58:00+00:00",
-  "resume": "Wie stark ist der VPN-Tunnel ausgelastet, warum lahmt das WLAN? Mit Core Update 207 liefert IPFire neue Messwerte für die Fehlersuche.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 46,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "itconnect",
-   "thn"
-  ],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:55.730329+00:00"
- },
- {
-  "id": "10c965198dc6",
-  "source": "actuia",
-  "titre": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
-  "lien": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/",
-  "date": "2026-12-18T08:26:00+00:00",
-  "resume": "D'après une enquête de Bain & Company publiée le 23 novembre 2026, 77 % des responsables financiers de grandes entreprises ont constaté des coûts d'agents d'IA imprévus, et 17 % des entreprises seulement savent ralentir ou arrêter automatiquement un agent qui atteint sa limite. Le coût d'un agent dépend aussi de ce…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 45,
-  "criteres": {
-   "source": 30.0,
-   "criticite": 8,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "silicon"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:53.351572+00:00"
- },
- {
-  "id": "6809c75b4fb3",
-  "source": "lmi",
-  "titre": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
-  "date": "2026-12-18T12:03:45+00:00",
-  "resume": "Les progrès de la cryptanalyse assistée par intelligence artificielle conduisent l'Anssi à revoir ses recommandations. L'agence préconise désormais des paramètres d'au moins 384 bits pour les courbes elliptiques et des clés RSA de 3 072 bits minimum. Cette mesure transitoire doit accompagner l'accélération de la…",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 45,
-  "criteres": {
-   "source": 32.7,
-   "criticite": 5,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "anssi"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "actuia"
-  ],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:51.122101+00:00"
- },
- {
   "id": "543d0aac897d",
   "source": "lemagit",
   "titre": "Le laboratoire d’IA de Salesforce parie sur l’amélioration auto-récursive",
@@ -2581,7 +2434,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -2618,7 +2471,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -2641,6 +2494,75 @@
   "collecte": "2026-12-19T10:30:10.213719+00:00"
  },
  {
+  "id": "10c965198dc6",
+  "source": "actuia",
+  "titre": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
+  "lien": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/",
+  "date": "2026-12-18T08:26:00+00:00",
+  "resume": "D'après une enquête de Bain & Company publiée le 23 novembre 2026, 77 % des responsables financiers de grandes entreprises ont constaté des coûts d'agents d'IA imprévus, et 17 % des entreprises seulement savent ralentir ou arrêter automatiquement un agent qui atteint sa limite. Le coût d'un agent dépend aussi de ce…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 44,
+  "criteres": {
+   "source": 29.3,
+   "criticite": 8,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "silicon"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:53.351572+00:00"
+ },
+ {
+  "id": "90be7bc004db",
+  "source": "theregister",
+  "titre": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+  "lien": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+  "date": "2026-12-18T18:06:04+00:00",
+  "resume": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 44,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "therecord",
+   "thn"
+  ],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:13.136383+00:00"
+ },
+ {
   "id": "1b3446357a2f",
   "source": "theregister",
   "titre": "Blue Badge holders' personal details exposed in parking supplier breach",
@@ -2654,9 +2576,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 44,
+  "score": 43,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -2678,6 +2600,74 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
+  "id": "411a8f033f80",
+  "source": "silicon",
+  "titre": "Claude : le marché noir des comptes prospère en Asie du Sud-Est",
+  "lien": "https://www.silicon.fr/business-1367/claude-le-marche-noir-des-comptes-prospere-en-asie-du-sud-est-231257",
+  "date": "2026-12-18T13:23:14+00:00",
+  "resume": "Des intermédiaires chinois installés en Indonésie, en Thaïlande ou au Laos organisent l'accès à Claude pour des utilisateurs chinois, alors qu'Anthropic interdit l'utilisation de son service depuis la Chine. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 14,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "interdi",
+    "anthropic"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:52.354381+00:00"
+ },
+ {
+  "id": "682fedf96172",
+  "source": "numerama",
+  "titre": "Boeing Starliner : après le fiasco des astronautes coincés dans l’ISS, la Nasa va réessayer de faire voler la capsule spatiale sans équipage",
+  "lien": "https://www.numerama.com/sciences/2404065-boeing-starliner-apres-le-fiasco-des-astronautes-coinces-dans-liss-la-nasa-va-reessayer-de-faire-voler-la-capsule-spatiale-sans-equipage.html",
+  "date": "2026-12-18T11:25:00+00:00",
+  "resume": "La capsule Starliner, produite par Boeing, va à nouveau s’envoler. Plus de deux ans après son séjour chaotique à bord de la Station spatiale internationale (ISS), elle doit effectuer un vol d'essai sans équipage, que la Nasa vise au plus tôt pour le 19 janvier 2027.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 43,
+  "criteres": {
+   "source": 29.3,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lmi",
+   "theregister"
+  ],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:54.121627+00:00"
+ },
+ {
   "id": "b6f2668a71bc",
   "source": "theregister",
   "titre": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
@@ -2691,9 +2681,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 44,
+  "score": 43,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -2715,38 +2705,6 @@
   "collecte": "2026-12-18T16:40:56.444553+00:00"
  },
  {
-  "id": "682fedf96172",
-  "source": "numerama",
-  "titre": "Boeing Starliner : après le fiasco des astronautes coincés dans l’ISS, la Nasa va réessayer de faire voler la capsule spatiale sans équipage",
-  "lien": "https://www.numerama.com/sciences/2404065-boeing-starliner-apres-le-fiasco-des-astronautes-coinces-dans-liss-la-nasa-va-reessayer-de-faire-voler-la-capsule-spatiale-sans-equipage.html",
-  "date": "2026-12-18T11:25:00+00:00",
-  "resume": "La capsule Starliner, produite par Boeing, va à nouveau s’envoler. Plus de deux ans après son séjour chaotique à bord de la Station spatiale internationale (ISS), elle doit effectuer un vol d'essai sans équipage, que la Nasa vise au plus tôt pour le 19 janvier 2027.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 43,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lmi",
-   "theregister"
-  ],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:54.121627+00:00"
- },
- {
   "id": "a422a8283d2b",
   "source": "securityweek",
   "titre": "Microsoft Security Scan Triggered Major Azure Outage",
@@ -2762,7 +2720,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2798,7 +2756,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2831,7 +2789,7 @@
   "sous_themes": [],
   "score": 43,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -2862,7 +2820,7 @@
   "sous_themes": [],
   "score": 43,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2935,7 +2893,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -2956,43 +2914,6 @@
   "collecte": "2026-12-18T16:41:00.166576+00:00"
  },
  {
-  "id": "b01b547e408d",
-  "source": "silicon",
-  "titre": "Claude étend la dictée vocale à presque toutes les applications",
-  "lien": "https://www.silicon.fr/workspace-1376/claude-etend-la-dictee-vocale-a-presque-toutes-les-applications-231242",
-  "date": "2026-12-18T10:07:31+00:00",
-  "resume": "Anthropic étend les capacités vocales de Claude avec Quick write, une dictée intégrée aux applications de bureau, la traduction en direct et de nouvelles commandes à la voix. ",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 41,
-  "criteres": {
-   "source": 30.5,
-   "criticite": 4,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "anthropic"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:52.577464+00:00"
- },
- {
   "id": "51c23f133104",
   "source": "lebigdata",
   "titre": "Amazon compte sur l’IA pour porter la croissance d’AWS à 1 000 milliards de dollars",
@@ -3008,7 +2929,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -3046,7 +2967,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -3081,7 +3002,7 @@
   "sous_themes": [],
   "score": 41,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -3101,6 +3022,74 @@
   "collecte": "2026-12-19T10:30:06.970891+00:00"
  },
  {
+  "id": "b01b547e408d",
+  "source": "silicon",
+  "titre": "Claude étend la dictée vocale à presque toutes les applications",
+  "lien": "https://www.silicon.fr/workspace-1376/claude-etend-la-dictee-vocale-a-presque-toutes-les-applications-231242",
+  "date": "2026-12-18T10:07:31+00:00",
+  "resume": "Anthropic étend les capacités vocales de Claude avec Quick write, une dictée intégrée aux applications de bureau, la traduction en direct et de nouvelles commandes à la voix. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 40,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 4,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "anthropic"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:52.577464+00:00"
+ },
+ {
+  "id": "ab74b8823c2c",
+  "source": "darkreading",
+  "titre": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+  "lien": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+  "date": "2026-12-18T15:00:00+00:00",
+  "resume": "If your team can't report time to ownership, you need to build that metric.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:58.618965+00:00"
+ },
+ {
   "id": "8d8e82220da3",
   "source": "msft",
   "titre": "MDASH helps teams strengthen cryptography in source code",
@@ -3114,9 +3103,9 @@
   "sous_themes": [
    "H3:Détection & threat hunting"
   ],
-  "score": 41,
+  "score": 40,
   "criteres": {
-   "source": 31.2,
+   "source": 30.1,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -3152,7 +3141,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -3173,37 +3162,6 @@
   "collecte": "2026-12-18T10:57:53.739471+00:00"
  },
  {
-  "id": "72d591303e95",
-  "source": "theregister",
-  "titre": "Three critical VMware vulns allow attackers to execute code on the host",
-  "lien": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
-  "date": "2026-12-18T06:11:16+00:00",
-  "resume": "One’s a VM escape made possibly by a virtual SVGA device",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 39,
-  "criteres": {
-   "source": 30.7,
-   "criticite": 8,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "critical"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
   "id": "03a1b977b089",
   "source": "lebigdata",
   "titre": "Google ne vous montre plus tous ses résultats de recherche si vous n’êtes pas connecté",
@@ -3217,7 +3175,7 @@
   ],
   "score": 38,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -3253,7 +3211,7 @@
   ],
   "score": 38,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -3274,6 +3232,37 @@
   "collecte": "2026-12-18T10:57:53.598476+00:00"
  },
  {
+  "id": "72d591303e95",
+  "source": "theregister",
+  "titre": "Three critical VMware vulns allow attackers to execute code on the host",
+  "lien": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+  "date": "2026-12-18T06:11:16+00:00",
+  "resume": "One’s a VM escape made possibly by a virtual SVGA device",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 38,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "critical"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
   "id": "2fde6e0a5822",
   "source": "lebigdata",
   "titre": "Google lance Gemini Helium : plus de vitesse, 40 % de tokens en moins",
@@ -3287,7 +3276,7 @@
   "sous_themes": [],
   "score": 38,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -3308,22 +3297,29 @@
   "collecte": "2026-12-19T10:30:10.213719+00:00"
  },
  {
-  "id": "90be7bc004db",
-  "source": "theregister",
-  "titre": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
-  "lien": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
-  "date": "2026-12-18T18:06:04+00:00",
-  "resume": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
+  "id": "6809c75b4fb3",
+  "source": "lmi",
+  "titre": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
+  "date": "2026-12-18T12:03:45+00:00",
+  "resume": "Les progrès de la cryptanalyse assistée par intelligence artificielle conduisent l'Anssi à revoir ses recommandations. L'agence préconise désormais des paramètres d'au moins 384 bits pour les courbes elliptiques et des clés RSA de 3 072 bits minimum. Cette mesure transitoire doit accompagner l'accélération de la…",
   "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 38,
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 37,
   "criteres": {
-   "source": 30.7,
-   "criticite": 0,
-   "corroboration": 7,
+   "source": 32.4,
+   "criticite": 5,
+   "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "anssi"
+   ]
   },
   "retenu": false,
   "une": false,
@@ -3331,12 +3327,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "thn"
-  ],
-  "iteration": 12,
-  "collecte": "2026-12-19T10:30:13.136383+00:00"
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:51.122101+00:00"
  },
  {
   "id": "ad1640362467",
@@ -3352,9 +3346,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 38,
+  "score": 37,
   "criteres": {
-   "source": 30.9,
+   "source": 30.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3374,41 +3368,6 @@
   "collecte": "2026-12-22T12:27:54.680154+00:00"
  },
  {
-  "id": "56cbcc17c8e2",
-  "source": "lmi",
-  "titre": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
-  "date": "2026-12-18T15:54:19+00:00",
-  "resume": "Nvidia demande aux fournisseurs de cloud spécialisés dans l'IA de mieux contrôler l'identité des entreprises qui utilisent leurs infrastructures, y compris les clients de leurs propres clients. Cette évolution de ses procédures de conformité vise notamment à limiter les contournements des restrictions américaines sur…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 37,
-  "criteres": {
-   "source": 32.7,
-   "criticite": 4,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "nvidia"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:51.122101+00:00"
- },
- {
   "id": "c20160b7cf09",
   "source": "numerama",
   "titre": "Tesla sort un Model Y toutes les 58 secondes, mais l’usine de Berlin touche déjà le plafond",
@@ -3424,7 +3383,7 @@
   ],
   "score": 36,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3459,7 +3418,7 @@
   ],
   "score": 36,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3490,7 +3449,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3508,6 +3467,41 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:53.739471+00:00"
+ },
+ {
+  "id": "56cbcc17c8e2",
+  "source": "lmi",
+  "titre": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
+  "date": "2026-12-18T15:54:19+00:00",
+  "resume": "Nvidia demande aux fournisseurs de cloud spécialisés dans l'IA de mieux contrôler l'identité des entreprises qui utilisent leurs infrastructures, y compris les clients de leurs propres clients. Cette évolution de ses procédures de conformité vise notamment à limiter les contournements des restrictions américaines sur…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 36,
+  "criteres": {
+   "source": 32.4,
+   "criticite": 4,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "nvidia"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:51.122101+00:00"
  },
  {
   "id": "7992d4e602e0",
@@ -3572,6 +3566,39 @@
   "collecte": "2026-12-19T10:30:14.100408+00:00"
  },
  {
+  "id": "2d655a7f9885",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+  "date": "2026-12-18T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:48.944651+00:00"
+ },
+ {
   "id": "6f01e67bbf5a",
   "source": "zataz",
   "titre": "Alerte ZATAZ : attention à la fausse mise à jour Ledger",
@@ -3585,7 +3612,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3616,7 +3643,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3649,7 +3676,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3684,7 +3711,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 27.5,
+   "source": 26.8,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -3717,7 +3744,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -3750,7 +3777,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -3783,7 +3810,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -3803,39 +3830,6 @@
   "collecte": "2026-12-18T10:57:58.646170+00:00"
  },
  {
-  "id": "2d655a7f9885",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
-  "date": "2026-12-18T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:48.944651+00:00"
- },
- {
   "id": "d466f7d240f6",
   "source": "numerama",
   "titre": "Enfin arrivée autour de Mercure, la mission BepiColombo accumule les couacs : elle traîne maintenant un bouclier dont elle ne peut pas se débarrasser",
@@ -3847,7 +3841,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -3912,7 +3906,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -3941,9 +3935,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3972,9 +3966,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4001,9 +3995,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4030,9 +4024,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4059,9 +4053,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4095,7 +4089,7 @@
   ],
   "score": 31,
   "criteres": {
-   "source": 27.5,
+   "source": 26.8,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -4124,9 +4118,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4153,9 +4147,9 @@
   "horizon": "H3",
   "themes": [],
   "sous_themes": [],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 31.2,
+   "source": 30.1,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4184,9 +4178,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.9,
+   "source": 30.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4204,153 +4198,6 @@
   "collecte": "2026-12-22T12:27:54.680154+00:00"
  },
  {
-  "id": "da69d16e661e",
-  "source": "silicon",
-  "titre": "10 articles à lire pour préparer 2027",
-  "lien": "https://www.silicon.fr/business-1367/10-articles-a-lire-pour-preparer-2027-231248",
-  "date": "2026-12-18T15:13:32+00:00",
-  "resume": "Silicon fait une pause hivernale et vous souhaite de joyeuses fêtes. Pour passer une fin d’année studieuse, la rédaction vous propose une sélection de 10 articles sur quelques faits marquants de l'année écoulée qui permettent de se projeter en 2027. ",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 30,
-  "criteres": {
-   "source": 30.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:52.354381+00:00"
- },
- {
-  "id": "32b20b14c336",
-  "source": "silicon",
-  "titre": "Red Hat offre un diagnostic de préparation post-quantique à ses clients",
-  "lien": "https://www.silicon.fr/business-1367/red-hat-offre-un-diagnostic-gratuit-de-preparation-post-231270",
-  "date": "2026-12-18T15:12:50+00:00",
-  "resume": "Red Hat propose gratuitement à ses clients d'évaluer leur préparation à la cryptographie post-quantique. Le diagnostic se limite toutefois à ses propres produits. ",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 30,
-  "criteres": {
-   "source": 30.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:52.354381+00:00"
- },
- {
-  "id": "0ee850013433",
-  "source": "silicon",
-  "titre": "Cloudflare va installer sa plateforme chez des clients « souverains »",
-  "lien": "https://www.silicon.fr/cloud-1370/cloudflare-everywhere-etend-workers-aux-datacenters-des-231251",
-  "date": "2026-12-18T12:00:49+00:00",
-  "resume": "Cloudflare va permettre d'exécuter sa plateforme sur l'infrastructure de ses clients, qui pourront ainsi garder leurs données en local. L'offre reste réservée à une sélection d'entreprises et d'entités souveraines. ",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 30,
-  "criteres": {
-   "source": 30.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:52.354381+00:00"
- },
- {
-  "id": "b68ace9baccd",
-  "source": "silicon",
-  "titre": "RGAA 5 : l’État publie une bêta qui durcit la conformité",
-  "lien": "https://www.silicon.fr/business-1367/rgaa-5-l-etat-publie-une-beta-qui-durcit-la-conformite-231252",
-  "date": "2026-12-18T11:50:22+00:00",
-  "resume": "La version bêta du RGAA 5 étend le référentiel aux applications mobiles et aux documents bureautiques. Un seul point bloquant suffira à classer un service « non conforme ». ",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 30,
-  "criteres": {
-   "source": 30.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:52.354381+00:00"
- },
- {
-  "id": "65077a7d505c",
-  "source": "silicon",
-  "titre": "5 questions pratiques que l’IA a posées en 2026",
-  "lien": "https://www.silicon.fr/data-ia-1372/ia-questions-pratiques-2026-231265",
-  "date": "2026-12-18T17:58:16+00:00",
-  "resume": "À partir de son traitement du sujet en 2026, Slicon.fr recontextualise 5 axes de questionnement sur l'IA. ",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 30,
-  "criteres": {
-   "source": 30.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 12,
-  "collecte": "2026-12-19T10:30:08.988941+00:00"
- },
- {
   "id": "60ec3435ecc0",
   "source": "numerama",
   "titre": "Cdiscount remet en stock la PS5 Slim à son prix officiel, une semaine avant Noël",
@@ -4362,7 +4209,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4391,7 +4238,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4422,7 +4269,7 @@
   ],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4455,7 +4302,7 @@
   ],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4484,7 +4331,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4500,6 +4347,122 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:53.739471+00:00"
+ },
+ {
+  "id": "da69d16e661e",
+  "source": "silicon",
+  "titre": "10 articles à lire pour préparer 2027",
+  "lien": "https://www.silicon.fr/business-1367/10-articles-a-lire-pour-preparer-2027-231248",
+  "date": "2026-12-18T15:13:32+00:00",
+  "resume": "Silicon fait une pause hivernale et vous souhaite de joyeuses fêtes. Pour passer une fin d’année studieuse, la rédaction vous propose une sélection de 10 articles sur quelques faits marquants de l'année écoulée qui permettent de se projeter en 2027. ",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 29,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:52.354381+00:00"
+ },
+ {
+  "id": "32b20b14c336",
+  "source": "silicon",
+  "titre": "Red Hat offre un diagnostic de préparation post-quantique à ses clients",
+  "lien": "https://www.silicon.fr/business-1367/red-hat-offre-un-diagnostic-gratuit-de-preparation-post-231270",
+  "date": "2026-12-18T15:12:50+00:00",
+  "resume": "Red Hat propose gratuitement à ses clients d'évaluer leur préparation à la cryptographie post-quantique. Le diagnostic se limite toutefois à ses propres produits. ",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 29,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:52.354381+00:00"
+ },
+ {
+  "id": "0ee850013433",
+  "source": "silicon",
+  "titre": "Cloudflare va installer sa plateforme chez des clients « souverains »",
+  "lien": "https://www.silicon.fr/cloud-1370/cloudflare-everywhere-etend-workers-aux-datacenters-des-231251",
+  "date": "2026-12-18T12:00:49+00:00",
+  "resume": "Cloudflare va permettre d'exécuter sa plateforme sur l'infrastructure de ses clients, qui pourront ainsi garder leurs données en local. L'offre reste réservée à une sélection d'entreprises et d'entités souveraines. ",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 29,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:52.354381+00:00"
+ },
+ {
+  "id": "b68ace9baccd",
+  "source": "silicon",
+  "titre": "RGAA 5 : l’État publie une bêta qui durcit la conformité",
+  "lien": "https://www.silicon.fr/business-1367/rgaa-5-l-etat-publie-une-beta-qui-durcit-la-conformite-231252",
+  "date": "2026-12-18T11:50:22+00:00",
+  "resume": "La version bêta du RGAA 5 étend le référentiel aux applications mobiles et aux documents bureautiques. Un seul point bloquant suffira à classer un service « non conforme ». ",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 29,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:52.354381+00:00"
  },
  {
   "id": "c406520d216c",
@@ -4518,7 +4481,7 @@
   ],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4547,7 +4510,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4565,6 +4528,37 @@
   "collecte": "2026-12-18T16:40:54.121627+00:00"
  },
  {
+  "id": "65077a7d505c",
+  "source": "silicon",
+  "titre": "5 questions pratiques que l’IA a posées en 2026",
+  "lien": "https://www.silicon.fr/data-ia-1372/ia-questions-pratiques-2026-231265",
+  "date": "2026-12-18T17:58:16+00:00",
+  "resume": "À partir de son traitement du sujet en 2026, Slicon.fr recontextualise 5 axes de questionnement sur l'IA. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 29,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:08.988941+00:00"
+ },
+ {
   "id": "0c45824cdbe3",
   "source": "lebigdata",
   "titre": "Ce robot-chien chinois peut transporter 70 kg et franchir un obstacle d’un mètre",
@@ -4576,7 +4570,7 @@
   "sous_themes": [],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4611,7 +4605,7 @@
   ],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4642,7 +4636,7 @@
   ],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4671,7 +4665,7 @@
   "sous_themes": [],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4703,9 +4697,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 16,
+  "score": 15,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,
@@ -4738,7 +4732,7 @@
   "sous_themes": [],
   "score": 14,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": -35,
@@ -4771,7 +4765,7 @@
   "sous_themes": [],
   "score": 1,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": -35,
@@ -4804,7 +4798,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
@@ -4833,7 +4827,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

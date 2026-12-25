@@ -13,9 +13,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 64,
+  "score": 63,
   "criteres": {
-   "source": 33.6,
+   "source": 33.0,
    "criticite": 10,
    "corroboration": 20,
    "bruit": 0,
@@ -58,7 +58,7 @@
   ],
   "score": 61,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 14,
    "corroboration": 14,
    "bruit": 0,
@@ -91,9 +91,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -117,12 +117,12 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
-  "id": "816aa7fac752",
-  "source": "theregister",
-  "titre": "Another critical PHP security release has dropped",
-  "lien": "https://www.theregister.com/patches/2026/11/18/another-critical-php-security-release-has-dropped/5310911",
-  "date": "2026-11-18T22:38:12+00:00",
-  "resume": "At least one dangerous RCE bug got a fix on Thursday",
+  "id": "152be33c8f4d",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Oracle Java SE (18 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
+  "date": "2026-11-18T00:00:00+00:00",
+  "resume": "Le 17 novembre 2026, Oracle a publié un avis de sécurité concernant la vulnérabilité CVE-2026-114938, surnommée *java4shell*, qui affecte le décodeur Base64 de OpenJDK sur les processeurs x86-64 supportant AVX-512 VBMI. Celle-ci permet à un attaquant de provoquer une exécution de code arbitraire...",
   "horizon": "H1",
   "themes": [
    "H1"
@@ -130,14 +130,14 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 53,
+  "score": 54,
   "criteres": {
-   "source": 30.7,
-   "criticite": 8,
+   "source": 34.8,
+   "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
    "motifs": [
-    "critical"
+    "cve-"
    ]
   },
   "retenu": true,
@@ -149,50 +149,10 @@
   "corroboration": 3,
   "corrobore_par": [
    "darkreading",
-   "thn"
+   "theregister"
   ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "933794cd5af3",
-  "source": "theregister",
-  "titre": "AI found more critical bugs in another widely used technology running 225M websites",
-  "lien": "https://www.theregister.com/security/2026/11/18/ai-found-more-critical-bugs-in-another-widely-used-technology-running-225m-websites/5310887",
-  "date": "2026-11-18T21:11:04+00:00",
-  "resume": "Open source NGINX joins patchapalooza",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H2:Usages & outils"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 30.7,
-   "criticite": 8,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "critical"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "certfr",
-   "thn"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:13.900463+00:00"
  },
  {
   "id": "1960e299909d",
@@ -211,7 +171,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -251,7 +211,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -273,12 +233,12 @@
   "collecte": "2026-11-27T14:45:43.039202+00:00"
  },
  {
-  "id": "152be33c8f4d",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Oracle Java SE (18 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
-  "date": "2026-11-18T00:00:00+00:00",
-  "resume": "Le 17 novembre 2026, Oracle a publié un avis de sécurité concernant la vulnérabilité CVE-2026-114938, surnommée *java4shell*, qui affecte le décodeur Base64 de OpenJDK sur les processeurs x86-64 supportant AVX-512 VBMI. Celle-ci permet à un attaquant de provoquer une exécution de code arbitraire...",
+  "id": "816aa7fac752",
+  "source": "theregister",
+  "titre": "Another critical PHP security release has dropped",
+  "lien": "https://www.theregister.com/patches/2026/11/18/another-critical-php-security-release-has-dropped/5310911",
+  "date": "2026-11-18T22:38:12+00:00",
+  "resume": "At least one dangerous RCE bug got a fix on Thursday",
   "horizon": "H1",
   "themes": [
    "H1"
@@ -286,14 +246,14 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 53,
+  "score": 52,
   "criteres": {
-   "source": 34.2,
-   "criticite": 5,
+   "source": 29.7,
+   "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
    "motifs": [
-    "cve-"
+    "critical"
    ]
   },
   "retenu": true,
@@ -305,10 +265,50 @@
   "corroboration": 3,
   "corrobore_par": [
    "darkreading",
-   "theregister"
+   "thn"
   ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:13.900463+00:00"
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
+  "id": "933794cd5af3",
+  "source": "theregister",
+  "titre": "AI found more critical bugs in another widely used technology running 225M websites",
+  "lien": "https://www.theregister.com/security/2026/11/18/ai-found-more-critical-bugs-in-another-widely-used-technology-running-225m-websites/5310887",
+  "date": "2026-11-18T21:11:04+00:00",
+  "resume": "Open source NGINX joins patchapalooza",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Usages & outils"
+  ],
+  "score": 52,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 8,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "critical"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "certfr",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
   "id": "43c2cbca071d",
@@ -327,7 +327,7 @@
   ],
   "score": 51,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -359,9 +359,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 50,
+  "score": 49,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -396,9 +396,9 @@
   "sous_themes": [
    "H1:Réglementation & conformité"
   ],
-  "score": 49,
+  "score": 48,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -421,6 +421,43 @@
   "collecte": "2026-11-27T14:45:35.409350+00:00"
  },
  {
+  "id": "318722436f9f",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans F5 NGINX (18 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
+  "date": "2026-11-18T00:00:00+00:00",
+  "resume": "Le 18 novembre 2026, F5 a publié deux avis de sécurité concernant les vulnérabilités CVE-2026-123633 et CVE-2026-123007. Celles-ci affectent NGINX Open Source et NGINX Plus permettent à un attaquant non authentifié d'exécuter du code à distance, en utilisant le protocole HTTP en version 2. Le...",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 47,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 5,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "theregister"
+  ],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:13.900463+00:00"
+ },
+ {
   "id": "b9690f84d541",
   "source": "elastic",
   "titre": "We caught the agent-framework PyPI compromise six minutes after it published",
@@ -439,9 +476,9 @@
    "H3:Automatisation & IA au SOC",
    "H3:Durcissement & DevSecOps"
   ],
-  "score": 47,
+  "score": 46,
   "criteres": {
-   "source": 30.0,
+   "source": 29.4,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -464,43 +501,6 @@
   "collecte": "2026-11-27T14:45:44.077263+00:00"
  },
  {
-  "id": "318722436f9f",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans F5 NGINX (18 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
-  "date": "2026-11-18T00:00:00+00:00",
-  "resume": "Le 18 novembre 2026, F5 a publié deux avis de sécurité concernant les vulnérabilités CVE-2026-123633 et CVE-2026-123007. Celles-ci affectent NGINX Open Source et NGINX Plus permettent à un attaquant non authentifié d'exécuter du code à distance, en utilisant le protocole HTTP en version 2. Le...",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 46,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 5,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "theregister"
-  ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:13.900463+00:00"
- },
- {
   "id": "b48326e6ee07",
   "source": "krebs",
   "titre": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
@@ -517,7 +517,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 31.2,
+   "source": 30.6,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -551,9 +551,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 41,
+  "score": 40,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
@@ -584,9 +584,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 38,
+  "score": 37,
   "criteres": {
-   "source": 30.9,
+   "source": 30.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -617,9 +617,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 34,
+  "score": 33,
   "criteres": {
-   "source": 33.6,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -650,9 +650,9 @@
   "sous_themes": [
    "H1:Phishing & fraude"
   ],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.9,
+   "source": 30.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -679,9 +679,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -715,9 +715,9 @@
    "H1:Menaces & APT",
    "H2:Agents IA"
   ],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -744,9 +744,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -777,9 +777,9 @@
   "sous_themes": [
    "H1:Phishing & fraude"
   ],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.9,
+   "source": 30.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -797,6 +797,35 @@
   "collecte": "2026-12-22T12:27:54.680154+00:00"
  },
  {
+  "id": "4c70ab4125ac",
+  "source": "algorithmwatch",
+  "titre": "Job Opening: Operations Manager*in (Office, Events, Projektmanagement)",
+  "lien": "https://algorithmwatch.org/de/job-opening-operations-managerin/",
+  "date": "2026-11-18T16:38:51+00:00",
+  "resume": "AlgorithmWatch sucht eine*n Operations Manager*in (Teilzeit) für Office-Management, Events und internes Projektmanagement.",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 27,
+  "criteres": {
+   "source": 27.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:41.692814+00:00"
+ },
+ {
   "id": "8a6b5c2794b6",
   "source": "huggingface",
   "titre": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
@@ -808,7 +837,7 @@
   "sous_themes": [],
   "score": 27,
   "criteres": {
-   "source": 27.5,
+   "source": 26.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -837,7 +866,7 @@
   "sous_themes": [],
   "score": 27,
   "criteres": {
-   "source": 27.5,
+   "source": 26.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -870,7 +899,7 @@
   ],
   "score": 27,
   "criteres": {
-   "source": 27.5,
+   "source": 26.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -903,7 +932,7 @@
   ],
   "score": 27,
   "criteres": {
-   "source": 27.5,
+   "source": 26.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -919,35 +948,6 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:44.590005+00:00"
- },
- {
-  "id": "4c70ab4125ac",
-  "source": "algorithmwatch",
-  "titre": "Job Opening: Operations Manager*in (Office, Events, Projektmanagement)",
-  "lien": "https://algorithmwatch.org/de/job-opening-operations-managerin/",
-  "date": "2026-11-18T16:38:51+00:00",
-  "resume": "AlgorithmWatch sucht eine*n Operations Manager*in (Teilzeit) für Office-Management, Events und internes Projektmanagement.",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [],
-  "score": 25,
-  "criteres": {
-   "source": 25.0,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:41.692814+00:00"
  },
  {
   "id": "2f04635c5f2e",
@@ -966,7 +966,7 @@
   ],
   "score": 23,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 11,
    "corroboration": 14,
    "bruit": -35,
@@ -1006,7 +1006,7 @@
   ],
   "score": 18,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 13,
    "corroboration": 7,
    "bruit": -35,
@@ -1040,7 +1040,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

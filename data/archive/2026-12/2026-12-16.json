@@ -117,11 +117,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 4,
   "corrobore_par": [
    "certfr",
    "darkreading",
-   "lebigdata",
    "theregister"
   ],
   "iteration": 10,
@@ -141,9 +140,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 76,
+  "score": 75,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -267,9 +266,9 @@
    "H2:Modèles & recherche",
    "H2:Usages & outils"
   ],
-  "score": 64,
+  "score": 63,
   "criteres": {
-   "source": 30.0,
+   "source": 29.3,
    "criticite": 14,
    "corroboration": 20,
    "bruit": 0,
@@ -311,9 +310,9 @@
    "H3:Détection & threat hunting",
    "H3:SOC & SIEM"
   ],
-  "score": 64,
+  "score": 63,
   "criteres": {
-   "source": 30.0,
+   "source": 29.4,
    "criticite": 14,
    "corroboration": 20,
    "bruit": 0,
@@ -338,46 +337,6 @@
   "collecte": "2026-12-18T10:57:58.157668+00:00"
  },
  {
-  "id": "32828e9e3751",
-  "source": "lmi",
-  "titre": "Oracle corrige une faille critique vieille de 24 ans dans Oracle Database",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/oracle-corrige-une-faille-critique-vieille-de-24-ans-dans-oracle-database",
-  "date": "2026-12-16T15:18:47+00:00",
-  "resume": "Présente dans Oracle Database depuis une version de 2002, la vulnérabilité Oracle24Shell permet d'exécuter du code à distance sans authentification. Notée 9,8 sur 10 sur l'échelle CVSS, elle a été corrigée par l'éditeur le 15 décembre 2026. Les bases de données hébergées sur les réseaux internes sont également…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 61,
-  "criteres": {
-   "source": 32.7,
-   "criticite": 8,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "critique"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "certfr",
-   "itconnect",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:51.244799+00:00"
- },
- {
   "id": "709b9b24cbaf",
   "source": "securityweek",
   "titre": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
@@ -393,7 +352,7 @@
   ],
   "score": 61,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -433,7 +392,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 25,
    "corroboration": 0,
    "bruit": 0,
@@ -455,6 +414,46 @@
   "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
+  "id": "32828e9e3751",
+  "source": "lmi",
+  "titre": "Oracle corrige une faille critique vieille de 24 ans dans Oracle Database",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/oracle-corrige-une-faille-critique-vieille-de-24-ans-dans-oracle-database",
+  "date": "2026-12-16T15:18:47+00:00",
+  "resume": "Présente dans Oracle Database depuis une version de 2002, la vulnérabilité Oracle24Shell permet d'exécuter du code à distance sans authentification. Notée 9,8 sur 10 sur l'échelle CVSS, elle a été corrigée par l'éditeur le 15 décembre 2026. Les bases de données hébergées sur les réseaux internes sont également…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 60,
+  "criteres": {
+   "source": 32.4,
+   "criticite": 8,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "critique"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "certfr",
+   "itconnect",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:51.244799+00:00"
+ },
+ {
   "id": "90d8d835156c",
   "source": "darkreading",
   "titre": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
@@ -471,7 +470,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 12,
    "corroboration": 14,
    "bruit": 0,
@@ -510,7 +509,7 @@
   ],
   "score": 58,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 9,
    "corroboration": 14,
    "bruit": 0,
@@ -550,7 +549,7 @@
   ],
   "score": 57,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 17,
    "corroboration": 7,
    "bruit": 0,
@@ -589,7 +588,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 12,
    "corroboration": 14,
    "bruit": 0,
@@ -613,47 +612,6 @@
   "collecte": "2026-12-18T10:57:58.646170+00:00"
  },
  {
-  "id": "bb6705441c29",
-  "source": "actuia",
-  "titre": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
-  "lien": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
-  "date": "2026-12-16T17:12:00+00:00",
-  "resume": "Dust 9B, modèle à poids ouverts du laboratoire français Sandflow, réservé aux usages non commerciaux, génère des objets 3D sous forme de programmes Python qu'on modifie en changeant un nombre. Sur 3DCodeBench, une épreuve de reconstruction d'objets d'après quatre vues, Sandflow le mesure à un centième de Claude Opus…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 30.0,
-   "criticite": 5,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "français"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "heise",
-   "lemagit",
-   "numerama",
-   "theverge",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:53.351572+00:00"
- },
- {
   "id": "2f33daaca6d7",
   "source": "certfr",
   "titre": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
@@ -667,9 +625,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 54,
+  "score": 55,
   "criteres": {
-   "source": 34.2,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -705,9 +663,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 54,
+  "score": 55,
   "criteres": {
-   "source": 34.2,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -730,6 +688,47 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:49.357874+00:00"
+ },
+ {
+  "id": "bb6705441c29",
+  "source": "actuia",
+  "titre": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
+  "lien": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
+  "date": "2026-12-16T17:12:00+00:00",
+  "resume": "Dust 9B, modèle à poids ouverts du laboratoire français Sandflow, réservé aux usages non commerciaux, génère des objets 3D sous forme de programmes Python qu'on modifie en changeant un nombre. Sur 3DCodeBench, une épreuve de reconstruction d'objets d'après quatre vues, Sandflow le mesure à un centième de Claude Opus…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 29.3,
+   "criticite": 5,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "français"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "heise",
+   "lemagit",
+   "numerama",
+   "theverge",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:53.351572+00:00"
  },
  {
   "id": "9c3c1e79d47e",
@@ -929,7 +928,7 @@
   "sous_themes": [],
   "score": 54,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -955,44 +954,6 @@
   "collecte": "2026-12-18T10:57:58.646170+00:00"
  },
  {
-  "id": "524e295f8935",
-  "source": "lmi",
-  "titre": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
-  "date": "2026-12-16T07:30:00+00:00",
-  "resume": "Floa, filiale de BNP Paribas spécialisée dans le paiement fractionné, a confirmé le vol de données personnelles et bancaires de certains de ses clients. L'incident, qui impliquerait une personne interne à l'entreprise, concernerait moins de 80 000 comptes. Des noms, des adresses électroniques et des IBAN figurent…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 32.7,
-   "criticite": 6,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "fuite"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "silicon",
-   "zataz"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:51.244799+00:00"
- },
- {
   "id": "7ab730744b26",
   "source": "darkreading",
   "titre": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
@@ -1008,7 +969,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1047,7 +1008,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1086,7 +1047,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 17,
    "corroboration": 0,
    "bruit": 0,
@@ -1107,26 +1068,28 @@
   "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
-  "id": "22e9146ab96d",
-  "source": "theregister",
-  "titre": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
-  "lien": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
-  "date": "2026-12-16T03:50:45+00:00",
-  "resume": "Fixed 50,000 vulnerable servers. Attackers found one it missed",
+  "id": "524e295f8935",
+  "source": "lmi",
+  "titre": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
+  "date": "2026-12-16T07:30:00+00:00",
+  "resume": "Floa, filiale de BNP Paribas spécialisée dans le paiement fractionné, a confirmé le vol de données personnelles et bancaires de certains de ses clients. L'incident, qui impliquerait une personne interne à l'entreprise, concernerait moins de 80 000 comptes. Des noms, des adresses électroniques et des IBAN figurent…",
   "horizon": "H1",
   "themes": [
    "H1"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H1:Fuites & intrusions"
   ],
-  "score": 51,
+  "score": 52,
   "criteres": {
-   "source": 30.7,
-   "criticite": 0,
-   "corroboration": 20,
+   "source": 32.4,
+   "criticite": 6,
+   "corroboration": 14,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "fuite"
+   ]
   },
   "retenu": true,
   "une": false,
@@ -1134,14 +1097,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 3,
   "corrobore_par": [
-   "bleeping",
-   "therecord",
-   "thn"
+   "silicon",
+   "zataz"
   ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
+  "collecte": "2026-12-18T10:57:51.244799+00:00"
  },
  {
   "id": "4f2b7baaa49c",
@@ -1161,7 +1123,7 @@
   ],
   "score": 51,
   "criteres": {
-   "source": 31.2,
+   "source": 30.6,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -1184,6 +1146,82 @@
   "collecte": "2026-12-18T10:57:57.443849+00:00"
  },
  {
+  "id": "2e487dcd470c",
+  "source": "itconnect",
+  "titre": "NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés",
+  "lien": "https://www.it-connect.fr/nemesiis-autohunt-ver-serveurs-iis/",
+  "date": "2026-12-16T06:58:00+00:00",
+  "resume": "NemesIIS Autohunt, un ver repéré par ESET, exploite la faille CVE-2026-142748 pour pirater les serveurs IIS. La France fait partie de ses cibles prioritaires. Le post NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés a été publié sur IT-Connect .",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 50,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 10,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "cve-",
+    "france"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "darkreading"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.208456+00:00"
+ },
+ {
+  "id": "22e9146ab96d",
+  "source": "theregister",
+  "titre": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
+  "lien": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
+  "date": "2026-12-16T03:50:45+00:00",
+  "resume": "Fixed 50,000 vulnerable servers. Attackers found one it missed",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 50,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "therecord",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
   "id": "547f018169b1",
   "source": "welivesecurity",
   "titre": "IIS servers under siege: Inside a week of mass NemesIIS exploitation",
@@ -1198,9 +1236,9 @@
    "H1:Fuites & intrusions",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 51,
+  "score": 50,
   "criteres": {
-   "source": 30.9,
+   "source": 30.4,
    "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
@@ -1230,9 +1268,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 51,
+  "score": 50,
   "criteres": {
-   "source": 30.9,
+   "source": 30.4,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1255,45 +1293,6 @@
   "collecte": "2026-12-22T12:27:54.680154+00:00"
  },
  {
-  "id": "2e487dcd470c",
-  "source": "itconnect",
-  "titre": "NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés",
-  "lien": "https://www.it-connect.fr/nemesiis-autohunt-ver-serveurs-iis/",
-  "date": "2026-12-16T06:58:00+00:00",
-  "resume": "NemesIIS Autohunt, un ver repéré par ESET, exploite la faille CVE-2026-142748 pour pirater les serveurs IIS. La France fait partie de ses cibles prioritaires. Le post NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés a été publié sur IT-Connect .",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 50,
-  "criteres": {
-   "source": 33.4,
-   "criticite": 10,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "cve-",
-    "france"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "darkreading"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.208456+00:00"
- },
- {
   "id": "246b21a3519a",
   "source": "lemagit",
   "titre": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
@@ -1310,7 +1309,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 14,
    "corroboration": 0,
    "bruit": 0,
@@ -1331,76 +1330,6 @@
   "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
-  "id": "00d28ac81066",
-  "source": "darkreading",
-  "titre": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-  "date": "2026-12-16T15:48:55+00:00",
-  "resume": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Phishing & fraude"
-  ],
-  "score": 47,
-  "criteres": {
-   "source": 32.9,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "theregister",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.308789+00:00"
- },
- {
-  "id": "c35732141ce8",
-  "source": "darkreading",
-  "titre": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-  "lien": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
-  "date": "2026-12-16T14:46:24+00:00",
-  "resume": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 47,
-  "criteres": {
-   "source": 32.9,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.308789+00:00"
- },
- {
   "id": "cc4186f52b6a",
   "source": "heise",
   "titre": "Code-Diebstahl per Webcam: KI-Modell löst Diskussionen aus",
@@ -1414,9 +1343,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 46,
+  "score": 47,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1450,9 +1379,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 46,
+  "score": 47,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1486,9 +1415,9 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 46,
+  "score": 47,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1518,9 +1447,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 46,
+  "score": 47,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1541,28 +1470,26 @@
   "collecte": "2026-12-18T10:57:54.957008+00:00"
  },
  {
-  "id": "d2ecb7db0a11",
-  "source": "mittr",
-  "titre": "Making data security an advantage in the AI era",
-  "lien": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-  "date": "2026-12-16T13:00:00+00:00",
-  "resume": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data…",
-  "horizon": "H2",
+  "id": "00d28ac81066",
+  "source": "darkreading",
+  "titre": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+  "date": "2026-12-16T15:48:55+00:00",
+  "resume": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
+  "horizon": "H1",
   "themes": [
-   "H2"
+   "H1"
   ],
   "sous_themes": [
-   "H2:Modèles & recherche"
+   "H1:Phishing & fraude"
   ],
-  "score": 46,
+  "score": 47,
   "criteres": {
-   "source": 33.6,
-   "criticite": 12,
-   "corroboration": 0,
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 14,
    "bruit": 0,
-   "motifs": [
-    "security"
-   ]
+   "motifs": []
   },
   "retenu": true,
   "une": false,
@@ -1570,10 +1497,47 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 3,
+  "corrobore_par": [
+   "theregister",
+   "thn"
+  ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.441971+00:00"
+  "collecte": "2026-12-18T10:57:57.308789+00:00"
+ },
+ {
+  "id": "c35732141ce8",
+  "source": "darkreading",
+  "titre": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
+  "lien": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+  "date": "2026-12-16T14:46:24+00:00",
+  "resume": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 47,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
   "id": "eed1e5b650aa",
@@ -1595,7 +1559,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -1616,6 +1580,41 @@
   "collecte": "2026-12-18T10:57:49.208456+00:00"
  },
  {
+  "id": "d2ecb7db0a11",
+  "source": "mittr",
+  "titre": "Making data security an advantage in the AI era",
+  "lien": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+  "date": "2026-12-16T13:00:00+00:00",
+  "resume": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 45,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 12,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "security"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.441971+00:00"
+ },
+ {
   "id": "e3710ea987f1",
   "source": "theverge",
   "titre": "Who’s responsible for what an AI agent does with your money? No one’s sure",
@@ -1631,7 +1630,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -1653,144 +1652,6 @@
   "collecte": "2026-12-18T10:57:58.646170+00:00"
  },
  {
-  "id": "d9568a28a30a",
-  "source": "silicon",
-  "titre": "Les bots génèrent 60 % des requêtes HTML en 2026",
-  "lien": "https://www.silicon.fr/cloud-1370/cloudflare-radar-2026-les-bots-generent-60-des-requetes-html-231205",
-  "date": "2026-12-16T16:55:00+00:00",
-  "resume": "Environ trois requêtes HTML sur cinq reçues par le réseau de Cloudflare en 2026 venaient de robots. La collecte de données pour entraîner l'IA pèse désormais presque autant que l'indexation des moteurs de recherche. ",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 44,
-  "criteres": {
-   "source": 30.5,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "sans",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:52.577464+00:00"
- },
- {
-  "id": "d548ba542610",
-  "source": "silicon",
-  "titre": "Thales lance S3NS en Allemagne",
-  "lien": "https://www.silicon.fr/cloud-1370/thales-lance-s3ns-en-allemagne-sur-la-technologie-google-231192",
-  "date": "2026-12-16T12:55:51+00:00",
-  "resume": "Thales lance à Berlin, sous la marque S3NS, un cloud souverain pour les administrations et industries réglementées allemandes. Google Cloud fournit la technologie mais ne doit plus avoir accès aux données après le premier trimestre 2027. ",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 44,
-  "criteres": {
-   "source": 30.5,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "algorithmwatch",
-   "numerama"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:52.577464+00:00"
- },
- {
-  "id": "987010aedeb9",
-  "source": "sekoia",
-  "titre": "France adopts NIS2: who controls your security operations?",
-  "lien": "https://www.sekoia.com/blog/nis2-is-now-law-in-france-the-real-question-is-who-controls-your-security-operations",
-  "date": "2026-12-16T20:30:00+00:00",
-  "resume": "France has adopted NIS2. Beyond compliance, the directive asks whether organizations keep control of their data, evidence and security operations.",
-  "horizon": "H3",
-  "themes": [],
-  "sous_themes": [],
-  "score": 44,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 5,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "france"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "zataz"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:53.689773+00:00"
- },
- {
-  "id": "ed86a8ec6d6e",
-  "source": "theregister",
-  "titre": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
-  "lien": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
-  "date": "2026-12-16T11:45:00+00:00",
-  "resume": "Retail group urges password changes as breach exposes personal, order, and limited card details",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 44,
-  "criteres": {
-   "source": 30.7,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "elastic"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
   "id": "41f602c86619",
   "source": "itconnect",
   "titre": "Lyria 4 : Google veut faire de son IA un vrai producteur de musique",
@@ -1806,7 +1667,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -1843,7 +1704,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -1863,20 +1724,24 @@
   "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
-  "id": "615accb2a9a4",
-  "source": "mittr",
-  "titre": "Bots have taken over the internet. The data confirms it",
-  "lien": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-  "date": "2026-12-16T14:00:00+00:00",
-  "resume": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire…",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [],
-  "score": 41,
+  "id": "d9568a28a30a",
+  "source": "silicon",
+  "titre": "Les bots génèrent 60 % des requêtes HTML en 2026",
+  "lien": "https://www.silicon.fr/cloud-1370/cloudflare-radar-2026-les-bots-generent-60-des-requetes-html-231205",
+  "date": "2026-12-16T16:55:00+00:00",
+  "resume": "Environ trois requêtes HTML sur cinq reçues par le réseau de Cloudflare en 2026 venaient de robots. La collecte de données pour entraîner l'IA pèse désormais presque autant que l'indexation des moteurs de recherche. ",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 43,
   "criteres": {
-   "source": 33.6,
+   "source": 29.0,
    "criticite": 0,
-   "corroboration": 7,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": []
   },
@@ -1886,12 +1751,115 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 3,
   "corrobore_par": [
-   "lebigdata"
+   "sans",
+   "thn"
   ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.441971+00:00"
+  "collecte": "2026-12-18T10:57:52.577464+00:00"
+ },
+ {
+  "id": "d548ba542610",
+  "source": "silicon",
+  "titre": "Thales lance S3NS en Allemagne",
+  "lien": "https://www.silicon.fr/cloud-1370/thales-lance-s3ns-en-allemagne-sur-la-technologie-google-231192",
+  "date": "2026-12-16T12:55:51+00:00",
+  "resume": "Thales lance à Berlin, sous la marque S3NS, un cloud souverain pour les administrations et industries réglementées allemandes. Google Cloud fournit la technologie mais ne doit plus avoir accès aux données après le premier trimestre 2027. ",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 43,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "algorithmwatch",
+   "numerama"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:52.577464+00:00"
+ },
+ {
+  "id": "ed86a8ec6d6e",
+  "source": "theregister",
+  "titre": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
+  "lien": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
+  "date": "2026-12-16T11:45:00+00:00",
+  "resume": "Retail group urges password changes as breach exposes personal, order, and limited card details",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "elastic"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
+  "id": "987010aedeb9",
+  "source": "sekoia",
+  "titre": "France adopts NIS2: who controls your security operations?",
+  "lien": "https://www.sekoia.com/blog/nis2-is-now-law-in-france-the-real-question-is-who-controls-your-security-operations",
+  "date": "2026-12-16T20:30:00+00:00",
+  "resume": "France has adopted NIS2. Beyond compliance, the directive asks whether organizations keep control of their data, evidence and security operations.",
+  "horizon": "H3",
+  "themes": [],
+  "sous_themes": [],
+  "score": 41,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 5,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "france"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "zataz"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:53.689773+00:00"
  },
  {
   "id": "abae200f4bea",
@@ -1907,7 +1875,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1938,7 +1906,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1967,9 +1935,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 39,
+  "score": 40,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1989,24 +1957,18 @@
   "collecte": "2026-12-18T10:57:54.957008+00:00"
  },
  {
-  "id": "a70c802174ab",
-  "source": "theregister",
-  "titre": "OpenAI floats a technique that makes exploits become more effective as they run",
-  "lien": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
-  "date": "2026-12-16T00:27:41+00:00",
-  "resume": "Meet 'dynamic weird machine programming'",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Régulation & éthique"
-  ],
-  "score": 38,
+  "id": "615accb2a9a4",
+  "source": "mittr",
+  "titre": "Bots have taken over the internet. The data confirms it",
+  "lien": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+  "date": "2026-12-16T14:00:00+00:00",
+  "resume": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire…",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
   "criteres": {
-   "source": 30.7,
+   "source": 33.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2020,10 +1982,10 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "elastic"
+   "lebigdata"
   ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
+  "collecte": "2026-12-18T10:57:58.441971+00:00"
  },
  {
   "id": "be39690f1c47",
@@ -2037,7 +1999,7 @@
   "sous_themes": [],
   "score": 38,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2057,6 +2019,43 @@
   "collecte": "2026-12-18T10:57:57.899004+00:00"
  },
  {
+  "id": "a70c802174ab",
+  "source": "theregister",
+  "titre": "OpenAI floats a technique that makes exploits become more effective as they run",
+  "lien": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+  "date": "2026-12-16T00:27:41+00:00",
+  "resume": "Meet 'dynamic weird machine programming'",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Régulation & éthique"
+  ],
+  "score": 37,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "elastic"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
   "id": "4672460afb53",
   "source": "silicon",
   "titre": "Grève chez OVHcloud : la mobilisation s’étend à trois datacenters",
@@ -2066,9 +2065,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 37,
+  "score": 36,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2101,9 +2100,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 37,
+  "score": 36,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2123,42 +2122,6 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
-  "id": "816212d0f00b",
-  "source": "actuia",
-  "titre": "LookAtMyQuant fait tenir un modèle de 35 milliards de paramètres dans 12 Go de mémoire",
-  "lien": "https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/",
-  "date": "2026-12-16T15:37:00+00:00",
-  "resume": "LookAtMyQuant mesure ce que la compression coûte à chaque pièce d'un modèle et répartit les bits en conséquence : Qwen4-35B-A3B tient ainsi dans 12 Go de mémoire au lieu de 69 Go, sans réentraînement, pour moins de deux points perdus sur trois épreuves aux mesures de l'auteur. Le code, sous licence MIT, tourne sur Mac…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
-  ],
-  "score": 36,
-  "criteres": {
-   "source": 30.0,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "milliard"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:53.351572+00:00"
- },
- {
   "id": "d6810d6fbd77",
   "source": "theverge",
   "titre": "Photoshop and Lightroom will let you disable generative AI",
@@ -2172,7 +2135,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2207,7 +2170,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2223,6 +2186,42 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:50.067164+00:00"
+ },
+ {
+  "id": "816212d0f00b",
+  "source": "actuia",
+  "titre": "LookAtMyQuant fait tenir un modèle de 35 milliards de paramètres dans 12 Go de mémoire",
+  "lien": "https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/",
+  "date": "2026-12-16T15:37:00+00:00",
+  "resume": "LookAtMyQuant mesure ce que la compression coûte à chaque pièce d'un modèle et répartit les bits en conséquence : Qwen4-35B-A3B tient ainsi dans 12 Go de mémoire au lieu de 69 Go, sans réentraînement, pour moins de deux points perdus sur trois épreuves aux mesures de l'auteur. Le code, sous licence MIT, tourne sur Mac…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 29.3,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "milliard"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:53.351572+00:00"
  },
  {
   "id": "5a015ce2d00f",
@@ -2290,37 +2289,6 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
-  "id": "81910bb475a4",
-  "source": "mittr",
-  "titre": "Modernizing enterprise infrastructure for AI",
-  "lien": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-  "date": "2026-12-16T13:30:00+00:00",
-  "resume": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 34,
-  "criteres": {
-   "source": 33.6,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.441971+00:00"
- },
- {
   "id": "9275ebe2ac62",
   "source": "theverge",
   "titre": "You can talk to Muse on Meta’s AI smart glasses now",
@@ -2334,7 +2302,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -2354,6 +2322,37 @@
   "collecte": "2026-12-18T10:57:58.646170+00:00"
  },
  {
+  "id": "e079bd5395e0",
+  "source": "algorithmwatch",
+  "titre": "Zukunft D",
+  "lien": "https://algorithmwatch.org/de/zukunft-d/",
+  "date": "2026-12-16T14:43:34+00:00",
+  "resume": "Im Rahmen der dritten Förderperiode des Bundesprogramms „Demokratie leben!“ des Bundesfamilienministeriums haben fünf zivilgesellschaftliche Organisationen zwei Jahre lang daran gearbeitet, die Demokratie in einer digitalisierten, vernetzen Gesellschaft zu stärken.",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 34,
+  "criteres": {
+   "source": 27.0,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "heise"
+  ],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:50.335325+00:00"
+ },
+ {
   "id": "2809d4f3d175",
   "source": "itconnect",
   "titre": "Portable Markdown : ce nouveau format open source veut concurrencer le PDF",
@@ -2367,7 +2366,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2396,7 +2395,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2429,7 +2428,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2458,9 +2457,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2487,9 +2486,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2516,9 +2515,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2549,9 +2548,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2578,9 +2577,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2598,6 +2597,66 @@
   "collecte": "2026-12-18T10:57:54.957008+00:00"
  },
  {
+  "id": "81910bb475a4",
+  "source": "mittr",
+  "titre": "Modernizing enterprise infrastructure for AI",
+  "lien": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+  "date": "2026-12-16T13:30:00+00:00",
+  "resume": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.441971+00:00"
+ },
+ {
+  "id": "e7dfd5b4dc75",
+  "source": "sans",
+  "titre": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
+  "lien": "https://isc.sans.edu/diary/rss/33632",
+  "date": "2026-12-16T15:38:20+00:00",
+  "resume": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.",
+  "horizon": "H3",
+  "themes": [],
+  "sous_themes": [],
+  "score": 31,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.899004+00:00"
+ },
+ {
   "id": "26f5fd54cedf",
   "source": "theregister",
   "titre": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive",
@@ -2609,9 +2668,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2640,9 +2699,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2669,9 +2728,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2689,35 +2748,6 @@
   "collecte": "2026-12-18T10:57:55.377065+00:00"
  },
  {
-  "id": "e7dfd5b4dc75",
-  "source": "sans",
-  "titre": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-  "lien": "https://isc.sans.edu/diary/rss/33632",
-  "date": "2026-12-16T15:38:20+00:00",
-  "resume": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.",
-  "horizon": "H3",
-  "themes": [],
-  "sous_themes": [],
-  "score": 31,
-  "criteres": {
-   "source": 30.7,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.899004+00:00"
- },
- {
   "id": "0819a8395022",
   "source": "silicon",
   "titre": "ARTEX, ce framework offensif devenu symbole des attaques agentiques",
@@ -2731,9 +2761,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2762,9 +2792,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2795,7 +2825,7 @@
   "sous_themes": [],
   "score": 27,
   "criteres": {
-   "source": 27.5,
+   "source": 26.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2824,7 +2854,7 @@
   "sous_themes": [],
   "score": 27,
   "criteres": {
-   "source": 27.5,
+   "source": 26.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2853,7 +2883,7 @@
   "sous_themes": [],
   "score": 12,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 14,
    "bruit": -35,
@@ -2885,7 +2915,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
@@ -2914,7 +2944,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

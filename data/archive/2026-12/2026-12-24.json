@@ -55,11 +55,11 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 74,
+  "score": 81,
   "criteres": {
    "source": 34.4,
    "criticite": 40,
-   "corroboration": 0,
+   "corroboration": 7,
    "bruit": 0,
    "motifs": [
     "zero-day",
@@ -70,14 +70,141 @@
   },
   "retenu": true,
   "une": true,
+  "flash": true,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "securityweek"
+  ],
+  "iteration": 17,
+  "collecte": "2026-12-24T12:10:46.700948+00:00"
+ },
+ {
+  "id": "303028f5aabe",
+  "source": "thn",
+  "titre": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+  "lien": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+  "date": "2026-12-24T16:02:30+00:00",
+  "resume": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings…",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Régulation & éthique"
+  ],
+  "score": 81,
+  "criteres": {
+   "source": 34.4,
+   "criticite": 27,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "zero-day",
+    "actively exploit"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": true,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "certfr",
+   "securityweek"
+  ],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:50.731371+00:00"
+ },
+ {
+  "id": "afac5c04d52f",
+  "source": "bleeping",
+  "titre": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+  "lien": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+  "date": "2026-12-24T13:02:50+00:00",
+  "resume": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Régulation & éthique",
+   "H2:Sécurité de l'IA",
+   "H2:Usages & outils"
+  ],
+  "score": 77,
+  "criteres": {
+   "source": 36.1,
+   "criticite": 27,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "zero-day",
+    "exploit"
+   ]
+  },
+  "retenu": true,
+  "une": true,
   "flash": false,
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 17,
-  "collecte": "2026-12-24T12:10:46.700948+00:00"
+  "corroboration": 3,
+  "corrobore_par": [
+   "certfr",
+   "thn"
+  ],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:50.370024+00:00"
+ },
+ {
+  "id": "3724dbc9b866",
+  "source": "securityweek",
+  "titre": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+  "lien": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+  "date": "2026-12-24T12:19:04+00:00",
+  "resume": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 76,
+  "criteres": {
+   "source": 36.0,
+   "criticite": 33,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "zero-day",
+    "exploited",
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:50.784105+00:00"
  },
  {
   "id": "044a1b6124d4",
@@ -119,6 +246,48 @@
   "collecte": "2026-12-24T12:10:46.700948+00:00"
  },
  {
+  "id": "cce4f3a28742",
+  "source": "darkreading",
+  "titre": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+  "lien": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+  "date": "2026-12-24T14:00:33+00:00",
+  "resume": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 59,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 6,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "numerama",
+   "securityweek",
+   "therecord",
+   "thn"
+  ],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:51.916015+00:00"
+ },
+ {
   "id": "9deb0a2ade44",
   "source": "bleeping",
   "titre": "MongoDB warns of critical flaw enabling admin password resets",
@@ -157,6 +326,83 @@
   "collecte": "2026-12-24T12:10:46.488775+00:00"
  },
  {
+  "id": "ea78c36ae59c",
+  "source": "zataz",
+  "titre": "Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ?",
+  "lien": "https://www.zataz.com/amendes-gouv-fr-27-millions-damendes-dans-la-nature/",
+  "date": "2026-12-24T15:46:14+00:00",
+  "resume": "Angel_Batista revendique la fuite de 2,7 millions d’amendes françaises et la divulgation d’informations bancaires. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Réglementation & conformité"
+  ],
+  "score": 58,
+  "criteres": {
+   "source": 27.7,
+   "criticite": 23,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "dans la nature",
+    "fuite",
+    "français"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lmi"
+  ],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:43.386328+00:00"
+ },
+ {
+  "id": "93c18d59b2ac",
+  "source": "securityweek",
+  "titre": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+  "lien": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+  "date": "2026-12-24T12:34:14+00:00",
+  "resume": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 58,
+  "criteres": {
+   "source": 36.0,
+   "criticite": 15,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "zero-day"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:50.784105+00:00"
+ },
+ {
   "id": "a10cc4225107",
   "source": "mittr",
   "titre": "AI is giving people an extreme case of future shock",
@@ -170,9 +416,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 58,
+  "score": 57,
   "criteres": {
-   "source": 33.6,
+   "source": 33.0,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -186,9 +432,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 6,
   "corrobore_par": [
    "bleeping",
+   "darkreading",
    "therecord",
    "theverge",
    "thn"
@@ -211,9 +458,9 @@
    "H2:Agents IA",
    "H2:Modèles & recherche"
   ],
-  "score": 57,
+  "score": 56,
   "criteres": {
-   "source": 32.7,
+   "source": 32.4,
    "criticite": 24,
    "corroboration": 0,
    "bruit": 0,
@@ -250,7 +497,7 @@
   ],
   "score": 55,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 12,
    "corroboration": 14,
    "bruit": 0,
@@ -285,7 +532,7 @@
   "sous_themes": [],
   "score": 55,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -308,6 +555,85 @@
   "collecte": "2026-12-24T12:10:48.068824+00:00"
  },
  {
+  "id": "0b6a89c7efd1",
+  "source": "securityweek",
+  "titre": "Three Movable Type Vulnerabilities Exploited in Attacks",
+  "lien": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+  "date": "2026-12-24T12:25:47+00:00",
+  "resume": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 36.0,
+   "criticite": 12,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "exploited"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "thn"
+  ],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:50.784105+00:00"
+ },
+ {
+  "id": "96017216c80a",
+  "source": "thn",
+  "titre": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+  "lien": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+  "date": "2026-12-24T14:06:20+00:00",
+  "resume": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone…",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H2:Modèles & recherche"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 34.4,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 7,
+  "corrobore_par": [
+   "bleeping",
+   "heise",
+   "securityweek",
+   "therecord",
+   "theregister",
+   "theverge"
+  ],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:50.731371+00:00"
+ },
+ {
   "id": "eb2ad70e989c",
   "source": "numerama",
   "titre": "Votre Muse a désormais sa propre adresse mail en France",
@@ -323,7 +649,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 17,
    "corroboration": 7,
    "bruit": 0,
@@ -347,6 +673,79 @@
   "collecte": "2026-12-24T12:10:41.862836+00:00"
  },
  {
+  "id": "a4b7ccf1ceef",
+  "source": "darkreading",
+  "titre": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+  "lien": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+  "date": "2026-12-24T14:30:00+00:00",
+  "resume": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "lebigdata",
+   "numerama",
+   "thn"
+  ],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:51.916015+00:00"
+ },
+ {
+  "id": "d5cfcadd3a5e",
+  "source": "numerama",
+  "titre": "Nouvelle alerte de cybersécurité à Beauvau : le ministère de l’Intérieur suspend l’accès aux mails sur les téléphones professionnels de ses agents après des « connexions malveillantes »",
+  "lien": "https://www.numerama.com/cyberguerre/2407915-nouvelle-alerte-de-cybersecurite-a-beauvau-le-ministere-de-linterieur-suspend-lacces-aux-mails-sur-les-telephones-professionnels-de-ses-agents-apres-des-connexions-malveillantes.html",
+  "date": "2026-12-24T09:39:09+00:00",
+  "resume": "Le ministère de l'Intérieur a suspendu le système qui gère les téléphones professionnels de ses agents, après la découverte de connexions malveillantes. Dans une alerte interne consultée par Numerama, il leur demande de se rabattre sur Tchap et Olvid.",
+  "horizon": "H2",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H3:Automatisation & IA au SOC"
+  ],
+  "score": 51,
+  "criteres": {
+   "source": 29.3,
+   "criticite": 8,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lebigdata",
+   "lmi"
+  ],
+  "iteration": 17,
+  "collecte": "2026-12-24T12:10:41.862836+00:00"
+ },
+ {
   "id": "81d3f59a10c6",
   "source": "lebigdata",
   "titre": "Jailbreak d’IA : légal ou illégal ? Ce que dit vraiment la loi face au contournement des filtres",
@@ -364,7 +763,7 @@
   ],
   "score": 50,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 22,
    "corroboration": 0,
    "bruit": 0,
@@ -403,7 +802,7 @@
   ],
   "score": 50,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -435,7 +834,7 @@
   "sous_themes": [],
   "score": 49,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -457,6 +856,113 @@
   "collecte": "2026-12-24T12:10:41.862836+00:00"
  },
  {
+  "id": "a1078d670000",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+  "date": "2026-12-24T00:00:00+00:00",
+  "resume": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails techniques des vulnérabilités correspondantes seront publiés avec cette mise à...",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "thn"
+  ],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:42.785579+00:00"
+ },
+ {
+  "id": "30e502889c81",
+  "source": "bleeping",
+  "titre": "Singapore healthcare data breach impacts 1.1 million people",
+  "lien": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+  "date": "2026-12-24T20:35:45+00:00",
+  "resume": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H2:Usages & outils"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 36.1,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "darkreading"
+  ],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:50.370024+00:00"
+ },
+ {
+  "id": "09b3d6b909a1",
+  "source": "therecord",
+  "titre": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+  "lien": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+  "date": "2026-12-24T15:00:00+00:00",
+  "resume": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 49,
+  "criteres": {
+   "source": 34.6,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "theregister",
+   "theverge"
+  ],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:52.125572+00:00"
+ },
+ {
   "id": "ad8255edc65d",
   "source": "lemagit",
   "titre": "2027 : la SaaSpocalypse s’éloigne pour les éditeurs",
@@ -473,7 +979,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 13,
    "corroboration": 0,
    "bruit": 0,
@@ -511,7 +1017,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 20,
    "corroboration": 0,
    "bruit": 0,
@@ -545,7 +1051,7 @@
   "sous_themes": [],
   "score": 48,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -582,7 +1088,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -605,6 +1111,43 @@
   "collecte": "2026-12-24T12:10:41.479112+00:00"
  },
  {
+  "id": "61528fd812f3",
+  "source": "thn",
+  "titre": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+  "lien": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+  "date": "2026-12-24T14:09:37+00:00",
+  "resume": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H1:Phishing & fraude"
+  ],
+  "score": 48,
+  "criteres": {
+   "source": 34.4,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "securityweek",
+   "therecord"
+  ],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:50.731371+00:00"
+ },
+ {
   "id": "817ec1a3e438",
   "source": "numerama",
   "titre": "« Plus intelligents que les humains à certains égards » : le patron d’OpenAI veut qu’on limite les capacités des modèles d’IA et appelle l’État à intervenir",
@@ -621,7 +1164,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -644,29 +1187,66 @@
   "collecte": "2026-12-24T12:10:41.862836+00:00"
  },
  {
-  "id": "d5cfcadd3a5e",
-  "source": "numerama",
-  "titre": "Nouvelle alerte de cybersécurité à Beauvau : le ministère de l’Intérieur suspend l’accès aux mails sur les téléphones professionnels de ses agents après des « connexions malveillantes »",
-  "lien": "https://www.numerama.com/cyberguerre/2407915-nouvelle-alerte-de-cybersecurite-a-beauvau-le-ministere-de-linterieur-suspend-lacces-aux-mails-sur-les-telephones-professionnels-de-ses-agents-apres-des-connexions-malveillantes.html",
-  "date": "2026-12-24T09:39:09+00:00",
-  "resume": "Le ministère de l'Intérieur a suspendu le système qui gère les téléphones professionnels de ses agents, après la découverte de connexions malveillantes. Dans une alerte interne consultée par Numerama, il leur demande de se rabattre sur Tchap et Olvid.",
-  "horizon": "H2",
+  "id": "f42990de679e",
+  "source": "lmi",
+  "titre": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
+  "date": "2026-12-24T18:19:58+00:00",
+  "resume": "Plus de 21 ans de contraventions et des données de cartes bancaires, partiellement masquées, circuleraient sur un forum cybercriminel. Un pirate affirme les avoir extraites du portail de paiement des amendes de l'État. Ni la DGFiP ni l'ANTAI n'ont confirmé la fuite.",
+  "horizon": "H1",
   "themes": [
-   "H2",
-   "H3"
+   "H1"
   ],
   "sous_themes": [
-   "H2:Agents IA",
-   "H3:Automatisation & IA au SOC"
+   "H1:Fuites & intrusions",
+   "H1:Réglementation & conformité"
   ],
-  "score": 44,
+  "score": 45,
   "criteres": {
-   "source": 29.4,
-   "criticite": 8,
+   "source": 32.4,
+   "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
    "motifs": [
-    "agent"
+    "fuite"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "zataz"
+  ],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:44.650668+00:00"
+ },
+ {
+  "id": "fc7123de9a63",
+  "source": "lmi",
+  "titre": "BNP Paribas Factor suspend son portail après la détection d'opérations inhabituelles",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles",
+  "date": "2026-12-24T15:21:41+00:00",
+  "resume": "La filiale de BNP Paribas spécialisée dans l'affacturage a suspendu l'accès à son portail de gestion des opérations par mesure de précaution. En décembre, deux autres entités du groupe, BGL BNP Paribas au Luxembourg et Floa en France, ont également été touchées par des incidents.",
+  "horizon": "H1",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Détection & threat hunting",
+   "H3:Réponse à incident & forensic"
+  ],
+  "score": 44,
+  "criteres": {
+   "source": 32.4,
+   "criticite": 5,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "france"
    ]
   },
   "retenu": false,
@@ -677,10 +1257,46 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "lebigdata"
+   "numerama"
   ],
-  "iteration": 17,
-  "collecte": "2026-12-24T12:10:41.862836+00:00"
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:44.650668+00:00"
+ },
+ {
+  "id": "3db15bfa9132",
+  "source": "theverge",
+  "titre": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+  "date": "2026-12-24T16:13:17+00:00",
+  "resume": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 44,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 14,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "agent",
+    "launch"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:53.232982+00:00"
  },
  {
   "id": "208ad2be6014",
@@ -700,7 +1316,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -721,6 +1337,41 @@
   "collecte": "2026-12-24T12:10:49.159023+00:00"
  },
  {
+  "id": "93624c602617",
+  "source": "bleeping",
+  "titre": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+  "lien": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+  "date": "2026-12-24T14:00:43+00:00",
+  "resume": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 42,
+  "criteres": {
+   "source": 36.1,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:50.370024+00:00"
+ },
+ {
   "id": "43c6408c31cd",
   "source": "numerama",
   "titre": "« J’ai besoin de toi » : OpenAI publie les poèmes, chansons et photos de mariage de ses agents indisciplinés (et l’un de ses chercheurs craint une dérive plus grave)",
@@ -738,7 +1389,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -759,6 +1410,103 @@
   "collecte": "2026-12-24T12:10:41.862836+00:00"
  },
  {
+  "id": "6b26a7251874",
+  "source": "thn",
+  "titre": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+  "lien": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+  "date": "2026-12-24T06:32:03+00:00",
+  "resume": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any…",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 41,
+  "criteres": {
+   "source": 34.4,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "securityweek"
+  ],
+  "iteration": 17,
+  "collecte": "2026-12-24T12:10:46.700948+00:00"
+ },
+ {
+  "id": "ceb9092b6da3",
+  "source": "lemagit",
+  "titre": "IA responsable : l'agence Lucie certifiera les projets vertueux dès 2027",
+  "lien": "https://www.lemagit.fr/actualites/366656196/IA-responsable-lagence-Lucie-certifiera-les-projets-dIA-vertueux-des-2027",
+  "date": "2026-12-24T10:09:00+00:00",
+  "resume": "L'agence experte en labellisation RSE lancera en janvier une certification qui distinguera les projets d'IA non pas pour ce qu’ils consomment, mais pour les progrès qu’ils permettent de réaliser dans les domaines sociétaux et environnementaux.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 41,
+  "criteres": {
+   "source": 34.6,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "lance"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:43.483548+00:00"
+ },
+ {
+  "id": "7401ab45f367",
+  "source": "heise",
+  "titre": "Kommentar zur KI-Kryptoanalyse: Nichts Genaues weiß man immer noch nicht",
+  "lien": "https://www.heise.de/meinung/Kommentar-zur-KI-Kryptoanalyse-Nichts-Genaues-weiss-man-immer-noch-nicht-11570649.html",
+  "date": "2026-12-24T14:36:00+00:00",
+  "resume": "Zwei KI-generierte Paper heizen die Gerüchteküche um möglicherweise gebrochene ECC weiter an. Kathrin Stoll fragt sich: Ist das die Zukunft der Forschung?",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "algorithmwatch"
+  ],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:48.443007+00:00"
+ },
+ {
   "id": "9b3ecd74e6e6",
   "source": "numerama",
   "titre": "« Des films pour enfants » : l’étrange défense d’un réalisateur d’Avengers Doomsday face aux critiques",
@@ -770,7 +1518,7 @@
   "sous_themes": [],
   "score": 37,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -803,7 +1551,7 @@
   ],
   "score": 36,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -871,7 +1619,7 @@
   ],
   "score": 36,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -900,7 +1648,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -933,7 +1681,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -953,6 +1701,72 @@
   "collecte": "2026-12-24T12:10:41.479112+00:00"
  },
  {
+  "id": "4ec438dae1c8",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+  "date": "2026-12-24T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Apache Tomcat. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:42.785579+00:00"
+ },
+ {
+  "id": "4752ae406197",
+  "source": "lemagit",
+  "titre": "DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM",
+  "lien": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM",
+  "date": "2026-12-24T11:20:00+00:00",
+  "resume": "Le spécialiste du stockage à large échelle propose une solution d’informatique confidentielle censée avant tout rassurer les fournisseurs de LLM souhaitant héberger leurs modèles chez les neoclouds. Les clients finaux, eux, devront être attentif aux mécanismes en place.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:43.483548+00:00"
+ },
+ {
   "id": "dd53018040ca",
   "source": "numerama",
   "titre": "« Si tout est décidé à Austin ou Shenzhen, imaginez les risques » : ce que prépare l’Europe contre les voitures connectées et autonomes",
@@ -964,7 +1778,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -984,24 +1798,28 @@
   "collecte": "2026-12-24T12:10:41.862836+00:00"
  },
  {
-  "id": "6b26a7251874",
-  "source": "thn",
-  "titre": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-  "lien": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-  "date": "2026-12-24T06:32:03+00:00",
-  "resume": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any…",
+  "id": "f39febba048d",
+  "source": "zataz",
+  "titre": "MaQuestionMedicale : une fuite de données revendiquée",
+  "lien": "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/",
+  "date": "2026-12-24T16:33:58+00:00",
+  "resume": "MaQuestionMedicale : un pirate revendique une fuite concernant 158 463 personnes et des pharmacies. ",
   "horizon": "H1",
-  "themes": [],
+  "themes": [
+   "H1"
+  ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H1:Fuites & intrusions"
   ],
   "score": 34,
   "criteres": {
-   "source": 34.4,
-   "criticite": 0,
+   "source": 27.7,
+   "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "fuite"
+   ]
   },
   "retenu": false,
   "une": false,
@@ -1011,8 +1829,109 @@
   "signal_confirme": null,
   "corroboration": 1,
   "corrobore_par": [],
-  "iteration": 17,
-  "collecte": "2026-12-24T12:10:46.700948+00:00"
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:43.386328+00:00"
+ },
+ {
+  "id": "16fc864f15cb",
+  "source": "zataz",
+  "titre": "Maty : près de deux millions de personnes ciblées par une fuite présumée",
+  "lien": "https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/",
+  "date": "2026-12-24T16:12:01+00:00",
+  "resume": "Un pirate revendique la vente de près de deux millions de fiches personnelles attribuées au bijoutier Maty. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 27.7,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "fuite"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:43.386328+00:00"
+ },
+ {
+  "id": "5f1091ceee38",
+  "source": "numerama",
+  "titre": "A Knight of the Seven Kingdoms saison 2 : le calendrier complet des épisodes dévoilé",
+  "lien": "https://www.numerama.com/pop-culture/2408139-a-knight-of-the-seven-kingdoms-saison-2-le-calendrier-complet-des-episodes-devoile.html",
+  "date": "2026-12-24T15:59:19+00:00",
+  "resume": "HBO a annoncé le 10 décembre la date de la saison 2 d’A Knight of the Seven Kingdoms (Chroniques du Chevalier Errant sur HBO Max en France), le spin-off de Game of Thrones consacré à Dunk et à son écuyer Egg. Les six épisodes sortiront au rythme d’un par semaine, du dimanche 21 février au dimanche 28 mars 2027 aux…",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 34,
+  "criteres": {
+   "source": 29.3,
+   "criticite": 5,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "france"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:47.148989+00:00"
+ },
+ {
+  "id": "4b13c3d6e58f",
+  "source": "theverge",
+  "titre": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "date": "2026-12-24T13:08:03+00:00",
+  "resume": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 4,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "meta"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:53.232982+00:00"
  },
  {
   "id": "4da7b838d01c",
@@ -1026,7 +1945,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1059,7 +1978,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -1079,6 +1998,35 @@
   "collecte": "2026-12-24T12:10:41.862836+00:00"
  },
  {
+  "id": "d50610c912b5",
+  "source": "heise",
+  "titre": "Frohe Weihnachten: Wir wünschen von Herzen erholsame und besinnliche Feiertage!",
+  "lien": "https://www.heise.de/news/Frohe-Weihnachten-Wir-wuenschen-von-Herzen-erholsame-und-besinnliche-Feiertage-11561636.html",
+  "date": "2026-12-24T16:15:00+00:00",
+  "resume": "Die Redaktionen von heise wünschen eine erfreuliche, erholsame und friedliche Zeit zwischen den Jahren. Wir halten Sie in den kommenden Tagen auf dem Laufenden.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:48.443007+00:00"
+ },
+ {
   "id": "9b7bac255346",
   "source": "numerama",
   "titre": "Ce personnage d’Avengers: Doomsday n’est peut-être pas celui qu’on croit",
@@ -1090,7 +2038,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1119,7 +2067,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1137,6 +2085,151 @@
   "collecte": "2026-12-24T12:10:41.862836+00:00"
  },
  {
+  "id": "92e9b8dae0ef",
+  "source": "numerama",
+  "titre": "Comment transférer ses données vers un nouvel iPhone ou smartphone Android ?",
+  "lien": "https://www.numerama.com/tech/792570-comment-transferer-ses-donnees-vers-son-nouvel-iphone-ou-smartphone-android.html",
+  "date": "2026-12-24T18:30:00+00:00",
+  "resume": "Vous avez reçu un nouveau smartphone à Noël ? Que vous passiez d'un iPhone à un Android, d'un Android à un iPhone ou que vous restiez fidèle au même système, vous pouvez récupérer vos données. C'est même devenu beaucoup plus simple aujourd'hui !",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 29,
+  "criteres": {
+   "source": 29.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:47.148989+00:00"
+ },
+ {
+  "id": "4a1f83314f5e",
+  "source": "numerama",
+  "titre": "On a trouvé la meilleure vidéo de feu de cheminée entre Netflix, Disney+, HBO Max et YouTube",
+  "lien": "https://www.numerama.com/pop-culture/1219400-on-a-cherche-le-meilleur-feu-de-cheminee-entre-netflix-disney-et-youtube.html",
+  "date": "2026-12-24T17:00:00+00:00",
+  "resume": "Même sans vrai feu de cheminée à la maison, il est possible de créer une ambiance qui s'en approche. Les plateformes de vidéo proposent plusieurs programmes centrés sur des bûches crépitantes, et Netflix en a ajouté six cette année.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 29,
+  "criteres": {
+   "source": 29.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:47.148989+00:00"
+ },
+ {
+  "id": "45a11995f7fc",
+  "source": "numerama",
+  "titre": "« C’était juste un chasseur qui faisait caca » : Werwulf est déjà l’un des films les plus trash de 2027",
+  "lien": "https://www.numerama.com/pop-culture/2408063-cetait-juste-un-chasseur-qui-faisait-caca-werwulf-est-deja-lun-des-films-les-plus-trash-de-2027.html",
+  "date": "2026-12-24T15:24:00+00:00",
+  "resume": "À l’occasion de la sortie de Werwulf ce vendredi 25 décembre dans les salles américaines, Robert Eggers s’est confié à The Hollywood Reporter. Après le succès commercial de Nosferatu, le cinéaste s’étonne encore que Focus Features ait financé et distribué un film d’horreur médiéval aussi radical. Il revient aussi…",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 29,
+  "criteres": {
+   "source": 29.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:47.148989+00:00"
+ },
+ {
+  "id": "ab3b6e9eac2a",
+  "source": "numerama",
+  "titre": "Faut-il tout refaire dans DOFUS ? Le directeur du jeu nous dévoile l’immense chantier interne d’Ankama",
+  "lien": "https://www.numerama.com/pop-culture/2407277-faut-il-tout-refaire-dans-dofus-le-directeur-du-jeu-nous-devoile-limmense-chantier-interne-dankama.html",
+  "date": "2026-12-24T15:12:00+00:00",
+  "resume": "Arrivé chez Ankama en avril 2026, Erwan Le Breton a passé plusieurs mois à identifier ce qui fonctionnait dans DOFUS, mais aussi ce qui avait mal vieilli. Le directeur du jeu raconte à Numerama comment le studio s'est réorganisé pour moderniser son MMORPG sans le dénaturer.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 29,
+  "criteres": {
+   "source": 29.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:47.148989+00:00"
+ },
+ {
+  "id": "d65d724d02d4",
+  "source": "numerama",
+  "titre": "Tapez « Noël » dans Google : il y a plein de mini-jeux cachés",
+  "lien": "https://www.numerama.com/tech/2408081-tapez-noel-dans-google-il-y-a-plein-de-mini-jeux-caches.html",
+  "date": "2026-12-24T14:25:31+00:00",
+  "resume": "Google cache une animation de Noël dans son moteur de recherche. En tapant « Noël », un cadeau apparaît à l'écran et vous ouvre les portes d'un site rempli de mini-jeux. On peut aussi suivre la tournée du père Noël en direct.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 29,
+  "criteres": {
+   "source": 29.3,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 18,
+  "collecte": "2026-12-25T18:38:47.148989+00:00"
+ },
+ {
   "id": "d2ea7cd8f00d",
   "source": "lebigdata",
   "titre": "Cette coque à 99 dollars embarque une IA capable d’utiliser vos applications à votre place",
@@ -1150,7 +2243,7 @@
   "sous_themes": [],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1181,7 +2274,7 @@
   "sous_themes": [],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1214,7 +2307,7 @@
   ],
   "score": 7,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 14,
    "bruit": -35,

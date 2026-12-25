@@ -87,46 +87,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "df477a7911ec",
-  "source": "thn",
-  "titre": "2027 SOC Budget Reset: 5 Priorities to Cut Costs and Reduce Cyber Risk",
-  "lien": "https://thehackernews.com/2026/11/2027-soc-budget-reset-5-priorities-to.html",
-  "date": "2026-11-24T12:01:54+00:00",
-  "resume": "Cinq priorités pour réduire les coûts du SOC et le temps d'analyse des alertes en 2027.",
-  "horizon": "H3",
-  "themes": [
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:SOC & SIEM"
-  ],
-  "score": 68,
-  "criteres": {
-   "source": 34.4,
-   "criticite": 14,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "soc",
-    "alert"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "darkreading",
-   "lmi",
-   "zataz"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "ace29c3daa18",
   "source": "bleeping",
   "titre": "Hackers compromise Check Point Servers in 22 organizations",
@@ -166,27 +126,28 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "ac57ed5358f1",
-  "source": "bleeping",
-  "titre": "McDonald's Japan data breach exposes customer location information",
-  "lien": "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/",
-  "date": "2026-11-24T14:09:37+00:00",
-  "resume": "Fuite de données chez McDonald's Japon : des données de localisation des utilisateurs de l'application sont concernées.",
-  "horizon": "H1",
+  "id": "df477a7911ec",
+  "source": "thn",
+  "titre": "2027 SOC Budget Reset: 5 Priorities to Cut Costs and Reduce Cyber Risk",
+  "lien": "https://thehackernews.com/2026/11/2027-soc-budget-reset-5-priorities-to.html",
+  "date": "2026-11-24T12:01:54+00:00",
+  "resume": "Cinq priorités pour réduire les coûts du SOC et le temps d'analyse des alertes en 2027.",
+  "horizon": "H3",
   "themes": [
-   "H1"
+   "H3"
   ],
   "sous_themes": [
-   "H1:Fuites & intrusions"
+   "H3:SOC & SIEM"
   ],
   "score": 62,
   "criteres": {
-   "source": 36.1,
-   "criticite": 6,
-   "corroboration": 20,
+   "source": 34.4,
+   "criticite": 14,
+   "corroboration": 14,
    "bruit": 0,
    "motifs": [
-    "breach"
+    "soc",
+    "alert"
    ]
   },
   "retenu": true,
@@ -195,11 +156,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
+  "corroboration": 3,
   "corrobore_par": [
-   "heise",
-   "numerama",
-   "therecord"
+   "lmi",
+   "zataz"
   ],
   "iteration": 1,
   "collecte": "2026-11-26T10:30:00+00:00"
@@ -379,7 +339,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 10,
    "corroboration": 20,
    "bruit": 0,
@@ -420,7 +380,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 17,
    "corroboration": 14,
    "bruit": 0,
@@ -540,7 +500,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -563,6 +523,43 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "7c5ad353bf01",
+  "source": "lemagit",
+  "titre": "CrowdStrike absorbe Zscaler : consolidation et convergence des plateformes",
+  "lien": "https://www.lemagit.fr/actualites/366655452/CrowdStrike-absorbe-Zscaler-consolidation-et-convergence-des-plateformes",
+  "date": "2026-11-24T04:37:00+00:00",
+  "resume": "CrowdStrike acquiert Zscaler pour intégrer la sécurité réseau dans sa plateforme d’endpoint, cherchant à maîtriser les risques associés à l’intelligence artificielle.",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 34.6,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "silicon",
+   "theregister"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:33.035912+00:00"
+ },
+ {
   "id": "c5cc39736b57",
   "source": "theregister",
   "titre": "European Commission confirms personal data stolen in AI-assisted cyberattack",
@@ -577,9 +574,9 @@
   "sous_themes": [
    "H2:Sécurité de l'IA"
   ],
-  "score": 56,
+  "score": 55,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 11,
    "corroboration": 14,
    "bruit": 0,
@@ -601,43 +598,6 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "7c5ad353bf01",
-  "source": "lemagit",
-  "titre": "CrowdStrike absorbe Zscaler : consolidation et convergence des plateformes",
-  "lien": "https://www.lemagit.fr/actualites/366655452/CrowdStrike-absorbe-Zscaler-consolidation-et-convergence-des-plateformes",
-  "date": "2026-11-24T04:37:00+00:00",
-  "resume": "CrowdStrike acquiert Zscaler pour intégrer la sécurité réseau dans sa plateforme d’endpoint, cherchant à maîtriser les risques associés à l’intelligence artificielle.",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "darkreading",
-   "silicon",
-   "theregister"
-  ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:33.035912+00:00"
  },
  {
   "id": "a952304652cf",
@@ -703,7 +663,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
@@ -737,7 +697,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -774,7 +734,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
@@ -811,7 +771,7 @@
   ],
   "score": 51,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -842,9 +802,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 51,
+  "score": 50,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -883,9 +843,9 @@
    "H2:Marché & industrie",
    "H3:Durcissement & DevSecOps"
   ],
-  "score": 51,
+  "score": 50,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -983,6 +943,43 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "ac57ed5358f1",
+  "source": "bleeping",
+  "titre": "McDonald's Japan data breach exposes customer location information",
+  "lien": "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/",
+  "date": "2026-11-24T14:09:37+00:00",
+  "resume": "Fuite de données chez McDonald's Japon : des données de localisation des utilisateurs de l'application sont concernées.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 36.1,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "numerama"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "91d6efcdd0ef",
   "source": "lebigdata",
   "titre": "Cloudera lance une plateforme de souveraineté numérique",
@@ -1001,7 +998,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 14,
    "corroboration": 7,
    "bruit": 0,
@@ -1041,7 +1038,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 12,
    "corroboration": 7,
    "bruit": 0,
@@ -1110,9 +1107,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 48,
+  "score": 47,
   "criteres": {
-   "source": 32.7,
+   "source": 32.4,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -1149,7 +1146,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -1190,7 +1187,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -1228,7 +1225,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1264,7 +1261,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 13,
    "corroboration": 0,
    "bruit": 0,
@@ -1301,7 +1298,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -1339,7 +1336,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -1374,7 +1371,7 @@
   "sous_themes": [],
   "score": 45,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -1405,15 +1402,15 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 45,
+  "score": 44,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
    "motifs": []
   },
-  "retenu": true,
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
@@ -1480,7 +1477,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -1536,6 +1533,39 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "05e0a7251671",
+  "source": "itconnect",
+  "titre": "ElixirOffice : une suite bureautique open source qui s'adresse aux habitués de Microsoft Office",
+  "lien": "https://www.it-connect.fr/elixiroffice-suite-bureautique-libre-microsoft-office/",
+  "date": "2026-11-24T17:00:00+00:00",
+  "resume": "Suite libre basée sur Euro-Office qui reprend l'interface ruban de Microsoft Office pour faciliter la transition.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 40,
+  "criteres": {
+   "source": 32.6,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "lemagit"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "a07c2bdb26f0",
   "source": "actuia",
   "titre": "À Choose France, les 3 milliards de centres de données datent de juillet",
@@ -1547,9 +1577,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 41,
+  "score": 40,
   "criteres": {
-   "source": 30.0,
+   "source": 29.3,
    "criticite": 11,
    "corroboration": 0,
    "bruit": 0,
@@ -1570,75 +1600,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "05e0a7251671",
-  "source": "itconnect",
-  "titre": "ElixirOffice : une suite bureautique open source qui s'adresse aux habitués de Microsoft Office",
-  "lien": "https://www.it-connect.fr/elixiroffice-suite-bureautique-libre-microsoft-office/",
-  "date": "2026-11-24T17:00:00+00:00",
-  "resume": "Suite libre basée sur Euro-Office qui reprend l'interface ruban de Microsoft Office pour faciliter la transition.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 40,
-  "criteres": {
-   "source": 33.4,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "lemagit"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "ff23c2d7d70a",
-  "source": "lmi",
-  "titre": "Règlementation : les entreprises doivent intégrer les contraintes dès la conception de leurs systèmes IT",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/reglementation-les-entreprises-doivent-integrer-les-contraintes-des-la-conception-de-leurs-systemes-it",
-  "date": "2026-11-24T09:30:57+00:00",
-  "resume": "AI Act, NIS 2, RGPD, DORA : la conformité devient centrale pour les DSI, à intégrer dès la conception.",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Réglementation & conformité",
-   "H2:Régulation & éthique"
-  ],
-  "score": 40,
-  "criteres": {
-   "source": 32.7,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "silicon"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "fef6f0d7aa94",
   "source": "darkreading",
   "titre": "'God Mode' Flaws Could Wreak Border-Control Havoc",
@@ -1654,7 +1615,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1687,7 +1648,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -1722,7 +1683,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1742,22 +1703,23 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "754a5859b033",
-  "source": "theregister",
-  "titre": "'We are not ShinyHunters,' says criminal hacking crew that looks and acts just like ShinyHunters",
-  "lien": "https://www.theregister.com/security/2026/11/24/we-are-not-shinyhunters-says-criminal-hacking-crew-that-looks-and-acts-just-like-shinyhunters/5311978",
-  "date": "2026-11-24T20:15:36+00:00",
-  "resume": "Nothing to see here…",
+  "id": "ff23c2d7d70a",
+  "source": "lmi",
+  "titre": "Règlementation : les entreprises doivent intégrer les contraintes dès la conception de leurs systèmes IT",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/reglementation-les-entreprises-doivent-integrer-les-contraintes-des-la-conception-de-leurs-systemes-it",
+  "date": "2026-11-24T09:30:57+00:00",
+  "resume": "AI Act, NIS 2, RGPD, DORA : la conformité devient centrale pour les DSI, à intégrer dès la conception.",
   "horizon": "H1",
   "themes": [
-   "H1"
+   "H2"
   ],
   "sous_themes": [
-   "H1:Rançongiciels & extorsion"
+   "H1:Réglementation & conformité",
+   "H2:Régulation & éthique"
   ],
-  "score": 38,
+  "score": 39,
   "criteres": {
-   "source": 30.7,
+   "source": 32.4,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1771,10 +1733,10 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "theverge"
+   "silicon"
   ],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:40.548828+00:00"
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "86a717cdf423",
@@ -1792,7 +1754,7 @@
   ],
   "score": 37,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -1830,7 +1792,7 @@
   ],
   "score": 37,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1850,6 +1812,41 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "754a5859b033",
+  "source": "theregister",
+  "titre": "'We are not ShinyHunters,' says criminal hacking crew that looks and acts just like ShinyHunters",
+  "lien": "https://www.theregister.com/security/2026/11/24/we-are-not-shinyhunters-says-criminal-hacking-crew-that-looks-and-acts-just-like-shinyhunters/5311978",
+  "date": "2026-11-24T20:15:36+00:00",
+  "resume": "Nothing to see here…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Rançongiciels & extorsion"
+  ],
+  "score": 37,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "theverge"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:40.548828+00:00"
+ },
+ {
   "id": "789fd8cbb6b7",
   "source": "theverge",
   "titre": "David Fincher is being dragged for suspected use of AI in his latest film",
@@ -1863,7 +1860,7 @@
   "sous_themes": [],
   "score": 37,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1896,7 +1893,7 @@
   "sous_themes": [],
   "score": 37,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -1945,6 +1942,237 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "99815e9cc4b4",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Postfix (24 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/",
+  "date": "2026-11-24T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Postfix. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à la confidentialité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "1edf365d9f61",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Laravel (24 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1609/",
+  "date": "2026-11-24T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "98af1f179261",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Elastic (24 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1614/",
+  "date": "2026-11-24T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "d37137642c1a",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Google Chrome (24 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1608/",
+  "date": "2026-11-24T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Google Chrome. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "733bfd46526a",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans OpenSSL (24 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1613/",
+  "date": "2026-11-24T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Elles permettent à un attaquant de provoquer un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "617a73d31e23",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans les produits F5 (24 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1612/",
+  "date": "2026-11-24T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans les produits F5. Elle permet à un attaquant de provoquer un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "1ee431dafcfa",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Traefik (24 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1611/",
+  "date": "2026-11-24T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Traefik. Elle permet à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
   "id": "a3d9c88565b1",
   "source": "lemagit",
   "titre": "Cyberattaques en Norvège : une vulnérabilité affectait Microsoft API Manager",
@@ -1963,7 +2191,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2012,237 +2240,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "99815e9cc4b4",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Postfix (24 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/",
-  "date": "2026-11-24T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Postfix. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à la confidentialité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "1edf365d9f61",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Laravel (24 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1609/",
-  "date": "2026-11-24T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "98af1f179261",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Elastic (24 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1614/",
-  "date": "2026-11-24T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "d37137642c1a",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Google Chrome (24 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1608/",
-  "date": "2026-11-24T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Google Chrome. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "733bfd46526a",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans OpenSSL (24 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1613/",
-  "date": "2026-11-24T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Elles permettent à un attaquant de provoquer un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "617a73d31e23",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans les produits F5 (24 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1612/",
-  "date": "2026-11-24T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans les produits F5. Elle permet à un attaquant de provoquer un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "1ee431dafcfa",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Traefik (24 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1611/",
-  "date": "2026-11-24T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Traefik. Elle permet à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
   "id": "e46adf0bf1de",
   "source": "itconnect",
   "titre": "Neutralisé en 2019 par la gendarmerie, le ver USB Retadup revient pour distribuer CoffeeLoader",
@@ -2258,7 +2255,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2278,37 +2275,6 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "46c160dd6d49",
-  "source": "lmi",
-  "titre": "IA et Cybersécurité : les entreprises contraintes de revoir leur priorités",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-bataille-des-priorites-dans-les-budgets-it",
-  "date": "2026-11-24T11:25:03+00:00",
-  "resume": "Coûts d'infrastructure et projets d'IA obligent les entreprises à arbitrer leurs budgets IT.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 33,
-  "criteres": {
-   "source": 32.7,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "55c29acf0e7a",
   "source": "darkreading",
   "titre": "Satellites Have a Ground-Level Cybersecurity Problem",
@@ -2320,7 +2286,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2332,6 +2298,37 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": false,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "46c160dd6d49",
+  "source": "lmi",
+  "titre": "IA et Cybersécurité : les entreprises contraintes de revoir leur priorités",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-bataille-des-priorites-dans-les-budgets-it",
+  "date": "2026-11-24T11:25:03+00:00",
+  "resume": "Coûts d'infrastructure et projets d'IA obligent les entreprises à arbitrer leurs budgets IT.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 32,
+  "criteres": {
+   "source": 32.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 1,
@@ -2354,9 +2351,9 @@
    "H2:Agents IA",
    "H2:Usages & outils"
   ],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2387,9 +2384,9 @@
   "sous_themes": [
    "H2:Usages & outils"
   ],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 30.0,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2424,7 +2421,7 @@
   ],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2457,7 +2454,7 @@
   ],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -2559,7 +2556,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
@@ -2592,7 +2589,7 @@
   ],
   "score": 0,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 5,
    "corroboration": 0,
    "bruit": -35,
@@ -2623,7 +2620,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
@@ -2652,7 +2649,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

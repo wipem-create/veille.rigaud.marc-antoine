@@ -96,7 +96,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 26,
    "corroboration": 7,
    "bruit": 0,
@@ -133,7 +133,7 @@
   "sous_themes": [],
   "score": 62,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 12,
    "corroboration": 14,
    "bruit": 0,
@@ -154,6 +154,40 @@
   ],
   "iteration": 13,
   "collecte": "2026-12-20T10:37:18.011995+00:00"
+ },
+ {
+  "id": "48f3d41ad1b5",
+  "source": "thn",
+  "titre": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+  "lien": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+  "date": "2026-12-19T07:23:54+00:00",
+  "resume": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been…",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 56,
+  "criteres": {
+   "source": 34.4,
+   "criticite": 8,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "critical"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "securityweek"
+  ],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:14.348821+00:00"
  },
  {
   "id": "4c653597e07a",
@@ -207,9 +241,9 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 54,
+  "score": 53,
   "criteres": {
-   "source": 30.0,
+   "source": 29.4,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -231,6 +265,39 @@
   ],
   "iteration": 12,
   "collecte": "2026-12-19T10:30:15.846005+00:00"
+ },
+ {
+  "id": "125ef537d065",
+  "source": "heise",
+  "titre": "Node.js 26.15.1 wird zum kritischen Sicherheitsupdate",
+  "lien": "https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html",
+  "date": "2026-12-19T12:51:00+00:00",
+  "resume": "Das Node.js-Projekt sieht sich gezwungen, während der Randzeiten die neue Version 26.15.1 zum kritischen Sicherheitsupdate zu erklären.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "certfr",
+   "msft",
+   "thn"
+  ],
+  "iteration": 13,
+  "collecte": "2026-12-20T10:37:15.901722+00:00"
  },
  {
   "id": "07364e74ca32",
@@ -273,39 +340,6 @@
   "collecte": "2026-12-20T10:37:17.691361+00:00"
  },
  {
-  "id": "125ef537d065",
-  "source": "heise",
-  "titre": "Node.js 26.15.1 wird zum kritischen Sicherheitsupdate",
-  "lien": "https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html",
-  "date": "2026-12-19T12:51:00+00:00",
-  "resume": "Das Node.js-Projekt sieht sich gezwungen, während der Randzeiten die neue Version 26.15.1 zum kritischen Sicherheitsupdate zu erklären.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "certfr",
-   "msft",
-   "thn"
-  ],
-  "iteration": 13,
-  "collecte": "2026-12-20T10:37:15.901722+00:00"
- },
- {
   "id": "5de976478ede",
   "source": "theverge",
   "titre": "When we look at AI all we see is ourselves",
@@ -319,7 +353,7 @@
   "sous_themes": [],
   "score": 50,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -341,39 +375,6 @@
   "collecte": "2026-12-21T12:41:58.835243+00:00"
  },
  {
-  "id": "48f3d41ad1b5",
-  "source": "thn",
-  "titre": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-  "lien": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-  "date": "2026-12-19T07:23:54+00:00",
-  "resume": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been…",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 49,
-  "criteres": {
-   "source": 34.4,
-   "criticite": 8,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "critical"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "securityweek"
-  ],
-  "iteration": 12,
-  "collecte": "2026-12-19T10:30:14.348821+00:00"
- },
- {
   "id": "4a6d385fc998",
   "source": "numerama",
   "titre": "ChatGPT peut désormais écouter, parler et voir en même temps : avec GPT-Live-1.2, il analyse ce que vous filmez en temps réel et intervient de lui-même",
@@ -390,7 +391,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -429,7 +430,7 @@
   ],
   "score": 44,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 15,
    "corroboration": 0,
    "bruit": 0,
@@ -467,7 +468,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -504,7 +505,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -542,7 +543,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -577,7 +578,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
@@ -614,7 +615,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -652,7 +653,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -684,7 +685,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -715,7 +716,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -746,7 +747,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -779,7 +780,7 @@
   "sous_themes": [],
   "score": 36,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -814,7 +815,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -845,7 +846,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -880,7 +881,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -909,9 +910,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -942,9 +943,9 @@
   "sous_themes": [
    "H1:Menaces & APT"
   ],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -973,7 +974,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1004,7 +1005,7 @@
   ],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1037,7 +1038,7 @@
   ],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1068,7 +1069,7 @@
   "sous_themes": [],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1099,7 +1100,7 @@
   "sous_themes": [],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1128,7 +1129,7 @@
   "sous_themes": [],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1159,7 +1160,7 @@
   "sous_themes": [],
   "score": 27,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 18,
    "corroboration": 14,
    "bruit": -35,
@@ -1196,7 +1197,7 @@
   "sous_themes": [],
   "score": 1,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

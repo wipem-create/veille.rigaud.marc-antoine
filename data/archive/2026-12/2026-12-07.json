@@ -13,9 +13,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 93,
+  "score": 92,
   "criteres": {
-   "source": 32.7,
+   "source": 32.4,
    "criticite": 40,
    "corroboration": 20,
    "bruit": 0,
@@ -99,7 +99,7 @@
   ],
   "score": 88,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 35,
    "corroboration": 20,
    "bruit": 0,
@@ -184,7 +184,7 @@
   ],
   "score": 83,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 27,
    "corroboration": 20,
    "bruit": 0,
@@ -209,49 +209,6 @@
   ],
   "iteration": 8,
   "collecte": "2026-12-07T16:43:20.460776+00:00"
- },
- {
-  "id": "186685b66f9f",
-  "source": "elastic",
-  "titre": "30 new rules for GitHub attacks that start with a stolen identity",
-  "lien": "https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd",
-  "date": "2026-12-07T15:30:00+00:00",
-  "resume": "Elastic Security now ships 50 GitHub threat detection rules. They flag disabled MFA, tokens cloning repositories from unfamiliar networks, and deleted Actions runs. Each alert looks minor alone, so an ES|QL query groups them into one investigation.",
-  "horizon": "H3",
-  "themes": [
-   "H3"
-  ],
-  "sous_themes": [
-   "H3:Durcissement & DevSecOps",
-   "H3:Détection & threat hunting"
-  ],
-  "score": 78,
-  "criteres": {
-   "source": 30.0,
-   "criticite": 34,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "detection rules",
-    "alert",
-    "mfa",
-    "detection",
-    "new"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "mittr",
-   "securityweek"
-  ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:21.801850+00:00"
  },
  {
   "id": "1b7e9645b655",
@@ -294,6 +251,49 @@
   ],
   "iteration": 8,
   "collecte": "2026-12-07T16:43:20.295468+00:00"
+ },
+ {
+  "id": "186685b66f9f",
+  "source": "elastic",
+  "titre": "30 new rules for GitHub attacks that start with a stolen identity",
+  "lien": "https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd",
+  "date": "2026-12-07T15:30:00+00:00",
+  "resume": "Elastic Security now ships 50 GitHub threat detection rules. They flag disabled MFA, tokens cloning repositories from unfamiliar networks, and deleted Actions runs. Each alert looks minor alone, so an ES|QL query groups them into one investigation.",
+  "horizon": "H3",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [
+   "H3:Durcissement & DevSecOps",
+   "H3:Détection & threat hunting"
+  ],
+  "score": 77,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 34,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "detection rules",
+    "alert",
+    "mfa",
+    "detection",
+    "new"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "mittr",
+   "securityweek"
+  ],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:21.801850+00:00"
  },
  {
   "id": "5066139abeea",
@@ -353,7 +353,7 @@
   ],
   "score": 71,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 20,
    "corroboration": 20,
    "bruit": 0,
@@ -380,46 +380,6 @@
   "collecte": "2026-12-09T18:43:57.889079+00:00"
  },
  {
-  "id": "876fe0fa0d74",
-  "source": "silicon",
-  "titre": "Comment AWS veut orchestrer la sécurité des agents IA",
-  "lien": "https://www.silicon.fr/cybersecurite-1371/comment-aws-veut-orchestrer-la-securite-des-agents-ia-230912",
-  "date": "2026-12-07T13:35:56+00:00",
-  "resume": "À re:Invent 2026, les éditeurs cyber ont multiplié les annonces d’intégration avec AWS, qui renforce ainsi son rôle de point de passage de l’ensemble de la chaîne de sécurité des agents IA. ",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 70,
-  "criteres": {
-   "source": 30.5,
-   "criticite": 26,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "sécurité",
-    "agent",
-    "annonce"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "darkreading",
-   "theverge"
-  ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:15.994001+00:00"
- },
- {
   "id": "e526a2971f65",
   "source": "securityweek",
   "titre": "US Power Giant NRG Reveals Customer Data Theft",
@@ -436,7 +396,7 @@
   ],
   "score": 70,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 20,
    "corroboration": 14,
    "bruit": 0,
@@ -476,7 +436,7 @@
   ],
   "score": 70,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 20,
    "corroboration": 14,
    "bruit": 0,
@@ -498,6 +458,46 @@
   ],
   "iteration": 8,
   "collecte": "2026-12-07T16:43:20.460776+00:00"
+ },
+ {
+  "id": "876fe0fa0d74",
+  "source": "silicon",
+  "titre": "Comment AWS veut orchestrer la sécurité des agents IA",
+  "lien": "https://www.silicon.fr/cybersecurite-1371/comment-aws-veut-orchestrer-la-securite-des-agents-ia-230912",
+  "date": "2026-12-07T13:35:56+00:00",
+  "resume": "À re:Invent 2026, les éditeurs cyber ont multiplié les annonces d’intégration avec AWS, qui renforce ainsi son rôle de point de passage de l’ensemble de la chaîne de sécurité des agents IA. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 69,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 26,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "sécurité",
+    "agent",
+    "annonce"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "darkreading",
+   "theverge"
+  ],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:15.994001+00:00"
  },
  {
   "id": "e9a7986775aa",
@@ -556,7 +556,7 @@
   ],
   "score": 68,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -600,7 +600,7 @@
   ],
   "score": 67,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 20,
    "corroboration": 14,
    "bruit": 0,
@@ -678,7 +678,7 @@
   ],
   "score": 66,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 13,
    "corroboration": 20,
    "bruit": 0,
@@ -717,9 +717,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 65,
+  "score": 64,
   "criteres": {
-   "source": 32.7,
+   "source": 32.4,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -729,7 +729,7 @@
    ]
   },
   "retenu": true,
-  "une": true,
+  "une": false,
   "flash": false,
   "signal": false,
   "signal_termes": [],
@@ -762,7 +762,7 @@
   ],
   "score": 63,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 27,
    "corroboration": 0,
    "bruit": 0,
@@ -798,7 +798,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 14,
    "corroboration": 20,
    "bruit": 0,
@@ -927,7 +927,7 @@
   ],
   "score": 61,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -964,7 +964,7 @@
   "sous_themes": [],
   "score": 60,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 11,
    "corroboration": 14,
    "bruit": 0,
@@ -1004,7 +1004,7 @@
   ],
   "score": 60,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -1094,7 +1094,7 @@
   "sous_themes": [],
   "score": 59,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -1118,49 +1118,6 @@
   "collecte": "2026-12-07T16:43:13.683013+00:00"
  },
  {
-  "id": "b69ad2b90deb",
-  "source": "lmi",
-  "titre": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi",
-  "date": "2026-12-07T07:20:00+00:00",
-  "resume": "Des cyberattaquants liés à la Chine auraient exploité le framework d'IA agentique Artex pour compromettre plusieurs systèmes informatiques gouvernementaux américains, notamment ceux utilisés par la CIA, le FBI et le département de l'Agriculture. Initialement conçu pour les tests d'intrusion, cet outil open source fait…",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs",
-   "H2:Agents IA",
-   "H2:Régulation & éthique",
-   "H2:Usages & outils"
-  ],
-  "score": 59,
-  "criteres": {
-   "source": 32.7,
-   "criticite": 12,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "exploité"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "numerama",
-   "silicon"
-  ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:15.468791+00:00"
- },
- {
   "id": "0d49c4adf7e1",
   "source": "darkreading",
   "titre": "CISA Adds Critical Azure API Flaw to KEV Catalog",
@@ -1176,7 +1133,7 @@
   ],
   "score": 58,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 18,
    "corroboration": 7,
    "bruit": 0,
@@ -1250,9 +1207,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 54,
+  "score": 55,
   "criteres": {
-   "source": 34.2,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1269,6 +1226,82 @@
    "bleeping",
    "heise",
    "securityweek",
+   "thn"
+  ],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:13.900463+00:00"
+ },
+ {
+  "id": "c595b329766e",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
+  "date": "2026-12-07T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Microsoft Exchange Server Subscription Edition RTM. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité. Microsoft indique que la vulnérabilité CVE-2026-145693 est...",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 5,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lmi",
+   "thn"
+  ],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:13.900463+00:00"
+ },
+ {
+  "id": "906f904225d2",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+  "date": "2026-12-07T00:00:00+00:00",
+  "resume": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique...",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 54,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 5,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lmi",
    "thn"
   ],
   "iteration": 8,
@@ -1292,7 +1325,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -1369,7 +1402,7 @@
   "sous_themes": [],
   "score": 53,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1391,82 +1424,6 @@
   "collecte": "2026-12-07T16:43:13.683013+00:00"
  },
  {
-  "id": "c595b329766e",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
-  "date": "2026-12-07T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Microsoft Exchange Server Subscription Edition RTM. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité. Microsoft indique que la vulnérabilité CVE-2026-145693 est...",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 5,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lmi",
-   "thn"
-  ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:13.900463+00:00"
- },
- {
-  "id": "906f904225d2",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
-  "date": "2026-12-07T00:00:00+00:00",
-  "resume": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique...",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 5,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "lmi",
-   "thn"
-  ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:13.900463+00:00"
- },
- {
   "id": "4d294b461bac",
   "source": "zataz",
   "titre": "Linux corrige une faille de pare-feu vieille de 20 ans",
@@ -1482,7 +1439,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -1506,44 +1463,6 @@
   "collecte": "2026-12-07T16:43:14.362146+00:00"
  },
  {
-  "id": "b6c07049b33d",
-  "source": "lmi",
-  "titre": "Google et Mozilla accélèrent l'abandon de P-256 après l'alerte de la NSA",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-et-mozilla-accelerent-l-abandon-de-p-256-apres-l-alerte-de-la-nsa",
-  "date": "2026-12-07T08:15:00+00:00",
-  "resume": "Google et Mozilla accélèrent leur transition cryptographique après les avertissements de la NSA sur de récentes avancées en cryptanalyse. À partir du 15 mars 2027, Chrome prévoit de ne plus reconnaître les chaînes de certificats reposant sur des autorités de certification utilisant des clés ECDSA P-256. Une échéance…",
-  "horizon": "H1",
-  "themes": [
-   "H3"
-  ],
-  "sous_themes": [],
-  "score": 53,
-  "criteres": {
-   "source": 32.7,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 7,
-  "corrobore_par": [
-   "bleeping",
-   "certfr",
-   "itconnect",
-   "securityweek",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:15.468791+00:00"
- },
- {
   "id": "deca90e06050",
   "source": "numerama",
   "titre": "Avengers: Secret Wars peut-il vraiment sortir en décembre 2027 ?",
@@ -1557,7 +1476,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 10,
    "corroboration": 14,
    "bruit": 0,
@@ -1578,6 +1497,74 @@
   ],
   "iteration": 8,
   "collecte": "2026-12-07T16:43:17.244021+00:00"
+ },
+ {
+  "id": "aa425560b11e",
+  "source": "heise",
+  "titre": "TeamViewer: Kritische Schwachstellenkette erlaubt Codeausführung ohne Anmeldung",
+  "lien": "https://www.heise.de/news/TeamViewer-Kritische-Schwachstellenkette-erlaubt-Codeausfuehrung-ohne-Anmeldung-11551723.html",
+  "date": "2026-12-07T11:43:00+00:00",
+  "resume": "Aufgrund einer kritischen Schwachstellenkette mit Höchstwertung raten die TeamViewer-Entwickler zu einem zügigen Update.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "bleeping",
+   "itconnect",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:18.586464+00:00"
+ },
+ {
+  "id": "2e5e4954886c",
+  "source": "heise",
+  "titre": "Lücken in Azure, OpenEMR, PingIDM, TeamCity und Veeam attackiert",
+  "lien": "https://www.heise.de/news/Luecken-in-Azure-OpenEMR-PingIDM-TeamCity-und-Veeam-attackiert-11551162.html",
+  "date": "2026-12-07T09:18:00+00:00",
+  "resume": "Cyberangriffe auf zahlreiche Produkte laufen. Admins mit Azure, OpenEMR, PingIDM, TeamCity und Veeam müssen reagieren.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "bleeping",
+   "securityweek",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:18.586464+00:00"
  },
  {
   "id": "1f6d71df4c2b",
@@ -1619,152 +1606,6 @@
   "collecte": "2026-12-07T16:43:20.295468+00:00"
  },
  {
-  "id": "6edd17c7ae3b",
-  "source": "numerama",
-  "titre": "Meta lance Muse en France : on a testé l’agent IA qui impressionne les États-Unis",
-  "lien": "https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html",
-  "date": "2026-12-07T14:00:15+00:00",
-  "resume": "Quelques jours après OpenAI et ses dots, Meta lance Muse en France. Le service prend la forme d'un assistant qui vous envoie des messages et utilise vos applications à votre place. Meta a plusieurs avantages sur la concurrence : un Muse peut accéder à vos mails, iMessage ou WhatsApp sans passer par des connecteurs…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Marché & industrie",
-   "H2:Usages & outils"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 23,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "agent",
-    "lance",
-    "meta",
-    "france"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:17.244021+00:00"
- },
- {
-  "id": "aa425560b11e",
-  "source": "heise",
-  "titre": "TeamViewer: Kritische Schwachstellenkette erlaubt Codeausführung ohne Anmeldung",
-  "lien": "https://www.heise.de/news/TeamViewer-Kritische-Schwachstellenkette-erlaubt-Codeausfuehrung-ohne-Anmeldung-11551723.html",
-  "date": "2026-12-07T11:43:00+00:00",
-  "resume": "Aufgrund einer kritischen Schwachstellenkette mit Höchstwertung raten die TeamViewer-Entwickler zu einem zügigen Update.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "bleeping",
-   "itconnect",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:18.586464+00:00"
- },
- {
-  "id": "2e5e4954886c",
-  "source": "heise",
-  "titre": "Lücken in Azure, OpenEMR, PingIDM, TeamCity und Veeam attackiert",
-  "lien": "https://www.heise.de/news/Luecken-in-Azure-OpenEMR-PingIDM-TeamCity-und-Veeam-attackiert-11551162.html",
-  "date": "2026-12-07T09:18:00+00:00",
-  "resume": "Cyberangriffe auf zahlreiche Produkte laufen. Admins mit Azure, OpenEMR, PingIDM, TeamCity und Veeam müssen reagieren.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "bleeping",
-   "securityweek",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:18.586464+00:00"
- },
- {
-  "id": "91817ebf66da",
-  "source": "mittr",
-  "titre": "OpenAI’s chief scientist: “We must establish a stopping point”",
-  "lien": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-  "date": "2026-12-07T11:21:08+00:00",
-  "resume": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 33.6,
-   "criticite": 4,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "openai"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "elastic",
-   "securityweek"
-  ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:22.039704+00:00"
- },
- {
   "id": "a257a20bca14",
   "source": "heise",
   "titre": "Datenleck bei DoorDash: 274 Millionen E-Mail-Adressen betroffen",
@@ -1776,9 +1617,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 52,
+  "score": 53,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1804,6 +1645,84 @@
   "collecte": "2026-12-09T18:43:53.383019+00:00"
  },
  {
+  "id": "b6c07049b33d",
+  "source": "lmi",
+  "titre": "Google et Mozilla accélèrent l'abandon de P-256 après l'alerte de la NSA",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-et-mozilla-accelerent-l-abandon-de-p-256-apres-l-alerte-de-la-nsa",
+  "date": "2026-12-07T08:15:00+00:00",
+  "resume": "Google et Mozilla accélèrent leur transition cryptographique après les avertissements de la NSA sur de récentes avancées en cryptanalyse. À partir du 15 mars 2027, Chrome prévoit de ne plus reconnaître les chaînes de certificats reposant sur des autorités de certification utilisant des clés ECDSA P-256. Une échéance…",
+  "horizon": "H1",
+  "themes": [
+   "H3"
+  ],
+  "sous_themes": [],
+  "score": 52,
+  "criteres": {
+   "source": 32.4,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 7,
+  "corrobore_par": [
+   "bleeping",
+   "certfr",
+   "itconnect",
+   "securityweek",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:15.468791+00:00"
+ },
+ {
+  "id": "6edd17c7ae3b",
+  "source": "numerama",
+  "titre": "Meta lance Muse en France : on a testé l’agent IA qui impressionne les États-Unis",
+  "lien": "https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html",
+  "date": "2026-12-07T14:00:15+00:00",
+  "resume": "Quelques jours après OpenAI et ses dots, Meta lance Muse en France. Le service prend la forme d'un assistant qui vous envoie des messages et utilise vos applications à votre place. Meta a plusieurs avantages sur la concurrence : un Muse peut accéder à vos mails, iMessage ou WhatsApp sans passer par des connecteurs…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Marché & industrie",
+   "H2:Usages & outils"
+  ],
+  "score": 52,
+  "criteres": {
+   "source": 29.3,
+   "criticite": 23,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "agent",
+    "lance",
+    "meta",
+    "france"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:17.244021+00:00"
+ },
+ {
   "id": "bc7fd447e29c",
   "source": "lemagit",
   "titre": "Au Royaume-Uni, certaines organisations n’auront plus le droit de céder aux rançongiciels",
@@ -1819,7 +1738,7 @@
   ],
   "score": 51,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 16,
    "corroboration": 0,
    "bruit": 0,
@@ -1840,6 +1759,44 @@
   "collecte": "2026-12-07T16:43:14.537457+00:00"
  },
  {
+  "id": "91817ebf66da",
+  "source": "mittr",
+  "titre": "OpenAI’s chief scientist: “We must establish a stopping point”",
+  "lien": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+  "date": "2026-12-07T11:21:08+00:00",
+  "resume": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie"
+  ],
+  "score": 51,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 4,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "openai"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "elastic",
+   "securityweek"
+  ],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:22.039704+00:00"
+ },
+ {
   "id": "86daf3613dc8",
   "source": "theregister",
   "titre": "Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals",
@@ -1851,9 +1808,9 @@
   "sous_themes": [
    "H1:Phishing & fraude"
   ],
-  "score": 51,
+  "score": 50,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1875,152 +1832,6 @@
   "collecte": "2026-12-07T16:43:19.100710+00:00"
  },
  {
-  "id": "16295b9d6ff2",
-  "source": "theregister",
-  "titre": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
-  "lien": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
-  "date": "2026-12-07T22:38:15+00:00",
-  "resume": "AI agent helps intruder raid a logistics firm and two insurers in 5 days",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 51,
-  "criteres": {
-   "source": 30.7,
-   "criticite": 20,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "attack",
-    "agent"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:53.974892+00:00"
- },
- {
-  "id": "534735a6fb6a",
-  "source": "theregister",
-  "titre": "OpenText offloads Webroot, Carbonite and Zix to private equity-backed Securonix",
-  "lien": "https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073",
-  "date": "2026-12-07T19:30:00+00:00",
-  "resume": "Canadian software giant offloads cybersecurity biz for $400M in cash and an IOU",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 51,
-  "criteres": {
-   "source": 30.7,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "lemagit",
-   "thn"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:53.974892+00:00"
- },
- {
-  "id": "5d87d0042ffe",
-  "source": "theregister",
-  "titre": "Max-severity TeamViewer bug chain gives attackers RCE: patch now",
-  "lien": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077",
-  "date": "2026-12-07T19:02:00+00:00",
-  "resume": "Race to patch before attackers develop exploits is on",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 51,
-  "criteres": {
-   "source": 30.7,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "bleeping",
-   "heise",
-   "itconnect",
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:53.974892+00:00"
- },
- {
-  "id": "4484baaabe7a",
-  "source": "theregister",
-  "titre": "DoorDash data haul tops 273M email addresses",
-  "lien": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
-  "date": "2026-12-07T17:42:00+00:00",
-  "resume": "Some customers say Have I Been Pwned delivered their first warning, despite company's notification assurances",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 51,
-  "criteres": {
-   "source": 30.7,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 9,
-  "corrobore_par": [
-   "bleeping",
-   "heise",
-   "itconnect",
-   "lebigdata",
-   "securityweek",
-   "therecord",
-   "theverge",
-   "zataz"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:53.974892+00:00"
- },
- {
   "id": "848de40e66c9",
   "source": "securityweek",
   "titre": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
@@ -2034,7 +1845,7 @@
   "sous_themes": [],
   "score": 50,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2070,7 +1881,7 @@
   ],
   "score": 50,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -2092,6 +1903,152 @@
   "collecte": "2026-12-09T18:43:48.235506+00:00"
  },
  {
+  "id": "16295b9d6ff2",
+  "source": "theregister",
+  "titre": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
+  "lien": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
+  "date": "2026-12-07T22:38:15+00:00",
+  "resume": "AI agent helps intruder raid a logistics firm and two insurers in 5 days",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 50,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 20,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "attack",
+    "agent"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:53.974892+00:00"
+ },
+ {
+  "id": "534735a6fb6a",
+  "source": "theregister",
+  "titre": "OpenText offloads Webroot, Carbonite and Zix to private equity-backed Securonix",
+  "lien": "https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073",
+  "date": "2026-12-07T19:30:00+00:00",
+  "resume": "Canadian software giant offloads cybersecurity biz for $400M in cash and an IOU",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 50,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "lemagit",
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:53.974892+00:00"
+ },
+ {
+  "id": "5d87d0042ffe",
+  "source": "theregister",
+  "titre": "Max-severity TeamViewer bug chain gives attackers RCE: patch now",
+  "lien": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077",
+  "date": "2026-12-07T19:02:00+00:00",
+  "resume": "Race to patch before attackers develop exploits is on",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 50,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "bleeping",
+   "heise",
+   "itconnect",
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:53.974892+00:00"
+ },
+ {
+  "id": "4484baaabe7a",
+  "source": "theregister",
+  "titre": "DoorDash data haul tops 273M email addresses",
+  "lien": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
+  "date": "2026-12-07T17:42:00+00:00",
+  "resume": "Some customers say Have I Been Pwned delivered their first warning, despite company's notification assurances",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 50,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 9,
+  "corrobore_par": [
+   "bleeping",
+   "heise",
+   "itconnect",
+   "lebigdata",
+   "securityweek",
+   "therecord",
+   "theverge",
+   "zataz"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:53.974892+00:00"
+ },
+ {
   "id": "686771bbddfa",
   "source": "lemagit",
   "titre": "Harnais IA et machine learning : IBM se rapproche du Français Probabl",
@@ -2107,7 +2064,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 13,
    "corroboration": 0,
    "bruit": 0,
@@ -2141,7 +2098,7 @@
   "sous_themes": [],
   "score": 48,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -2174,7 +2131,7 @@
   "sous_themes": [],
   "score": 48,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -2195,6 +2152,41 @@
   ],
   "iteration": 8,
   "collecte": "2026-12-07T16:43:17.244021+00:00"
+ },
+ {
+  "id": "16e99f6fe183",
+  "source": "heise",
+  "titre": "Microsoft Exchange: Jetzt handeln! Angreifer nutzen Zero-Day-Lücke",
+  "lien": "https://www.heise.de/news/Microsoft-Exchange-Jetzt-handeln-Angreifer-nutzen-Zero-Day-Luecke-11551449.html",
+  "date": "2026-12-07T11:02:00+00:00",
+  "resume": "Microsoft meldet als Nikolausgeschenk eine kritische Spoofing-Lücke in Exchange. Angreifer attackieren sie bereits. Ein Update fehlt.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 48,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 15,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "zero-day"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:18.586464+00:00"
  },
  {
   "id": "a7df5208076a",
@@ -2248,7 +2240,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -2270,44 +2262,6 @@
   "collecte": "2026-12-07T16:43:21.085239+00:00"
  },
  {
-  "id": "01823ea3f2b6",
-  "source": "mittr",
-  "titre": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-  "lien": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-  "date": "2026-12-07T18:28:21+00:00",
-  "resume": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But…",
-  "horizon": "H2",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils",
-   "H3:Durcissement & DevSecOps"
-  ],
-  "score": 48,
-  "criteres": {
-   "source": 33.6,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:58.815660+00:00"
- },
- {
   "id": "a45abbce1d6a",
   "source": "itconnect",
   "titre": "Fortnite débarque sur Linux grâce à une version d’Easy Anti-Cheat sans pilote noyau",
@@ -2323,7 +2277,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2344,20 +2298,22 @@
   "collecte": "2026-12-07T16:43:13.683013+00:00"
  },
  {
-  "id": "ac342732ea24",
-  "source": "lmi",
-  "titre": "Standard Chartered suspend ses services bancaires en ligne pour renforcer sa cybersécurité",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/standard-chartered-suspend-ses-services-bancaires-en-ligne-pour-renforcer-sa-cybersecurite",
-  "date": "2026-12-07T07:45:00+00:00",
-  "resume": "La banque britannique Standard Chartered a temporairement interrompu ses services bancaires numériques dans plusieurs pays d'Asie, d'Afrique et du Moyen-Orient afin de déployer des mesures de sécurité supplémentaires. Si le rétablissement des plateformes est engagé, l'établissement reste discret sur la nature des…",
+  "id": "c0177907a8ee",
+  "source": "heise",
+  "titre": "G.Skill: Downloads schleusten eine Woche lang Backdoor-Trojaner ein",
+  "lien": "https://www.heise.de/news/G-Skill-Downloads-schleusten-eine-Woche-lang-Backdoor-Trojaner-ein-11552157.html",
+  "date": "2026-12-07T16:36:00+00:00",
+  "resume": "Angreifer haben die Download-Links beim RAM- und Peripherie-Hersteller G.Skill ausgetauscht. PCs sind gefährdet.",
   "horizon": "H1",
-  "themes": [],
+  "themes": [
+   "H1"
+  ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H1:Menaces & APT"
   ],
   "score": 47,
   "criteres": {
-   "source": 32.7,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2371,35 +2327,35 @@
   "signal_confirme": null,
   "corroboration": 3,
   "corrobore_par": [
-   "lemagit",
-   "theregister"
+   "bleeping",
+   "itconnect"
   ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:15.468791+00:00"
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:53.383019+00:00"
  },
  {
-  "id": "16e99f6fe183",
-  "source": "heise",
-  "titre": "Microsoft Exchange: Jetzt handeln! Angreifer nutzen Zero-Day-Lücke",
-  "lien": "https://www.heise.de/news/Microsoft-Exchange-Jetzt-handeln-Angreifer-nutzen-Zero-Day-Luecke-11551449.html",
-  "date": "2026-12-07T11:02:00+00:00",
-  "resume": "Microsoft meldet als Nikolausgeschenk eine kritische Spoofing-Lücke in Exchange. Angreifer attackieren sie bereits. Ein Update fehlt.",
-  "horizon": "H1",
+  "id": "01823ea3f2b6",
+  "source": "mittr",
+  "titre": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+  "lien": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+  "date": "2026-12-07T18:28:21+00:00",
+  "resume": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But…",
+  "horizon": "H2",
   "themes": [
-   "H1"
+   "H2",
+   "H3"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H2:Usages & outils",
+   "H3:Durcissement & DevSecOps"
   ],
   "score": 47,
   "criteres": {
-   "source": 32.0,
-   "criticite": 15,
-   "corroboration": 0,
+   "source": 33.0,
+   "criticite": 0,
+   "corroboration": 14,
    "bruit": 0,
-   "motifs": [
-    "zero-day"
-   ]
+   "motifs": []
   },
   "retenu": true,
   "une": false,
@@ -2407,10 +2363,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:18.586464+00:00"
+  "corroboration": 3,
+  "corrobore_par": [
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:58.815660+00:00"
  },
  {
   "id": "1b0a2f7132e0",
@@ -2428,7 +2387,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 13,
    "corroboration": 0,
    "bruit": 0,
@@ -2449,6 +2408,40 @@
   "collecte": "2026-12-07T16:43:13.683013+00:00"
  },
  {
+  "id": "ac342732ea24",
+  "source": "lmi",
+  "titre": "Standard Chartered suspend ses services bancaires en ligne pour renforcer sa cybersécurité",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/standard-chartered-suspend-ses-services-bancaires-en-ligne-pour-renforcer-sa-cybersecurite",
+  "date": "2026-12-07T07:45:00+00:00",
+  "resume": "La banque britannique Standard Chartered a temporairement interrompu ses services bancaires numériques dans plusieurs pays d'Asie, d'Afrique et du Moyen-Orient afin de déployer des mesures de sécurité supplémentaires. Si le rétablissement des plateformes est engagé, l'établissement reste discret sur la nature des…",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 46,
+  "criteres": {
+   "source": 32.4,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lemagit",
+   "theregister"
+  ],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:15.468791+00:00"
+ },
+ {
   "id": "967dc3b5a743",
   "source": "numerama",
   "titre": "« Une sorte de régime réglementaire secret » : en coulisses, la NSA aurait déjà gelé les travaux d’Anthropic, OpenAI et Google sur le chiffrement",
@@ -2466,7 +2459,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -2489,40 +2482,84 @@
   "collecte": "2026-12-07T16:43:17.244021+00:00"
  },
  {
-  "id": "c0177907a8ee",
-  "source": "heise",
-  "titre": "G.Skill: Downloads schleusten eine Woche lang Backdoor-Trojaner ein",
-  "lien": "https://www.heise.de/news/G-Skill-Downloads-schleusten-eine-Woche-lang-Backdoor-Trojaner-ein-11552157.html",
-  "date": "2026-12-07T16:36:00+00:00",
-  "resume": "Angreifer haben die Download-Links beim RAM- und Peripherie-Hersteller G.Skill ausgetauscht. PCs sind gefährdet.",
+  "id": "b69ad2b90deb",
+  "source": "lmi",
+  "titre": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi",
+  "date": "2026-12-07T07:20:00+00:00",
+  "resume": "Des cyberattaquants liés à la Chine auraient exploité le framework d'IA agentique Artex pour compromettre plusieurs systèmes informatiques gouvernementaux américains, notamment ceux utilisés par la CIA, le FBI et le département de l'Agriculture. Initialement conçu pour les tests d'intrusion, cet outil open source fait…",
   "horizon": "H1",
   "themes": [
-   "H1"
+   "H1",
+   "H2"
   ],
   "sous_themes": [
-   "H1:Menaces & APT"
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs",
+   "H2:Agents IA",
+   "H2:Régulation & éthique",
+   "H2:Usages & outils"
   ],
-  "score": 46,
+  "score": 44,
   "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 14,
+   "source": 32.4,
+   "criticite": 12,
+   "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "exploité"
+   ]
   },
-  "retenu": true,
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "itconnect"
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:15.468791+00:00"
+ },
+ {
+  "id": "474789518758",
+  "source": "lebigdata",
+  "titre": "La cryptographie d’Internet présente des failles : OpenAI et Anthropic verrouillent leurs recherches",
+  "lien": "https://www.lebigdata.fr/la-cryptographie-dinternet-presente-des-failles-openai-et-anthropic-verrouillent-leurs-recherches",
+  "date": "2026-12-07T10:32:39+00:00",
+  "resume": "OpenAI et Anthropic mettent leur rivalité de côté pour une raison plutôt inquiétante. Leurs chercheurs ... [...] Cet article La cryptographie d’Internet présente des failles : OpenAI et Anthropic verrouillent leurs recherches a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [
+   "H1",
+   "H2"
   ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:53.383019+00:00"
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 44,
+  "criteres": {
+   "source": 27.5,
+   "criticite": 16,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "présente",
+    "recherche",
+    "openai"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:17.001893+00:00"
  },
  {
   "id": "09cef22f3ea0",
@@ -2534,15 +2571,15 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 45,
+  "score": 44,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
    "motifs": []
   },
-  "retenu": true,
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
@@ -2568,15 +2605,15 @@
   "sous_themes": [
    "H1:Réglementation & conformité"
   ],
-  "score": 45,
+  "score": 44,
   "criteres": {
-   "source": 30.9,
+   "source": 30.4,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
    "motifs": []
   },
-  "retenu": true,
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
@@ -2591,46 +2628,6 @@
   "collecte": "2026-12-22T12:27:54.680154+00:00"
  },
  {
-  "id": "474789518758",
-  "source": "lebigdata",
-  "titre": "La cryptographie d’Internet présente des failles : OpenAI et Anthropic verrouillent leurs recherches",
-  "lien": "https://www.lebigdata.fr/la-cryptographie-dinternet-presente-des-failles-openai-et-anthropic-verrouillent-leurs-recherches",
-  "date": "2026-12-07T10:32:39+00:00",
-  "resume": "OpenAI et Anthropic mettent leur rivalité de côté pour une raison plutôt inquiétante. Leurs chercheurs ... [...] Cet article La cryptographie d’Internet présente des failles : OpenAI et Anthropic verrouillent leurs recherches a été publié sur LEBIGDATA.FR .",
-  "horizon": "H2",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
-  ],
-  "score": 44,
-  "criteres": {
-   "source": 27.6,
-   "criticite": 16,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "présente",
-    "recherche",
-    "openai"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:17.001893+00:00"
- },
- {
   "id": "398aeba81781",
   "source": "numerama",
   "titre": "Les 10 meilleurs jeux de société à faire en famille (ou entre amis) en 2026",
@@ -2642,7 +2639,7 @@
   "sous_themes": [],
   "score": 43,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2674,7 +2671,7 @@
   "sous_themes": [],
   "score": 43,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2694,39 +2691,6 @@
   "collecte": "2026-12-07T16:43:20.460776+00:00"
  },
  {
-  "id": "55362d9040f9",
-  "source": "theregister",
-  "titre": "Google pays $75K bounty for executing code in feedback forms",
-  "lien": "https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091",
-  "date": "2026-12-07T20:03:00+00:00",
-  "resume": "Better to cough up a hefty bounty than deal with the fallout from an exploited flaw",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 43,
-  "criteres": {
-   "source": 30.7,
-   "criticite": 12,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "exploited"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:53.974892+00:00"
- },
- {
   "id": "762c0b468092",
   "source": "lemagit",
   "titre": "Puces IA : avec Trainium3SR, AWS se dote d’une mémoire 58 fois plus rapide",
@@ -2740,7 +2704,7 @@
   "sous_themes": [],
   "score": 42,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2773,7 +2737,7 @@
   "sous_themes": [],
   "score": 42,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2804,7 +2768,7 @@
   "sous_themes": [],
   "score": 42,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2840,7 +2804,7 @@
   ],
   "score": 42,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2860,6 +2824,39 @@
   "collecte": "2026-12-09T18:43:48.235506+00:00"
  },
  {
+  "id": "55362d9040f9",
+  "source": "theregister",
+  "titre": "Google pays $75K bounty for executing code in feedback forms",
+  "lien": "https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091",
+  "date": "2026-12-07T20:03:00+00:00",
+  "resume": "Better to cough up a hefty bounty than deal with the fallout from an exploited flaw",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 42,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 12,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "exploited"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:53.974892+00:00"
+ },
+ {
   "id": "744017772c5c",
   "source": "lebigdata",
   "titre": "TSMC maintient son investissement de 265 milliards de dollars malgré Trump",
@@ -2873,7 +2870,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -2910,7 +2907,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
@@ -2943,7 +2940,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2963,39 +2960,6 @@
   "collecte": "2026-12-07T16:43:13.683013+00:00"
  },
  {
-  "id": "127f8f84756b",
-  "source": "lmi",
-  "titre": "Binance engage 10 M$ pour préparer les cryptomonnaies au risque quantique",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-engage-10-m-pour-preparer-les-cryptomonnaies-au-risque-quantique",
-  "date": "2026-12-07T07:00:01+00:00",
-  "resume": "Binance lance un programme d'au moins 10 M$ pour financer la recherche et les outils nécessaires à la migration des blockchains vers la cryptographie post-quantique. La plateforme prévoit également de renforcer la sécurité de ses portefeuilles hors ligne, sur fond d'inquiétudes liées aux progrès de l'intelligence…",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 40,
-  "criteres": {
-   "source": 32.7,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "zataz"
-  ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:15.468791+00:00"
- },
- {
   "id": "5e2016f87835",
   "source": "lebigdata",
   "titre": "OpenAI convoite Cowboy Labs pour structurer le marché des agents IA",
@@ -3012,7 +2976,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -3048,7 +3012,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
@@ -3070,37 +3034,6 @@
   "collecte": "2026-12-07T16:43:17.244021+00:00"
  },
  {
-  "id": "aa5b22f15672",
-  "source": "darkreading",
-  "titre": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
-  "lien": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
-  "date": "2026-12-07T18:20:28+00:00",
-  "resume": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 40,
-  "criteres": {
-   "source": 32.9,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "securityweek"
-  ],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:57.127261+00:00"
- },
- {
   "id": "2f1d29879771",
   "source": "heise",
   "titre": "40C3-Fahrplan online: Über 200 Vorträge vom WLAN-Treiber bis zur Stickerei",
@@ -3110,9 +3043,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 39,
+  "score": 40,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3132,28 +3065,24 @@
   "collecte": "2026-12-07T16:43:18.586464+00:00"
  },
  {
-  "id": "96406fa3877a",
-  "source": "silicon",
-  "titre": "En 2026, Slackbot a fait sa mue agentique",
-  "lien": "https://www.silicon.fr/data-ia-1372/slackbot-agentique-230903",
-  "date": "2026-12-07T15:51:59+00:00",
-  "resume": "Voilà bientôt un an que Slackbot est entré dans son « ère agentique ». Récapitulatif des évolutions fonctionnelles. ",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
+  "id": "127f8f84756b",
+  "source": "lmi",
+  "titre": "Binance engage 10 M$ pour préparer les cryptomonnaies au risque quantique",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-engage-10-m-pour-preparer-les-cryptomonnaies-au-risque-quantique",
+  "date": "2026-12-07T07:00:01+00:00",
+  "resume": "Binance lance un programme d'au moins 10 M$ pour financer la recherche et les outils nécessaires à la migration des blockchains vers la cryptographie post-quantique. La plateforme prévoit également de renforcer la sécurité de ses portefeuilles hors ligne, sur fond d'inquiétudes liées aux progrès de l'intelligence…",
+  "horizon": "H1",
+  "themes": [],
   "sous_themes": [
-   "H2:Agents IA"
+   "H1:Vulnérabilités & correctifs"
   ],
-  "score": 38,
+  "score": 39,
   "criteres": {
-   "source": 30.5,
-   "criticite": 8,
-   "corroboration": 0,
+   "source": 32.4,
+   "criticite": 0,
+   "corroboration": 7,
    "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
+   "motifs": []
   },
   "retenu": false,
   "une": false,
@@ -3161,10 +3090,12 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
+  "corroboration": 2,
+  "corrobore_par": [
+   "zataz"
+  ],
   "iteration": 8,
-  "collecte": "2026-12-07T16:43:15.994001+00:00"
+  "collecte": "2026-12-07T16:43:15.468791+00:00"
  },
  {
   "id": "9f3ca1133666",
@@ -3182,7 +3113,7 @@
   ],
   "score": 38,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 10,
    "corroboration": 0,
    "bruit": 0,
@@ -3218,7 +3149,7 @@
   ],
   "score": 37,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -3238,63 +3169,27 @@
   "collecte": "2026-12-07T16:43:13.683013+00:00"
  },
  {
-  "id": "42912782fa61",
-  "source": "lmi",
-  "titre": "Anthropic et OpenAI accélèrent leur migration post-quantique après des découvertes cryptographiques",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-accelerent-leur-migration-post-quantique-apres-des-decouvertes-cryptographiques",
-  "date": "2026-12-07T08:00:00+00:00",
-  "resume": "Grâce à des modèles d'IA encore inédits, Anthropic et OpenAI affirment avoir découvert, indépendamment, des faiblesses dans les fondements mathématiques de certains mécanismes cryptographiques. Sans dévoiler les algorithmes concernés, les deux entreprises renforcent leurs protections et avancent au premier semestre…",
+  "id": "96406fa3877a",
+  "source": "silicon",
+  "titre": "En 2026, Slackbot a fait sa mue agentique",
+  "lien": "https://www.silicon.fr/data-ia-1372/slackbot-agentique-230903",
+  "date": "2026-12-07T15:51:59+00:00",
+  "resume": "Voilà bientôt un an que Slackbot est entré dans son « ère agentique ». Récapitulatif des évolutions fonctionnelles. ",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
   "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
+   "H2:Agents IA"
   ],
   "score": 37,
   "criteres": {
-   "source": 32.7,
-   "criticite": 4,
+   "source": 29.0,
+   "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "anthropic"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:15.468791+00:00"
- },
- {
-  "id": "318c90b94d5b",
-  "source": "silicon",
-  "titre": "IA : Workday lance un collectif pour repenser les postes juniors",
-  "lien": "https://www.silicon.fr/emploi-formation-1373/ia-workday-lance-un-collectif-pour-repenser-les-postes-230908",
-  "date": "2026-12-07T11:22:27+00:00",
-  "resume": "Workday réunit écoles, employeurs et acteurs de l'emploi dans le Collectif Génération IA. L'enjeu : préserver les postes de début de carrière, dont l'IA pourrait automatiser une partie des tâches formatrices. ",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Régulation & éthique"
-  ],
-  "score": 36,
-  "criteres": {
-   "source": 30.5,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "lance"
+    "agent"
    ]
   },
   "retenu": false,
@@ -3307,37 +3202,6 @@
   "corrobore_par": [],
   "iteration": 8,
   "collecte": "2026-12-07T16:43:15.994001+00:00"
- },
- {
-  "id": "f6daeba935f0",
-  "source": "numerama",
-  "titre": "Final Fantasy VII Rebirth sur Switch 2 tombe à un prix inédit sur Amazon",
-  "lien": "https://www.numerama.com/tech/2394793-final-fantasy-vii-rebirth-sur-switch-2-tombe-a-un-prix-inedit-sur-amazon.html",
-  "date": "2026-12-07T16:31:46+00:00",
-  "resume": "En attendant Final Fantasy VII Revelation, la conclusion de la trilogie, c'est le bon moment pour rattraper le deuxième épisode. Final Fantasy VII Rebirth profite d'une belle baisse de prix sur Switch 2, avec un petit bonus pour les collectionneurs.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 36,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "theregister"
-  ],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:17.244021+00:00"
  },
  {
   "id": "39164c97ec8b",
@@ -3353,9 +3217,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 36,
+  "score": 37,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -3375,20 +3239,54 @@
   "collecte": "2026-12-07T16:43:18.586464+00:00"
  },
  {
-  "id": "10da1cd97586",
-  "source": "lebigdata",
-  "titre": "Tidal va supprimer 29 millions de morceaux générés par IA et assume son choix",
-  "lien": "https://www.lebigdata.fr/tidal-va-supprimer-29-millions-de-morceaux-generes-par-ia-et-assume-son-choix",
-  "date": "2026-12-07T11:51:26+00:00",
-  "resume": "Vous en avez assez de tomber sur des chansons fabriquées par des algorithmes sans même ... [...] Cet article Tidal va supprimer 29 millions de morceaux générés par IA et assume son choix a été publié sur LEBIGDATA.FR .",
+  "id": "42912782fa61",
+  "source": "lmi",
+  "titre": "Anthropic et OpenAI accélèrent leur migration post-quantique après des découvertes cryptographiques",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-accelerent-leur-migration-post-quantique-apres-des-decouvertes-cryptographiques",
+  "date": "2026-12-07T08:00:00+00:00",
+  "resume": "Grâce à des modèles d'IA encore inédits, Anthropic et OpenAI affirment avoir découvert, indépendamment, des faiblesses dans les fondements mathématiques de certains mécanismes cryptographiques. Sans dévoiler les algorithmes concernés, les deux entreprises renforcent leurs protections et avancent au premier semestre…",
   "horizon": "H2",
   "themes": [
    "H2"
   ],
-  "sous_themes": [],
-  "score": 35,
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 36,
   "criteres": {
-   "source": 27.6,
+   "source": 32.4,
+   "criticite": 4,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "anthropic"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:15.468791+00:00"
+ },
+ {
+  "id": "f6daeba935f0",
+  "source": "numerama",
+  "titre": "Final Fantasy VII Rebirth sur Switch 2 tombe à un prix inédit sur Amazon",
+  "lien": "https://www.numerama.com/tech/2394793-final-fantasy-vii-rebirth-sur-switch-2-tombe-a-un-prix-inedit-sur-amazon.html",
+  "date": "2026-12-07T16:31:46+00:00",
+  "resume": "En attendant Final Fantasy VII Revelation, la conclusion de la trilogie, c'est le bon moment pour rattraper le deuxième épisode. Final Fantasy VII Rebirth profite d'une belle baisse de prix sur Switch 2, avec un petit bonus pour les collectionneurs.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 36,
+  "criteres": {
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3402,39 +3300,10 @@
   "signal_confirme": null,
   "corroboration": 2,
   "corrobore_par": [
-   "theverge"
+   "theregister"
   ],
   "iteration": 8,
-  "collecte": "2026-12-07T16:43:17.001893+00:00"
- },
- {
-  "id": "4f81e13fa40f",
-  "source": "therecord",
-  "titre": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
-  "lien": "https://therecord.media/reddit-online-safety-uk-fine",
-  "date": "2026-12-07T14:30:00+00:00",
-  "resume": "The social media platform Reddit has agreed to abandon its appeal to overturn a nearly $19 million fine from the U.K.’s data protection regulator for allegedly failing to protect children from harm.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 35,
-  "criteres": {
-   "source": 35.4,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:21.085239+00:00"
+  "collecte": "2026-12-07T16:43:17.244021+00:00"
  },
  {
   "id": "6fe199c4aeb7",
@@ -3451,9 +3320,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.2,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3484,9 +3353,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.2,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3517,9 +3386,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.2,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3537,6 +3406,103 @@
   "collecte": "2026-12-07T16:43:13.900463+00:00"
  },
  {
+  "id": "318c90b94d5b",
+  "source": "silicon",
+  "titre": "IA : Workday lance un collectif pour repenser les postes juniors",
+  "lien": "https://www.silicon.fr/emploi-formation-1373/ia-workday-lance-un-collectif-pour-repenser-les-postes-230908",
+  "date": "2026-12-07T11:22:27+00:00",
+  "resume": "Workday réunit écoles, employeurs et acteurs de l'emploi dans le Collectif Génération IA. L'enjeu : préserver les postes de début de carrière, dont l'IA pourrait automatiser une partie des tâches formatrices. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Régulation & éthique"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "lance"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:15.994001+00:00"
+ },
+ {
+  "id": "10da1cd97586",
+  "source": "lebigdata",
+  "titre": "Tidal va supprimer 29 millions de morceaux générés par IA et assume son choix",
+  "lien": "https://www.lebigdata.fr/tidal-va-supprimer-29-millions-de-morceaux-generes-par-ia-et-assume-son-choix",
+  "date": "2026-12-07T11:51:26+00:00",
+  "resume": "Vous en avez assez de tomber sur des chansons fabriquées par des algorithmes sans même ... [...] Cet article Tidal va supprimer 29 millions de morceaux générés par IA et assume son choix a été publié sur LEBIGDATA.FR .",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 35,
+  "criteres": {
+   "source": 27.5,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "theverge"
+  ],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:17.001893+00:00"
+ },
+ {
+  "id": "4f81e13fa40f",
+  "source": "therecord",
+  "titre": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+  "lien": "https://therecord.media/reddit-online-safety-uk-fine",
+  "date": "2026-12-07T14:30:00+00:00",
+  "resume": "The social media platform Reddit has agreed to abandon its appeal to overturn a nearly $19 million fine from the U.K.’s data protection regulator for allegedly failing to protect children from harm.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 35,
+  "criteres": {
+   "source": 34.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:21.085239+00:00"
+ },
+ {
   "id": "511754afa9ef",
   "source": "lebigdata",
   "titre": "MiniMax M4 : cette IA chinoise est si puissante que ses créateurs l’ont bridée",
@@ -3552,7 +3518,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -3583,7 +3549,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -3618,7 +3584,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -3638,6 +3604,68 @@
   "collecte": "2026-12-07T16:43:17.244021+00:00"
  },
  {
+  "id": "ab23bdd0d65e",
+  "source": "algorithmwatch",
+  "titre": "Eine Alternative zur Schufa: Neue Studie zeigt, wie Kredit-Scoring in Deutschland endlich fairer wird",
+  "lien": "https://algorithmwatch.org/de/eine-alternative-zur-schufa-neue-studie-zeigt-wie-kredit-scoring-in-deutschland-endlich-fairer-wird/",
+  "date": "2026-12-07T07:00:00+00:00",
+  "resume": "Über zwei Jahre hat AlgorithmWatch dazu geforscht, wie Bonitätsbewertungen in Deutschland fairer und transparenter werden können. Die FOCiS-Studie stellt vier klare Forderungen auf.",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 34,
+  "criteres": {
+   "source": 27.0,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "heise"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:56.500650+00:00"
+ },
+ {
+  "id": "eb5144334b4f",
+  "source": "algorithmwatch",
+  "titre": "FOCiS – Faires und offenes Kredit-Scoring",
+  "lien": "https://algorithmwatch.org/de/focis/",
+  "date": "2026-12-07T06:00:00+00:00",
+  "resume": "Über zwei Jahre haben wir mithilfe von Gutachten, Vergleichsstudien und Stakeholder-Workshops geprüft, wie ein „Faires und offenes Kredit-Scoring“ („Fair Open Credit Scoring“, FOCiS) aussehen müsste, damit die Bonitätsprüfung in Deutschland gerechter und gemeinwohlorientierter gestaltet werden kann.",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 34,
+  "criteres": {
+   "source": 27.0,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "heise"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:56.500650+00:00"
+ },
+ {
   "id": "85152b850176",
   "source": "itconnect",
   "titre": "OutsideIn : la protection cachée de Windows 11 qui bloque même les admins a déjà été contournée",
@@ -3649,7 +3677,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3678,7 +3706,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -3711,7 +3739,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -3731,40 +3759,6 @@
   "collecte": "2026-12-07T16:43:14.362146+00:00"
  },
  {
-  "id": "1d7a472e77be",
-  "source": "lmi",
-  "titre": "Microsoft 365 : une campagne de phishing compromet 305 organisations",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-365-une-campagne-de-phishing-compromet-305-organisations",
-  "date": "2026-12-07T07:30:00+00:00",
-  "resume": "Une campagne de phishing ciblant Microsoft 365 a conduit à 468 enregistrements frauduleux d'appareils dans Microsoft Entra ID en novembre 2026. Selon les chercheurs de Huntress, 326 identités ont été compromises au sein de 305 organisations. Particularité de cette attaque : les pirates peuvent conserver leurs accès…",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Phishing & fraude"
-  ],
-  "score": 33,
-  "criteres": {
-   "source": 32.7,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 8,
-  "collecte": "2026-12-07T16:43:15.468791+00:00"
- },
- {
   "id": "2907bc80e217",
   "source": "numerama",
   "titre": "Un théorème « un peu trop faible » au départ : OpenAI croit prouver Yang-Mills, mais les physiciens publient tout avec la mention « non évalué »",
@@ -3780,7 +3774,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -3800,35 +3794,6 @@
   "collecte": "2026-12-07T16:43:17.244021+00:00"
  },
  {
-  "id": "9012406d019e",
-  "source": "darkreading",
-  "titre": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
-  "lien": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
-  "date": "2026-12-07T21:35:47+00:00",
-  "resume": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 33,
-  "criteres": {
-   "source": 32.9,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:57.127261+00:00"
- },
- {
   "id": "d2c664929b4f",
   "source": "heise",
   "titre": "Cyberangriff: LG-Batteriesparte fährt Produktion wieder hoch",
@@ -3838,9 +3803,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3867,9 +3832,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3900,9 +3865,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3920,20 +3885,20 @@
   "collecte": "2026-12-09T18:43:53.383019+00:00"
  },
  {
-  "id": "ab23bdd0d65e",
-  "source": "algorithmwatch",
-  "titre": "Eine Alternative zur Schufa: Neue Studie zeigt, wie Kredit-Scoring in Deutschland endlich fairer wird",
-  "lien": "https://algorithmwatch.org/de/eine-alternative-zur-schufa-neue-studie-zeigt-wie-kredit-scoring-in-deutschland-endlich-fairer-wird/",
-  "date": "2026-12-07T07:00:00+00:00",
-  "resume": "Über zwei Jahre hat AlgorithmWatch dazu geforscht, wie Bonitätsbewertungen in Deutschland fairer und transparenter werden können. Die FOCiS-Studie stellt vier klare Forderungen auf.",
-  "horizon": "H2",
+  "id": "9012406d019e",
+  "source": "darkreading",
+  "titre": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+  "lien": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+  "date": "2026-12-07T21:35:47+00:00",
+  "resume": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
+  "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 25.0,
+   "source": 32.8,
    "criticite": 0,
-   "corroboration": 7,
+   "corroboration": 0,
    "bruit": 0,
    "motifs": []
   },
@@ -3943,28 +3908,26 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "heise"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:56.500650+00:00"
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:57.127261+00:00"
  },
  {
-  "id": "eb5144334b4f",
-  "source": "algorithmwatch",
-  "titre": "FOCiS – Faires und offenes Kredit-Scoring",
-  "lien": "https://algorithmwatch.org/de/focis/",
-  "date": "2026-12-07T06:00:00+00:00",
-  "resume": "Über zwei Jahre haben wir mithilfe von Gutachten, Vergleichsstudien und Stakeholder-Workshops geprüft, wie ein „Faires und offenes Kredit-Scoring“ („Fair Open Credit Scoring“, FOCiS) aussehen müsste, damit die Bonitätsprüfung in Deutschland gerechter und gemeinwohlorientierter gestaltet werden kann.",
-  "horizon": "H2",
+  "id": "aa5b22f15672",
+  "source": "darkreading",
+  "titre": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
+  "lien": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+  "date": "2026-12-07T18:20:28+00:00",
+  "resume": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
+  "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 25.0,
+   "source": 32.8,
    "criticite": 0,
-   "corroboration": 7,
+   "corroboration": 0,
    "bruit": 0,
    "motifs": []
   },
@@ -3974,12 +3937,73 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "heise"
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:57.127261+00:00"
+ },
+ {
+  "id": "1d7a472e77be",
+  "source": "lmi",
+  "titre": "Microsoft 365 : une campagne de phishing compromet 305 organisations",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-365-une-campagne-de-phishing-compromet-305-organisations",
+  "date": "2026-12-07T07:30:00+00:00",
+  "resume": "Une campagne de phishing ciblant Microsoft 365 a conduit à 468 enregistrements frauduleux d'appareils dans Microsoft Entra ID en novembre 2026. Selon les chercheurs de Huntress, 326 identités ont été compromises au sein de 305 organisations. Particularité de cette attaque : les pirates peuvent conserver leurs accès…",
+  "horizon": "H1",
+  "themes": [
+   "H1"
   ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:56.500650+00:00"
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H1:Phishing & fraude"
+  ],
+  "score": 32,
+  "criteres": {
+   "source": 32.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 8,
+  "collecte": "2026-12-07T16:43:15.468791+00:00"
+ },
+ {
+  "id": "65d00d460f9c",
+  "source": "sans",
+  "titre": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
+  "lien": "https://isc.sans.edu/diary/rss/33584",
+  "date": "2026-12-07T21:49:52+00:00",
+  "resume": "All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us. I often talk about standing on the shoulders of giants and needing to be the shoulders other stand on. And…",
+  "horizon": "H3",
+  "themes": [],
+  "sous_themes": [],
+  "score": 31,
+  "criteres": {
+   "source": 31.4,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 9,
+  "collecte": "2026-12-09T18:43:57.889079+00:00"
  },
  {
   "id": "05dd6f60d78a",
@@ -3995,9 +4019,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4024,9 +4048,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4044,35 +4068,6 @@
   "collecte": "2026-12-07T16:43:19.100710+00:00"
  },
  {
-  "id": "65d00d460f9c",
-  "source": "sans",
-  "titre": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
-  "lien": "https://isc.sans.edu/diary/rss/33584",
-  "date": "2026-12-07T21:49:52+00:00",
-  "resume": "All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us. I often talk about standing on the shoulders of giants and needing to be the shoulders other stand on. And…",
-  "horizon": "H3",
-  "themes": [],
-  "sous_themes": [],
-  "score": 31,
-  "criteres": {
-   "source": 30.7,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 9,
-  "collecte": "2026-12-09T18:43:57.889079+00:00"
- },
- {
   "id": "ae010fe9d907",
   "source": "silicon",
   "titre": "SpaceX et Tesla renoncent, pour l’instant, à fusionner",
@@ -4082,9 +4077,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4111,9 +4106,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4142,9 +4137,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4177,7 +4172,7 @@
   ],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4206,7 +4201,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4235,7 +4230,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4264,7 +4259,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4295,7 +4290,7 @@
   "sous_themes": [],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4328,7 +4323,7 @@
   ],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4359,7 +4354,7 @@
   "sous_themes": [],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4388,7 +4383,7 @@
   "sous_themes": [],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4417,7 +4412,7 @@
   "sous_themes": [],
   "score": 27,
   "criteres": {
-   "source": 27.5,
+   "source": 26.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4488,9 +4483,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 11,
+  "score": 10,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 8,
    "corroboration": 7,
    "bruit": -35,
@@ -4523,7 +4518,7 @@
   "sous_themes": [],
   "score": 8,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 14,
    "bruit": -35,
@@ -4555,7 +4550,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": -35,
@@ -4586,7 +4581,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

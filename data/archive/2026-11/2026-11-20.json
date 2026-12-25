@@ -59,9 +59,9 @@
    "H2:Agents IA",
    "H2:Régulation & éthique"
   ],
-  "score": 65,
+  "score": 64,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 27,
    "corroboration": 7,
    "bruit": 0,
@@ -71,7 +71,7 @@
    ]
   },
   "retenu": true,
-  "une": true,
+  "une": false,
   "flash": false,
   "signal": false,
   "signal_termes": [],
@@ -122,6 +122,44 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "60aa968c3038",
+  "source": "darkreading",
+  "titre": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
+  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day",
+  "date": "2026-11-20T21:03:27+00:00",
+  "resume": "Armory Castle disposait probablement déjà de son prochain zero-day vCenter lors de la dernière vague de correctifs.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 62,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 15,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "zero-day"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "theregister",
+   "thn"
+  ],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "c445b550e327",
   "source": "theregister",
   "titre": "Signal slams door on prying AI agents to protect privacy",
@@ -135,9 +173,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 63,
+  "score": 62,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -162,44 +200,6 @@
   "collecte": "2026-11-27T14:45:40.548828+00:00"
  },
  {
-  "id": "60aa968c3038",
-  "source": "darkreading",
-  "titre": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
-  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day",
-  "date": "2026-11-20T21:03:27+00:00",
-  "resume": "Armory Castle disposait probablement déjà de son prochain zero-day vCenter lors de la dernière vague de correctifs.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 62,
-  "criteres": {
-   "source": 32.9,
-   "criticite": 15,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "zero-day"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "theregister",
-   "thn"
-  ],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
   "id": "964e1c45606f",
   "source": "darkreading",
   "titre": "Microsoft Debuts Offensive, Defensive Security Tools for the AI Era",
@@ -216,7 +216,7 @@
   ],
   "score": 57,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 24,
    "corroboration": 0,
    "bruit": 0,
@@ -285,9 +285,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 53,
+  "score": 52,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -308,45 +308,6 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:40.548828+00:00"
- },
- {
-  "id": "1eeffd410b46",
-  "source": "elastic",
-  "titre": "Mapping the AI threat landscape: MITRE ATLAS comes to Elastic Security",
-  "lien": "https://www.elastic.co/security-labs/blog/mitre-atlas-elastic-security-detection-coverage",
-  "date": "2026-11-20T16:30:00+00:00",
-  "resume": "Elastic Security 9.6 adds MITRE ATLAS to our detection rules and the tools you use to manage them, so you can see which AI attacks your rules already cover.",
-  "horizon": "H3",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils",
-   "H3:Détection & threat hunting"
-  ],
-  "score": 52,
-  "criteres": {
-   "source": 30.0,
-   "criticite": 22,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "mitre",
-    "detection",
-    "9.6"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:44.077263+00:00"
  },
  {
   "id": "f76299e45005",
@@ -386,29 +347,32 @@
   "collecte": "2026-11-27T14:45:42.317291+00:00"
  },
  {
-  "id": "954dcf2f1c0a",
-  "source": "silicon",
-  "titre": "Signal bride les assistants IA des smartphones pour protéger ses messages",
-  "lien": "https://www.silicon.fr/cybersecurite-1371/signal-bride-les-assistants-ia-des-smartphones-pour-proteger-ses-messages-230568",
-  "date": "2026-11-20T12:38:39+00:00",
-  "resume": "Face à la généralisation des assistants IA intégrés aux systèmes d'exploitation, Signal active par défaut des protections contre la capture d'écran sur iOS et Android. Et réclame des mécanismes d'exclusion clairs ainsi qu'une transparence accrue sur l'accès aux données. ",
-  "horizon": "H1",
+  "id": "1eeffd410b46",
+  "source": "elastic",
+  "titre": "Mapping the AI threat landscape: MITRE ATLAS comes to Elastic Security",
+  "lien": "https://www.elastic.co/security-labs/blog/mitre-atlas-elastic-security-detection-coverage",
+  "date": "2026-11-20T16:30:00+00:00",
+  "resume": "Elastic Security 9.6 adds MITRE ATLAS to our detection rules and the tools you use to manage them, so you can see which AI attacks your rules already cover.",
+  "horizon": "H3",
   "themes": [
-   "H1",
-   "H2"
+   "H2",
+   "H3"
   ],
   "sous_themes": [
-   "H1:Menaces & APT",
-   "H2:Régulation & éthique",
-   "H2:Usages & outils"
+   "H2:Usages & outils",
+   "H3:Détection & threat hunting"
   ],
-  "score": 50,
+  "score": 51,
   "criteres": {
-   "source": 30.5,
-   "criticite": 0,
-   "corroboration": 20,
+   "source": 29.4,
+   "criticite": 22,
+   "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "mitre",
+    "detection",
+    "9.6"
+   ]
   },
   "retenu": true,
   "une": false,
@@ -416,14 +380,10 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "heise",
-   "theregister",
-   "thn"
-  ],
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 2,
-  "collecte": "2026-11-27T14:45:35.409350+00:00"
+  "collecte": "2026-11-27T14:45:44.077263+00:00"
  },
  {
   "id": "24a9d0c6f149",
@@ -466,6 +426,46 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "954dcf2f1c0a",
+  "source": "silicon",
+  "titre": "Signal bride les assistants IA des smartphones pour protéger ses messages",
+  "lien": "https://www.silicon.fr/cybersecurite-1371/signal-bride-les-assistants-ia-des-smartphones-pour-proteger-ses-messages-230568",
+  "date": "2026-11-20T12:38:39+00:00",
+  "resume": "Face à la généralisation des assistants IA intégrés aux systèmes d'exploitation, Signal active par défaut des protections contre la capture d'écran sur iOS et Android. Et réclame des mécanismes d'exclusion clairs ainsi qu'une transparence accrue sur l'accès aux données. ",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H2:Régulation & éthique",
+   "H2:Usages & outils"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "heise",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:35.409350+00:00"
+ },
+ {
   "id": "735a685f77ed",
   "source": "actuia",
   "titre": "Mistral fait de Singapour son siège Asie-Pacifique et un pôle de recherche",
@@ -480,9 +480,9 @@
    "H2:Marché & industrie",
    "H2:Modèles & recherche"
   ],
-  "score": 47,
+  "score": 46,
   "criteres": {
-   "source": 30.0,
+   "source": 29.3,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -518,9 +518,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 46,
+  "score": 45,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 9,
    "corroboration": 7,
    "bruit": 0,
@@ -552,15 +552,15 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 45,
+  "score": 44,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
    "motifs": []
   },
-  "retenu": true,
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
@@ -590,7 +590,7 @@
   ],
   "score": 44,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 4,
    "corroboration": 7,
    "bruit": 0,
@@ -610,77 +610,6 @@
   ],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:43.039202+00:00"
- },
- {
-  "id": "a700523f4b91",
-  "source": "silicon",
-  "titre": "Project Suncatcher : Google teste ses TPU dans l'espace",
-  "lien": "https://www.silicon.fr/business-1367/project-suncatcher-google-teste-ses-tpu-dans-lespace-230552",
-  "date": "2026-11-20T10:25:23+00:00",
-  "resume": "Google prépare une constellation de satellites équipés de TPU pour du calcul IA en orbite, premier lancement prévu en 2029.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 40,
-  "criteres": {
-   "source": 30.5,
-   "criticite": 10,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "lance",
-    "google"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": true,
-  "signal_termes": [
-   "tpu"
-  ],
-  "signal_confirme": false,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
- },
- {
-  "id": "12a96840525c",
-  "source": "mittr",
-  "titre": "The most misunderstood graph in AI just got a major update",
-  "lien": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-  "date": "2026-11-20T18:15:15+00:00",
-  "resume": "Le rapport METR confirme une progression exponentielle des capacités des IA sur les tâches vérifiables.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 40,
-  "criteres": {
-   "source": 33.6,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "rapport"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "dc10fbcf018b",
@@ -718,6 +647,77 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "a700523f4b91",
+  "source": "silicon",
+  "titre": "Project Suncatcher : Google teste ses TPU dans l'espace",
+  "lien": "https://www.silicon.fr/business-1367/project-suncatcher-google-teste-ses-tpu-dans-lespace-230552",
+  "date": "2026-11-20T10:25:23+00:00",
+  "resume": "Google prépare une constellation de satellites équipés de TPU pour du calcul IA en orbite, premier lancement prévu en 2029.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 39,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 10,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "lance",
+    "google"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": true,
+  "signal_termes": [
+   "tpu"
+  ],
+  "signal_confirme": false,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
+  "id": "12a96840525c",
+  "source": "mittr",
+  "titre": "The most misunderstood graph in AI just got a major update",
+  "lien": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
+  "date": "2026-11-20T18:15:15+00:00",
+  "resume": "Le rapport METR confirme une progression exponentielle des capacités des IA sur les tâches vérifiables.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 39,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 6,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "rapport"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
+ },
+ {
   "id": "6d65577bf45a",
   "source": "msft",
   "titre": "Microsoft named a Leader in the 2026 Gartner Magic Quadrant for SIEM",
@@ -731,9 +731,9 @@
   "sous_themes": [
    "H3:SOC & SIEM"
   ],
-  "score": 39,
+  "score": 38,
   "criteres": {
-   "source": 31.2,
+   "source": 30.1,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -764,9 +764,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 38,
+  "score": 37,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -800,9 +800,9 @@
    "H2:Modèles & recherche",
    "H2:Sécurité de l'IA"
   ],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 30.0,
+   "source": 29.3,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -824,6 +824,204 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
+  "id": "838df4bf0e89",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits VMware (20 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1598/",
+  "date": "2026-11-20T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une injection SQL (SQLi). Google et Mandiant indiquent que la vulnérabilité...",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "4d36add98f4a",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits IBM (20 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1597/",
+  "date": "2026-11-20T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "91e8903eca0d",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans le noyau Linux de Debian (20 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1594/",
+  "date": "2026-11-20T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "bcebfbf7db1f",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (20 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1596/",
+  "date": "2026-11-20T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à l'intégrité des données et un déni de service.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "f7501c7cbf4b",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans KeyCloak (20 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1586/",
+  "date": "2026-11-20T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans KeyCloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
+  "id": "4952f80efee6",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (20 novembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1595/",
+  "date": "2026-11-20T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 2,
+  "collecte": "2026-11-27T14:45:32.190203+00:00"
+ },
+ {
   "id": "aab2db8c6040",
   "source": "silicon",
   "titre": "OVHcloud promeut sa « stack IA » : derrière le narratif, un travail d’unification",
@@ -838,9 +1036,9 @@
    "H2:Marché & industrie",
    "H2:Modèles & recherche"
   ],
-  "score": 36,
+  "score": 35,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -858,37 +1056,6 @@
   "corrobore_par": [],
   "iteration": 2,
   "collecte": "2026-11-27T14:45:35.409350+00:00"
- },
- {
-  "id": "33c8a84a3827",
-  "source": "silicon",
-  "titre": "Le déploiement de Matrix à la Commission européenne prend corps",
-  "lien": "https://www.silicon.fr/workspace-1376/matrix-element-commission-europeenne-230604",
-  "date": "2026-11-20T16:39:06+00:00",
-  "resume": "Premier déploiement de la messagerie Matrix à la Commission, hébergée chez des clouds européens.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 35,
-  "criteres": {
-   "source": 30.5,
-   "criticite": 5,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "commission européenne"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 1,
-  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "2becaff4e49e",
@@ -926,26 +1093,24 @@
   "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
-  "id": "838df4bf0e89",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits VMware (20 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1598/",
-  "date": "2026-11-20T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une injection SQL (SQLi). Google et Mandiant indiquent que la vulnérabilité...",
+  "id": "33c8a84a3827",
+  "source": "silicon",
+  "titre": "Le déploiement de Matrix à la Commission européenne prend corps",
+  "lien": "https://www.silicon.fr/workspace-1376/matrix-element-commission-europeenne-230604",
+  "date": "2026-11-20T16:39:06+00:00",
+  "resume": "Premier déploiement de la messagerie Matrix à la Commission, hébergée chez des clouds européens.",
   "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
+  "themes": [],
+  "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 34.2,
-   "criticite": 0,
+   "source": 29.0,
+   "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "commission européenne"
+   ]
   },
   "retenu": false,
   "une": false,
@@ -955,173 +1120,8 @@
   "signal_confirme": null,
   "corroboration": 1,
   "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "4d36add98f4a",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits IBM (20 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1597/",
-  "date": "2026-11-20T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "91e8903eca0d",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans le noyau Linux de Debian (20 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1594/",
-  "date": "2026-11-20T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "bcebfbf7db1f",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (20 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1596/",
-  "date": "2026-11-20T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à l'intégrité des données et un déni de service.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "f7501c7cbf4b",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans KeyCloak (20 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1586/",
-  "date": "2026-11-20T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans KeyCloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
- },
- {
-  "id": "4952f80efee6",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (20 novembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1595/",
-  "date": "2026-11-20T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 2,
-  "collecte": "2026-11-27T14:45:32.190203+00:00"
+  "iteration": 1,
+  "collecte": "2026-11-26T10:30:00+00:00"
  },
  {
   "id": "a4f31a72ec57",
@@ -1139,7 +1139,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 27.5,
+   "source": 26.8,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1170,7 +1170,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1203,7 +1203,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1236,7 +1236,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 27.5,
+   "source": 26.8,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -1269,9 +1269,9 @@
   "sous_themes": [
    "H1:Phishing & fraude"
   ],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1303,9 +1303,9 @@
    "H1:Menaces & APT",
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1332,9 +1332,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1365,9 +1365,9 @@
   "sous_themes": [
    "H3:Durcissement & DevSecOps"
   ],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1398,9 +1398,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1429,9 +1429,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -1460,7 +1460,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

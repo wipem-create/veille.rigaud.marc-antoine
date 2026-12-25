@@ -60,7 +60,7 @@
   ],
   "score": 78,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 25,
    "corroboration": 20,
    "bruit": 0,
@@ -85,48 +85,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:49.208456+00:00"
- },
- {
-  "id": "02dc248f8d71",
-  "source": "lmi",
-  "titre": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee",
-  "date": "2026-12-17T16:11:48+00:00",
-  "resume": "L'Agence nationale de la sécurité des systèmes d'information (Anssi) a publié, ce 17 décembre, une alerte concernant les pare-feu Cisco Secure Firewall ASA et FTD. Elle recommande aux entreprises d'installer les dernières versions logicielles disponibles, les correctifs de septembre ne couvrant pas l'ensemble des…",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H3"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 78,
-  "criteres": {
-   "source": 32.7,
-   "criticite": 25,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "exploité",
-    "critique",
-    "anssi"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "actuia",
-   "certfr",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:51.244799+00:00"
  },
  {
   "id": "6531b65f6233",
@@ -231,7 +189,7 @@
   ],
   "score": 74,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 18,
    "corroboration": 20,
    "bruit": 0,
@@ -273,7 +231,7 @@
   ],
   "score": 73,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 17,
    "corroboration": 20,
    "bruit": 0,
@@ -297,6 +255,47 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:56.946168+00:00"
+ },
+ {
+  "id": "02dc248f8d71",
+  "source": "lmi",
+  "titre": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee",
+  "date": "2026-12-17T16:11:48+00:00",
+  "resume": "L'Agence nationale de la sécurité des systèmes d'information (Anssi) a publié, ce 17 décembre, une alerte concernant les pare-feu Cisco Secure Firewall ASA et FTD. Elle recommande aux entreprises d'installer les dernières versions logicielles disponibles, les correctifs de septembre ne couvrant pas l'ensemble des…",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H3"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 71,
+  "criteres": {
+   "source": 32.4,
+   "criticite": 25,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "exploité",
+    "critique",
+    "anssi"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "certfr",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:51.244799+00:00"
  },
  {
   "id": "e62c426cae4d",
@@ -383,6 +382,43 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
+  "id": "6db59294041c",
+  "source": "therecord",
+  "titre": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+  "lien": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+  "date": "2026-12-17T19:33:00+00:00",
+  "resume": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 67,
+  "criteres": {
+   "source": 34.6,
+   "criticite": 12,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "exploit"
+   ]
+  },
+  "retenu": true,
+  "une": true,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "darkreading",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:57.570295+00:00"
+ },
+ {
   "id": "3b0f55cfc740",
   "source": "lmi",
   "titre": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
@@ -398,9 +434,9 @@
    "H1:Vulnérabilités & correctifs",
    "H2:Agents IA"
   ],
-  "score": 67,
+  "score": 66,
   "criteres": {
-   "source": 32.7,
+   "source": 32.4,
    "criticite": 20,
    "corroboration": 14,
    "bruit": 0,
@@ -438,9 +474,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 67,
+  "score": 66,
   "criteres": {
-   "source": 32.7,
+   "source": 32.4,
    "criticite": 20,
    "corroboration": 14,
    "bruit": 0,
@@ -462,43 +498,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:51.244799+00:00"
- },
- {
-  "id": "6db59294041c",
-  "source": "therecord",
-  "titre": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
-  "lien": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
-  "date": "2026-12-17T19:33:00+00:00",
-  "resume": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 67,
-  "criteres": {
-   "source": 35.4,
-   "criticite": 12,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "exploit"
-   ]
-  },
-  "retenu": true,
-  "une": true,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "darkreading",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.570295+00:00"
  },
  {
   "id": "b5198e4a9f62",
@@ -558,7 +557,7 @@
   ],
   "score": 65,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 10,
    "corroboration": 20,
    "bruit": 0,
@@ -680,9 +679,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 63,
+  "score": 62,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 12,
    "corroboration": 20,
    "bruit": 0,
@@ -916,7 +915,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -959,7 +958,7 @@
   ],
   "score": 61,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 28,
    "corroboration": 0,
    "bruit": 0,
@@ -980,6 +979,48 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:49.208456+00:00"
+ },
+ {
+  "id": "3b911e8df756",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+  "date": "2026-12-17T00:00:00+00:00",
+  "resume": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance (ASA) et de Secure Firewall Threat Defense (FTD). Elle permet à un attaquant non authentifié de...",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT",
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 60,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 5,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "lmi",
+   "securityweek",
+   "sekoia",
+   "theregister",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
  },
  {
   "id": "1c48e6aa7be4",
@@ -1029,48 +1070,6 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
-  "id": "3b911e8df756",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
-  "date": "2026-12-17T00:00:00+00:00",
-  "resume": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance (ASA) et de Secure Firewall Threat Defense (FTD). Elle permet à un attaquant non authentifié de...",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT",
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 59,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 5,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 6,
-  "corrobore_par": [
-   "lmi",
-   "securityweek",
-   "sekoia",
-   "theregister",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
- },
- {
   "id": "1d7c75352d70",
   "source": "lemagit",
   "titre": "Databricks lève 4 milliards de dollars et libère son ontologie",
@@ -1089,7 +1088,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 24,
    "corroboration": 0,
    "bruit": 0,
@@ -1112,44 +1111,6 @@
   "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
-  "id": "10548ec452c2",
-  "source": "theregister",
-  "titre": "Oracle squashes critical database bug that's been lurking since 2002",
-  "lien": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
-  "date": "2026-12-17T17:35:00+00:00",
-  "resume": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [],
-  "score": 59,
-  "criteres": {
-   "source": 30.7,
-   "criticite": 8,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "critical"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "certfr",
-   "itconnect",
-   "lmi",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
   "id": "7bc2c2ebc48b",
   "source": "itconnect",
   "titre": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
@@ -1165,7 +1126,7 @@
   ],
   "score": 58,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -1190,6 +1151,44 @@
   "collecte": "2026-12-18T10:57:49.208456+00:00"
  },
  {
+  "id": "10548ec452c2",
+  "source": "theregister",
+  "titre": "Oracle squashes critical database bug that's been lurking since 2002",
+  "lien": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
+  "date": "2026-12-17T17:35:00+00:00",
+  "resume": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [],
+  "score": 58,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 8,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "critical"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "certfr",
+   "itconnect",
+   "lmi",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
   "id": "7767f0156f64",
   "source": "lmi",
   "titre": "NemesIIS : un ver automatise les attaques contre les serveurs Microsoft IIS",
@@ -1203,9 +1202,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 58,
+  "score": 57,
   "criteres": {
-   "source": 32.7,
+   "source": 32.4,
    "criticite": 25,
    "corroboration": 0,
    "bruit": 0,
@@ -1227,44 +1226,6 @@
   "collecte": "2026-12-18T10:57:51.244799+00:00"
  },
  {
-  "id": "fc359a7c8961",
-  "source": "welivesecurity",
-  "titre": "Trading in trouble: GhostBroker roots Android devices while DarkSwordBroker targets iOS",
-  "lien": "https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/",
-  "date": "2026-12-17T09:45:00+00:00",
-  "resume": "ESET researchers have discovered Android malware that bundles 133 exploit profiles to root devices, live-stream victim’s screens, and enable remote control, alongside iOS malware that targets keychain and cryptocurrency wallet data.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Menaces & APT"
-  ],
-  "score": 57,
-  "criteres": {
-   "source": 30.9,
-   "criticite": 12,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "exploit"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "thn"
-  ],
-  "iteration": 15,
-  "collecte": "2026-12-22T12:27:54.680154+00:00"
- },
- {
   "id": "84e3ff6b2c62",
   "source": "heise",
   "titre": "Gemini Titanium: Googles neue Cyber-KI findet 140 unbekannte Chromium-Lücken",
@@ -1278,9 +1239,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 56,
+  "score": 57,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -1438,7 +1399,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1477,7 +1438,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -1504,6 +1465,119 @@
   "collecte": "2026-12-18T10:57:58.646170+00:00"
  },
  {
+  "id": "fc359a7c8961",
+  "source": "welivesecurity",
+  "titre": "Trading in trouble: GhostBroker roots Android devices while DarkSwordBroker targets iOS",
+  "lien": "https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/",
+  "date": "2026-12-17T09:45:00+00:00",
+  "resume": "ESET researchers have discovered Android malware that bundles 133 exploit profiles to root devices, live-stream victim’s screens, and enable remote control, alongside iOS malware that targets keychain and cryptocurrency wallet data.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Menaces & APT"
+  ],
+  "score": 56,
+  "criteres": {
+   "source": 30.4,
+   "criticite": 12,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "exploit"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "thn"
+  ],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:54.680154+00:00"
+ },
+ {
+  "id": "20be6ffa6224",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans Keycloak (17 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
+  "date": "2026-12-17T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans Keycloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "heise",
+   "itconnect"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:49.357874+00:00"
+ },
+ {
+  "id": "fbaba815be81",
+  "source": "securityweek",
+  "titre": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+  "lien": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+  "date": "2026-12-17T11:53:15+00:00",
+  "resume": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. ",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 36.0,
+   "criticite": 5,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "bleeping",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:56.946168+00:00"
+ },
+ {
   "id": "1f46fffee930",
   "source": "lmi",
   "titre": "PHP corrige cinq failles critiques dans ses versions 8.2 à 8.6",
@@ -1517,9 +1591,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 32.7,
+   "source": 32.4,
    "criticite": 8,
    "corroboration": 14,
    "bruit": 0,
@@ -1551,9 +1625,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 5,
    "corroboration": 20,
    "bruit": 0,
@@ -1590,9 +1664,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 55,
+  "score": 54,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -1614,81 +1688,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
-  "id": "fbaba815be81",
-  "source": "securityweek",
-  "titre": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-  "lien": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-  "date": "2026-12-17T11:53:15+00:00",
-  "resume": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. ",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 55,
-  "criteres": {
-   "source": 35.9,
-   "criticite": 5,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "bleeping",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:56.946168+00:00"
- },
- {
-  "id": "20be6ffa6224",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans Keycloak (17 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
-  "date": "2026-12-17T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans Keycloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "heise",
-   "itconnect"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:49.357874+00:00"
  },
  {
   "id": "84dc125b9d4e",
@@ -1729,47 +1728,6 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
-  "id": "c0a642ff3a50",
-  "source": "darkreading",
-  "titre": "What We Missed: Chinese Code Found in Air Force's Platform One",
-  "lien": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-  "date": "2026-12-17T21:30:07+00:00",
-  "resume": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H1:Vulnérabilités & correctifs",
-   "H2:Usages & outils"
-  ],
-  "score": 53,
-  "criteres": {
-   "source": 32.9,
-   "criticite": 6,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "silicon",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:57.308789+00:00"
- },
- {
   "id": "ac6d39478d35",
   "source": "heise",
   "titre": "Datenlecks bei Flaconi, Douglas, Hostelworld und weiteren",
@@ -1779,9 +1737,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 52,
+  "score": 53,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1814,9 +1772,9 @@
    "H1"
   ],
   "sous_themes": [],
-  "score": 52,
+  "score": 53,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1838,28 +1796,31 @@
   "collecte": "2026-12-18T10:57:54.957008+00:00"
  },
  {
-  "id": "9c474c2857f3",
-  "source": "theregister",
-  "titre": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
-  "lien": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
-  "date": "2026-12-17T15:34:00+00:00",
-  "resume": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages",
+  "id": "c0a642ff3a50",
+  "source": "darkreading",
+  "titre": "What We Missed: Chinese Code Found in Air Force's Platform One",
+  "lien": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+  "date": "2026-12-17T21:30:07+00:00",
+  "resume": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
   "horizon": "H1",
   "themes": [
    "H1",
-   "H2",
-   "H3"
+   "H2"
   ],
   "sous_themes": [
-   "H2:Modèles & recherche"
+   "H1:Fuites & intrusions",
+   "H1:Vulnérabilités & correctifs",
+   "H2:Usages & outils"
   ],
-  "score": 51,
+  "score": 53,
   "criteres": {
-   "source": 30.7,
-   "criticite": 0,
-   "corroboration": 20,
+   "source": 32.8,
+   "criticite": 6,
+   "corroboration": 14,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "breach"
+   ]
   },
   "retenu": true,
   "une": false,
@@ -1867,126 +1828,13 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 6,
+  "corroboration": 3,
   "corrobore_par": [
-   "bleeping",
-   "krebs",
-   "securityweek",
-   "theverge",
+   "silicon",
    "thn"
   ],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
-  "id": "3216d399d6eb",
-  "source": "theregister",
-  "titre": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January",
-  "lien": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
-  "date": "2026-12-17T14:20:00+00:00",
-  "resume": "Redmond's festive sack contains temporary exemptions for up to 50 mailboxes – but no sympathy for blocked mail",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 51,
-  "criteres": {
-   "source": 30.7,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 8,
-  "corrobore_par": [
-   "bleeping",
-   "darkreading",
-   "itconnect",
-   "sans",
-   "securityweek",
-   "therecord",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
-  "id": "acd5402b4217",
-  "source": "theregister",
-  "titre": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
-  "lien": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
-  "date": "2026-12-17T11:43:00+00:00",
-  "resume": "Wimbledon also hit as e-commerce outfit urges customers to rotate API keys",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 51,
-  "criteres": {
-   "source": 30.7,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "heise",
-   "lebigdata"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
-  "id": "d3caf40cfc85",
-  "source": "theregister",
-  "titre": "Redis recovering after attackers creamed creds, boosted backups",
-  "lien": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
-  "date": "2026-12-17T03:56:04+00:00",
-  "resume": "Database outfit confident this didn’t escalate to a supply chain attack",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 51,
-  "criteres": {
-   "source": 30.7,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 7,
-  "corrobore_par": [
-   "bleeping",
-   "certfr",
-   "itconnect",
-   "lmi",
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:55.377065+00:00"
+  "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
   "id": "aecaab977406",
@@ -2028,6 +1876,157 @@
   "collecte": "2026-12-18T10:57:56.533302+00:00"
  },
  {
+  "id": "9c474c2857f3",
+  "source": "theregister",
+  "titre": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
+  "lien": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+  "date": "2026-12-17T15:34:00+00:00",
+  "resume": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 50,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 6,
+  "corrobore_par": [
+   "bleeping",
+   "krebs",
+   "securityweek",
+   "theverge",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
+  "id": "3216d399d6eb",
+  "source": "theregister",
+  "titre": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January",
+  "lien": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
+  "date": "2026-12-17T14:20:00+00:00",
+  "resume": "Redmond's festive sack contains temporary exemptions for up to 50 mailboxes – but no sympathy for blocked mail",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 50,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 8,
+  "corrobore_par": [
+   "bleeping",
+   "darkreading",
+   "itconnect",
+   "sans",
+   "securityweek",
+   "therecord",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
+  "id": "acd5402b4217",
+  "source": "theregister",
+  "titre": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
+  "lien": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
+  "date": "2026-12-17T11:43:00+00:00",
+  "resume": "Wimbledon also hit as e-commerce outfit urges customers to rotate API keys",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 50,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "heise",
+   "lebigdata"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
+  "id": "d3caf40cfc85",
+  "source": "theregister",
+  "titre": "Redis recovering after attackers creamed creds, boosted backups",
+  "lien": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+  "date": "2026-12-17T03:56:04+00:00",
+  "resume": "Database outfit confident this didn’t escalate to a supply chain attack",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 50,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 7,
+  "corrobore_par": [
+   "bleeping",
+   "certfr",
+   "itconnect",
+   "lmi",
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:55.377065+00:00"
+ },
+ {
   "id": "d9dfb042e51c",
   "source": "bleeping",
   "titre": "New GhostBroker Android malware uses 133 exploits to root devices",
@@ -2063,87 +2062,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:56.533302+00:00"
- },
- {
-  "id": "6469734cd67a",
-  "source": "elastic",
-  "titre": "Agentic telemetry is evolving; are your security detections keeping up?",
-  "lien": "https://www.elastic.co/security-labs/threat-command/agentic-telemetry-security-detections",
-  "date": "2026-12-17T16:39:46+00:00",
-  "resume": "Agentic telemetry grows faster than most SOCs notice, as AI vendors keep adding agent, MCP, and guardrail fields. Inventory those datasets by capability, close collection gaps, and strengthen the security detections you already enable.",
-  "horizon": "H3",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Modèles & recherche",
-   "H3:Automatisation & IA au SOC",
-   "H3:Détection & threat hunting",
-   "H3:SOC & SIEM"
-  ],
-  "score": 50,
-  "criteres": {
-   "source": 30.0,
-   "criticite": 20,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "soc",
-    "agent",
-    "detection"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.157668+00:00"
- },
- {
-  "id": "19e60caf0f17",
-  "source": "lmi",
-  "titre": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
-  "date": "2026-12-17T07:00:00+00:00",
-  "resume": "Une société informatique basée à Moscou aurait détourné plusieurs outils d'IA générative pour recruter des ressortissants étrangers destinés à combattre en Ukraine. Les investigations d'Anthropic, d'OpenAI et de Meta révèlent une infrastructure numérique associant automatisation du recrutement, désinformation et…",
-  "horizon": "H2",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Régulation & éthique",
-   "H2:Usages & outils"
-  ],
-  "score": 49,
-  "criteres": {
-   "source": 32.7,
-   "criticite": 16,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "exploit",
-    "anthropic"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:51.244799+00:00"
  },
  {
   "id": "89b0b0b5e751",
@@ -2231,7 +2149,7 @@
   "sous_themes": [],
   "score": 49,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2250,6 +2168,87 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:57.570295+00:00"
+ },
+ {
+  "id": "6469734cd67a",
+  "source": "elastic",
+  "titre": "Agentic telemetry is evolving; are your security detections keeping up?",
+  "lien": "https://www.elastic.co/security-labs/threat-command/agentic-telemetry-security-detections",
+  "date": "2026-12-17T16:39:46+00:00",
+  "resume": "Agentic telemetry grows faster than most SOCs notice, as AI vendors keep adding agent, MCP, and guardrail fields. Inventory those datasets by capability, close collection gaps, and strengthen the security detections you already enable.",
+  "horizon": "H3",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Modèles & recherche",
+   "H3:Automatisation & IA au SOC",
+   "H3:Détection & threat hunting",
+   "H3:SOC & SIEM"
+  ],
+  "score": 49,
+  "criteres": {
+   "source": 29.4,
+   "criticite": 20,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "soc",
+    "agent",
+    "detection"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.157668+00:00"
+ },
+ {
+  "id": "19e60caf0f17",
+  "source": "lmi",
+  "titre": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
+  "date": "2026-12-17T07:00:00+00:00",
+  "resume": "Une société informatique basée à Moscou aurait détourné plusieurs outils d'IA générative pour recruter des ressortissants étrangers destinés à combattre en Ukraine. Les investigations d'Anthropic, d'OpenAI et de Meta révèlent une infrastructure numérique associant automatisation du recrutement, désinformation et…",
+  "horizon": "H2",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Régulation & éthique",
+   "H2:Usages & outils"
+  ],
+  "score": 48,
+  "criteres": {
+   "source": 32.4,
+   "criticite": 16,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "exploit",
+    "anthropic"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:51.244799+00:00"
  },
  {
   "id": "8ea404b9f8a2",
@@ -2301,7 +2300,7 @@
   "sous_themes": [],
   "score": 47,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2322,42 +2321,6 @@
   "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
-  "id": "3b39e73c89f9",
-  "source": "mittr",
-  "titre": "These 10 charts show what changed in AI in 2026",
-  "lien": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-  "date": "2026-12-17T09:40:09+00:00",
-  "resume": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching…",
-  "horizon": "H2",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 47,
-  "criteres": {
-   "source": 33.6,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "launch"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "msft"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.441971+00:00"
- },
- {
   "id": "1cb976040192",
   "source": "darkreading",
   "titre": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
@@ -2373,7 +2336,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -2395,6 +2358,42 @@
   "collecte": "2026-12-18T10:57:57.308789+00:00"
  },
  {
+  "id": "3b39e73c89f9",
+  "source": "mittr",
+  "titre": "These 10 charts show what changed in AI in 2026",
+  "lien": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+  "date": "2026-12-17T09:40:09+00:00",
+  "resume": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching…",
+  "horizon": "H2",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 46,
+  "criteres": {
+   "source": 33.0,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "launch"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "msft"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.441971+00:00"
+ },
+ {
   "id": "fecda77c2d1e",
   "source": "theregister",
   "titre": "Imagine a social network without the surveillance",
@@ -2404,15 +2403,15 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 45,
+  "score": 44,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
    "motifs": []
   },
-  "retenu": true,
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
@@ -2425,76 +2424,6 @@
   ],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:55.377065+00:00"
- },
- {
-  "id": "c25c378726c5",
-  "source": "lmi",
-  "titre": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
-  "date": "2026-12-17T12:08:37+00:00",
-  "resume": "Le Kentucky, le Nouveau-Mexique, le New Hampshire et le Rhode Island ont engagé des poursuites contre neuf entreprises spécialisées dans l'IA, dont OpenAI, Google, Meta et Anthropic. Ils demandent à la justice de suspendre le développement de certains modèles jusqu'à la mise en place de contrôles indépendants sur leur…",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
-  ],
-  "score": 44,
-  "criteres": {
-   "source": 32.7,
-   "criticite": 4,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "openai"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "theregister"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:51.244799+00:00"
- },
- {
-  "id": "5184153487fd",
-  "source": "silicon",
-  "titre": "Comment l’INRAE a engagé sa migration de VMware vers Proxmox",
-  "lien": "https://www.silicon.fr/business-1367/inrae-vmware-proxmox-231232",
-  "date": "2026-12-17T16:58:12+00:00",
-  "resume": "En septembre, l'INRAE a amorcé la migration d'environ 3000 VM sur une infrastructure qui englobe trois datacenters et des sites edge. ",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 44,
-  "criteres": {
-   "source": 30.5,
-   "criticite": 0,
-   "corroboration": 14,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 3,
-  "corrobore_par": [
-   "itconnect",
-   "lemagit"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
   "id": "5bb1923fc2f1",
@@ -2547,7 +2476,7 @@
   ],
   "score": 44,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -2583,7 +2512,7 @@
   ],
   "score": 44,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -2605,6 +2534,76 @@
   "collecte": "2026-12-18T10:57:57.899004+00:00"
  },
  {
+  "id": "c25c378726c5",
+  "source": "lmi",
+  "titre": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
+  "date": "2026-12-17T12:08:37+00:00",
+  "resume": "Le Kentucky, le Nouveau-Mexique, le New Hampshire et le Rhode Island ont engagé des poursuites contre neuf entreprises spécialisées dans l'IA, dont OpenAI, Google, Meta et Anthropic. Ils demandent à la justice de suspendre le développement de certains modèles jusqu'à la mise en place de contrôles indépendants sur leur…",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 32.4,
+   "criticite": 4,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "openai"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "theregister"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:51.244799+00:00"
+ },
+ {
+  "id": "5184153487fd",
+  "source": "silicon",
+  "titre": "Comment l’INRAE a engagé sa migration de VMware vers Proxmox",
+  "lien": "https://www.silicon.fr/business-1367/inrae-vmware-proxmox-231232",
+  "date": "2026-12-17T16:58:12+00:00",
+  "resume": "En septembre, l'INRAE a amorcé la migration d'environ 3000 VM sur une infrastructure qui englobe trois datacenters et des sites edge. ",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 43,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 0,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "itconnect",
+   "lemagit"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:52.577464+00:00"
+ },
+ {
   "id": "881597f5210d",
   "source": "securityweek",
   "titre": "Irregular Bags $200 Million at $1.5 Billion Valuation",
@@ -2616,7 +2615,7 @@
   "sous_themes": [],
   "score": 43,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2636,37 +2635,6 @@
   "collecte": "2026-12-18T10:57:56.946168+00:00"
  },
  {
-  "id": "08e4fa284664",
-  "source": "lemagit",
-  "titre": "GIPHAR ou les surprises d’un déploiement S/4",
-  "lien": "https://www.lemagit.fr/etude/GIPHAR-ou-les-surprises-dun-deploiement-S-4",
-  "date": "2026-12-17T11:33:00+00:00",
-  "resume": "La coopérative pharmaceutique a basculé sur S/4HANA sans heurt et dans son budget. Mais entre un OMS à remplacer, une BI à déménager et des licences à optimiser, le projet s’est révélé plus « costaud » que prévu. Retour d’expérience exclusif.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 42,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "numerama"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:50.067164+00:00"
- },
- {
   "id": "2fb4d3eed256",
   "source": "certfr",
   "titre": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
@@ -2681,9 +2649,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 41,
+  "score": 42,
   "criteres": {
-   "source": 34.2,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2703,29 +2671,58 @@
   "collecte": "2026-12-18T10:57:49.357874+00:00"
  },
  {
-  "id": "f7eede3592b9",
-  "source": "lmi",
-  "titre": "PHP prépare de nouveaux correctifs pour des failles critiques",
-  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
-  "date": "2026-12-17T10:55:11+00:00",
-  "resume": "Après les alertes d'octobre et de novembre, l'équipe de sécurité de PHP s'apprête à publier de nouveaux correctifs ce jeudi 17 décembre. Cette troisième vague de mises à jour en moins de deux mois concerne toutes les versions encore sous support du langage, alors que l'intelligence artificielle accentue la pression…",
+  "id": "08e4fa284664",
+  "source": "lemagit",
+  "titre": "GIPHAR ou les surprises d’un déploiement S/4",
+  "lien": "https://www.lemagit.fr/etude/GIPHAR-ou-les-surprises-dun-deploiement-S-4",
+  "date": "2026-12-17T11:33:00+00:00",
+  "resume": "La coopérative pharmaceutique a basculé sur S/4HANA sans heurt et dans son budget. Mais entre un OMS à remplacer, une BI à déménager et des licences à optimiser, le projet s’est révélé plus « costaud » que prévu. Retour d’expérience exclusif.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 42,
+  "criteres": {
+   "source": 34.6,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "numerama"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:50.067164+00:00"
+ },
+ {
+  "id": "9c6281f5e763",
+  "source": "heise",
+  "titre": "Ransomware im Gesundheitswesen: Mehr Verschlüsselung, längere Ausfälle",
+  "lien": "https://www.heise.de/news/Ransomware-im-Gesundheitswesen-Mehr-Verschluesselung-laengere-Ausfaelle-11565168.html",
+  "date": "2026-12-17T19:59:00+00:00",
+  "resume": "Gesundheitseinrichtungen brauchen nach Ransomware-Angriffen fast vier Wochen für die Erholung. Das liegt vor allem an Personalmangel.",
   "horizon": "H1",
   "themes": [
-   "H1",
-   "H2",
-   "H3"
+   "H1"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H1:Rançongiciels & extorsion"
   ],
   "score": 41,
   "criteres": {
-   "source": 32.7,
+   "source": 32.8,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "critique"
+    "ransomware"
    ]
   },
   "retenu": false,
@@ -2737,7 +2734,7 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:51.244799+00:00"
+  "collecte": "2026-12-18T10:57:54.957008+00:00"
  },
  {
   "id": "7d52f719bce6",
@@ -2786,7 +2783,7 @@
   "sous_themes": [],
   "score": 41,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2806,27 +2803,29 @@
   "collecte": "2026-12-18T10:57:57.570295+00:00"
  },
  {
-  "id": "9c6281f5e763",
-  "source": "heise",
-  "titre": "Ransomware im Gesundheitswesen: Mehr Verschlüsselung, längere Ausfälle",
-  "lien": "https://www.heise.de/news/Ransomware-im-Gesundheitswesen-Mehr-Verschluesselung-laengere-Ausfaelle-11565168.html",
-  "date": "2026-12-17T19:59:00+00:00",
-  "resume": "Gesundheitseinrichtungen brauchen nach Ransomware-Angriffen fast vier Wochen für die Erholung. Das liegt vor allem an Personalmangel.",
+  "id": "f7eede3592b9",
+  "source": "lmi",
+  "titre": "PHP prépare de nouveaux correctifs pour des failles critiques",
+  "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
+  "date": "2026-12-17T10:55:11+00:00",
+  "resume": "Après les alertes d'octobre et de novembre, l'équipe de sécurité de PHP s'apprête à publier de nouveaux correctifs ce jeudi 17 décembre. Cette troisième vague de mises à jour en moins de deux mois concerne toutes les versions encore sous support du langage, alors que l'intelligence artificielle accentue la pression…",
   "horizon": "H1",
   "themes": [
-   "H1"
+   "H1",
+   "H2",
+   "H3"
   ],
   "sous_themes": [
-   "H1:Rançongiciels & extorsion"
+   "H1:Vulnérabilités & correctifs"
   ],
   "score": 40,
   "criteres": {
-   "source": 32.0,
+   "source": 32.4,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "ransomware"
+    "critique"
    ]
   },
   "retenu": false,
@@ -2838,7 +2837,7 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 10,
-  "collecte": "2026-12-18T10:57:54.957008+00:00"
+  "collecte": "2026-12-18T10:57:51.244799+00:00"
  },
  {
   "id": "7425fb090fed",
@@ -2855,9 +2854,9 @@
    "H2:Marché & industrie",
    "H2:Usages & outils"
   ],
-  "score": 39,
+  "score": 38,
   "criteres": {
-   "source": 30.0,
+   "source": 29.3,
    "criticite": 9,
    "corroboration": 0,
    "bruit": 0,
@@ -2887,9 +2886,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 38,
+  "score": 37,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2922,9 +2921,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 37,
+  "score": 36,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -2973,104 +2972,6 @@
   "collecte": "2026-12-18T10:57:56.533302+00:00"
  },
  {
-  "id": "b577ab585e75",
-  "source": "lemagit",
-  "titre": "Face aux cyberattaques agentiques, pré-autoriser l’isolation",
-  "lien": "https://www.lemagit.fr/actualites/366655908/Face-aux-cyberattaques-agentiques-pre-autoriser-lisolation",
-  "date": "2026-12-17T11:40:00+00:00",
-  "resume": "Les attaques agentiques vont vite et varient d’une exécution à l’autre. Les analyses disponibles convergent vers un même socle : exposition réduite, détection comportementale, arrêt pré-autorisé.",
-  "horizon": "H1",
-  "themes": [
-   "H1",
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H3:Automatisation & IA au SOC",
-   "H3:Détection & threat hunting",
-   "H3:SOC & SIEM"
-  ],
-  "score": 35,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:50.067164+00:00"
- },
- {
-  "id": "b72c55cfff83",
-  "source": "lemagit",
-  "titre": "Comment une architecture cloud native gère le stockage persistant",
-  "lien": "https://www.lemagit.fr/conseil/Comment-une-architecture-cloud-native-gere-le-stockage-persistant",
-  "date": "2026-12-17T10:25:00+00:00",
-  "resume": "Une compréhension approfondie du fonctionnement des applications containerisées en matière de stockage des données est nécessaire pour faire évoluer l’infrastructure informatique d’une entreprise vers une architecture cloud native.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 35,
-  "criteres": {
-   "source": 34.9,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:50.067164+00:00"
- },
- {
-  "id": "2df0730306e4",
-  "source": "silicon",
-  "titre": "Services IT : CGI veut racheter Aubay",
-  "lien": "https://www.silicon.fr/business-1367/services-it-cgi-propose-80-e-par-action-pour-racheter-aubay-231213",
-  "date": "2026-12-17T09:41:41+00:00",
-  "resume": "Le canadien CGI prépare une offre publique d’achat sur l’ESN française Aubay. Les deux conseils d’administration ont approuvé le principe de l’opération ",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 35,
-  "criteres": {
-   "source": 30.5,
-   "criticite": 5,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "français"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:52.577464+00:00"
- },
- {
   "id": "50d7bcc810ce",
   "source": "certfr",
   "titre": "Vulnérabilité dans Drupal (17 décembre 2026)",
@@ -3084,9 +2985,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.2,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3117,9 +3018,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.2,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3150,9 +3051,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.2,
+   "source": 34.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3168,6 +3069,73 @@
   "corrobore_par": [],
   "iteration": 10,
   "collecte": "2026-12-18T10:57:49.357874+00:00"
+ },
+ {
+  "id": "b577ab585e75",
+  "source": "lemagit",
+  "titre": "Face aux cyberattaques agentiques, pré-autoriser l’isolation",
+  "lien": "https://www.lemagit.fr/actualites/366655908/Face-aux-cyberattaques-agentiques-pre-autoriser-lisolation",
+  "date": "2026-12-17T11:40:00+00:00",
+  "resume": "Les attaques agentiques vont vite et varient d’une exécution à l’autre. Les analyses disponibles convergent vers un même socle : exposition réduite, détection comportementale, arrêt pré-autorisé.",
+  "horizon": "H1",
+  "themes": [
+   "H1",
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H3:Automatisation & IA au SOC",
+   "H3:Détection & threat hunting",
+   "H3:SOC & SIEM"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:50.067164+00:00"
+ },
+ {
+  "id": "b72c55cfff83",
+  "source": "lemagit",
+  "titre": "Comment une architecture cloud native gère le stockage persistant",
+  "lien": "https://www.lemagit.fr/conseil/Comment-une-architecture-cloud-native-gere-le-stockage-persistant",
+  "date": "2026-12-17T10:25:00+00:00",
+  "resume": "Une compréhension approfondie du fonctionnement des applications containerisées en matière de stockage des données est nécessaire pour faire évoluer l’infrastructure informatique d’une entreprise vers une architecture cloud native.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 35,
+  "criteres": {
+   "source": 34.6,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:50.067164+00:00"
  },
  {
   "id": "6ae376c2047f",
@@ -3186,7 +3154,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -3221,7 +3189,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
@@ -3241,28 +3209,23 @@
   "collecte": "2026-12-18T10:57:49.983220+00:00"
  },
  {
-  "id": "462d076d6697",
+  "id": "2df0730306e4",
   "source": "silicon",
-  "titre": "En 2026, les contributions IA auront divisé l’open source",
-  "lien": "https://www.silicon.fr/open-source-1375/open-source-contributions-ia-231203",
-  "date": "2026-12-17T11:06:55+00:00",
-  "resume": "Les politiques respectives de Go, Python, Rust et Zig à l'égard des contributions IA illustrent la variété des postures qu'ont adoptées les projets open source. ",
-  "horizon": "H2",
-  "themes": [
-   "H2",
-   "H3"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
+  "titre": "Services IT : CGI veut racheter Aubay",
+  "lien": "https://www.silicon.fr/business-1367/services-it-cgi-propose-80-e-par-action-pour-racheter-aubay-231213",
+  "date": "2026-12-17T09:41:41+00:00",
+  "resume": "Le canadien CGI prépare une offre publique d’achat sur l’ESN française Aubay. Les deux conseils d’administration ont approuvé le principe de l’opération ",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 30.5,
-   "criticite": 4,
+   "source": 29.0,
+   "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "open source"
+    "français"
    ]
   },
   "retenu": false,
@@ -3310,6 +3273,41 @@
   "collecte": "2026-12-18T10:57:56.900715+00:00"
  },
  {
+  "id": "3da94ff0babc",
+  "source": "huggingface",
+  "titre": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "lien": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "date": "2026-12-17T17:52:43+00:00",
+  "resume": "",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Modèles & recherche"
+  ],
+  "score": 34,
+  "criteres": {
+   "source": 26.8,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "numerama"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.599530+00:00"
+ },
+ {
   "id": "2605b0ee13f6",
   "source": "theverge",
   "titre": "Congress found a guy they’re madder at than Jensen Huang",
@@ -3325,7 +3323,7 @@
   ],
   "score": 34,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -3358,7 +3356,7 @@
   "sous_themes": [],
   "score": 33,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3376,22 +3374,29 @@
   "collecte": "2026-12-18T10:57:49.208456+00:00"
  },
  {
-  "id": "d113405c7ac9",
-  "source": "darkreading",
-  "titre": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
-  "lien": "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean",
-  "date": "2026-12-17T22:55:02+00:00",
-  "resume": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
+  "id": "462d076d6697",
+  "source": "silicon",
+  "titre": "En 2026, les contributions IA auront divisé l’open source",
+  "lien": "https://www.silicon.fr/open-source-1375/open-source-contributions-ia-231203",
+  "date": "2026-12-17T11:06:55+00:00",
+  "resume": "Les politiques respectives de Go, Python, Rust et Zig à l'égard des contributions IA illustrent la variété des postures qu'ont adoptées les projets open source. ",
+  "horizon": "H2",
+  "themes": [
+   "H2",
+   "H3"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
   "score": 33,
   "criteres": {
-   "source": 32.9,
-   "criticite": 0,
+   "source": 29.0,
+   "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "open source"
+   ]
   },
   "retenu": false,
   "une": false,
@@ -3401,37 +3406,8 @@
   "signal_confirme": null,
   "corroboration": 1,
   "corrobore_par": [],
-  "iteration": 11,
-  "collecte": "2026-12-18T16:40:58.618965+00:00"
- },
- {
-  "id": "0ffd36f2bf22",
-  "source": "darkreading",
-  "titre": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
-  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
-  "date": "2026-12-17T22:55:02+00:00",
-  "resume": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 33,
-  "criteres": {
-   "source": 32.9,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 12,
-  "collecte": "2026-12-19T10:30:14.899798+00:00"
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
   "id": "7a5032d5bf70",
@@ -3443,9 +3419,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3476,9 +3452,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3505,9 +3481,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3534,9 +3510,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 32,
+  "score": 33,
   "criteres": {
-   "source": 32.0,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3554,6 +3530,64 @@
   "collecte": "2026-12-18T10:57:54.957008+00:00"
  },
  {
+  "id": "d113405c7ac9",
+  "source": "darkreading",
+  "titre": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+  "lien": "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean",
+  "date": "2026-12-17T22:55:02+00:00",
+  "resume": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 11,
+  "collecte": "2026-12-18T16:40:58.618965+00:00"
+ },
+ {
+  "id": "0ffd36f2bf22",
+  "source": "darkreading",
+  "titre": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+  "lien": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
+  "date": "2026-12-17T22:55:02+00:00",
+  "resume": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 33,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 12,
+  "collecte": "2026-12-19T10:30:14.899798+00:00"
+ },
+ {
   "id": "bb6916f73b31",
   "source": "theregister",
   "titre": "Inception joins the ARTEX hacking party",
@@ -3568,9 +3602,9 @@
   "sous_themes": [
    "H1:Rançongiciels & extorsion"
   ],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3601,9 +3635,9 @@
   "sous_themes": [
    "H1:Vulnérabilités & correctifs"
   ],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 31.2,
+   "source": 30.1,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3621,6 +3655,37 @@
   "collecte": "2026-12-18T10:57:58.038688+00:00"
  },
  {
+  "id": "e1af946f632d",
+  "source": "theverge",
+  "titre": "You can use Claude to dictate text in other apps and websites now",
+  "lien": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+  "date": "2026-12-17T18:38:15+00:00",
+  "resume": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 30,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:58.646170+00:00"
+ },
+ {
   "id": "a993425b58f3",
   "source": "welivesecurity",
   "titre": "What to do if your email is hacked",
@@ -3634,9 +3699,9 @@
   "sous_themes": [
    "H1:Fuites & intrusions"
   ],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.9,
+   "source": 30.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3654,6 +3719,35 @@
   "collecte": "2026-12-22T12:27:54.680154+00:00"
  },
  {
+  "id": "c8715968c15e",
+  "source": "theverge",
+  "titre": "The night sky is not your server farm",
+  "lien": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+  "date": "2026-12-17T20:14:43+00:00",
+  "resume": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received…",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [],
+  "score": 30,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 17,
+  "collecte": "2026-12-24T12:10:49.159023+00:00"
+ },
+ {
   "id": "75691d0b8c85",
   "source": "silicon",
   "titre": "IA : comment les démocrates américains veulent changer les règles",
@@ -3665,9 +3759,9 @@
    "H2"
   ],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3698,9 +3792,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3718,66 +3812,6 @@
   "collecte": "2026-12-18T10:57:52.577464+00:00"
  },
  {
-  "id": "e1af946f632d",
-  "source": "theverge",
-  "titre": "You can use Claude to dictate text in other apps and websites now",
-  "lien": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-  "date": "2026-12-17T18:38:15+00:00",
-  "resume": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [],
-  "score": 30,
-  "criteres": {
-   "source": 29.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.646170+00:00"
- },
- {
-  "id": "c8715968c15e",
-  "source": "theverge",
-  "titre": "The night sky is not your server farm",
-  "lien": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-  "date": "2026-12-17T20:14:43+00:00",
-  "resume": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received…",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [],
-  "score": 30,
-  "criteres": {
-   "source": 29.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 17,
-  "collecte": "2026-12-24T12:10:49.159023+00:00"
- },
- {
   "id": "b05a36cb999f",
   "source": "numerama",
   "titre": "Sony détaille les tests de torture de la PS5 en laboratoire : fumée de cigarette, poussière et décharges électriques dans les ports USB au programme",
@@ -3789,7 +3823,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3818,7 +3852,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3847,7 +3881,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3876,7 +3910,7 @@
   "sous_themes": [],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3909,7 +3943,7 @@
   ],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3940,40 +3974,7 @@
   ],
   "score": 27,
   "criteres": {
-   "source": 27.5,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:58.599530+00:00"
- },
- {
-  "id": "3da94ff0babc",
-  "source": "huggingface",
-  "titre": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-  "lien": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-  "date": "2026-12-17T17:52:43+00:00",
-  "resume": "",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Modèles & recherche"
-  ],
-  "score": 27,
-  "criteres": {
-   "source": 27.5,
+   "source": 26.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4004,7 +4005,7 @@
   "sous_themes": [],
   "score": 27,
   "criteres": {
-   "source": 27.5,
+   "source": 26.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4033,7 +4034,7 @@
   "sous_themes": [],
   "score": 27,
   "criteres": {
-   "source": 27.5,
+   "source": 26.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4062,7 +4063,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,

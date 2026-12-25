@@ -101,7 +101,7 @@
   ],
   "score": 72,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 16,
    "corroboration": 20,
    "bruit": 0,
@@ -147,7 +147,7 @@
   ],
   "score": 69,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 14,
    "corroboration": 20,
    "bruit": 0,
@@ -189,7 +189,7 @@
   ],
   "score": 68,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 18,
    "corroboration": 20,
    "bruit": 0,
@@ -205,9 +205,8 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 5,
+  "corroboration": 4,
   "corrobore_par": [
-   "bleeping",
    "heise",
    "securityweek",
    "thn"
@@ -232,7 +231,7 @@
   ],
   "score": 67,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 20,
    "corroboration": 14,
    "bruit": 0,
@@ -272,7 +271,7 @@
   ],
   "score": 65,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 10,
    "corroboration": 20,
    "bruit": 0,
@@ -353,7 +352,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 26,
    "corroboration": 0,
    "bruit": 0,
@@ -390,7 +389,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -432,7 +431,7 @@
   ],
   "score": 62,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -499,6 +498,46 @@
   "collecte": "2026-12-03T06:30:35.008127+00:00"
  },
  {
+  "id": "ace932f3642d",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
+  "date": "2026-12-02T00:00:00+00:00",
+  "resume": "Le 16 novembre 2026, Mitel a publié un avis de sécurité concernant cinq vulnérabilités affectant le composant *Audio, Web and Video Conferencing* de MiCollab. La vulnérabilité CVE-2026-133275 permet à un attaquant non authentifié de téléverser arbitrairement des fichiers sur l'équipement. La...",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 60,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 5,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "cve-"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "heise",
+   "itconnect",
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.154230+00:00"
+ },
+ {
   "id": "383f998bca8d",
   "source": "theverge",
   "titre": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
@@ -512,7 +551,7 @@
   "sous_themes": [],
   "score": 60,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 10,
    "corroboration": 20,
    "bruit": 0,
@@ -553,7 +592,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -577,46 +616,6 @@
   "collecte": "2026-12-03T06:30:29.130423+00:00"
  },
  {
-  "id": "ace932f3642d",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
-  "date": "2026-12-02T00:00:00+00:00",
-  "resume": "Le 16 novembre 2026, Mitel a publié un avis de sécurité concernant cinq vulnérabilités affectant le composant *Audio, Web and Video Conferencing* de MiCollab. La vulnérabilité CVE-2026-133275 permet à un attaquant non authentifié de téléverser arbitrairement des fichiers sur l'équipement. La...",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 59,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 5,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "cve-"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "heise",
-   "itconnect",
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.154230+00:00"
- },
- {
   "id": "929ef556f4c3",
   "source": "sans",
   "titre": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
@@ -632,7 +631,7 @@
   ],
   "score": 59,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 8,
    "corroboration": 20,
    "bruit": 0,
@@ -671,7 +670,7 @@
   ],
   "score": 57,
   "criteres": {
-   "source": 31.2,
+   "source": 30.6,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -697,49 +696,6 @@
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:35.721000+00:00"
- },
- {
-  "id": "8575d00d926d",
-  "source": "theregister",
-  "titre": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms",
-  "lien": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012",
-  "date": "2026-12-02T20:23:33+00:00",
-  "resume": "Spanish and UK customers especially affected, although many individuals across Europe, Australia, and Canada also affected",
-  "horizon": "H1",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA",
-   "H2:Usages & outils"
-  ],
-  "score": 56,
-  "criteres": {
-   "source": 30.7,
-   "criticite": 5,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "europe"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 7,
-  "corrobore_par": [
-   "bleeping",
-   "darkreading",
-   "krebs",
-   "securityweek",
-   "thn",
-   "zataz"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:33.661369+00:00"
  },
  {
   "id": "a1bc01fb69ac",
@@ -907,7 +863,7 @@
   ],
   "score": 56,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -929,6 +885,49 @@
   "collecte": "2026-12-03T06:30:35.079362+00:00"
  },
  {
+  "id": "8575d00d926d",
+  "source": "theregister",
+  "titre": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms",
+  "lien": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012",
+  "date": "2026-12-02T20:23:33+00:00",
+  "resume": "Spanish and UK customers especially affected, although many individuals across Europe, Australia, and Canada also affected",
+  "horizon": "H1",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA",
+   "H2:Usages & outils"
+  ],
+  "score": 55,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 5,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "europe"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 7,
+  "corrobore_par": [
+   "bleeping",
+   "darkreading",
+   "krebs",
+   "securityweek",
+   "thn",
+   "zataz"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:33.661369+00:00"
+ },
+ {
   "id": "4063d3a66be3",
   "source": "therecord",
   "titre": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
@@ -940,7 +939,7 @@
   "sous_themes": [],
   "score": 55,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -979,7 +978,7 @@
   ],
   "score": 54,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 6,
    "corroboration": 20,
    "bruit": 0,
@@ -1003,45 +1002,6 @@
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:29.564096+00:00"
- },
- {
-  "id": "eb7de4ae658a",
-  "source": "silicon",
-  "titre": "IA souveraine : Accenture et ChapsVision visent le secteur public",
-  "lien": "https://www.silicon.fr/business-1367/ia-souveraine-accenture-et-chapsvision-visent-le-secteur-230796",
-  "date": "2026-12-02T13:45:22+00:00",
-  "resume": "Accenture va former des équipes à Argonos, la plateforme de ChapsVision. Objectif : permettre aux administrations, à la défense et aux banques d'appliquer l'IA à leurs données, sur site ou dans un cloud souverain. ",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 54,
-  "criteres": {
-   "source": 30.5,
-   "criticite": 4,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": [
-    "souverain"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "bleeping",
-   "securityweek",
-   "therecord"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:31.132362+00:00"
  },
  {
   "id": "92fbdd9d619c",
@@ -1139,7 +1099,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -1162,6 +1122,178 @@
   "collecte": "2026-12-03T06:30:29.629764+00:00"
  },
  {
+  "id": "eb7de4ae658a",
+  "source": "silicon",
+  "titre": "IA souveraine : Accenture et ChapsVision visent le secteur public",
+  "lien": "https://www.silicon.fr/business-1367/ia-souveraine-accenture-et-chapsvision-visent-le-secteur-230796",
+  "date": "2026-12-02T13:45:22+00:00",
+  "resume": "Accenture va former des équipes à Argonos, la plateforme de ChapsVision. Objectif : permettre aux administrations, à la défense et aux banques d'appliquer l'IA à leurs données, sur site ou dans un cloud souverain. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 53,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 4,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": [
+    "souverain"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "bleeping",
+   "securityweek",
+   "therecord"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:31.132362+00:00"
+ },
+ {
+  "id": "3a7895a16b3d",
+  "source": "heise",
+  "titre": "Krypto-kalypse abgewendet – aber Business as usual gibt es nicht mehr",
+  "lien": "https://www.heise.de/meinung/Krypto-kalypse-abgewendet-aber-Business-as-usual-gibt-es-nicht-mehr-11546731.html",
+  "date": "2026-12-02T16:20:00+00:00",
+  "resume": "Erst entfachte ein Gerücht die Angst vor dem Ende der Cybersicherheit, dann folgte: nichts. Trotzdem können wir uns nicht zurücklehnen, meint Sabrina Patsch.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "securityweek",
+   "theverge",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:33.230900+00:00"
+ },
+ {
+  "id": "fc30dc04143a",
+  "source": "heise",
+  "titre": "Nach Cyberangriff: Ausfälle und Abschaltungen bei Ionos",
+  "lien": "https://www.heise.de/news/Cyberangriff-auf-Ionos-Cloud-VPS-und-andere-Dienste-gestoert-11546123.html",
+  "date": "2026-12-02T12:53:00+00:00",
+  "resume": "Bereits seit der letzten Woche mehrten sich Hinweise auf Störungen und mögliche Sicherheitsvorfälle. Nun ist klar: Es gab einen Angriff auf die Public Cloud.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "securityweek",
+   "therecord",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:33.230900+00:00"
+ },
+ {
+  "id": "e6feacd9091a",
+  "source": "heise",
+  "titre": "„USB2SHELL“: Manipulierter USB-Stick führt zu Root-Rechten in Linux",
+  "lien": "https://www.heise.de/news/USB2SHELL-Manipulierter-USB-Stick-fuehrt-zu-Root-Rechten-in-Linux-11545801.html",
+  "date": "2026-12-02T12:10:00+00:00",
+  "resume": "Eine Sicherheitslücke im Linux-Kernel können Angreifer mit manipulierter USB-Hardware missbrauchen, um Root-Rechte zu erlangen.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 4,
+  "corrobore_par": [
+   "algorithmwatch",
+   "itconnect",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:33.230900+00:00"
+ },
+ {
+  "id": "f762edc07248",
+  "source": "heise",
+  "titre": "Kritische Codeschmuggel-Lücke in WordPress-Plugin WP Rocket wird attackiert",
+  "lien": "https://www.heise.de/news/Kritische-Codeschmuggel-Luecke-in-WordPress-Plugin-WP-Rocket-wird-attackiert-11545323.html",
+  "date": "2026-12-02T08:43:00+00:00",
+  "resume": "Das Plugin WP Rocket für WordPress hat ein kritisches Leck, durch das Angreifer beliebigen Code einschleusen und ausführen.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 53,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 20,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 5,
+  "corrobore_par": [
+   "bleeping",
+   "itconnect",
+   "securityweek",
+   "thn"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:33.230900+00:00"
+ },
+ {
   "id": "016652ade383",
   "source": "darkreading",
   "titre": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
@@ -1175,7 +1307,7 @@
   ],
   "score": 53,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1214,7 +1346,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 5,
    "corroboration": 14,
    "bruit": 0,
@@ -1253,7 +1385,7 @@
   ],
   "score": 52,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 4,
    "corroboration": 20,
    "bruit": 0,
@@ -1277,205 +1409,6 @@
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:31.755981+00:00"
- },
- {
-  "id": "c5636ce764f7",
-  "source": "sekoia",
-  "titre": "Sekoia in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
-  "lien": "https://www.sekoia.com/blog/the-foundation-that-we-feel-is-behind-sekoias-inclusion-in-the-first-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems",
-  "date": "2026-12-02T16:10:00+00:00",
-  "resume": "We feel Sekoia’s place in the first Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems reflects a foundation built over years.",
-  "horizon": "H3",
-  "themes": [],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 31.8,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "lemagit",
-   "mittr",
-   "msft"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:31.941145+00:00"
- },
- {
-  "id": "3a7895a16b3d",
-  "source": "heise",
-  "titre": "Krypto-kalypse abgewendet – aber Business as usual gibt es nicht mehr",
-  "lien": "https://www.heise.de/meinung/Krypto-kalypse-abgewendet-aber-Business-as-usual-gibt-es-nicht-mehr-11546731.html",
-  "date": "2026-12-02T16:20:00+00:00",
-  "resume": "Erst entfachte ein Gerücht die Angst vor dem Ende der Cybersicherheit, dann folgte: nichts. Trotzdem können wir uns nicht zurücklehnen, meint Sabrina Patsch.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "securityweek",
-   "theverge",
-   "thn"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:33.230900+00:00"
- },
- {
-  "id": "fc30dc04143a",
-  "source": "heise",
-  "titre": "Nach Cyberangriff: Ausfälle und Abschaltungen bei Ionos",
-  "lien": "https://www.heise.de/news/Cyberangriff-auf-Ionos-Cloud-VPS-und-andere-Dienste-gestoert-11546123.html",
-  "date": "2026-12-02T12:53:00+00:00",
-  "resume": "Bereits seit der letzten Woche mehrten sich Hinweise auf Störungen und mögliche Sicherheitsvorfälle. Nun ist klar: Es gab einen Angriff auf die Public Cloud.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "securityweek",
-   "therecord",
-   "thn"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:33.230900+00:00"
- },
- {
-  "id": "e6feacd9091a",
-  "source": "heise",
-  "titre": "„USB2SHELL“: Manipulierter USB-Stick führt zu Root-Rechten in Linux",
-  "lien": "https://www.heise.de/news/USB2SHELL-Manipulierter-USB-Stick-fuehrt-zu-Root-Rechten-in-Linux-11545801.html",
-  "date": "2026-12-02T12:10:00+00:00",
-  "resume": "Eine Sicherheitslücke im Linux-Kernel können Angreifer mit manipulierter USB-Hardware missbrauchen, um Root-Rechte zu erlangen.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "algorithmwatch",
-   "itconnect",
-   "thn"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:33.230900+00:00"
- },
- {
-  "id": "f762edc07248",
-  "source": "heise",
-  "titre": "Kritische Codeschmuggel-Lücke in WordPress-Plugin WP Rocket wird attackiert",
-  "lien": "https://www.heise.de/news/Kritische-Codeschmuggel-Luecke-in-WordPress-Plugin-WP-Rocket-wird-attackiert-11545323.html",
-  "date": "2026-12-02T08:43:00+00:00",
-  "resume": "Das Plugin WP Rocket für WordPress hat ein kritisches Leck, durch das Angreifer beliebigen Code einschleusen und ausführen.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 52,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 5,
-  "corrobore_par": [
-   "bleeping",
-   "itconnect",
-   "securityweek",
-   "thn"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:33.230900+00:00"
- },
- {
-  "id": "ff8dc1f6437b",
-  "source": "silicon",
-  "titre": "Jensen Huang face au Congrès : ce qu’il a dit (et ce qu’il n’a pas dit)",
-  "lien": "https://www.silicon.fr/business-1367/jensen-huang-face-au-congres-ce-quil-a-dit-et-ce-quil-na-pas-dit-230782",
-  "date": "2026-12-02T11:32:17+00:00",
-  "resume": "Près de douze heures d'audition à huis clos et des « je ne sais pas » en série. Récit du témoignage de Jensen Huang devant les élus du Congrès américain. Entre ce qu'il a concédé et ce qu'il a esquivé. ",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 50,
-  "criteres": {
-   "source": 30.5,
-   "criticite": 0,
-   "corroboration": 20,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 4,
-  "corrobore_par": [
-   "lebigdata",
-   "lmi",
-   "numerama"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:31.132362+00:00"
  },
  {
   "id": "3cc36e22bf77",
@@ -1529,7 +1462,7 @@
   "sous_themes": [],
   "score": 50,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1566,7 +1499,7 @@
   ],
   "score": 50,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1603,7 +1536,7 @@
   ],
   "score": 50,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -1636,7 +1569,7 @@
   "sous_themes": [],
   "score": 49,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -1657,24 +1590,22 @@
   "collecte": "2026-12-03T06:30:29.629764+00:00"
  },
  {
-  "id": "172625695dcd",
+  "id": "ff8dc1f6437b",
   "source": "silicon",
-  "titre": "Cisco et Thales Alenia Space veulent traiter les données en orbite",
-  "lien": "https://www.silicon.fr/business-1367/cisco-et-thales-alenia-space-veulent-traiter-des-donnees-en-230804",
-  "date": "2026-12-02T15:16:42+00:00",
-  "resume": "Cisco et Thales Alenia Space s'allient pour traiter directement en orbite les données générées dans l'espace. Cette infrastructure européenne doit former avec les réseaux terrestres un ensemble unique, sécurisé et supervisable. ",
+  "titre": "Jensen Huang face au Congrès : ce qu’il a dit (et ce qu’il n’a pas dit)",
+  "lien": "https://www.silicon.fr/business-1367/jensen-huang-face-au-congres-ce-quil-a-dit-et-ce-quil-na-pas-dit-230782",
+  "date": "2026-12-02T11:32:17+00:00",
+  "resume": "Près de douze heures d'audition à huis clos et des « je ne sais pas » en série. Récit du témoignage de Jensen Huang devant les élus du Congrès américain. Entre ce qu'il a concédé et ce qu'il a esquivé. ",
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
   "score": 49,
   "criteres": {
-   "source": 30.5,
-   "criticite": 5,
-   "corroboration": 14,
+   "source": 29.0,
+   "criticite": 0,
+   "corroboration": 20,
    "bruit": 0,
-   "motifs": [
-    "européen"
-   ]
+   "motifs": []
   },
   "retenu": true,
   "une": false,
@@ -1682,35 +1613,32 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 3,
+  "corroboration": 4,
   "corrobore_par": [
-   "lemagit",
+   "lebigdata",
+   "lmi",
    "numerama"
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:31.132362+00:00"
  },
  {
-  "id": "95a8fc3515e2",
-  "source": "silicon",
-  "titre": "Du shadow IT au shadow AI, le nouveau défi qui laisse les dirigeants dans l’ombre",
-  "lien": "https://www.silicon.fr/data-ia-1372/du-shadow-it-au-shadow-ai-le-nouveau-defi-qui-laisse-les-dirigeants-dans-lombre-230788",
-  "date": "2026-12-02T12:39:04+00:00",
-  "resume": "{ Tribune Expert } - Les organisations qui relèveront avec succès le défi du shadow AI ne seront pas celles qui jouent la carte de la répression, mais celles qui instaurent des règles claires, un cadre maîtrisé et, surtout, des parcours permettant d’adopter de nouvelles fonctionnalités rapidement et en toute sécurité. ",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
+  "id": "c5636ce764f7",
+  "source": "sekoia",
+  "titre": "Sekoia in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+  "lien": "https://www.sekoia.com/blog/the-foundation-that-we-feel-is-behind-sekoias-inclusion-in-the-first-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems",
+  "date": "2026-12-02T16:10:00+00:00",
+  "resume": "We feel Sekoia’s place in the first Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems reflects a foundation built over years.",
+  "horizon": "H3",
+  "themes": [],
   "sous_themes": [],
   "score": 49,
   "criteres": {
-   "source": 30.5,
-   "criticite": 12,
-   "corroboration": 7,
+   "source": 29.4,
+   "criticite": 0,
+   "corroboration": 20,
    "bruit": 0,
-   "motifs": [
-    "sécurité"
-   ]
+   "motifs": []
   },
   "retenu": true,
   "une": false,
@@ -1718,12 +1646,14 @@
   "signal": false,
   "signal_termes": [],
   "signal_confirme": null,
-  "corroboration": 2,
+  "corroboration": 4,
   "corrobore_par": [
-   "numerama"
+   "lemagit",
+   "mittr",
+   "msft"
   ],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:31.132362+00:00"
+  "collecte": "2026-12-03T06:30:31.941145+00:00"
  },
  {
   "id": "64a433089d0c",
@@ -1737,7 +1667,7 @@
   "sous_themes": [],
   "score": 49,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 20,
    "bruit": 0,
@@ -1775,7 +1705,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 6,
    "corroboration": 14,
    "bruit": 0,
@@ -1852,7 +1782,7 @@
   ],
   "score": 49,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1872,6 +1802,75 @@
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:35.079362+00:00"
+ },
+ {
+  "id": "172625695dcd",
+  "source": "silicon",
+  "titre": "Cisco et Thales Alenia Space veulent traiter les données en orbite",
+  "lien": "https://www.silicon.fr/business-1367/cisco-et-thales-alenia-space-veulent-traiter-des-donnees-en-230804",
+  "date": "2026-12-02T15:16:42+00:00",
+  "resume": "Cisco et Thales Alenia Space s'allient pour traiter directement en orbite les données générées dans l'espace. Cette infrastructure européenne doit former avec les réseaux terrestres un ensemble unique, sécurisé et supervisable. ",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 48,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 5,
+   "corroboration": 14,
+   "bruit": 0,
+   "motifs": [
+    "européen"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 3,
+  "corrobore_par": [
+   "lemagit",
+   "numerama"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:31.132362+00:00"
+ },
+ {
+  "id": "95a8fc3515e2",
+  "source": "silicon",
+  "titre": "Du shadow IT au shadow AI, le nouveau défi qui laisse les dirigeants dans l’ombre",
+  "lien": "https://www.silicon.fr/data-ia-1372/du-shadow-it-au-shadow-ai-le-nouveau-defi-qui-laisse-les-dirigeants-dans-lombre-230788",
+  "date": "2026-12-02T12:39:04+00:00",
+  "resume": "{ Tribune Expert } - Les organisations qui relèveront avec succès le défi du shadow AI ne seront pas celles qui jouent la carte de la répression, mais celles qui instaurent des règles claires, un cadre maîtrisé et, surtout, des parcours permettant d’adopter de nouvelles fonctionnalités rapidement et en toute sécurité. ",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [],
+  "score": 48,
+  "criteres": {
+   "source": 29.0,
+   "criticite": 12,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "sécurité"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "numerama"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:31.132362+00:00"
  },
  {
   "id": "d8e25cc9439e",
@@ -1963,7 +1962,7 @@
   "sous_themes": [],
   "score": 48,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 6,
    "corroboration": 7,
    "bruit": 0,
@@ -1998,7 +1997,7 @@
   "sous_themes": [],
   "score": 48,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -2036,7 +2035,7 @@
   ],
   "score": 48,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 4,
    "corroboration": 14,
    "bruit": 0,
@@ -2075,7 +2074,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -2096,45 +2095,6 @@
   "collecte": "2026-12-03T06:30:29.629764+00:00"
  },
  {
-  "id": "094e4bca042a",
-  "source": "theregister",
-  "titre": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
-  "lien": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
-  "date": "2026-12-01T23:38:28+00:00",
-  "resume": "Security safeguards were disabled for the test, but the models are evolving fast",
-  "horizon": "H2",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions",
-   "H2:Marché & industrie",
-   "H2:Modèles & recherche"
-  ],
-  "score": 47,
-  "criteres": {
-   "source": 30.7,
-   "criticite": 16,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "security",
-    "openai"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:33.661369+00:00"
- },
- {
   "id": "b6abab335930",
   "source": "darkreading",
   "titre": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
@@ -2152,7 +2112,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2188,7 +2148,7 @@
   ],
   "score": 47,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 10,
    "corroboration": 7,
    "bruit": 0,
@@ -2211,6 +2171,45 @@
   "collecte": "2026-12-03T06:30:36.948042+00:00"
  },
  {
+  "id": "094e4bca042a",
+  "source": "theregister",
+  "titre": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+  "lien": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+  "date": "2026-12-01T23:38:28+00:00",
+  "resume": "Security safeguards were disabled for the test, but the models are evolving fast",
+  "horizon": "H2",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions",
+   "H2:Marché & industrie",
+   "H2:Modèles & recherche"
+  ],
+  "score": 46,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 16,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "security",
+    "openai"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:33.661369+00:00"
+ },
+ {
   "id": "22c26db5b31a",
   "source": "theverge",
   "titre": "Anthropic seemed poised to end privacy — then its research dropped",
@@ -2228,7 +2227,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 16,
    "corroboration": 0,
    "bruit": 0,
@@ -2265,7 +2264,7 @@
   ],
   "score": 46,
   "criteres": {
-   "source": 29.8,
+   "source": 29.7,
    "criticite": 16,
    "corroboration": 0,
    "bruit": 0,
@@ -2301,7 +2300,7 @@
   ],
   "score": 45,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -2323,6 +2322,44 @@
   "collecte": "2026-12-03T06:30:29.130423+00:00"
  },
  {
+  "id": "1e47599a2a03",
+  "source": "numerama",
+  "titre": "L’IA CellGemma a trouvé comment rendre des tumeurs résistantes attaquables, et n’importe quel labo peut l’utiliser",
+  "lien": "https://www.numerama.com/tech/2389591-lia-cellgemma-a-trouve-comment-rendre-des-tumeurs-resistantes-attaquables-et-nimporte-quel-labo-peut-lutiliser.html",
+  "date": "2026-12-02T16:29:37+00:00",
+  "resume": "Google DeepMind a publié ce mardi 1er décembre CellGemma, un modèle d'IA ouvert qui prédit comment une cellule humaine réagit à un médicament ou à une modification génétique. En laboratoire, ses prédictions ont déjà rendu des cellules cancéreuses résistantes vulnérables à une immunothérapie.",
+  "horizon": "H2",
+  "themes": [
+   "H1",
+   "H2"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs",
+   "H2:Modèles & recherche"
+  ],
+  "score": 45,
+  "criteres": {
+   "source": 29.3,
+   "criticite": 16,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "vulnérab",
+    "google"
+   ]
+  },
+  "retenu": true,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:32.003039+00:00"
+ },
+ {
   "id": "3c8a398e07c7",
   "source": "silicon",
   "titre": "De la conception à la destination, comment Amazon a orienté son LLM Ergo",
@@ -2337,9 +2374,9 @@
    "H2:Agents IA",
    "H2:Modèles & recherche"
   ],
-  "score": 45,
+  "score": 44,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -2347,7 +2384,7 @@
     "agent"
    ]
   },
-  "retenu": true,
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
@@ -2374,9 +2411,9 @@
   "sous_themes": [
    "H2:Agents IA"
   ],
-  "score": 45,
+  "score": 44,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 8,
    "corroboration": 7,
    "bruit": 0,
@@ -2384,7 +2421,7 @@
     "agent"
    ]
   },
-  "retenu": true,
+  "retenu": false,
   "une": false,
   "flash": false,
   "signal": false,
@@ -2396,81 +2433,6 @@
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:31.132362+00:00"
- },
- {
-  "id": "1e47599a2a03",
-  "source": "numerama",
-  "titre": "L’IA CellGemma a trouvé comment rendre des tumeurs résistantes attaquables, et n’importe quel labo peut l’utiliser",
-  "lien": "https://www.numerama.com/tech/2389591-lia-cellgemma-a-trouve-comment-rendre-des-tumeurs-resistantes-attaquables-et-nimporte-quel-labo-peut-lutiliser.html",
-  "date": "2026-12-02T16:29:37+00:00",
-  "resume": "Google DeepMind a publié ce mardi 1er décembre CellGemma, un modèle d'IA ouvert qui prédit comment une cellule humaine réagit à un médicament ou à une modification génétique. En laboratoire, ses prédictions ont déjà rendu des cellules cancéreuses résistantes vulnérables à une immunothérapie.",
-  "horizon": "H2",
-  "themes": [
-   "H1",
-   "H2"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs",
-   "H2:Modèles & recherche"
-  ],
-  "score": 45,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 16,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "vulnérab",
-    "google"
-   ]
-  },
-  "retenu": true,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:32.003039+00:00"
- },
- {
-  "id": "2e5cac4175a5",
-  "source": "theregister",
-  "titre": "Italy fines security firm €2M for watching the watchmen",
-  "lien": "https://www.theregister.com/security/2026/12/02/italy-fines-security-firm-2m-for-watching-the-watchmen/5314041",
-  "date": "2026-12-02T19:30:00+00:00",
-  "resume": "Workplace app pinpointed guard patrols every two minutes, but eventual authorization couldn't undo past breaches",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 44,
-  "criteres": {
-   "source": 30.7,
-   "criticite": 6,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "bleeping"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:33.661369+00:00"
  },
  {
   "id": "1ebc51df6248",
@@ -2488,7 +2450,7 @@
   ],
   "score": 44,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -2523,7 +2485,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -2543,6 +2505,43 @@
   "collecte": "2026-12-03T06:30:29.629764+00:00"
  },
  {
+  "id": "2e5cac4175a5",
+  "source": "theregister",
+  "titre": "Italy fines security firm €2M for watching the watchmen",
+  "lien": "https://www.theregister.com/security/2026/12/02/italy-fines-security-firm-2m-for-watching-the-watchmen/5314041",
+  "date": "2026-12-02T19:30:00+00:00",
+  "resume": "Workplace app pinpointed guard patrols every two minutes, but eventual authorization couldn't undo past breaches",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Fuites & intrusions"
+  ],
+  "score": 43,
+  "criteres": {
+   "source": 29.7,
+   "criticite": 6,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "breach"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "bleeping"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:33.661369+00:00"
+ },
+ {
   "id": "2f31af7bc8d0",
   "source": "securityweek",
   "titre": "Mint Security Emerges From Stealth With $35 Million in Funding",
@@ -2559,7 +2558,7 @@
   ],
   "score": 43,
   "criteres": {
-   "source": 35.9,
+   "source": 36.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2592,7 +2591,7 @@
   "sous_themes": [],
   "score": 42,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2626,7 +2625,7 @@
   "sous_themes": [],
   "score": 42,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 0,
    "corroboration": 14,
    "bruit": 0,
@@ -2658,7 +2657,7 @@
   "sous_themes": [],
   "score": 42,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2689,7 +2688,7 @@
   "sous_themes": [],
   "score": 41,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -2761,7 +2760,7 @@
   ],
   "score": 41,
   "criteres": {
-   "source": 27.5,
+   "source": 26.8,
    "criticite": 14,
    "corroboration": 0,
    "bruit": 0,
@@ -2793,7 +2792,7 @@
   "sous_themes": [],
   "score": 40,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 5,
    "corroboration": 7,
    "bruit": 0,
@@ -2831,7 +2830,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 12,
    "corroboration": 0,
    "bruit": 0,
@@ -2866,7 +2865,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 11,
    "corroboration": 0,
    "bruit": 0,
@@ -2887,6 +2886,68 @@
   "collecte": "2026-12-03T06:30:32.003039+00:00"
  },
  {
+  "id": "0f93cd6936ba",
+  "source": "heise",
+  "titre": "BSI: 60 Prozent der On-Premises-Exchange-Server in Deutschland unsicher",
+  "lien": "https://www.heise.de/news/BSI-60-Prozent-der-On-Premises-Exchange-Server-in-Deutschland-unsicher-11546209.html",
+  "date": "2026-12-02T13:02:00+00:00",
+  "resume": "Laut dem BSI laufen 60 Prozent der selbst gehosteten Exchange-Server mit Versionen, die keine Sicherheitsupdates mehr erhalten.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "algorithmwatch"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:33.230900+00:00"
+ },
+ {
+  "id": "69700ab28b5b",
+  "source": "heise",
+  "titre": "Cyberangriffe auf Kanadas Regierung: Portal für Waffenexporte betroffen",
+  "lien": "https://www.heise.de/news/Cyberangriffe-auf-Kanadas-Regierung-Portal-fuer-Waffenexporte-betroffen-11545275.html",
+  "date": "2026-12-02T07:59:00+00:00",
+  "resume": "Eine Reihe von Cyberangriffen hat in Kanada auch ein Portal für Exportkontrollen getroffen. Das hält sensible Informationen über Waffen vor.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 40,
+  "criteres": {
+   "source": 32.8,
+   "criticite": 0,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "algorithmwatch"
+  ],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:33.230900+00:00"
+ },
+ {
   "id": "9c615927b1ae",
   "source": "darkreading",
   "titre": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
@@ -2904,7 +2965,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2942,7 +3003,7 @@
   ],
   "score": 40,
   "criteres": {
-   "source": 32.9,
+   "source": 32.8,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -2977,7 +3038,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 11,
    "corroboration": 0,
    "bruit": 0,
@@ -2996,68 +3057,6 @@
   "corrobore_par": [],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:29.564096+00:00"
- },
- {
-  "id": "0f93cd6936ba",
-  "source": "heise",
-  "titre": "BSI: 60 Prozent der On-Premises-Exchange-Server in Deutschland unsicher",
-  "lien": "https://www.heise.de/news/BSI-60-Prozent-der-On-Premises-Exchange-Server-in-Deutschland-unsicher-11546209.html",
-  "date": "2026-12-02T13:02:00+00:00",
-  "resume": "Laut dem BSI laufen 60 Prozent der selbst gehosteten Exchange-Server mit Versionen, die keine Sicherheitsupdates mehr erhalten.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 39,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "algorithmwatch"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:33.230900+00:00"
- },
- {
-  "id": "69700ab28b5b",
-  "source": "heise",
-  "titre": "Cyberangriffe auf Kanadas Regierung: Portal für Waffenexporte betroffen",
-  "lien": "https://www.heise.de/news/Cyberangriffe-auf-Kanadas-Regierung-Portal-fuer-Waffenexporte-betroffen-11545275.html",
-  "date": "2026-12-02T07:59:00+00:00",
-  "resume": "Eine Reihe von Cyberangriffen hat in Kanada auch ein Portal für Exportkontrollen getroffen. Das hält sensible Informationen über Waffen vor.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 39,
-  "criteres": {
-   "source": 32.0,
-   "criticite": 0,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "algorithmwatch"
-  ],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:33.230900+00:00"
  },
  {
   "id": "18c22701c49d",
@@ -3079,7 +3078,7 @@
   ],
   "score": 39,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 8,
    "corroboration": 0,
    "bruit": 0,
@@ -3099,6 +3098,76 @@
   "collecte": "2026-12-03T06:30:36.235402+00:00"
  },
  {
+  "id": "c23438b7afa7",
+  "source": "algorithmwatch",
+  "titre": "Response to the European Commission’s consultation on the EU KIDS Act for child online safety",
+  "lien": "https://algorithmwatch.org/en/response-eucom-consultation-eu-kids-act/",
+  "date": "2026-12-02T16:06:03+00:00",
+  "resume": "AlgorithmWatch responds to the European Commission’s consultation on the EU KIDS Act. It warns that age checks will not make platforms safer – and that the new law could end up weakening protection against compulsive design for all users.",
+  "horizon": "H2",
+  "themes": [],
+  "sous_themes": [
+   "H2:Usages & outils"
+  ],
+  "score": 39,
+  "criteres": {
+   "source": 27.0,
+   "criticite": 5,
+   "corroboration": 7,
+   "bruit": 0,
+   "motifs": [
+    "europe"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 2,
+  "corrobore_par": [
+   "securityweek"
+  ],
+  "iteration": 10,
+  "collecte": "2026-12-18T10:57:56.500650+00:00"
+ },
+ {
+  "id": "b999bf1e3b5a",
+  "source": "numerama",
+  "titre": "« Ce qui paraît détestable aujourd’hui sera banal dans dix ans » : Tacit dévoile un casque pour parler à ses agents IA sans être entendu",
+  "lien": "https://www.numerama.com/tech/2390277-ce-qui-parait-detestable-aujourdhui-sera-banal-dans-dix-ans-tacit-devoile-un-casque-pour-parler-a-ses-agents-ia-sans-etre-entendu.html",
+  "date": "2026-12-02T16:53:58+00:00",
+  "resume": "La start-up californienne Tacit a dévoilé un casque capable de transformer en texte des mots simplement articulés, sans que la voix ne soit utilisée. Une technologie encore au stade de la précommande, mais pour laquelle elle a déjà levé 93,5 millions de dollars.",
+  "horizon": "H2",
+  "themes": [
+   "H2"
+  ],
+  "sous_themes": [
+   "H2:Agents IA"
+  ],
+  "score": 37,
+  "criteres": {
+   "source": 29.3,
+   "criticite": 8,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": [
+    "agent"
+   ]
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:32.003039+00:00"
+ },
+ {
   "id": "79d5befc22c3",
   "source": "silicon",
   "titre": "Discovery Loop : Jeff Dean lève 1,2 milliard $ pour automatiser la recherche scientifique",
@@ -3112,9 +3181,9 @@
   "sous_themes": [
    "H2:Modèles & recherche"
   ],
-  "score": 37,
+  "score": 36,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3150,9 +3219,9 @@
    "H2:Usages & outils",
    "H3:Détection & threat hunting"
   ],
-  "score": 37,
+  "score": 36,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3170,111 +3239,6 @@
   ],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:31.132362+00:00"
- },
- {
-  "id": "b999bf1e3b5a",
-  "source": "numerama",
-  "titre": "« Ce qui paraît détestable aujourd’hui sera banal dans dix ans » : Tacit dévoile un casque pour parler à ses agents IA sans être entendu",
-  "lien": "https://www.numerama.com/tech/2390277-ce-qui-parait-detestable-aujourdhui-sera-banal-dans-dix-ans-tacit-devoile-un-casque-pour-parler-a-ses-agents-ia-sans-etre-entendu.html",
-  "date": "2026-12-02T16:53:58+00:00",
-  "resume": "La start-up californienne Tacit a dévoilé un casque capable de transformer en texte des mots simplement articulés, sans que la voix ne soit utilisée. Une technologie encore au stade de la précommande, mais pour laquelle elle a déjà levé 93,5 millions de dollars.",
-  "horizon": "H2",
-  "themes": [
-   "H2"
-  ],
-  "sous_themes": [
-   "H2:Agents IA"
-  ],
-  "score": 37,
-  "criteres": {
-   "source": 29.4,
-   "criticite": 8,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "agent"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:32.003039+00:00"
- },
- {
-  "id": "c23438b7afa7",
-  "source": "algorithmwatch",
-  "titre": "Response to the European Commission’s consultation on the EU KIDS Act for child online safety",
-  "lien": "https://algorithmwatch.org/en/response-eucom-consultation-eu-kids-act/",
-  "date": "2026-12-02T16:06:03+00:00",
-  "resume": "AlgorithmWatch responds to the European Commission’s consultation on the EU KIDS Act. It warns that age checks will not make platforms safer – and that the new law could end up weakening protection against compulsive design for all users.",
-  "horizon": "H2",
-  "themes": [],
-  "sous_themes": [
-   "H2:Usages & outils"
-  ],
-  "score": 37,
-  "criteres": {
-   "source": 25.0,
-   "criticite": 5,
-   "corroboration": 7,
-   "bruit": 0,
-   "motifs": [
-    "europe"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 2,
-  "corrobore_par": [
-   "securityweek"
-  ],
-  "iteration": 10,
-  "collecte": "2026-12-18T10:57:56.500650+00:00"
- },
- {
-  "id": "c3c8bb9158d8",
-  "source": "welivesecurity",
-  "titre": "Your supplier was breached. Now what?",
-  "lien": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/supplier-data-breach-response/",
-  "date": "2026-12-02T10:00:00+00:00",
-  "resume": "You cannot control a supplier’s breach response. So, what steps can you take to protect your own business?",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Fuites & intrusions"
-  ],
-  "score": 37,
-  "criteres": {
-   "source": 30.9,
-   "criticite": 6,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": [
-    "breach"
-   ]
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 15,
-  "collecte": "2026-12-22T12:27:54.680154+00:00"
  },
  {
   "id": "3d0fff53393d",
@@ -3346,27 +3310,27 @@
   "collecte": "2026-12-03T06:30:34.713338+00:00"
  },
  {
-  "id": "e4c9f447d3a8",
-  "source": "elastic",
-  "titre": "94% noise and 20 silent rules: What our first automated detection tuning run found",
-  "lien": "https://www.elastic.co/security-labs/blog/detection-rule-tuning-elastic-workflows",
-  "date": "2026-12-02T10:02:24+00:00",
-  "resume": "A weekly Elastic Workflow now handles our detection rule tuning, scoring every rule for noise, volume and silence. The noisiest rules surface before an analyst ever asks us to look.",
-  "horizon": "H3",
+  "id": "c3c8bb9158d8",
+  "source": "welivesecurity",
+  "titre": "Your supplier was breached. Now what?",
+  "lien": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/supplier-data-breach-response/",
+  "date": "2026-12-02T10:00:00+00:00",
+  "resume": "You cannot control a supplier’s breach response. So, what steps can you take to protect your own business?",
+  "horizon": "H1",
   "themes": [
-   "H3"
+   "H1"
   ],
   "sous_themes": [
-   "H3:Détection & threat hunting"
+   "H1:Fuites & intrusions"
   ],
   "score": 36,
   "criteres": {
-   "source": 30.0,
+   "source": 30.4,
    "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
    "motifs": [
-    "detection"
+    "breach"
    ]
   },
   "retenu": false,
@@ -3377,8 +3341,239 @@
   "signal_confirme": null,
   "corroboration": 1,
   "corrobore_par": [],
+  "iteration": 15,
+  "collecte": "2026-12-22T12:27:54.680154+00:00"
+ },
+ {
+  "id": "a59d2371ef9d",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
+  "date": "2026-12-02T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans les produits Atlassian. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:36.598227+00:00"
+  "collecte": "2026-12-03T06:30:29.154230+00:00"
+ },
+ {
+  "id": "118b5e1ca656",
+  "source": "certfr",
+  "titre": "Vulnérabilité dans OpenOffice (02 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654/",
+  "date": "2026-12-02T00:00:00+00:00",
+  "resume": "Une vulnérabilité a été découverte dans OpenOffice. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.154230+00:00"
+ },
+ {
+  "id": "c529f634fd17",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Google Chrome (02 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
+  "date": "2026-12-02T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.154230+00:00"
+ },
+ {
+  "id": "bd3ceeb9cd3d",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans les produits Elastic (02 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1659/",
+  "date": "2026-12-02T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.154230+00:00"
+ },
+ {
+  "id": "dc65f8412a2c",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans OpenSSL (02 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1656/",
+  "date": "2026-12-02T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à l'intégrité des données et un contournement de la politique de sécurité.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.154230+00:00"
+ },
+ {
+  "id": "76e396e2b9d0",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Mattermost Server (02 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1657/",
+  "date": "2026-12-02T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Mattermost Server. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.154230+00:00"
+ },
+ {
+  "id": "c808b6845e23",
+  "source": "certfr",
+  "titre": "Multiples vulnérabilités dans Laravel (02 décembre 2026)",
+  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1658/",
+  "date": "2026-12-02T00:00:00+00:00",
+  "resume": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+  "horizon": "H1",
+  "themes": [
+   "H1"
+  ],
+  "sous_themes": [
+   "H1:Vulnérabilités & correctifs"
+  ],
+  "score": 35,
+  "criteres": {
+   "source": 34.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:29.154230+00:00"
  },
  {
   "id": "eecda593da06",
@@ -3394,7 +3589,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3429,7 +3624,7 @@
   ],
   "score": 35,
   "criteres": {
-   "source": 34.9,
+   "source": 34.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3458,7 +3653,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 7,
    "bruit": 0,
@@ -3492,7 +3687,7 @@
   "sous_themes": [],
   "score": 35,
   "criteres": {
-   "source": 35.4,
+   "source": 34.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3510,26 +3705,28 @@
   "collecte": "2026-12-03T06:30:35.955769+00:00"
  },
  {
-  "id": "a59d2371ef9d",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
-  "date": "2026-12-02T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans les produits Atlassian. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-  "horizon": "H1",
+  "id": "e4c9f447d3a8",
+  "source": "elastic",
+  "titre": "94% noise and 20 silent rules: What our first automated detection tuning run found",
+  "lien": "https://www.elastic.co/security-labs/blog/detection-rule-tuning-elastic-workflows",
+  "date": "2026-12-02T10:02:24+00:00",
+  "resume": "A weekly Elastic Workflow now handles our detection rule tuning, scoring every rule for noise, volume and silence. The noisiest rules surface before an analyst ever asks us to look.",
+  "horizon": "H3",
   "themes": [
-   "H1"
+   "H3"
   ],
   "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
+   "H3:Détection & threat hunting"
   ],
-  "score": 34,
+  "score": 35,
   "criteres": {
-   "source": 34.2,
-   "criticite": 0,
+   "source": 29.4,
+   "criticite": 6,
    "corroboration": 0,
    "bruit": 0,
-   "motifs": []
+   "motifs": [
+    "detection"
+   ]
   },
   "retenu": false,
   "une": false,
@@ -3540,205 +3737,7 @@
   "corroboration": 1,
   "corrobore_par": [],
   "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.154230+00:00"
- },
- {
-  "id": "118b5e1ca656",
-  "source": "certfr",
-  "titre": "Vulnérabilité dans OpenOffice (02 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654/",
-  "date": "2026-12-02T00:00:00+00:00",
-  "resume": "Une vulnérabilité a été découverte dans OpenOffice. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.154230+00:00"
- },
- {
-  "id": "c529f634fd17",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Google Chrome (02 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
-  "date": "2026-12-02T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.154230+00:00"
- },
- {
-  "id": "bd3ceeb9cd3d",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans les produits Elastic (02 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1659/",
-  "date": "2026-12-02T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.154230+00:00"
- },
- {
-  "id": "dc65f8412a2c",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans OpenSSL (02 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1656/",
-  "date": "2026-12-02T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à l'intégrité des données et un contournement de la politique de sécurité.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.154230+00:00"
- },
- {
-  "id": "76e396e2b9d0",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Mattermost Server (02 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1657/",
-  "date": "2026-12-02T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Mattermost Server. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.154230+00:00"
- },
- {
-  "id": "c808b6845e23",
-  "source": "certfr",
-  "titre": "Multiples vulnérabilités dans Laravel (02 décembre 2026)",
-  "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1658/",
-  "date": "2026-12-02T00:00:00+00:00",
-  "resume": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-  "horizon": "H1",
-  "themes": [
-   "H1"
-  ],
-  "sous_themes": [
-   "H1:Vulnérabilités & correctifs"
-  ],
-  "score": 34,
-  "criteres": {
-   "source": 34.2,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:29.154230+00:00"
+  "collecte": "2026-12-03T06:30:36.598227+00:00"
  },
  {
   "id": "e327f98052b5",
@@ -3752,7 +3751,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -3783,7 +3782,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -3814,7 +3813,7 @@
   "sous_themes": [],
   "score": 34,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 5,
    "corroboration": 0,
    "bruit": 0,
@@ -3849,7 +3848,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3880,7 +3879,7 @@
   ],
   "score": 33,
   "criteres": {
-   "source": 33.4,
+   "source": 32.6,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -3913,7 +3912,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -3948,7 +3947,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -3984,7 +3983,7 @@
   ],
   "score": 32,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 4,
    "corroboration": 0,
    "bruit": 0,
@@ -4004,6 +4003,35 @@
   "collecte": "2026-12-03T06:30:31.755981+00:00"
  },
  {
+  "id": "f68b2e8e8190",
+  "source": "ncsc",
+  "titre": "NCSC advises urgent action on migration to post-quantum cryptography",
+  "lien": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+  "date": "2026-12-02T12:00:00+00:00",
+  "resume": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+  "horizon": "H1",
+  "themes": [],
+  "sous_themes": [],
+  "score": 30,
+  "criteres": {
+   "source": 29.8,
+   "criticite": 0,
+   "corroboration": 0,
+   "bruit": 0,
+   "motifs": []
+  },
+  "retenu": false,
+  "une": false,
+  "flash": false,
+  "signal": false,
+  "signal_termes": [],
+  "signal_confirme": null,
+  "corroboration": 1,
+  "corrobore_par": [],
+  "iteration": 4,
+  "collecte": "2026-12-03T06:30:32.282396+00:00"
+ },
+ {
   "id": "b27d387f46ef",
   "source": "theregister",
   "titre": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
@@ -4017,9 +4045,9 @@
   "sous_themes": [
    "H2:Sécurité de l'IA"
   ],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4052,9 +4080,9 @@
    "H1:Fuites & intrusions",
    "H2:Agents IA"
   ],
-  "score": 31,
+  "score": 30,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4085,9 +4113,9 @@
   "sous_themes": [
    "H2:Marché & industrie"
   ],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4114,9 +4142,9 @@
   "horizon": "H1",
   "themes": [],
   "sous_themes": [],
-  "score": 30,
+  "score": 29,
   "criteres": {
-   "source": 30.5,
+   "source": 29.0,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4132,35 +4160,6 @@
   "corrobore_par": [],
   "iteration": 4,
   "collecte": "2026-12-03T06:30:31.132362+00:00"
- },
- {
-  "id": "f68b2e8e8190",
-  "source": "ncsc",
-  "titre": "NCSC advises urgent action on migration to post-quantum cryptography",
-  "lien": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
-  "date": "2026-12-02T12:00:00+00:00",
-  "resume": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
-  "horizon": "H1",
-  "themes": [],
-  "sous_themes": [],
-  "score": 30,
-  "criteres": {
-   "source": 29.8,
-   "criticite": 0,
-   "corroboration": 0,
-   "bruit": 0,
-   "motifs": []
-  },
-  "retenu": false,
-  "une": false,
-  "flash": false,
-  "signal": false,
-  "signal_termes": [],
-  "signal_confirme": null,
-  "corroboration": 1,
-  "corrobore_par": [],
-  "iteration": 4,
-  "collecte": "2026-12-03T06:30:32.282396+00:00"
  },
  {
   "id": "7f09c909f4b1",
@@ -4179,7 +4178,7 @@
   ],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4208,7 +4207,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4237,7 +4236,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4266,7 +4265,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4295,7 +4294,7 @@
   "sous_themes": [],
   "score": 29,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4326,7 +4325,7 @@
   ],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4357,7 +4356,7 @@
   "sous_themes": [],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4388,7 +4387,7 @@
   "sous_themes": [],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4417,7 +4416,7 @@
   "sous_themes": [],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4451,7 +4450,7 @@
   ],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4484,7 +4483,7 @@
   ],
   "score": 28,
   "criteres": {
-   "source": 27.6,
+   "source": 27.5,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4513,7 +4512,7 @@
   "sous_themes": [],
   "score": 27,
   "criteres": {
-   "source": 27.5,
+   "source": 26.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4542,7 +4541,7 @@
   "sous_themes": [],
   "score": 27,
   "criteres": {
-   "source": 27.5,
+   "source": 26.8,
    "criticite": 0,
    "corroboration": 0,
    "bruit": 0,
@@ -4571,7 +4570,7 @@
   "sous_themes": [],
   "score": 1,
   "criteres": {
-   "source": 29.4,
+   "source": 29.3,
    "criticite": 0,
    "corroboration": 7,
    "bruit": -35,
@@ -4606,7 +4605,7 @@
   ],
   "score": 0,
   "criteres": {
-   "source": 30.7,
+   "source": 29.7,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
@@ -4635,7 +4634,7 @@
   "sous_themes": [],
   "score": 0,
   "criteres": {
-   "source": 30.7,
+   "source": 31.4,
    "criticite": 0,
    "corroboration": 0,
    "bruit": -35,
